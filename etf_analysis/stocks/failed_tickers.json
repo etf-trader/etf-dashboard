@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 09:57",
+  "generated": "2026-12-17 02:31",
   "count": 1,
   "failures": {
     "VYLR": "KeyError: ['Close']"
