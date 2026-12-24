@@ -1,0 +1,48 @@
+{
+  "ticker": "UAL",
+  "generated": "2026-12-24 05:07",
+  "last_close": 107.3,
+  "fair_value_range": {
+    "low": 117.61,
+    "high": 182.92
+  },
+  "midpoint": 150.27,
+  "upside_to_midpoint_pct": 40.04,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 48.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 123.67,
+      "high": 123.67
+    },
+    "pe_multiple": {
+      "low": 90.93,
+      "high": 279.82
+    },
+    "peg": {
+      "low": 194.8,
+      "high": 238.08
+    },
+    "bollinger": {
+      "low": 100.8658,
+      "high": 111.8002
+    },
+    "ma_band": {
+      "low": 102.32,
+      "high": 114.86
+    },
+    "52w_range": {
+      "low": 85.21,
+      "high": 136.11
+    }
+  },
+  "inputs_used": {
+    "eps": 12.4393,
+    "bvps": 54.646,
+    "fcf_per_share": -1.77,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.4,
+    "current_pe": 8.6,
+    "sector_median_pe": 20.45
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "NOW",
+  "generated": "2026-12-24 05:05",
+  "last_close": 78.08,
+  "fair_value_range": {
+    "low": 72.02,
+    "high": 130.72
+  },
+  "midpoint": 101.37,
+  "upside_to_midpoint_pct": 29.82,
+  "verdict": "fair",
+  "rsi_note": "RSI 32.5 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 71.522,
+      "high": 94.776
+    },
+    "ma_band": {
+      "low": 70.6,
+      "high": 141.75
+    },
+    "52w_range": {
+      "low": 75.55,
+      "high": 158.96
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.5,
+    "current_pe": 16.3,
+    "sector_median_pe": 16.8
+  }
+}

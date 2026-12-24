@@ -1,0 +1,36 @@
+{
+  "ticker": "NVDA",
+  "generated": "2026-12-24 05:03",
+  "last_close": 140.81,
+  "fair_value_range": {
+    "low": 119.78,
+    "high": 209.33
+  },
+  "midpoint": 164.56,
+  "upside_to_midpoint_pct": 16.86,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 115.4873,
+      "high": 160.3205
+    },
+    "ma_band": {
+      "low": 123.07,
+      "high": 228.87
+    },
+    "52w_range": {
+      "low": 119.22,
+      "high": 238.86
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": 103.2,
+    "current_pe": 8.5,
+    "sector_median_pe": 16.8
+  }
+}

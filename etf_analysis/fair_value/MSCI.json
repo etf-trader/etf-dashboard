@@ -1,0 +1,40 @@
+{
+  "ticker": "MSCI",
+  "generated": "2026-12-24 05:06",
+  "last_close": 643.56,
+  "fair_value_range": {
+    "low": 424.87,
+    "high": 505.21
+  },
+  "midpoint": 465.04,
+  "upside_to_midpoint_pct": -27.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.7 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 118.74,
+      "high": 145.12
+    },
+    "bollinger": {
+      "low": 619.3123,
+      "high": 670.2537
+    },
+    "ma_band": {
+      "low": 555.04,
+      "high": 666.27
+    },
+    "52w_range": {
+      "low": 504.59,
+      "high": 672.18
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 8.37,
+    "revenue_growth_pct": 12.4,
+    "current_pe": 28.7,
+    "sector_median_pe": 12.25
+  }
+}

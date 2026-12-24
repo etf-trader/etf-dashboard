@@ -1,0 +1,36 @@
+{
+  "ticker": "BAC",
+  "generated": "2026-12-24 05:03",
+  "last_close": 46.89,
+  "fair_value_range": {
+    "low": 45.05,
+    "high": 55.5
+  },
+  "midpoint": 50.28,
+  "upside_to_midpoint_pct": 7.23,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.8 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 43.9226,
+      "high": 49.2964
+    },
+    "ma_band": {
+      "low": 46.27,
+      "high": 55.57
+    },
+    "52w_range": {
+      "low": 44.21,
+      "high": 64.05
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.31,
+    "revenue_growth_pct": 3.4,
+    "current_pe": 9.1,
+    "sector_median_pe": 12.25
+  }
+}

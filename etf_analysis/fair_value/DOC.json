@@ -1,0 +1,40 @@
+{
+  "ticker": "DOC",
+  "generated": "2026-12-24 05:08",
+  "last_close": 20.67,
+  "fair_value_range": {
+    "low": 14.21,
+    "high": 16.38
+  },
+  "midpoint": 15.3,
+  "upside_to_midpoint_pct": -26.0,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 5.99,
+      "high": 5.99
+    },
+    "bollinger": {
+      "low": 19.5175,
+      "high": 20.9254
+    },
+    "ma_band": {
+      "low": 18.32,
+      "high": 20.65
+    },
+    "52w_range": {
+      "low": 15.03,
+      "high": 22.24
+    }
+  },
+  "inputs_used": {
+    "eps": 0.14,
+    "bvps": 11.408,
+    "fcf_per_share": 2.34,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 37.581818,
+    "sector_median_pe": null
+  }
+}

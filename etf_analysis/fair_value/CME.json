@@ -1,0 +1,40 @@
+{
+  "ticker": "CME",
+  "generated": "2026-12-24 05:05",
+  "last_close": 319.65,
+  "fair_value_range": {
+    "low": 208.83,
+    "high": 251.62
+  },
+  "midpoint": 230.22,
+  "upside_to_midpoint_pct": -27.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.4 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 77.12,
+      "high": 94.26
+    },
+    "bollinger": {
+      "low": 306.5995,
+      "high": 324.6695
+    },
+    "ma_band": {
+      "low": 268.17,
+      "high": 322.5
+    },
+    "52w_range": {
+      "low": 216.68,
+      "high": 322.32
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 5.43,
+    "revenue_growth_pct": 13.0,
+    "current_pe": 24.1,
+    "sector_median_pe": 12.25
+  }
+}

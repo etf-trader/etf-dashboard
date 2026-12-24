@@ -1,0 +1,56 @@
+{
+  "ticker": "HPQ",
+  "generated": "2026-12-24 05:07",
+  "last_close": 32.02,
+  "fair_value_range": {
+    "low": 26.92,
+    "high": 40.54
+  },
+  "midpoint": 33.73,
+  "upside_to_midpoint_pct": 5.35,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 6.86,
+      "high": 6.86
+    },
+    "pe_multiple": {
+      "low": 27.26,
+      "high": 65.13
+    },
+    "peg": {
+      "low": 29.5,
+      "high": 36.06
+    },
+    "ddm": {
+      "low": 19.54,
+      "high": 23.88
+    },
+    "dcf": {
+      "low": 47.13,
+      "high": 63.77
+    },
+    "bollinger": {
+      "low": 27.3543,
+      "high": 33.1187
+    },
+    "ma_band": {
+      "low": 25.45,
+      "high": 31.55
+    },
+    "52w_range": {
+      "low": 17.35,
+      "high": 35.13
+    }
+  },
+  "inputs_used": {
+    "eps": 3.52462,
+    "bvps": 0.593,
+    "fcf_per_share": 3.11,
+    "dividend_per_share": 1.38,
+    "revenue_growth_pct": 9.3,
+    "current_pe": 9.1,
+    "sector_median_pe": 16.8
+  }
+}

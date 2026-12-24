@@ -1,0 +1,52 @@
+{
+  "ticker": "WTW",
+  "generated": "2026-12-24 05:07",
+  "last_close": 350.1,
+  "fair_value_range": {
+    "low": 239.96,
+    "high": 312.34
+  },
+  "midpoint": 276.15,
+  "upside_to_midpoint_pct": -21.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 208.1,
+      "high": 208.1
+    },
+    "pe_multiple": {
+      "low": 238.35,
+      "high": 385.26
+    },
+    "peg": {
+      "low": 154.51,
+      "high": 188.85
+    },
+    "dcf": {
+      "low": 237.31,
+      "high": 321.07
+    },
+    "bollinger": {
+      "low": 336.7719,
+      "high": 363.5131
+    },
+    "ma_band": {
+      "low": 295.63,
+      "high": 357.93
+    },
+    "52w_range": {
+      "low": 240.44,
+      "high": 360.07
+    }
+  },
+  "inputs_used": {
+    "eps": 22.89107,
+    "bvps": 84.083,
+    "fcf_per_share": 16.17,
+    "dividend_per_share": 3.85,
+    "revenue_growth_pct": 7.5,
+    "current_pe": 15.3,
+    "sector_median_pe": 12.25
+  }
+}

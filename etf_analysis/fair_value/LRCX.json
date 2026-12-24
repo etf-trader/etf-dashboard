@@ -1,0 +1,36 @@
+{
+  "ticker": "LRCX",
+  "generated": "2026-12-24 05:04",
+  "last_close": 181.28,
+  "fair_value_range": {
+    "low": 168.24,
+    "high": 303.68
+  },
+  "midpoint": 235.96,
+  "upside_to_midpoint_pct": 30.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 168.9829,
+      "high": 210.9474
+    },
+    "ma_band": {
+      "low": 166.65,
+      "high": 304.35
+    },
+    "52w_range": {
+      "low": 170.4,
+      "high": 432.18
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.27,
+    "revenue_growth_pct": 54.4,
+    "current_pe": 14.8,
+    "sector_median_pe": 16.8
+  }
+}

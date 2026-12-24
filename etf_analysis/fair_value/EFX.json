@@ -1,0 +1,52 @@
+{
+  "ticker": "EFX",
+  "generated": "2026-12-24 05:07",
+  "last_close": 170.62,
+  "fair_value_range": {
+    "low": 127.05,
+    "high": 166.17
+  },
+  "midpoint": 146.61,
+  "upside_to_midpoint_pct": -14.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 90.2,
+      "high": 90.2
+    },
+    "pe_multiple": {
+      "low": 144.85,
+      "high": 212.97
+    },
+    "peg": {
+      "low": 81.8,
+      "high": 99.98
+    },
+    "dcf": {
+      "low": 122.98,
+      "high": 166.38
+    },
+    "bollinger": {
+      "low": 162.499,
+      "high": 188.154
+    },
+    "ma_band": {
+      "low": 158.89,
+      "high": 193.42
+    },
+    "52w_range": {
+      "low": 136.82,
+      "high": 224.23
+    }
+  },
+  "inputs_used": {
+    "eps": 9.46725,
+    "bvps": 38.196,
+    "fcf_per_share": 8.07,
+    "dividend_per_share": 2.22,
+    "revenue_growth_pct": 9.6,
+    "current_pe": 18.0,
+    "sector_median_pe": 20.45
+  }
+}

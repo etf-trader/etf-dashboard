@@ -1,0 +1,52 @@
+{
+  "ticker": "PPL",
+  "generated": "2026-12-24 05:07",
+  "last_close": 33.23,
+  "fair_value_range": {
+    "low": 27.31,
+    "high": 32.74
+  },
+  "midpoint": 30.03,
+  "upside_to_midpoint_pct": -9.64,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 23.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 31.04,
+      "high": 31.04
+    },
+    "pe_multiple": {
+      "low": 28.28,
+      "high": 40.55
+    },
+    "peg": {
+      "low": 21.93,
+      "high": 26.81
+    },
+    "ddm": {
+      "low": 16.51,
+      "high": 20.17
+    },
+    "bollinger": {
+      "low": 31.5622,
+      "high": 36.3865
+    },
+    "ma_band": {
+      "low": 33.12,
+      "high": 35.63
+    },
+    "52w_range": {
+      "low": 31.71,
+      "high": 38.85
+    }
+  },
+  "inputs_used": {
+    "eps": 2.11885,
+    "bvps": 20.21,
+    "fcf_per_share": -2.5,
+    "dividend_per_share": 1.16,
+    "revenue_growth_pct": 11.5,
+    "current_pe": 15.7,
+    "sector_median_pe": 17.4
+  }
+}

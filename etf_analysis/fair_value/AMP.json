@@ -1,0 +1,36 @@
+{
+  "ticker": "AMP",
+  "generated": "2026-12-24 05:07",
+  "last_close": 478.6,
+  "fair_value_range": {
+    "low": 456.23,
+    "high": 527.47
+  },
+  "midpoint": 491.85,
+  "upside_to_midpoint_pct": 2.77,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 448.2469,
+      "high": 519.1361
+    },
+    "ma_band": {
+      "low": 476.91,
+      "high": 512.66
+    },
+    "52w_range": {
+      "low": 426.05,
+      "high": 568.75
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.18,
+    "revenue_growth_pct": 6.1,
+    "current_pe": 9.3,
+    "sector_median_pe": 12.25
+  }
+}

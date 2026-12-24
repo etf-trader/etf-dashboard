@@ -1,0 +1,56 @@
+{
+  "ticker": "EXR",
+  "generated": "2026-12-24 05:07",
+  "last_close": 157.73,
+  "fair_value_range": {
+    "low": 101.73,
+    "high": 127.06
+  },
+  "midpoint": 114.39,
+  "upside_to_midpoint_pct": -27.47,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 45.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 82.68,
+      "high": 82.68
+    },
+    "pe_multiple": {
+      "low": 133.95,
+      "high": 186.39
+    },
+    "peg": {
+      "low": 4.89,
+      "high": 5.97
+    },
+    "ddm": {
+      "low": 94.02,
+      "high": 114.92
+    },
+    "dcf": {
+      "low": 99.99,
+      "high": 135.29
+    },
+    "bollinger": {
+      "low": 152.7519,
+      "high": 161.3665
+    },
+    "ma_band": {
+      "low": 132.67,
+      "high": 162.81
+    },
+    "52w_range": {
+      "low": 124.12,
+      "high": 160.1
+    }
+  },
+  "inputs_used": {
+    "eps": 4.94016,
+    "bvps": 61.499,
+    "fcf_per_share": 7.66,
+    "dividend_per_share": 6.62,
+    "revenue_growth_pct": 1.1,
+    "current_pe": 31.9,
+    "sector_median_pe": 34.3
+  }
+}

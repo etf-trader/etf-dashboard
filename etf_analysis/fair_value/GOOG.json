@@ -1,0 +1,36 @@
+{
+  "ticker": "GOOG",
+  "generated": "2026-12-24 05:03",
+  "last_close": 285.5,
+  "fair_value_range": {
+    "low": 259.67,
+    "high": 343.82
+  },
+  "midpoint": 301.75,
+  "upside_to_midpoint_pct": 5.69,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.4 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 256.6443,
+      "high": 299.2764
+    },
+    "ma_band": {
+      "low": 262.16,
+      "high": 347.8
+    },
+    "52w_range": {
+      "low": 258.92,
+      "high": 398.23
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.86,
+    "revenue_growth_pct": 24.7,
+    "current_pe": 18.5,
+    "sector_median_pe": 14.7
+  }
+}

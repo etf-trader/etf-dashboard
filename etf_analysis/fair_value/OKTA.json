@@ -1,0 +1,52 @@
+{
+  "ticker": "OKTA",
+  "generated": "2026-12-24 05:07",
+  "last_close": 231.07,
+  "fair_value_range": {
+    "low": 92.42,
+    "high": 167.91
+  },
+  "midpoint": 130.16,
+  "upside_to_midpoint_pct": -43.67,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.59,
+      "high": 63.59
+    },
+    "pe_multiple": {
+      "low": 63.61,
+      "high": 254.31
+    },
+    "peg": {
+      "low": 49.72,
+      "high": 60.76
+    },
+    "dcf": {
+      "low": 99.01,
+      "high": 133.95
+    },
+    "bollinger": {
+      "low": 189.7602,
+      "high": 236.7888
+    },
+    "ma_band": {
+      "low": 143.87,
+      "high": 220.37
+    },
+    "52w_range": {
+      "low": 62.93,
+      "high": 232.17
+    }
+  },
+  "inputs_used": {
+    "eps": 4.45452,
+    "bvps": 40.349,
+    "fcf_per_share": 6.19,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 12.4,
+    "current_pe": 51.9,
+    "sector_median_pe": 16.8
+  }
+}

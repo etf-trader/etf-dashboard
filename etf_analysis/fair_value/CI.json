@@ -1,0 +1,36 @@
+{
+  "ticker": "CI",
+  "generated": "2026-12-24 05:05",
+  "last_close": 262.76,
+  "fair_value_range": {
+    "low": 251.69,
+    "high": 293.52
+  },
+  "midpoint": 272.6,
+  "upside_to_midpoint_pct": 3.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.2 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 247.9401,
+      "high": 278.3186
+    },
+    "ma_band": {
+      "low": 256.45,
+      "high": 293.9
+    },
+    "52w_range": {
+      "low": 247.4,
+      "high": 314.05
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.57,
+    "revenue_growth_pct": 5.6,
+    "current_pe": 7.9,
+    "sector_median_pe": 18.4
+  }
+}

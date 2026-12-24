@@ -1,0 +1,48 @@
+{
+  "ticker": "SYF",
+  "generated": "2026-12-24 05:07",
+  "last_close": 63.49,
+  "fair_value_range": {
+    "low": 58.1,
+    "high": 87.62
+  },
+  "midpoint": 72.86,
+  "upside_to_midpoint_pct": 14.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 106.04,
+      "high": 106.04
+    },
+    "pe_multiple": {
+      "low": 54.32,
+      "high": 141.17
+    },
+    "peg": {
+      "low": 9.43,
+      "high": 11.53
+    },
+    "bollinger": {
+      "low": 58.6634,
+      "high": 70.4956
+    },
+    "ma_band": {
+      "low": 63.49,
+      "high": 77.28
+    },
+    "52w_range": {
+      "low": 59.35,
+      "high": 86.98
+    }
+  },
+  "inputs_used": {
+    "eps": 10.47613,
+    "bvps": 47.7,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.4,
+    "revenue_growth_pct": -4.7,
+    "current_pe": 6.1,
+    "sector_median_pe": 12.25
+  }
+}

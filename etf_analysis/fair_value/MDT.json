@@ -1,0 +1,40 @@
+{
+  "ticker": "MDT",
+  "generated": "2026-12-24 05:05",
+  "last_close": 93.34,
+  "fair_value_range": {
+    "low": 70.51,
+    "high": 83.7
+  },
+  "midpoint": 77.11,
+  "upside_to_midpoint_pct": -17.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.2 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 41.07,
+      "high": 50.19
+    },
+    "bollinger": {
+      "low": 90.1546,
+      "high": 95.5429
+    },
+    "ma_band": {
+      "low": 85.49,
+      "high": 98.69
+    },
+    "52w_range": {
+      "low": 71.94,
+      "high": 104.15
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.89,
+    "revenue_growth_pct": 4.5,
+    "current_pe": 14.8,
+    "sector_median_pe": 18.4
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "APA",
+  "generated": "2026-12-24 05:08",
+  "last_close": 41.57,
+  "fair_value_range": {
+    "low": 39.16,
+    "high": 50.09
+  },
+  "midpoint": 44.62,
+  "upside_to_midpoint_pct": 7.34,
+  "verdict": "fair",
+  "rsi_note": "RSI 34.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.85,
+      "high": 51.85
+    },
+    "bollinger": {
+      "low": 36.6102,
+      "high": 49.4818
+    },
+    "ma_band": {
+      "low": 36.45,
+      "high": 47.38
+    },
+    "52w_range": {
+      "low": 22.74,
+      "high": 52.82
+    }
+  },
+  "inputs_used": {
+    "eps": 5.65719,
+    "bvps": 21.124,
+    "fcf_per_share": 6.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 6.7593493,
+    "sector_median_pe": null
+  }
+}

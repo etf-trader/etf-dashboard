@@ -1,0 +1,36 @@
+{
+  "ticker": "CLX",
+  "generated": "2026-12-24 05:08",
+  "last_close": 103.7,
+  "fair_value_range": {
+    "low": 89.96,
+    "high": 117.54
+  },
+  "midpoint": 103.75,
+  "upside_to_midpoint_pct": 0.05,
+  "verdict": "fair",
+  "rsi_note": "RSI 27.1 — 단기 과매도권",
+  "methods": {
+    "bollinger": {
+      "low": 104.097,
+      "high": 116.579
+    },
+    "ma_band": {
+      "low": 85.41,
+      "high": 115.8
+    },
+    "52w_range": {
+      "low": 79.26,
+      "high": 122.35
+    }
+  },
+  "inputs_used": {
+    "eps": 6.18314,
+    "bvps": -0.322,
+    "fcf_per_share": 1.71,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 18.65108,
+    "sector_median_pe": null
+  }
+}

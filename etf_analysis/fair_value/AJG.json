@@ -1,0 +1,40 @@
+{
+  "ticker": "AJG",
+  "generated": "2026-12-24 05:05",
+  "last_close": 282.68,
+  "fair_value_range": {
+    "low": 174.1,
+    "high": 217.64
+  },
+  "midpoint": 195.87,
+  "upside_to_midpoint_pct": -30.71,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.3 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 40.12,
+      "high": 49.04
+    },
+    "bollinger": {
+      "low": 270.4474,
+      "high": 295.6385
+    },
+    "ma_band": {
+      "low": 232.5,
+      "high": 294.56
+    },
+    "52w_range": {
+      "low": 190.39,
+      "high": 291.8
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.83,
+    "revenue_growth_pct": 20.9,
+    "current_pe": 19.2,
+    "sector_median_pe": 12.25
+  }
+}

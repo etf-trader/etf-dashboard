@@ -1,0 +1,36 @@
+{
+  "ticker": "SHW",
+  "generated": "2026-12-24 05:05",
+  "last_close": 344.29,
+  "fair_value_range": {
+    "low": 317.44,
+    "high": 364.68
+  },
+  "midpoint": 341.06,
+  "upside_to_midpoint_pct": -0.94,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.4 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 330.0142,
+      "high": 370.7748
+    },
+    "ma_band": {
+      "low": 321.53,
+      "high": 358.2
+    },
+    "52w_range": {
+      "low": 291.66,
+      "high": 369.12
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.1,
+    "revenue_growth_pct": 7.9,
+    "current_pe": 26.2,
+    "sector_median_pe": 18.5
+  }
+}

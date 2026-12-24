@@ -1,0 +1,40 @@
+{
+  "ticker": "AMGN",
+  "generated": "2026-12-24 05:04",
+  "last_close": 473.88,
+  "fair_value_range": {
+    "low": 315.0,
+    "high": 389.18
+  },
+  "midpoint": 352.09,
+  "upside_to_midpoint_pct": -25.7,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.2 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 147.96,
+      "high": 180.84
+    },
+    "bollinger": {
+      "low": 461.2512,
+      "high": 486.1798
+    },
+    "ma_band": {
+      "low": 380.94,
+      "high": 481.55
+    },
+    "52w_range": {
+      "low": 312.48,
+      "high": 485.35
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 10.43,
+    "revenue_growth_pct": 8.5,
+    "current_pe": 18.8,
+    "sector_median_pe": 18.4
+  }
+}

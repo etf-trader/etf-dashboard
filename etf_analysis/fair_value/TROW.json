@@ -1,0 +1,56 @@
+{
+  "ticker": "TROW",
+  "generated": "2026-12-24 05:07",
+  "last_close": 93.97,
+  "fair_value_range": {
+    "low": 93.07,
+    "high": 120.3
+  },
+  "midpoint": 106.68,
+  "upside_to_midpoint_pct": 13.53,
+  "verdict": "fair",
+  "rsi_note": "RSI 20.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 108.7,
+      "high": 108.7
+    },
+    "pe_multiple": {
+      "low": 79.55,
+      "high": 132.75
+    },
+    "peg": {
+      "low": 52.31,
+      "high": 63.93
+    },
+    "ddm": {
+      "low": 73.35,
+      "high": 89.65
+    },
+    "dcf": {
+      "low": 139.94,
+      "high": 189.32
+    },
+    "bollinger": {
+      "low": 88.7287,
+      "high": 107.4179
+    },
+    "ma_band": {
+      "low": 96.01,
+      "high": 106.61
+    },
+    "52w_range": {
+      "low": 82.94,
+      "high": 118.49
+    }
+  },
+  "inputs_used": {
+    "eps": 9.85159,
+    "bvps": 53.303,
+    "fcf_per_share": 9.81,
+    "dividend_per_share": 5.17,
+    "revenue_growth_pct": 5.9,
+    "current_pe": 9.5,
+    "sector_median_pe": 12.25
+  }
+}

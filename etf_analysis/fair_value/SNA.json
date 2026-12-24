@@ -1,0 +1,40 @@
+{
+  "ticker": "SNA",
+  "generated": "2026-12-24 05:07",
+  "last_close": 349.95,
+  "fair_value_range": {
+    "low": 306.88,
+    "high": 335.77
+  },
+  "midpoint": 321.32,
+  "upside_to_midpoint_pct": -8.18,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 235.24,
+      "high": 235.24
+    },
+    "bollinger": {
+      "low": 331.7635,
+      "high": 368.5705
+    },
+    "ma_band": {
+      "low": 347.43,
+      "high": 374.45
+    },
+    "52w_range": {
+      "low": 334.25,
+      "high": 413.52
+    }
+  },
+  "inputs_used": {
+    "eps": 20.815,
+    "bvps": 118.161,
+    "fcf_per_share": 21.19,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 18.029367,
+    "sector_median_pe": null
+  }
+}

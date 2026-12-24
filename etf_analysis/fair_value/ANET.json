@@ -1,0 +1,36 @@
+{
+  "ticker": "ANET",
+  "generated": "2026-12-24 05:04",
+  "last_close": 231.83,
+  "fair_value_range": {
+    "low": 150.85,
+    "high": 224.77
+  },
+  "midpoint": 187.81,
+  "upside_to_midpoint_pct": -18.99,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.8 — 단기 과매수권",
+  "methods": {
+    "bollinger": {
+      "low": 162.0927,
+      "high": 236.7653
+    },
+    "ma_band": {
+      "low": 160.35,
+      "high": 212.85
+    },
+    "52w_range": {
+      "low": 116.13,
+      "high": 231.83
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 58.5,
+    "current_pe": 38.2,
+    "sector_median_pe": 16.8
+  }
+}

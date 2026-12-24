@@ -1,0 +1,40 @@
+{
+  "ticker": "CPT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 100.18,
+  "fair_value_range": {
+    "low": 72.41,
+    "high": 79.01
+  },
+  "midpoint": 75.71,
+  "upside_to_midpoint_pct": -24.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.5,
+      "high": 22.5
+    },
+    "bollinger": {
+      "low": 95.0897,
+      "high": 99.4918
+    },
+    "ma_band": {
+      "low": 96.14,
+      "high": 103.15
+    },
+    "52w_range": {
+      "low": 92.99,
+      "high": 115.05
+    }
+  },
+  "inputs_used": {
+    "eps": 0.505,
+    "bvps": 44.555,
+    "fcf_per_share": 2.47,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 9.250231,
+    "sector_median_pe": null
+  }
+}

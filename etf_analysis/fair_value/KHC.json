@@ -1,0 +1,56 @@
+{
+  "ticker": "KHC",
+  "generated": "2026-12-24 05:07",
+  "last_close": 23.9,
+  "fair_value_range": {
+    "low": 23.28,
+    "high": 30.92
+  },
+  "midpoint": 27.1,
+  "upside_to_midpoint_pct": 13.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.3,
+      "high": 37.3
+    },
+    "pe_multiple": {
+      "low": 20.24,
+      "high": 40.74
+    },
+    "peg": {
+      "low": 1.83,
+      "high": 2.23
+    },
+    "ddm": {
+      "low": 23.07,
+      "high": 28.19
+    },
+    "dcf": {
+      "low": 33.23,
+      "high": 44.96
+    },
+    "bollinger": {
+      "low": 22.7939,
+      "high": 26.3978
+    },
+    "ma_band": {
+      "low": 22.45,
+      "high": 25.41
+    },
+    "52w_range": {
+      "low": 20.18,
+      "high": 26.76
+    }
+  },
+  "inputs_used": {
+    "eps": 2.03474,
+    "bvps": 30.384,
+    "fcf_per_share": 2.7,
+    "dividend_per_share": 1.63,
+    "revenue_growth_pct": -2.0,
+    "current_pe": 11.7,
+    "sector_median_pe": 18.2
+  }
+}

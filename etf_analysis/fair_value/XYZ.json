@@ -1,0 +1,36 @@
+{
+  "ticker": "XYZ",
+  "generated": "2026-12-24 05:07",
+  "last_close": 73.88,
+  "fair_value_range": {
+    "low": 65.94,
+    "high": 82.41
+  },
+  "midpoint": 74.18,
+  "upside_to_midpoint_pct": 0.4,
+  "verdict": "fair",
+  "rsi_note": "RSI 33.4 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 70.96,
+      "high": 80.454
+    },
+    "ma_band": {
+      "low": 70.86,
+      "high": 80.7
+    },
+    "52w_range": {
+      "low": 49.09,
+      "high": 88.56
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.9,
+    "current_pe": 13.7,
+    "sector_median_pe": 16.8
+  }
+}

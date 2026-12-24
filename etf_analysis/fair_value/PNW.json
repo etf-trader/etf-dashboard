@@ -1,0 +1,40 @@
+{
+  "ticker": "PNW",
+  "generated": "2026-12-24 05:08",
+  "last_close": 98.79,
+  "fair_value_range": {
+    "low": 91.36,
+    "high": 100.41
+  },
+  "midpoint": 95.89,
+  "upside_to_midpoint_pct": -2.94,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.3 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 88.16,
+      "high": 88.16
+    },
+    "bollinger": {
+      "low": 95.5273,
+      "high": 106.3147
+    },
+    "ma_band": {
+      "low": 95.19,
+      "high": 104.77
+    },
+    "52w_range": {
+      "low": 84.28,
+      "high": 107.91
+    }
+  },
+  "inputs_used": {
+    "eps": 5.59808,
+    "bvps": 61.71,
+    "fcf_per_share": -8.23,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 18.569548,
+    "sector_median_pe": null
+  }
+}

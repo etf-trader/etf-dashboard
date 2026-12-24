@@ -1,0 +1,36 @@
+{
+  "ticker": "DELL",
+  "generated": "2026-12-24 05:05",
+  "last_close": 360.77,
+  "fair_value_range": {
+    "low": 238.6,
+    "high": 467.63
+  },
+  "midpoint": 353.12,
+  "upside_to_midpoint_pct": -2.12,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 288.6343,
+      "high": 384.7307
+    },
+    "ma_band": {
+      "low": 267.68,
+      "high": 465.69
+    },
+    "52w_range": {
+      "low": 110.39,
+      "high": 587.59
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.53,
+    "revenue_growth_pct": 103.4,
+    "current_pe": 10.3,
+    "sector_median_pe": 16.8
+  }
+}

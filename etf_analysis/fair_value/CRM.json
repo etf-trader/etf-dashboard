@@ -1,0 +1,36 @@
+{
+  "ticker": "CRM",
+  "generated": "2026-12-24 05:04",
+  "last_close": 153.8,
+  "fair_value_range": {
+    "low": 152.69,
+    "high": 231.98
+  },
+  "midpoint": 192.34,
+  "upside_to_midpoint_pct": 25.06,
+  "verdict": "fair",
+  "rsi_note": "RSI 14.9 — 단기 과매도권",
+  "methods": {
+    "bollinger": {
+      "low": 141.944,
+      "high": 204.739
+    },
+    "ma_band": {
+      "low": 161.84,
+      "high": 235.21
+    },
+    "52w_range": {
+      "low": 149.44,
+      "high": 263.67
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.69,
+    "revenue_growth_pct": 13.4,
+    "current_pe": 9.6,
+    "sector_median_pe": 16.8
+  }
+}

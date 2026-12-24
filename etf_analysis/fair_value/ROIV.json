@@ -1,0 +1,36 @@
+{
+  "ticker": "ROIV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 43.24,
+  "fair_value_range": {
+    "low": 31.87,
+    "high": 46.44
+  },
+  "midpoint": 39.16,
+  "upside_to_midpoint_pct": -9.45,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.8 — 단기 과매도권",
+  "methods": {
+    "bollinger": {
+      "low": 40.4426,
+      "high": 47.8564
+    },
+    "ma_band": {
+      "low": 31.24,
+      "high": 45.07
+    },
+    "52w_range": {
+      "low": 21.14,
+      "high": 47.19
+    }
+  },
+  "inputs_used": {
+    "eps": -1.43253,
+    "bvps": 5.555,
+    "fcf_per_share": -0.5,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2135.6,
+    "current_pe": -30.2,
+    "sector_median_pe": 18.4
+  }
+}

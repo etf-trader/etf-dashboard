@@ -1,0 +1,36 @@
+{
+  "ticker": "TDG",
+  "generated": "2026-12-24 05:05",
+  "last_close": 1292.21,
+  "fair_value_range": {
+    "low": 1132.44,
+    "high": 1327.09
+  },
+  "midpoint": 1229.77,
+  "upside_to_midpoint_pct": -4.83,
+  "verdict": "fair",
+  "rsi_note": "RSI 64.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 1150.7166,
+      "high": 1317.3835
+    },
+    "ma_band": {
+      "low": 1147.87,
+      "high": 1272.44
+    },
+    "52w_range": {
+      "low": 1076.01,
+      "high": 1450.0
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 22.6,
+    "current_pe": 23.0,
+    "sector_median_pe": 20.45
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ticker": "SN",
+  "generated": "2026-12-24 05:07",
+  "last_close": 244.66,
+  "fair_value_range": {
+    "low": 115.36,
+    "high": 180.91
+  },
+  "midpoint": 148.13,
+  "upside_to_midpoint_pct": -39.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.15,
+      "high": 63.15
+    },
+    "pe_multiple": {
+      "low": 129.59,
+      "high": 269.37
+    },
+    "peg": {
+      "low": 150.71,
+      "high": 184.21
+    },
+    "dcf": {
+      "low": 40.04,
+      "high": 54.16
+    },
+    "bollinger": {
+      "low": 228.4194,
+      "high": 265.4806
+    },
+    "ma_band": {
+      "low": 153.59,
+      "high": 251.93
+    },
+    "52w_range": {
+      "low": 97.62,
+      "high": 264.23
+    }
+  },
+  "inputs_used": {
+    "eps": 7.89929,
+    "bvps": 22.441,
+    "fcf_per_share": 2.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 21.2,
+    "current_pe": 31.0,
+    "sector_median_pe": 19.3
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "RL",
+  "generated": "2026-12-24 05:08",
+  "last_close": 379.07,
+  "fair_value_range": {
+    "low": 289.2,
+    "high": 324.42
+  },
+  "midpoint": 306.81,
+  "upside_to_midpoint_pct": -19.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 148.44,
+      "high": 148.44
+    },
+    "bollinger": {
+      "low": 368.2703,
+      "high": 411.4227
+    },
+    "ma_band": {
+      "low": 360.12,
+      "high": 396.21
+    },
+    "52w_range": {
+      "low": 318.15,
+      "high": 410.97
+    }
+  },
+  "inputs_used": {
+    "eps": 21.20118,
+    "bvps": 46.19,
+    "fcf_per_share": 29.84,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 21.76062,
+    "sector_median_pe": null
+  }
+}

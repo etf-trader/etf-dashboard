@@ -1,0 +1,40 @@
+{
+  "ticker": "DUK",
+  "generated": "2026-12-24 05:05",
+  "last_close": 127.59,
+  "fair_value_range": {
+    "low": 100.83,
+    "high": 115.54
+  },
+  "midpoint": 108.18,
+  "upside_to_midpoint_pct": -15.21,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 35.2 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 63.38,
+      "high": 77.46
+    },
+    "bollinger": {
+      "low": 123.1789,
+      "high": 134.3491
+    },
+    "ma_band": {
+      "low": 116.91,
+      "high": 132.14
+    },
+    "52w_range": {
+      "low": 112.27,
+      "high": 132.17
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.47,
+    "revenue_growth_pct": 6.6,
+    "current_pe": 17.8,
+    "sector_median_pe": 17.4
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "WAB",
+  "generated": "2026-12-24 05:06",
+  "last_close": 289.51,
+  "fair_value_range": {
+    "low": 256.63,
+    "high": 300.35
+  },
+  "midpoint": 278.49,
+  "upside_to_midpoint_pct": -3.81,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.1 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 273.603,
+      "high": 304.685
+    },
+    "ma_band": {
+      "low": 266.82,
+      "high": 294.91
+    },
+    "52w_range": {
+      "low": 212.49,
+      "high": 305.15
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.16,
+    "revenue_growth_pct": 8.1,
+    "current_pe": 23.0,
+    "sector_median_pe": 20.45
+  }
+}

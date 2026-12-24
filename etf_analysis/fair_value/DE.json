@@ -1,0 +1,36 @@
+{
+  "ticker": "DE",
+  "generated": "2026-12-24 05:04",
+  "last_close": 638.08,
+  "fair_value_range": {
+    "low": 565.73,
+    "high": 679.72
+  },
+  "midpoint": 622.73,
+  "upside_to_midpoint_pct": -2.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.1 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 601.3308,
+      "high": 679.1422
+    },
+    "ma_band": {
+      "low": 592.73,
+      "high": 666.08
+    },
+    "52w_range": {
+      "low": 461.91,
+      "high": 707.79
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.02,
+    "revenue_growth_pct": -2.3,
+    "current_pe": 24.2,
+    "sector_median_pe": 20.45
+  }
+}

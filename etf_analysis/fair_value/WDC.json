@@ -1,0 +1,36 @@
+{
+  "ticker": "WDC",
+  "generated": "2026-12-24 05:04",
+  "last_close": 362.62,
+  "fair_value_range": {
+    "low": 257.39,
+    "high": 484.81
+  },
+  "midpoint": 371.1,
+  "upside_to_midpoint_pct": 2.34,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.4 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 267.106,
+      "high": 383.5084
+    },
+    "ma_band": {
+      "low": 293.28,
+      "high": 425.33
+    },
+    "52w_range": {
+      "low": 172.0,
+      "high": 745.59
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.73,
+    "revenue_growth_pct": 55.5,
+    "current_pe": 9.1,
+    "sector_median_pe": 16.8
+  }
+}

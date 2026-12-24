@@ -1,0 +1,36 @@
+{
+  "ticker": "TJX",
+  "generated": "2026-12-24 05:04",
+  "last_close": 138.94,
+  "fair_value_range": {
+    "low": 131.04,
+    "high": 151.33
+  },
+  "midpoint": 141.19,
+  "upside_to_midpoint_pct": 1.62,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.5 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 132.4985,
+      "high": 143.8925
+    },
+    "ma_band": {
+      "low": 134.34,
+      "high": 148.56
+    },
+    "52w_range": {
+      "low": 122.41,
+      "high": 167.29
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.95,
+    "revenue_growth_pct": 5.5,
+    "current_pe": 24.4,
+    "sector_median_pe": 19.3
+  }
+}

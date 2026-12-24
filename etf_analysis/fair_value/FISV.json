@@ -1,0 +1,36 @@
+{
+  "ticker": "FISV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 50.58,
+  "fair_value_range": {
+    "low": 45.01,
+    "high": 63.17
+  },
+  "midpoint": 54.09,
+  "upside_to_midpoint_pct": 6.95,
+  "verdict": "fair",
+  "rsi_note": "RSI 33.7 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 43.3174,
+      "high": 61.5336
+    },
+    "ma_band": {
+      "low": 46.53,
+      "high": 60.98
+    },
+    "52w_range": {
+      "low": 44.36,
+      "high": 69.85
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": 39.661,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 6.4,
+    "sector_median_pe": null
+  }
+}

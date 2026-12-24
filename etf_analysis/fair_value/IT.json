@@ -1,0 +1,36 @@
+{
+  "ticker": "IT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 171.26,
+  "fair_value_range": {
+    "low": 157.14,
+    "high": 211.91
+  },
+  "midpoint": 184.53,
+  "upside_to_midpoint_pct": 7.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.9 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 165.2122,
+      "high": 194.0368
+    },
+    "ma_band": {
+      "low": 167.19,
+      "high": 203.09
+    },
+    "52w_range": {
+      "low": 125.73,
+      "high": 254.59
+    }
+  },
+  "inputs_used": {
+    "eps": 16.59774,
+    "bvps": -0.545,
+    "fcf_per_share": 16.93,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 12.198006,
+    "sector_median_pe": null
+  }
+}

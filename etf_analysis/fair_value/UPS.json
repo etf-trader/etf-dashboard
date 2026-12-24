@@ -1,0 +1,40 @@
+{
+  "ticker": "UPS",
+  "generated": "2026-12-24 05:05",
+  "last_close": 113.98,
+  "fair_value_range": {
+    "low": 97.26,
+    "high": 118.4
+  },
+  "midpoint": 107.83,
+  "upside_to_midpoint_pct": -5.4,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 97.06,
+      "high": 118.62
+    },
+    "bollinger": {
+      "low": 105.4677,
+      "high": 119.9583
+    },
+    "ma_band": {
+      "low": 95.12,
+      "high": 116.71
+    },
+    "52w_range": {
+      "low": 90.43,
+      "high": 119.13
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.84,
+    "revenue_growth_pct": 6.7,
+    "current_pe": 14.1,
+    "sector_median_pe": 20.45
+  }
+}

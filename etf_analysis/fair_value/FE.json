@@ -1,0 +1,52 @@
+{
+  "ticker": "FE",
+  "generated": "2026-12-24 05:07",
+  "last_close": 45.43,
+  "fair_value_range": {
+    "low": 36.73,
+    "high": 44.01
+  },
+  "midpoint": 40.37,
+  "upside_to_midpoint_pct": -11.14,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.58,
+      "high": 38.58
+    },
+    "pe_multiple": {
+      "low": 38.64,
+      "high": 56.5
+    },
+    "peg": {
+      "low": 26.3,
+      "high": 32.14
+    },
+    "ddm": {
+      "low": 27.08,
+      "high": 33.1
+    },
+    "bollinger": {
+      "low": 43.3468,
+      "high": 48.4422
+    },
+    "ma_band": {
+      "low": 44.53,
+      "high": 47.18
+    },
+    "52w_range": {
+      "low": 42.6,
+      "high": 50.37
+    }
+  },
+  "inputs_used": {
+    "eps": 2.95201,
+    "bvps": 22.413,
+    "fcf_per_share": -4.35,
+    "dividend_per_share": 1.91,
+    "revenue_growth_pct": 9.9,
+    "current_pe": 15.4,
+    "sector_median_pe": 17.4
+  }
+}

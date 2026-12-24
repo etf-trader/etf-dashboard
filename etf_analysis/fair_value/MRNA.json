@@ -1,0 +1,36 @@
+{
+  "ticker": "MRNA",
+  "generated": "2026-12-24 05:05",
+  "last_close": 252.12,
+  "fair_value_range": {
+    "low": 132.1,
+    "high": 256.98
+  },
+  "midpoint": 194.54,
+  "upside_to_midpoint_pct": -22.84,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.5 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 216.3713,
+      "high": 265.5842
+    },
+    "ma_band": {
+      "low": 124.41,
+      "high": 244.95
+    },
+    "52w_range": {
+      "low": 29.49,
+      "high": 269.0
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 29.2,
+    "current_pe": -60.2,
+    "sector_median_pe": 18.4
+  }
+}

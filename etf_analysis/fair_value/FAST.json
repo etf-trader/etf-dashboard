@@ -1,0 +1,40 @@
+{
+  "ticker": "FAST",
+  "generated": "2026-12-24 05:05",
+  "last_close": 52.06,
+  "fair_value_range": {
+    "low": 36.66,
+    "high": 42.98
+  },
+  "midpoint": 39.82,
+  "upside_to_midpoint_pct": -23.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.4 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 14.78,
+      "high": 18.06
+    },
+    "bollinger": {
+      "low": 50.6786,
+      "high": 54.3694
+    },
+    "ma_band": {
+      "low": 47.42,
+      "high": 53.64
+    },
+    "52w_range": {
+      "low": 39.28,
+      "high": 55.55
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.04,
+    "revenue_growth_pct": 15.5,
+    "current_pe": 36.7,
+    "sector_median_pe": 20.45
+  }
+}

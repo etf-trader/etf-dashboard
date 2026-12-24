@@ -1,0 +1,40 @@
+{
+  "ticker": "HRL",
+  "generated": "2026-12-24 05:08",
+  "last_close": 18.5,
+  "fair_value_range": {
+    "low": 19.37,
+    "high": 23.39
+  },
+  "midpoint": 21.38,
+  "upside_to_midpoint_pct": 15.57,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 38.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.46,
+      "high": 22.46
+    },
+    "bollinger": {
+      "low": 16.4529,
+      "high": 23.1681
+    },
+    "ma_band": {
+      "low": 18.91,
+      "high": 23.27
+    },
+    "52w_range": {
+      "low": 18.2,
+      "high": 25.8
+    }
+  },
+  "inputs_used": {
+    "eps": 1.57325,
+    "bvps": 14.252,
+    "fcf_per_share": 1.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 29.838709,
+    "sector_median_pe": null
+  }
+}

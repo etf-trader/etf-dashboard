@@ -1,0 +1,40 @@
+{
+  "ticker": "VTR",
+  "generated": "2026-12-24 05:06",
+  "last_close": 91.75,
+  "fair_value_range": {
+    "low": 65.96,
+    "high": 75.56
+  },
+  "midpoint": 70.76,
+  "upside_to_midpoint_pct": -22.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.3 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 29.95,
+      "high": 36.61
+    },
+    "bollinger": {
+      "low": 86.5966,
+      "high": 91.5524
+    },
+    "ma_band": {
+      "low": 83.74,
+      "high": 91.12
+    },
+    "52w_range": {
+      "low": 73.55,
+      "high": 99.93
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.11,
+    "revenue_growth_pct": 21.5,
+    "current_pe": 145.6,
+    "sector_median_pe": 34.3
+  }
+}

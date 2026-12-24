@@ -1,0 +1,36 @@
+{
+  "ticker": "AIG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 76.48,
+  "fair_value_range": {
+    "low": 72.41,
+    "high": 82.37
+  },
+  "midpoint": 77.39,
+  "upside_to_midpoint_pct": 1.19,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 70.8853,
+      "high": 83.5645
+    },
+    "ma_band": {
+      "low": 74.66,
+      "high": 80.56
+    },
+    "52w_range": {
+      "low": 70.05,
+      "high": 84.3
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.06,
+    "revenue_growth_pct": 16.4,
+    "current_pe": 8.7,
+    "sector_median_pe": 12.25
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "TXN",
+  "generated": "2026-12-24 05:03",
+  "last_close": 293.7,
+  "fair_value_range": {
+    "low": 189.43,
+    "high": 244.86
+  },
+  "midpoint": 217.15,
+  "upside_to_midpoint_pct": -26.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.6 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 87.53,
+      "high": 106.99
+    },
+    "bollinger": {
+      "low": 258.3198,
+      "high": 306.0112
+    },
+    "ma_band": {
+      "low": 252.94,
+      "high": 297.86
+    },
+    "52w_range": {
+      "low": 169.79,
+      "high": 328.98
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.17,
+    "revenue_growth_pct": 27.7,
+    "current_pe": 24.9,
+    "sector_median_pe": 16.8
+  }
+}

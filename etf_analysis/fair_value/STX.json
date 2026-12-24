@@ -1,0 +1,36 @@
+{
+  "ticker": "STX",
+  "generated": "2026-12-24 05:04",
+  "last_close": 606.11,
+  "fair_value_range": {
+    "low": 426.8,
+    "high": 801.32
+  },
+  "midpoint": 614.06,
+  "upside_to_midpoint_pct": 1.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 461.6825,
+      "high": 644.159
+    },
+    "ma_band": {
+      "low": 478.72,
+      "high": 766.5
+    },
+    "52w_range": {
+      "low": 274.14,
+      "high": 1090.98
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.03,
+    "revenue_growth_pct": 61.0,
+    "current_pe": 9.4,
+    "sector_median_pe": 16.8
+  }
+}

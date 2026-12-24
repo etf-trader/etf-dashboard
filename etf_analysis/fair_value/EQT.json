@@ -1,0 +1,52 @@
+{
+  "ticker": "EQT",
+  "generated": "2026-12-24 05:07",
+  "last_close": 48.24,
+  "fair_value_range": {
+    "low": 37.72,
+    "high": 48.44
+  },
+  "midpoint": 43.08,
+  "upside_to_midpoint_pct": -10.69,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.73,
+      "high": 53.73
+    },
+    "pe_multiple": {
+      "low": 33.48,
+      "high": 53.04
+    },
+    "peg": {
+      "low": 2.83,
+      "high": 3.47
+    },
+    "dcf": {
+      "low": 41.93,
+      "high": 56.73
+    },
+    "bollinger": {
+      "low": 44.7926,
+      "high": 54.2434
+    },
+    "ma_band": {
+      "low": 47.84,
+      "high": 55.3
+    },
+    "52w_range": {
+      "low": 45.47,
+      "high": 67.32
+    }
+  },
+  "inputs_used": {
+    "eps": 3.15133,
+    "bvps": 40.709,
+    "fcf_per_share": 3.82,
+    "dividend_per_share": 0.72,
+    "revenue_growth_pct": -8.1,
+    "current_pe": 15.3,
+    "sector_median_pe": 12.5
+  }
+}

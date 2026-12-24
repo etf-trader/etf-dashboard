@@ -1,0 +1,40 @@
+{
+  "ticker": "ESS",
+  "generated": "2026-12-24 05:08",
+  "last_close": 278.26,
+  "fair_value_range": {
+    "low": 211.48,
+    "high": 227.85
+  },
+  "midpoint": 219.67,
+  "upside_to_midpoint_pct": -21.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 107.95,
+      "high": 107.95
+    },
+    "bollinger": {
+      "low": 266.5032,
+      "high": 280.7408
+    },
+    "ma_band": {
+      "low": 265.85,
+      "high": 276.91
+    },
+    "52w_range": {
+      "low": 232.76,
+      "high": 295.51
+    }
+  },
+  "inputs_used": {
+    "eps": 6.28864,
+    "bvps": 82.355,
+    "fcf_per_share": 17.07,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 51.625237,
+    "sector_median_pe": null
+  }
+}

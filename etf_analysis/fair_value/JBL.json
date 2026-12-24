@@ -1,0 +1,52 @@
+{
+  "ticker": "JBL",
+  "generated": "2026-12-24 05:07",
+  "last_close": 302.65,
+  "fair_value_range": {
+    "low": 331.82,
+    "high": 470.27
+  },
+  "midpoint": 401.04,
+  "upside_to_midpoint_pct": 32.51,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 66.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 88.18,
+      "high": 88.18
+    },
+    "pe_multiple": {
+      "low": 257.02,
+      "high": 512.65
+    },
+    "peg": {
+      "low": 998.68,
+      "high": 1220.6
+    },
+    "dcf": {
+      "low": 283.7,
+      "high": 383.82
+    },
+    "bollinger": {
+      "low": 198.046,
+      "high": 321.623
+    },
+    "ma_band": {
+      "low": 241.72,
+      "high": 314.62
+    },
+    "52w_range": {
+      "low": 221.57,
+      "high": 385.43
+    }
+  },
+  "inputs_used": {
+    "eps": 27.74094,
+    "bvps": 12.459,
+    "fcf_per_share": 14.33,
+    "dividend_per_share": 0.3,
+    "revenue_growth_pct": 51.1,
+    "current_pe": 10.9,
+    "sector_median_pe": 16.8
+  }
+}

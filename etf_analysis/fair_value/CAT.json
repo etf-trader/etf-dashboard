@@ -1,0 +1,36 @@
+{
+  "ticker": "CAT",
+  "generated": "2026-12-24 05:03",
+  "last_close": 586.4,
+  "fair_value_range": {
+    "low": 514.83,
+    "high": 805.63
+  },
+  "midpoint": 660.23,
+  "upside_to_midpoint_pct": 12.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.1 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 520.2255,
+      "high": 608.4575
+    },
+    "ma_band": {
+      "low": 513.24,
+      "high": 816.25
+    },
+    "52w_range": {
+      "low": 510.45,
+      "high": 1060.41
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.45,
+    "revenue_growth_pct": 17.3,
+    "current_pe": 18.2,
+    "sector_median_pe": 20.45
+  }
+}

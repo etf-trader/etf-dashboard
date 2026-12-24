@@ -1,0 +1,36 @@
+{
+  "ticker": "COR",
+  "generated": "2026-12-24 05:05",
+  "last_close": 360.89,
+  "fair_value_range": {
+    "low": 308.7,
+    "high": 364.28
+  },
+  "midpoint": 336.49,
+  "upside_to_midpoint_pct": -6.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 59.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 344.1595,
+      "high": 365.3205
+    },
+    "ma_band": {
+      "low": 312.63,
+      "high": 360.5
+    },
+    "52w_range": {
+      "low": 251.2,
+      "high": 370.37
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.89,
+    "revenue_growth_pct": 5.5,
+    "current_pe": 16.6,
+    "sector_median_pe": 18.4
+  }
+}

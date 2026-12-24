@@ -1,0 +1,56 @@
+{
+  "ticker": "PAYX",
+  "generated": "2026-12-24 05:07",
+  "last_close": 110.8,
+  "fair_value_range": {
+    "low": 73.09,
+    "high": 91.97
+  },
+  "midpoint": 82.53,
+  "upside_to_midpoint_pct": -25.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.32,
+      "high": 38.32
+    },
+    "pe_multiple": {
+      "low": 90.92,
+      "high": 121.86
+    },
+    "peg": {
+      "low": 25.21,
+      "high": 30.81
+    },
+    "ddm": {
+      "low": 69.19,
+      "high": 84.57
+    },
+    "dcf": {
+      "low": 75.16,
+      "high": 101.68
+    },
+    "bollinger": {
+      "low": 104.8031,
+      "high": 120.4439
+    },
+    "ma_band": {
+      "low": 102.77,
+      "high": 117.82
+    },
+    "52w_range": {
+      "low": 82.77,
+      "high": 126.06
+    }
+  },
+  "inputs_used": {
+    "eps": 6.36663,
+    "bvps": 10.252,
+    "fcf_per_share": 5.42,
+    "dividend_per_share": 4.88,
+    "revenue_growth_pct": 4.4,
+    "current_pe": 17.4,
+    "sector_median_pe": 16.8
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ticker": "ACGL",
+  "generated": "2026-12-24 05:07",
+  "last_close": 102.37,
+  "fair_value_range": {
+    "low": 92.14,
+    "high": 116.67
+  },
+  "midpoint": 104.41,
+  "upside_to_midpoint_pct": 1.99,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 123.65,
+      "high": 123.65
+    },
+    "pe_multiple": {
+      "low": 87.24,
+      "high": 134.27
+    },
+    "peg": {
+      "low": 8.96,
+      "high": 10.96
+    },
+    "dcf": {
+      "low": 129.36,
+      "high": 175.02
+    },
+    "bollinger": {
+      "low": 96.3543,
+      "high": 110.7097
+    },
+    "ma_band": {
+      "low": 94.64,
+      "high": 108.56
+    },
+    "52w_range": {
+      "low": 87.62,
+      "high": 110.89
+    }
+  },
+  "inputs_used": {
+    "eps": 9.96448,
+    "bvps": 68.193,
+    "fcf_per_share": 11.98,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -8.9,
+    "current_pe": 10.3,
+    "sector_median_pe": 12.25
+  }
+}

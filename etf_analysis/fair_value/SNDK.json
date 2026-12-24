@@ -1,0 +1,36 @@
+{
+  "ticker": "SNDK",
+  "generated": "2026-12-24 05:05",
+  "last_close": 87.31,
+  "fair_value_range": {
+    "low": 62.91,
+    "high": 182.93
+  },
+  "midpoint": 122.92,
+  "upside_to_midpoint_pct": 40.78,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.7 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 76.9292,
+      "high": 102.6733
+    },
+    "ma_band": {
+      "low": 69.71,
+      "high": 184.63
+    },
+    "52w_range": {
+      "low": 29.67,
+      "high": 291.88
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 377.9,
+    "current_pe": 2.5,
+    "sector_median_pe": 16.8
+  }
+}

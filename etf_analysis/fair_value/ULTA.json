@@ -1,0 +1,52 @@
+{
+  "ticker": "ULTA",
+  "generated": "2026-12-24 05:07",
+  "last_close": 612.99,
+  "fair_value_range": {
+    "low": 405.74,
+    "high": 512.23
+  },
+  "midpoint": 458.98,
+  "upside_to_midpoint_pct": -25.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 211.34,
+      "high": 211.34
+    },
+    "pe_multiple": {
+      "low": 521.79,
+      "high": 682.32
+    },
+    "peg": {
+      "low": 225.62,
+      "high": 275.76
+    },
+    "dcf": {
+      "low": 341.9,
+      "high": 462.58
+    },
+    "bollinger": {
+      "low": 597.4903,
+      "high": 675.2987
+    },
+    "ma_band": {
+      "low": 545.21,
+      "high": 657.48
+    },
+    "52w_range": {
+      "low": 450.75,
+      "high": 706.82
+    }
+  },
+  "inputs_used": {
+    "eps": 32.13959,
+    "bvps": 61.762,
+    "fcf_per_share": 23.17,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.8,
+    "current_pe": 19.1,
+    "sector_median_pe": 19.3
+  }
+}

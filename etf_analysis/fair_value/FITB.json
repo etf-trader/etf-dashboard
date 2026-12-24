@@ -1,0 +1,40 @@
+{
+  "ticker": "FITB",
+  "generated": "2026-12-24 05:06",
+  "last_close": 46.88,
+  "fair_value_range": {
+    "low": 38.42,
+    "high": 46.74
+  },
+  "midpoint": 42.58,
+  "upside_to_midpoint_pct": -9.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.6 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 23.95,
+      "high": 29.27
+    },
+    "bollinger": {
+      "low": 43.5382,
+      "high": 52.9548
+    },
+    "ma_band": {
+      "low": 47.34,
+      "high": 53.8
+    },
+    "52w_range": {
+      "low": 42.36,
+      "high": 58.88
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.69,
+    "revenue_growth_pct": 50.5,
+    "current_pe": 9.4,
+    "sector_median_pe": 12.25
+  }
+}

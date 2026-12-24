@@ -1,0 +1,48 @@
+{
+  "ticker": "LUV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 43.01,
+  "fair_value_range": {
+    "low": 45.69,
+    "high": 68.06
+  },
+  "midpoint": 56.87,
+  "upside_to_midpoint_pct": 32.24,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 37.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.92,
+      "high": 37.92
+    },
+    "pe_multiple": {
+      "low": 36.65,
+      "high": 96.03
+    },
+    "peg": {
+      "low": 81.46,
+      "high": 99.56
+    },
+    "bollinger": {
+      "low": 39.3358,
+      "high": 48.307
+    },
+    "ma_band": {
+      "low": 40.63,
+      "high": 45.69
+    },
+    "52w_range": {
+      "low": 35.81,
+      "high": 53.84
+    }
+  },
+  "inputs_used": {
+    "eps": 4.26912,
+    "bvps": 14.969,
+    "fcf_per_share": -1.25,
+    "dividend_per_share": 0.73,
+    "revenue_growth_pct": 21.2,
+    "current_pe": 10.1,
+    "sector_median_pe": 20.45
+  }
+}

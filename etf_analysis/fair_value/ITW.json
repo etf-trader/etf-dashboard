@@ -1,0 +1,40 @@
+{
+  "ticker": "ITW",
+  "generated": "2026-12-24 05:05",
+  "last_close": 278.79,
+  "fair_value_range": {
+    "low": 208.67,
+    "high": 237.5
+  },
+  "midpoint": 223.09,
+  "upside_to_midpoint_pct": -19.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.0 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 98.92,
+      "high": 120.9
+    },
+    "bollinger": {
+      "low": 265.3986,
+      "high": 292.6754
+    },
+    "ma_band": {
+      "low": 262.19,
+      "high": 286.53
+    },
+    "52w_range": {
+      "low": 241.71,
+      "high": 295.41
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.97,
+    "revenue_growth_pct": 4.4,
+    "current_pe": 22.6,
+    "sector_median_pe": 20.45
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "HAS",
+  "generated": "2026-12-24 05:08",
+  "last_close": 107.45,
+  "fair_value_range": {
+    "low": 72.12,
+    "high": 93.81
+  },
+  "midpoint": 82.97,
+  "upside_to_midpoint_pct": -22.78,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 32.05,
+      "high": 32.05
+    },
+    "bollinger": {
+      "low": 104.9577,
+      "high": 121.7173
+    },
+    "ma_band": {
+      "low": 87.85,
+      "high": 121.31
+    },
+    "52w_range": {
+      "low": 74.85,
+      "high": 123.29
+    }
+  },
+  "inputs_used": {
+    "eps": 7.00165,
+    "bvps": 6.52,
+    "fcf_per_share": 5.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 16.013412,
+    "sector_median_pe": null
+  }
+}

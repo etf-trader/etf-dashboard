@@ -1,0 +1,40 @@
+{
+  "ticker": "WMB",
+  "generated": "2026-12-24 05:05",
+  "last_close": 73.83,
+  "fair_value_range": {
+    "low": 54.04,
+    "high": 63.55
+  },
+  "midpoint": 58.79,
+  "upside_to_midpoint_pct": -20.36,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.8 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 31.44,
+      "high": 38.42
+    },
+    "bollinger": {
+      "low": 65.712,
+      "high": 75.7406
+    },
+    "ma_band": {
+      "low": 66.62,
+      "high": 73.08
+    },
+    "52w_range": {
+      "low": 57.75,
+      "high": 77.67
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.21,
+    "revenue_growth_pct": 12.3,
+    "current_pe": 29.0,
+    "sector_median_pe": 12.5
+  }
+}

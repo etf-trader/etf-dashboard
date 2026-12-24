@@ -1,0 +1,40 @@
+{
+  "ticker": "FRT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 109.49,
+  "fair_value_range": {
+    "low": 87.9,
+    "high": 96.21
+  },
+  "midpoint": 92.05,
+  "upside_to_midpoint_pct": -15.92,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.66,
+      "high": 50.66
+    },
+    "bollinger": {
+      "low": 106.7082,
+      "high": 115.1438
+    },
+    "ma_band": {
+      "low": 107.9,
+      "high": 113.73
+    },
+    "52w_range": {
+      "low": 96.04,
+      "high": 125.77
+    }
+  },
+  "inputs_used": {
+    "eps": 3.18458,
+    "bvps": 35.824,
+    "fcf_per_share": 5.07,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 21.724207,
+    "sector_median_pe": null
+  }
+}

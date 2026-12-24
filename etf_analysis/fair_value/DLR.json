@@ -1,0 +1,40 @@
+{
+  "ticker": "DLR",
+  "generated": "2026-12-24 05:05",
+  "last_close": 173.76,
+  "fair_value_range": {
+    "low": 131.39,
+    "high": 152.57
+  },
+  "midpoint": 141.98,
+  "upside_to_midpoint_pct": -18.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.0 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 69.05,
+      "high": 84.39
+    },
+    "bollinger": {
+      "low": 158.9203,
+      "high": 175.7623
+    },
+    "ma_band": {
+      "low": 165.78,
+      "high": 180.97
+    },
+    "52w_range": {
+      "low": 148.73,
+      "high": 199.65
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.87,
+    "revenue_growth_pct": 20.7,
+    "current_pe": 58.1,
+    "sector_median_pe": 34.3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "ticker": "BR",
+  "generated": "2026-12-24 05:07",
+  "last_close": 196.99,
+  "fair_value_range": {
+    "low": 128.36,
+    "high": 162.67
+  },
+  "midpoint": 145.51,
+  "upside_to_midpoint_pct": -26.13,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 77.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 78.13,
+      "high": 78.13
+    },
+    "pe_multiple": {
+      "low": 167.33,
+      "high": 216.54
+    },
+    "peg": {
+      "low": 52.73,
+      "high": 64.45
+    },
+    "ddm": {
+      "low": 64.31,
+      "high": 78.6
+    },
+    "dcf": {
+      "low": 167.08,
+      "high": 226.06
+    },
+    "bollinger": {
+      "low": 176.5916,
+      "high": 201.9365
+    },
+    "ma_band": {
+      "low": 165.23,
+      "high": 195.96
+    },
+    "52w_range": {
+      "low": 133.86,
+      "high": 222.98
+    }
+  },
+  "inputs_used": {
+    "eps": 11.71748,
+    "bvps": 23.153,
+    "fcf_per_share": 11.91,
+    "dividend_per_share": 4.53,
+    "revenue_growth_pct": 5.0,
+    "current_pe": 16.8,
+    "sector_median_pe": 16.8
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "GS",
+  "generated": "2026-12-24 05:04",
+  "last_close": 815.61,
+  "fair_value_range": {
+    "low": 787.22,
+    "high": 964.76
+  },
+  "midpoint": 875.99,
+  "upside_to_midpoint_pct": 7.4,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.9 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 770.4026,
+      "high": 851.6399
+    },
+    "ma_band": {
+      "low": 807.4,
+      "high": 956.48
+    },
+    "52w_range": {
+      "low": 770.42,
+      "high": 1139.7
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 20.39,
+    "revenue_growth_pct": 23.3,
+    "current_pe": 11.0,
+    "sector_median_pe": 12.25
+  }
+}

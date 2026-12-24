@@ -1,0 +1,36 @@
+{
+  "ticker": "BA",
+  "generated": "2026-12-24 05:04",
+  "last_close": 161.19,
+  "fair_value_range": {
+    "low": 152.51,
+    "high": 209.03
+  },
+  "midpoint": 180.77,
+  "upside_to_midpoint_pct": 12.15,
+  "verdict": "fair",
+  "rsi_note": "RSI 33.9 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 146.9878,
+      "high": 177.5452
+    },
+    "ma_band": {
+      "low": 157.54,
+      "high": 209.51
+    },
+    "52w_range": {
+      "low": 150.17,
+      "high": 252.15
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.9,
+    "current_pe": 77.9,
+    "sector_median_pe": 20.45
+  }
+}

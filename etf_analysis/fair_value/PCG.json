@@ -1,0 +1,48 @@
+{
+  "ticker": "PCG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 14.79,
+  "fair_value_range": {
+    "low": 13.0,
+    "high": 20.02
+  },
+  "midpoint": 16.51,
+  "upside_to_midpoint_pct": 11.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 24.65,
+      "high": 24.65
+    },
+    "pe_multiple": {
+      "low": 12.56,
+      "high": 34.49
+    },
+    "peg": {
+      "low": 1.62,
+      "high": 1.98
+    },
+    "bollinger": {
+      "low": 13.8708,
+      "high": 15.0472
+    },
+    "ma_band": {
+      "low": 13.35,
+      "high": 15.77
+    },
+    "52w_range": {
+      "low": 11.9,
+      "high": 18.92
+    }
+  },
+  "inputs_used": {
+    "eps": 1.80208,
+    "bvps": 14.981,
+    "fcf_per_share": -2.95,
+    "dividend_per_share": 0.3,
+    "revenue_growth_pct": -1.0,
+    "current_pe": 8.2,
+    "sector_median_pe": 17.4
+  }
+}

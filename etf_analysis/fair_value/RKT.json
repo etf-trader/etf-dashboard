@@ -1,0 +1,40 @@
+{
+  "ticker": "RKT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 15.68,
+  "fair_value_range": {
+    "low": 12.24,
+    "high": 15.76
+  },
+  "midpoint": 14.0,
+  "upside_to_midpoint_pct": -10.73,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.19,
+      "high": 11.19
+    },
+    "bollinger": {
+      "low": 14.4745,
+      "high": 16.0325
+    },
+    "ma_band": {
+      "low": 12.57,
+      "high": 16.29
+    },
+    "52w_range": {
+      "low": 10.53,
+      "high": 23.44
+    }
+  },
+  "inputs_used": {
+    "eps": 0.64915,
+    "bvps": 8.57,
+    "fcf_per_share": 0.86,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": null,
+    "sector_median_pe": null
+  }
+}

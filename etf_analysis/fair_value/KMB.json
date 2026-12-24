@@ -1,0 +1,40 @@
+{
+  "ticker": "KMB",
+  "generated": "2026-12-24 05:05",
+  "last_close": 101.52,
+  "fair_value_range": {
+    "low": 88.83,
+    "high": 103.54
+  },
+  "midpoint": 96.18,
+  "upside_to_midpoint_pct": -5.26,
+  "verdict": "fair",
+  "rsi_note": "RSI 24.4 — 단기 과매도권",
+  "methods": {
+    "ddm": {
+      "low": 72.04,
+      "high": 88.04
+    },
+    "bollinger": {
+      "low": 99.8337,
+      "high": 111.0348
+    },
+    "ma_band": {
+      "low": 97.51,
+      "high": 109.54
+    },
+    "52w_range": {
+      "low": 89.64,
+      "high": 112.05
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 5.08,
+    "revenue_growth_pct": -0.4,
+    "current_pe": 14.3,
+    "sector_median_pe": 18.2
+  }
+}

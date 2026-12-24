@@ -1,0 +1,40 @@
+{
+  "ticker": "L",
+  "generated": "2026-12-24 05:08",
+  "last_close": 105.45,
+  "fair_value_range": {
+    "low": 94.69,
+    "high": 102.3
+  },
+  "midpoint": 98.49,
+  "upside_to_midpoint_pct": -6.6,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.73,
+      "high": 76.73
+    },
+    "bollinger": {
+      "low": 100.5281,
+      "high": 113.0599
+    },
+    "ma_band": {
+      "low": 105.08,
+      "high": 111.85
+    },
+    "52w_range": {
+      "low": 101.63,
+      "high": 119.27
+    }
+  },
+  "inputs_used": {
+    "eps": 2.9,
+    "bvps": 90.233,
+    "fcf_per_share": 9.88,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 14.425445,
+    "sector_median_pe": null
+  }
+}

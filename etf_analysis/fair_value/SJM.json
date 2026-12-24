@@ -1,0 +1,40 @@
+{
+  "ticker": "SJM",
+  "generated": "2026-12-24 05:08",
+  "last_close": 127.74,
+  "fair_value_range": {
+    "low": 111.64,
+    "high": 129.58
+  },
+  "midpoint": 120.61,
+  "upside_to_midpoint_pct": -5.58,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 116.9,
+      "high": 116.9
+    },
+    "bollinger": {
+      "low": 121.5835,
+      "high": 137.1285
+    },
+    "ma_band": {
+      "low": 111.75,
+      "high": 133.69
+    },
+    "52w_range": {
+      "low": 86.98,
+      "high": 136.16
+    }
+  },
+  "inputs_used": {
+    "eps": 10.99941,
+    "bvps": 55.215,
+    "fcf_per_share": 11.69,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 58.063633,
+    "sector_median_pe": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "GDDY",
+  "generated": "2026-12-24 05:08",
+  "last_close": 104.96,
+  "fair_value_range": {
+    "low": 91.29,
+    "high": 112.24
+  },
+  "midpoint": 101.76,
+  "upside_to_midpoint_pct": -3.05,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.8 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 98.0315,
+      "high": 105.3495
+    },
+    "ma_band": {
+      "low": 94.71,
+      "high": 109.6
+    },
+    "52w_range": {
+      "low": 74.99,
+      "high": 127.15
+    }
+  },
+  "inputs_used": {
+    "eps": 11.39,
+    "bvps": -1.135,
+    "fcf_per_share": 10.66,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 14.14718,
+    "sector_median_pe": null
+  }
+}

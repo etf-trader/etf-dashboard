@@ -1,0 +1,36 @@
+{
+  "ticker": "CMI",
+  "generated": "2026-12-24 05:05",
+  "last_close": 452.29,
+  "fair_value_range": {
+    "low": 413.77,
+    "high": 572.18
+  },
+  "midpoint": 492.98,
+  "upside_to_midpoint_pct": 9.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.7 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 413.545,
+      "high": 459.215
+    },
+    "ma_band": {
+      "low": 419.0,
+      "high": 576.8
+    },
+    "52w_range": {
+      "low": 403.61,
+      "high": 721.11
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 9.05,
+    "revenue_growth_pct": 13.5,
+    "current_pe": 13.5,
+    "sector_median_pe": 20.45
+  }
+}

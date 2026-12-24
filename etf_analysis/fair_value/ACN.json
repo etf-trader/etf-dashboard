@@ -1,0 +1,40 @@
+{
+  "ticker": "ACN",
+  "generated": "2026-12-24 05:04",
+  "last_close": 223.89,
+  "fair_value_range": {
+    "low": 155.48,
+    "high": 216.01
+  },
+  "midpoint": 185.75,
+  "upside_to_midpoint_pct": -17.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.6 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 98.51,
+      "high": 120.4
+    },
+    "bollinger": {
+      "low": 210.7319,
+      "high": 259.0461
+    },
+    "ma_band": {
+      "low": 190.53,
+      "high": 249.27
+    },
+    "52w_range": {
+      "low": 121.98,
+      "high": 280.46
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.94,
+    "revenue_growth_pct": 3.7,
+    "current_pe": 14.3,
+    "sector_median_pe": 16.8
+  }
+}

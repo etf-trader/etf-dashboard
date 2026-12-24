@@ -1,0 +1,40 @@
+{
+  "ticker": "KIM",
+  "generated": "2026-12-24 05:08",
+  "last_close": 24.85,
+  "fair_value_range": {
+    "low": 20.63,
+    "high": 23.22
+  },
+  "midpoint": 21.93,
+  "upside_to_midpoint_pct": -11.77,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.46,
+      "high": 17.46
+    },
+    "bollinger": {
+      "low": 24.1681,
+      "high": 25.7905
+    },
+    "ma_band": {
+      "low": 22.06,
+      "high": 25.89
+    },
+    "52w_range": {
+      "low": 19.18,
+      "high": 25.78
+    }
+  },
+  "inputs_used": {
+    "eps": 0.88667,
+    "bvps": 15.286,
+    "fcf_per_share": 1.32,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 23.443398,
+    "sector_median_pe": null
+  }
+}

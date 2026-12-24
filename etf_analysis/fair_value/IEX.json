@@ -1,0 +1,40 @@
+{
+  "ticker": "IEX",
+  "generated": "2026-12-24 05:08",
+  "last_close": 230.11,
+  "fair_value_range": {
+    "low": 177.34,
+    "high": 198.14
+  },
+  "midpoint": 187.74,
+  "upside_to_midpoint_pct": -18.41,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 109.9,
+      "high": 109.9
+    },
+    "bollinger": {
+      "low": 220.09,
+      "high": 240.871
+    },
+    "ma_band": {
+      "low": 215.76,
+      "high": 235.55
+    },
+    "52w_range": {
+      "low": 175.53,
+      "high": 239.96
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8493,
+    "bvps": 54.498,
+    "fcf_per_share": 7.96,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 31.959723,
+    "sector_median_pe": null
+  }
+}

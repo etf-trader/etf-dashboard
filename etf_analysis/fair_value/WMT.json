@@ -1,0 +1,36 @@
+{
+  "ticker": "WMT",
+  "generated": "2026-12-24 05:03",
+  "last_close": 123.35,
+  "fair_value_range": {
+    "low": 111.01,
+    "high": 131.38
+  },
+  "midpoint": 121.2,
+  "upside_to_midpoint_pct": -1.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.7 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 117.6309,
+      "high": 132.2065
+    },
+    "ma_band": {
+      "low": 110.67,
+      "high": 129.69
+    },
+    "52w_range": {
+      "low": 102.43,
+      "high": 133.61
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": 5.2,
+    "current_pe": 38.2,
+    "sector_median_pe": 18.2
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "GIS",
+  "generated": "2026-12-24 05:08",
+  "last_close": 30.25,
+  "fair_value_range": {
+    "low": 30.97,
+    "high": 37.06
+  },
+  "midpoint": 34.02,
+  "upside_to_midpoint_pct": 12.45,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 20.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 32.86,
+      "high": 32.86
+    },
+    "bollinger": {
+      "low": 28.4803,
+      "high": 36.1037
+    },
+    "ma_band": {
+      "low": 31.34,
+      "high": 37.23
+    },
+    "52w_range": {
+      "low": 29.93,
+      "high": 46.49
+    }
+  },
+  "inputs_used": {
+    "eps": 3.04152,
+    "bvps": 15.776,
+    "fcf_per_share": 1.51,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": null,
+    "sector_median_pe": null
+  }
+}

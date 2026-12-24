@@ -1,0 +1,40 @@
+{
+  "ticker": "MRSH",
+  "generated": "2026-12-24 05:05",
+  "last_close": 211.73,
+  "fair_value_range": {
+    "low": 140.99,
+    "high": 172.01
+  },
+  "midpoint": 156.5,
+  "upside_to_midpoint_pct": -26.09,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.5 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 57.1,
+      "high": 69.78
+    },
+    "bollinger": {
+      "low": 203.6367,
+      "high": 219.3703
+    },
+    "ma_band": {
+      "low": 173.77,
+      "high": 218.06
+    },
+    "52w_range": {
+      "low": 155.53,
+      "high": 218.04
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.02,
+    "revenue_growth_pct": 8.1,
+    "current_pe": 18.5,
+    "sector_median_pe": 12.25
+  }
+}

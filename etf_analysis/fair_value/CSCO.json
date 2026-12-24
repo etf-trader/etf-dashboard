@@ -1,0 +1,40 @@
+{
+  "ticker": "CSCO",
+  "generated": "2026-12-24 05:03",
+  "last_close": 131.09,
+  "fair_value_range": {
+    "low": 68.15,
+    "high": 98.18
+  },
+  "midpoint": 83.17,
+  "upside_to_midpoint_pct": -36.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 82.5 — 단기 과매수권",
+  "methods": {
+    "ddm": {
+      "low": 24.18,
+      "high": 29.56
+    },
+    "bollinger": {
+      "low": 91.0735,
+      "high": 138.9155
+    },
+    "ma_band": {
+      "low": 93.95,
+      "high": 121.64
+    },
+    "52w_range": {
+      "low": 72.4,
+      "high": 131.5
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.7,
+    "revenue_growth_pct": 24.4,
+    "current_pe": 21.7,
+    "sector_median_pe": 16.8
+  }
+}

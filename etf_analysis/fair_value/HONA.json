@@ -1,0 +1,36 @@
+{
+  "ticker": "HONA",
+  "generated": "2026-12-24 05:05",
+  "last_close": 173.29,
+  "fair_value_range": {
+    "low": 156.37,
+    "high": 200.95
+  },
+  "midpoint": 178.66,
+  "upside_to_midpoint_pct": 3.1,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.3 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 158.4238,
+      "high": 175.2562
+    },
+    "ma_band": {
+      "low": 158.5,
+      "high": 184.77
+    },
+    "52w_range": {
+      "low": 149.23,
+      "high": 269.3
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.56,
+    "revenue_growth_pct": 2.4,
+    "current_pe": 20.1,
+    "sector_median_pe": 20.45
+  }
+}

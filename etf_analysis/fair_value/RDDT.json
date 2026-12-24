@@ -1,0 +1,40 @@
+{
+  "ticker": "RDDT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 114.23,
+  "fair_value_range": {
+    "low": 77.5,
+    "high": 137.89
+  },
+  "midpoint": 107.7,
+  "upside_to_midpoint_pct": -5.72,
+  "verdict": "fair",
+  "rsi_note": "RSI 81.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 61.63,
+      "high": 61.63
+    },
+    "bollinger": {
+      "low": 85.3427,
+      "high": 111.0703
+    },
+    "ma_band": {
+      "low": 83.98,
+      "high": 172.41
+    },
+    "52w_range": {
+      "low": 85.33,
+      "high": 258.93
+    }
+  },
+  "inputs_used": {
+    "eps": 9.10039,
+    "bvps": 18.547,
+    "fcf_per_share": 5.52,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 23.563265,
+    "sector_median_pe": null
+  }
+}

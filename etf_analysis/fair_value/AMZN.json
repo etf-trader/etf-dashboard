@@ -1,0 +1,36 @@
+{
+  "ticker": "AMZN",
+  "generated": "2026-12-24 05:03",
+  "last_close": 273.24,
+  "fair_value_range": {
+    "low": 233.06,
+    "high": 272.21
+  },
+  "midpoint": 252.64,
+  "upside_to_midpoint_pct": -7.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 65.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 242.8361,
+      "high": 273.5639
+    },
+    "ma_band": {
+      "low": 243.35,
+      "high": 265.36
+    },
+    "52w_range": {
+      "low": 198.79,
+      "high": 284.02
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 12.1,
+    "current_pe": 25.0,
+    "sector_median_pe": 19.3
+  }
+}

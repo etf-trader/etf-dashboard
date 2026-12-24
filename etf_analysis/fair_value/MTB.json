@@ -1,0 +1,48 @@
+{
+  "ticker": "MTB",
+  "generated": "2026-12-24 05:07",
+  "last_close": 190.53,
+  "fair_value_range": {
+    "low": 168.55,
+    "high": 218.25
+  },
+  "midpoint": 193.4,
+  "upside_to_midpoint_pct": 1.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.1 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 288.04,
+      "high": 288.04
+    },
+    "pe_multiple": {
+      "low": 161.24,
+      "high": 284.01
+    },
+    "peg": {
+      "low": 18.97,
+      "high": 23.19
+    },
+    "bollinger": {
+      "low": 176.896,
+      "high": 220.4795
+    },
+    "ma_band": {
+      "low": 195.88,
+      "high": 227.3
+    },
+    "52w_range": {
+      "low": 184.28,
+      "high": 250.34
+    }
+  },
+  "inputs_used": {
+    "eps": 21.07664,
+    "bvps": 174.955,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.24,
+    "revenue_growth_pct": 0.5,
+    "current_pe": 9.0,
+    "sector_median_pe": 12.25
+  }
+}

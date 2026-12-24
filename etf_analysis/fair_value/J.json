@@ -1,0 +1,40 @@
+{
+  "ticker": "J",
+  "generated": "2026-12-24 05:08",
+  "last_close": 146.11,
+  "fair_value_range": {
+    "low": 113.43,
+    "high": 131.98
+  },
+  "midpoint": 122.7,
+  "upside_to_midpoint_pct": -16.02,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 78.04,
+      "high": 78.04
+    },
+    "bollinger": {
+      "low": 140.288,
+      "high": 155.903
+    },
+    "ma_band": {
+      "low": 133.52,
+      "high": 155.23
+    },
+    "52w_range": {
+      "low": 106.42,
+      "high": 159.86
+    }
+  },
+  "inputs_used": {
+    "eps": 9.42429,
+    "bvps": 28.724,
+    "fcf_per_share": 6.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 43.48512,
+    "sector_median_pe": null
+  }
+}

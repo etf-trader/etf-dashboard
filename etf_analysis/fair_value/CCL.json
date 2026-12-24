@@ -1,0 +1,48 @@
+{
+  "ticker": "CCL",
+  "generated": "2026-12-24 05:07",
+  "last_close": 30.4,
+  "fair_value_range": {
+    "low": 22.3,
+    "high": 35.13
+  },
+  "midpoint": 28.71,
+  "upside_to_midpoint_pct": -5.55,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.65,
+      "high": 26.65
+    },
+    "pe_multiple": {
+      "low": 25.83,
+      "high": 65.18
+    },
+    "peg": {
+      "low": 5.81,
+      "high": 7.1
+    },
+    "bollinger": {
+      "low": 27.4171,
+      "high": 31.1949
+    },
+    "ma_band": {
+      "low": 25.85,
+      "high": 30.24
+    },
+    "52w_range": {
+      "low": 21.68,
+      "high": 33.28
+    }
+  },
+  "inputs_used": {
+    "eps": 3.07008,
+    "bvps": 10.278,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.79,
+    "revenue_growth_pct": 2.1,
+    "current_pe": 9.9,
+    "sector_median_pe": 19.3
+  }
+}

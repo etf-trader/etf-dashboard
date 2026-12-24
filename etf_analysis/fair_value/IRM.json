@@ -1,0 +1,48 @@
+{
+  "ticker": "IRM",
+  "generated": "2026-12-24 05:07",
+  "last_close": 115.06,
+  "fair_value_range": {
+    "low": 74.29,
+    "high": 98.59
+  },
+  "midpoint": 86.44,
+  "upside_to_midpoint_pct": -24.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.4 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 79.19,
+      "high": 126.67
+    },
+    "peg": {
+      "low": 33.0,
+      "high": 40.34
+    },
+    "ddm": {
+      "low": 58.79,
+      "high": 71.85
+    },
+    "bollinger": {
+      "low": 97.9371,
+      "high": 114.9814
+    },
+    "ma_band": {
+      "low": 104.87,
+      "high": 113.9
+    },
+    "52w_range": {
+      "low": 78.86,
+      "high": 130.75
+    }
+  },
+  "inputs_used": {
+    "eps": 2.71601,
+    "bvps": -4.662,
+    "fcf_per_share": -1.52,
+    "dividend_per_share": 4.14,
+    "revenue_growth_pct": 13.5,
+    "current_pe": 42.4,
+    "sector_median_pe": 34.3
+  }
+}

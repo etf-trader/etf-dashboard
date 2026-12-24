@@ -1,0 +1,36 @@
+{
+  "ticker": "AME",
+  "generated": "2026-12-24 05:05",
+  "last_close": 241.06,
+  "fair_value_range": {
+    "low": 219.97,
+    "high": 248.84
+  },
+  "midpoint": 234.41,
+  "upside_to_midpoint_pct": -2.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 222.7153,
+      "high": 247.5948
+    },
+    "ma_band": {
+      "low": 225.99,
+      "high": 245.25
+    },
+    "52w_range": {
+      "low": 204.09,
+      "high": 257.78
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.45,
+    "revenue_growth_pct": 17.3,
+    "current_pe": 24.9,
+    "sector_median_pe": 20.45
+  }
+}

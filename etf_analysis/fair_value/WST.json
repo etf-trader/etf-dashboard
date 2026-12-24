@@ -1,0 +1,52 @@
+{
+  "ticker": "WST",
+  "generated": "2026-12-24 05:07",
+  "last_close": 378.84,
+  "fair_value_range": {
+    "low": 170.99,
+    "high": 256.68
+  },
+  "midpoint": 213.84,
+  "upside_to_midpoint_pct": -43.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 99.72,
+      "high": 99.72
+    },
+    "pe_multiple": {
+      "low": 162.55,
+      "high": 416.15
+    },
+    "peg": {
+      "low": 81.38,
+      "high": 99.46
+    },
+    "dcf": {
+      "low": 74.38,
+      "high": 100.62
+    },
+    "bollinger": {
+      "low": 357.4392,
+      "high": 382.9578
+    },
+    "ma_band": {
+      "low": 329.21,
+      "high": 396.81
+    },
+    "52w_range": {
+      "low": 230.48,
+      "high": 417.8
+    }
+  },
+  "inputs_used": {
+    "eps": 10.39347,
+    "bvps": 42.524,
+    "fcf_per_share": 4.96,
+    "dividend_per_share": 1.14,
+    "revenue_growth_pct": 8.7,
+    "current_pe": 36.4,
+    "sector_median_pe": 18.4
+  }
+}

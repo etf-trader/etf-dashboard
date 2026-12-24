@@ -1,0 +1,40 @@
+{
+  "ticker": "ETR",
+  "generated": "2026-12-24 05:05",
+  "last_close": 105.42,
+  "fair_value_range": {
+    "low": 79.41,
+    "high": 91.64
+  },
+  "midpoint": 85.52,
+  "upside_to_midpoint_pct": -18.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 38.9,
+      "high": 47.54
+    },
+    "bollinger": {
+      "low": 98.8434,
+      "high": 112.0866
+    },
+    "ma_band": {
+      "low": 101.5,
+      "high": 109.27
+    },
+    "52w_range": {
+      "low": 89.02,
+      "high": 115.95
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.74,
+    "revenue_growth_pct": 14.5,
+    "current_pe": 20.6,
+    "sector_median_pe": 17.4
+  }
+}

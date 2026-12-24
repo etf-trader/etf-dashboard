@@ -1,0 +1,36 @@
+{
+  "ticker": "BE",
+  "generated": "2026-12-24 05:05",
+  "last_close": 217.51,
+  "fair_value_range": {
+    "low": 144.47,
+    "high": 267.11
+  },
+  "midpoint": 205.79,
+  "upside_to_midpoint_pct": -5.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.8 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 153.9491,
+      "high": 240.5539
+    },
+    "ma_band": {
+      "low": 166.62,
+      "high": 246.32
+    },
+    "52w_range": {
+      "low": 86.89,
+      "high": 345.85
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 138.1,
+    "current_pe": 40.4,
+    "sector_median_pe": 20.45
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "CRH",
+  "generated": "2026-12-24 05:05",
+  "last_close": 87.7,
+  "fair_value_range": {
+    "low": 82.4,
+    "high": 108.71
+  },
+  "midpoint": 95.55,
+  "upside_to_midpoint_pct": 8.95,
+  "verdict": "fair",
+  "rsi_note": "RSI 32.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 81.625,
+      "high": 100.922
+    },
+    "ma_band": {
+      "low": 84.7,
+      "high": 103.82
+    },
+    "52w_range": {
+      "low": 78.87,
+      "high": 129.38
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.58,
+    "revenue_growth_pct": 3.0,
+    "current_pe": 15.1,
+    "sector_median_pe": 18.5
+  }
+}

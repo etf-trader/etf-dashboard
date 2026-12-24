@@ -1,0 +1,36 @@
+{
+  "ticker": "BIIB",
+  "generated": "2026-12-24 05:06",
+  "last_close": 300.63,
+  "fair_value_range": {
+    "low": 209.64,
+    "high": 308.02
+  },
+  "midpoint": 258.83,
+  "upside_to_midpoint_pct": -13.91,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.1 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 254.3115,
+      "high": 325.3955
+    },
+    "ma_band": {
+      "low": 200.97,
+      "high": 295.74
+    },
+    "52w_range": {
+      "low": 164.42,
+      "high": 308.25
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.6,
+    "current_pe": 18.5,
+    "sector_median_pe": 18.4
+  }
+}

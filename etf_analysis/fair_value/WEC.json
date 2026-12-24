@@ -1,0 +1,52 @@
+{
+  "ticker": "WEC",
+  "generated": "2026-12-24 05:07",
+  "last_close": 116.63,
+  "fair_value_range": {
+    "low": 82.54,
+    "high": 99.54
+  },
+  "midpoint": 91.04,
+  "upside_to_midpoint_pct": -21.94,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 77.64,
+      "high": 77.64
+    },
+    "pe_multiple": {
+      "low": 89.44,
+      "high": 128.38
+    },
+    "peg": {
+      "low": 48.44,
+      "high": 59.2
+    },
+    "ddm": {
+      "low": 59.59,
+      "high": 72.83
+    },
+    "bollinger": {
+      "low": 112.6248,
+      "high": 121.1242
+    },
+    "ma_band": {
+      "low": 104.4,
+      "high": 120.23
+    },
+    "52w_range": {
+      "low": 99.96,
+      "high": 119.33
+    }
+  },
+  "inputs_used": {
+    "eps": 6.04719,
+    "bvps": 44.303,
+    "fcf_per_share": -5.98,
+    "dividend_per_share": 4.2,
+    "revenue_growth_pct": 8.9,
+    "current_pe": 19.3,
+    "sector_median_pe": 17.4
+  }
+}

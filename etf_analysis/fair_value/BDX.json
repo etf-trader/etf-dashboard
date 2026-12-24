@@ -1,0 +1,40 @@
+{
+  "ticker": "BDX",
+  "generated": "2026-12-24 05:05",
+  "last_close": 210.63,
+  "fair_value_range": {
+    "low": 137.23,
+    "high": 173.69
+  },
+  "midpoint": 155.46,
+  "upside_to_midpoint_pct": -26.19,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 45.4 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 59.79,
+      "high": 73.07
+    },
+    "bollinger": {
+      "low": 202.1447,
+      "high": 220.9641
+    },
+    "ma_band": {
+      "low": 168.25,
+      "high": 218.0
+    },
+    "52w_range": {
+      "low": 139.18,
+      "high": 220.13
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.21,
+    "revenue_growth_pct": 5.4,
+    "current_pe": 14.7,
+    "sector_median_pe": 18.4
+  }
+}

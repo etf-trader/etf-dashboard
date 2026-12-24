@@ -1,0 +1,40 @@
+{
+  "ticker": "COO",
+  "generated": "2026-12-24 05:08",
+  "last_close": 59.14,
+  "fair_value_range": {
+    "low": 60.63,
+    "high": 70.04
+  },
+  "midpoint": 65.34,
+  "upside_to_midpoint_pct": 10.48,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 55.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.8,
+      "high": 69.8
+    },
+    "bollinger": {
+      "low": 56.8069,
+      "high": 62.7431
+    },
+    "ma_band": {
+      "low": 57.81,
+      "high": 68.26
+    },
+    "52w_range": {
+      "low": 53.27,
+      "high": 84.32
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8921,
+    "bvps": 44.262,
+    "fcf_per_share": 1.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 18.894567,
+    "sector_median_pe": null
+  }
+}

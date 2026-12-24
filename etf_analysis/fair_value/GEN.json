@@ -1,0 +1,40 @@
+{
+  "ticker": "GEN",
+  "generated": "2026-12-24 05:08",
+  "last_close": 32.23,
+  "fair_value_range": {
+    "low": 22.38,
+    "high": 28.64
+  },
+  "midpoint": 25.51,
+  "upside_to_midpoint_pct": -20.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 18.63,
+      "high": 18.63
+    },
+    "bollinger": {
+      "low": 29.6375,
+      "high": 33.1765
+    },
+    "ma_band": {
+      "low": 23.43,
+      "high": 33.38
+    },
+    "52w_range": {
+      "low": 17.64,
+      "high": 32.81
+    }
+  },
+  "inputs_used": {
+    "eps": 3.33736,
+    "bvps": 4.622,
+    "fcf_per_share": 3.05,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 16.277777,
+    "sector_median_pe": null
+  }
+}

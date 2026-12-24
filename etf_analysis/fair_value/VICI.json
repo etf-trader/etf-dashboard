@@ -1,0 +1,56 @@
+{
+  "ticker": "VICI",
+  "generated": "2026-12-24 05:07",
+  "last_close": 23.77,
+  "fair_value_range": {
+    "low": 20.93,
+    "high": 39.98
+  },
+  "midpoint": 30.46,
+  "upside_to_midpoint_pct": 28.13,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.96,
+      "high": 41.96
+    },
+    "pe_multiple": {
+      "low": 20.2,
+      "high": 112.06
+    },
+    "peg": {
+      "low": 15.51,
+      "high": 18.95
+    },
+    "ddm": {
+      "low": 26.32,
+      "high": 32.16
+    },
+    "dcf": {
+      "low": 4.85,
+      "high": 6.57
+    },
+    "bollinger": {
+      "low": 23.0579,
+      "high": 24.5932
+    },
+    "ma_band": {
+      "low": 23.07,
+      "high": 25.49
+    },
+    "52w_range": {
+      "low": 22.1,
+      "high": 28.27
+    }
+  },
+  "inputs_used": {
+    "eps": 2.97,
+    "bvps": 26.348,
+    "fcf_per_share": 0.34,
+    "dividend_per_share": 1.85,
+    "revenue_growth_pct": 5.8,
+    "current_pe": 8.0,
+    "sector_median_pe": 34.3
+  }
+}

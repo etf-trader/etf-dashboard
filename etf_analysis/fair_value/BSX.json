@@ -1,0 +1,36 @@
+{
+  "ticker": "BSX",
+  "generated": "2026-12-24 05:05",
+  "last_close": 46.53,
+  "fair_value_range": {
+    "low": 42.88,
+    "high": 61.81
+  },
+  "midpoint": 52.34,
+  "upside_to_midpoint_pct": 12.49,
+  "verdict": "fair",
+  "rsi_note": "RSI 64.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 43.0357,
+      "high": 46.5903
+    },
+    "ma_band": {
+      "low": 43.42,
+      "high": 54.04
+    },
+    "52w_range": {
+      "low": 41.58,
+      "high": 98.65
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.4,
+    "current_pe": 14.9,
+    "sector_median_pe": 18.4
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ticker": "PYPL",
+  "generated": "2026-12-24 05:06",
+  "last_close": 56.42,
+  "fair_value_range": {
+    "low": 49.25,
+    "high": 59.74
+  },
+  "midpoint": 54.5,
+  "upside_to_midpoint_pct": -3.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.2 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 52.6013,
+      "high": 60.3401
+    },
+    "ma_band": {
+      "low": 52.21,
+      "high": 58.2
+    },
+    "52w_range": {
+      "low": 38.64,
+      "high": 62.0
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.56,
+    "revenue_growth_pct": 2.0,
+    "current_pe": 9.6,
+    "sector_median_pe": 12.25
+  }
+}

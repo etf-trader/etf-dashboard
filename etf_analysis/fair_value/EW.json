@@ -1,0 +1,36 @@
+{
+  "ticker": "EW",
+  "generated": "2026-12-24 05:05",
+  "last_close": 105.77,
+  "fair_value_range": {
+    "low": 88.36,
+    "high": 108.84
+  },
+  "midpoint": 98.6,
+  "upside_to_midpoint_pct": -6.78,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.8 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 103.9229,
+      "high": 107.8261
+    },
+    "ma_band": {
+      "low": 83.72,
+      "high": 110.02
+    },
+    "52w_range": {
+      "low": 75.87,
+      "high": 107.88
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.5,
+    "current_pe": 31.1,
+    "sector_median_pe": 18.4
+  }
+}

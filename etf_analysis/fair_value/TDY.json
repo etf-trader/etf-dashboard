@@ -1,0 +1,52 @@
+{
+  "ticker": "TDY",
+  "generated": "2026-12-24 05:07",
+  "last_close": 669.94,
+  "fair_value_range": {
+    "low": 414.93,
+    "high": 543.68
+  },
+  "midpoint": 479.3,
+  "upside_to_midpoint_pct": -28.46,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 387.66,
+      "high": 387.66
+    },
+    "pe_multiple": {
+      "low": 395.86,
+      "high": 737.94
+    },
+    "peg": {
+      "low": 234.52,
+      "high": 286.64
+    },
+    "dcf": {
+      "low": 314.55,
+      "high": 425.57
+    },
+    "bollinger": {
+      "low": 629.9137,
+      "high": 686.6783
+    },
+    "ma_band": {
+      "low": 603.41,
+      "high": 668.59
+    },
+    "52w_range": {
+      "low": 510.73,
+      "high": 691.3
+    }
+  },
+  "inputs_used": {
+    "eps": 27.72129,
+    "bvps": 240.936,
+    "fcf_per_share": 20.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.4,
+    "current_pe": 24.2,
+    "sector_median_pe": 16.8
+  }
+}

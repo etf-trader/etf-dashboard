@@ -1,0 +1,40 @@
+{
+  "ticker": "BEN",
+  "generated": "2026-12-24 05:08",
+  "last_close": 31.24,
+  "fair_value_range": {
+    "low": 32.59,
+    "high": 37.85
+  },
+  "midpoint": 35.22,
+  "upside_to_midpoint_pct": 12.73,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 26.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 43.39,
+      "high": 43.39
+    },
+    "bollinger": {
+      "low": 29.2335,
+      "high": 36.0515
+    },
+    "ma_band": {
+      "low": 29.44,
+      "high": 34.33
+    },
+    "52w_range": {
+      "low": 21.98,
+      "high": 36.3
+    }
+  },
+  "inputs_used": {
+    "eps": 3.60505,
+    "bvps": 23.207,
+    "fcf_per_share": -7.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 15.857867,
+    "sector_median_pe": null
+  }
+}

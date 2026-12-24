@@ -1,0 +1,40 @@
+{
+  "ticker": "EG",
+  "generated": "2026-12-24 05:08",
+  "last_close": 397.74,
+  "fair_value_range": {
+    "low": 465.59,
+    "high": 521.45
+  },
+  "midpoint": 493.52,
+  "upside_to_midpoint_pct": 24.08,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 31.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 721.51,
+      "high": 721.51
+    },
+    "bollinger": {
+      "low": 372.2149,
+      "high": 440.4081
+    },
+    "ma_band": {
+      "low": 352.38,
+      "high": 421.9
+    },
+    "52w_range": {
+      "low": 310.88,
+      "high": 433.91
+    }
+  },
+  "inputs_used": {
+    "eps": 60.71489,
+    "bvps": 381.07,
+    "fcf_per_share": 43.78,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 8.29489,
+    "sector_median_pe": null
+  }
+}

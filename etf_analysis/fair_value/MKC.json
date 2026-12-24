@@ -1,0 +1,40 @@
+{
+  "ticker": "MKC",
+  "generated": "2026-12-24 05:08",
+  "last_close": 47.51,
+  "fair_value_range": {
+    "low": 44.88,
+    "high": 51.91
+  },
+  "midpoint": 48.39,
+  "upside_to_midpoint_pct": 1.86,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.38,
+      "high": 43.38
+    },
+    "bollinger": {
+      "low": 45.9298,
+      "high": 50.3322
+    },
+    "ma_band": {
+      "low": 46.24,
+      "high": 52.67
+    },
+    "52w_range": {
+      "low": 43.68,
+      "high": 69.64
+    }
+  },
+  "inputs_used": {
+    "eps": 3.21389,
+    "bvps": 26.028,
+    "fcf_per_share": 2.92,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 8.591319,
+    "sector_median_pe": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ticker": "ATO",
+  "generated": "2026-12-24 05:07",
+  "last_close": 165.46,
+  "fair_value_range": {
+    "low": 124.41,
+    "high": 145.56
+  },
+  "midpoint": 134.99,
+  "upside_to_midpoint_pct": -18.42,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 141.79,
+      "high": 141.79
+    },
+    "pe_multiple": {
+      "low": 140.55,
+      "high": 188.38
+    },
+    "peg": {
+      "low": 70.87,
+      "high": 86.61
+    },
+    "ddm": {
+      "low": 58.71,
+      "high": 71.75
+    },
+    "bollinger": {
+      "low": 159.4112,
+      "high": 176.7218
+    },
+    "ma_band": {
+      "low": 162.18,
+      "high": 174.42
+    },
+    "52w_range": {
+      "low": 155.23,
+      "high": 188.83
+    }
+  },
+  "inputs_used": {
+    "eps": 9.84241,
+    "bvps": 90.784,
+    "fcf_per_share": -13.2,
+    "dividend_per_share": 4.14,
+    "revenue_growth_pct": 8.0,
+    "current_pe": 16.8,
+    "sector_median_pe": 17.4
+  }
+}

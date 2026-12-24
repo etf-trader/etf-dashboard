@@ -1,0 +1,40 @@
+{
+  "ticker": "TKO",
+  "generated": "2026-12-24 05:08",
+  "last_close": 223.87,
+  "fair_value_range": {
+    "low": 145.1,
+    "high": 173.82
+  },
+  "midpoint": 159.46,
+  "upside_to_midpoint_pct": -28.77,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 69.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.45,
+      "high": 67.45
+    },
+    "bollinger": {
+      "low": 190.4144,
+      "high": 229.8202
+    },
+    "ma_band": {
+      "low": 178.29,
+      "high": 215.85
+    },
+    "52w_range": {
+      "low": 170.6,
+      "high": 224.13
+    }
+  },
+  "inputs_used": {
+    "eps": 4.37784,
+    "bvps": 46.187,
+    "fcf_per_share": 11.49,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 59.858288,
+    "sector_median_pe": null
+  }
+}

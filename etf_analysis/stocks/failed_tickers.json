@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24 02:41",
+  "generated": "2026-12-24 05:03",
   "count": 1,
   "failures": {
-    "VYLR": "KeyError: ['Close']"
+    "VYLR": "insufficient_history (58행 < 60일)"
   }
 }

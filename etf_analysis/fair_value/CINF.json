@@ -1,0 +1,52 @@
+{
+  "ticker": "CINF",
+  "generated": "2026-12-24 05:07",
+  "last_close": 178.65,
+  "fair_value_range": {
+    "low": 125.65,
+    "high": 168.23
+  },
+  "midpoint": 146.94,
+  "upside_to_midpoint_pct": -17.75,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.94,
+      "high": 147.94
+    },
+    "pe_multiple": {
+      "low": 96.07,
+      "high": 196.89
+    },
+    "peg": {
+      "low": 8.31,
+      "high": 10.15
+    },
+    "dcf": {
+      "low": 165.53,
+      "high": 223.95
+    },
+    "bollinger": {
+      "low": 168.4568,
+      "high": 195.0262
+    },
+    "ma_band": {
+      "low": 162.54,
+      "high": 189.37
+    },
+    "52w_range": {
+      "low": 151.17,
+      "high": 192.1
+    }
+  },
+  "inputs_used": {
+    "eps": 9.22656,
+    "bvps": 105.42,
+    "fcf_per_share": 15.67,
+    "dividend_per_share": 3.75,
+    "revenue_growth_pct": -18.2,
+    "current_pe": 19.4,
+    "sector_median_pe": 12.25
+  }
+}

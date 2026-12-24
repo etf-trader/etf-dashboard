@@ -1,0 +1,36 @@
+{
+  "ticker": "NOC",
+  "generated": "2026-12-24 05:05",
+  "last_close": 578.61,
+  "fair_value_range": {
+    "low": 515.68,
+    "high": 627.55
+  },
+  "midpoint": 571.61,
+  "upside_to_midpoint_pct": -1.21,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.2 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 542.7606,
+      "high": 590.7329
+    },
+    "ma_band": {
+      "low": 518.87,
+      "high": 588.17
+    },
+    "52w_range": {
+      "low": 471.38,
+      "high": 757.84
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 10.41,
+    "revenue_growth_pct": 6.7,
+    "current_pe": 19.3,
+    "sector_median_pe": 20.45
+  }
+}

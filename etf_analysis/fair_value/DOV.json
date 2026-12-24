@@ -1,0 +1,52 @@
+{
+  "ticker": "DOV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 195.38,
+  "fair_value_range": {
+    "low": 140.48,
+    "high": 179.29
+  },
+  "midpoint": 159.89,
+  "upside_to_midpoint_pct": -18.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.3 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 123.46,
+      "high": 123.46
+    },
+    "pe_multiple": {
+      "low": 166.5,
+      "high": 265.45
+    },
+    "peg": {
+      "low": 79.65,
+      "high": 97.35
+    },
+    "dcf": {
+      "low": 95.28,
+      "high": 128.91
+    },
+    "bollinger": {
+      "low": 186.2166,
+      "high": 216.7288
+    },
+    "ma_band": {
+      "low": 192.52,
+      "high": 211.35
+    },
+    "52w_range": {
+      "low": 185.62,
+      "high": 231.01
+    }
+  },
+  "inputs_used": {
+    "eps": 11.80028,
+    "bvps": 57.41,
+    "fcf_per_share": 6.49,
+    "dividend_per_share": 2.15,
+    "revenue_growth_pct": 7.5,
+    "current_pe": 16.6,
+    "sector_median_pe": 20.45
+  }
+}

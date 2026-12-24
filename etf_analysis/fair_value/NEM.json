@@ -1,0 +1,36 @@
+{
+  "ticker": "NEM",
+  "generated": "2026-12-24 05:05",
+  "last_close": 107.8,
+  "fair_value_range": {
+    "low": 99.07,
+    "high": 120.08
+  },
+  "midpoint": 109.57,
+  "upside_to_midpoint_pct": 1.64,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 100.0076,
+      "high": 114.8734
+    },
+    "ma_band": {
+      "low": 103.55,
+      "high": 116.5
+    },
+    "52w_range": {
+      "low": 88.78,
+      "high": 134.51
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.08,
+    "revenue_growth_pct": 15.2,
+    "current_pe": 10.8,
+    "sector_median_pe": 18.5
+  }
+}

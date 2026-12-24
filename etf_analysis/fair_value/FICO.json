@@ -1,0 +1,36 @@
+{
+  "ticker": "FICO",
+  "generated": "2026-12-24 05:08",
+  "last_close": 625.23,
+  "fair_value_range": {
+    "low": 618.05,
+    "high": 1101.48
+  },
+  "midpoint": 859.77,
+  "upside_to_midpoint_pct": 37.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 585.3214,
+      "high": 715.8726
+    },
+    "ma_band": {
+      "low": 653.75,
+      "high": 1036.31
+    },
+    "52w_range": {
+      "low": 592.47,
+      "high": 1771.69
+    }
+  },
+  "inputs_used": {
+    "eps": 50.03339,
+    "bvps": -181.152,
+    "fcf_per_share": 39.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 16.8662,
+    "sector_median_pe": null
+  }
+}

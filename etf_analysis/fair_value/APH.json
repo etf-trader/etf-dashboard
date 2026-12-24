@@ -1,0 +1,36 @@
+{
+  "ticker": "APH",
+  "generated": "2026-12-24 05:04",
+  "last_close": 78.31,
+  "fair_value_range": {
+    "low": 68.48,
+    "high": 84.15
+  },
+  "midpoint": 76.31,
+  "upside_to_midpoint_pct": -2.55,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.5 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 69.9599,
+      "high": 83.8368
+    },
+    "ma_band": {
+      "low": 72.04,
+      "high": 82.22
+    },
+    "52w_range": {
+      "low": 59.28,
+      "high": 88.45
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.63,
+    "revenue_growth_pct": 65.1,
+    "current_pe": 21.3,
+    "sector_median_pe": 16.8
+  }
+}

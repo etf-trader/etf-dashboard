@@ -1,0 +1,36 @@
+{
+  "ticker": "ADSK",
+  "generated": "2026-12-24 05:06",
+  "last_close": 215.8,
+  "fair_value_range": {
+    "low": 209.25,
+    "high": 266.83
+  },
+  "midpoint": 238.04,
+  "upside_to_midpoint_pct": 10.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 30.8 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 207.5852,
+      "high": 256.6288
+    },
+    "ma_band": {
+      "low": 221.19,
+      "high": 256.78
+    },
+    "52w_range": {
+      "low": 187.72,
+      "high": 301.23
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.6,
+    "current_pe": 15.1,
+    "sector_median_pe": 16.8
+  }
+}

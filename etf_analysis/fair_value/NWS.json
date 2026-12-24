@@ -1,0 +1,40 @@
+{
+  "ticker": "NWS",
+  "generated": "2026-12-24 05:08",
+  "last_close": 29.91,
+  "fair_value_range": {
+    "low": 26.25,
+    "high": 29.51
+  },
+  "midpoint": 27.88,
+  "upside_to_midpoint_pct": -6.79,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.13,
+      "high": 23.13
+    },
+    "bollinger": {
+      "low": 28.1683,
+      "high": 30.4217
+    },
+    "ma_band": {
+      "low": 28.41,
+      "high": 32.39
+    },
+    "52w_range": {
+      "low": 25.48,
+      "high": 35.21
+    }
+  },
+  "inputs_used": {
+    "eps": 1.51039,
+    "bvps": 15.741,
+    "fcf_per_share": 4.23,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 26.910713,
+    "sector_median_pe": null
+  }
+}

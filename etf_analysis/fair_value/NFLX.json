@@ -1,0 +1,36 @@
+{
+  "ticker": "NFLX",
+  "generated": "2026-12-24 05:04",
+  "last_close": 64.75,
+  "fair_value_range": {
+    "low": 57.91,
+    "high": 80.31
+  },
+  "midpoint": 69.11,
+  "upside_to_midpoint_pct": 6.73,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.3 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 57.2089,
+      "high": 63.9681
+    },
+    "ma_band": {
+      "low": 58.99,
+      "high": 78.01
+    },
+    "52w_range": {
+      "low": 56.73,
+      "high": 107.79
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.8,
+    "current_pe": 17.2,
+    "sector_median_pe": 14.7
+  }
+}

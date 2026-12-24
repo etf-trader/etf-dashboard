@@ -1,0 +1,36 @@
+{
+  "ticker": "VLO",
+  "generated": "2026-12-24 05:05",
+  "last_close": 367.29,
+  "fair_value_range": {
+    "low": 264.65,
+    "high": 403.62
+  },
+  "midpoint": 334.13,
+  "upside_to_midpoint_pct": -9.03,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.2 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 319.7393,
+      "high": 372.8807
+    },
+    "ma_band": {
+      "low": 278.49,
+      "high": 397.89
+    },
+    "52w_range": {
+      "low": 159.83,
+      "high": 458.11
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 5.14,
+    "revenue_growth_pct": 46.5,
+    "current_pe": 7.2,
+    "sector_median_pe": 12.5
+  }
+}

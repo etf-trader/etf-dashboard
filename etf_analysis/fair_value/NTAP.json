@@ -1,0 +1,36 @@
+{
+  "ticker": "NTAP",
+  "generated": "2026-12-24 05:07",
+  "last_close": 202.83,
+  "fair_value_range": {
+    "low": 135.72,
+    "high": 214.17
+  },
+  "midpoint": 174.94,
+  "upside_to_midpoint_pct": -13.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 70.8 — 단기 과매수권",
+  "methods": {
+    "bollinger": {
+      "low": 153.3437,
+      "high": 203.7333
+    },
+    "ma_band": {
+      "low": 144.67,
+      "high": 208.97
+    },
+    "52w_range": {
+      "low": 93.14,
+      "high": 239.18
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.23,
+    "revenue_growth_pct": 34.9,
+    "current_pe": 16.1,
+    "sector_median_pe": 16.8
+  }
+}

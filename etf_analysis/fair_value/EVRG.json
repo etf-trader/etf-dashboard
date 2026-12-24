@@ -1,0 +1,52 @@
+{
+  "ticker": "EVRG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 83.8,
+  "fair_value_range": {
+    "low": 66.63,
+    "high": 79.53
+  },
+  "midpoint": 73.08,
+  "upside_to_midpoint_pct": -12.8,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.53,
+      "high": 69.53
+    },
+    "pe_multiple": {
+      "low": 67.7,
+      "high": 92.14
+    },
+    "peg": {
+      "low": 65.09,
+      "high": 79.55
+    },
+    "ddm": {
+      "low": 41.62,
+      "high": 50.88
+    },
+    "bollinger": {
+      "low": 78.9022,
+      "high": 90.4768
+    },
+    "ma_band": {
+      "low": 78.41,
+      "high": 87.19
+    },
+    "52w_range": {
+      "low": 69.93,
+      "high": 88.26
+    }
+  },
+  "inputs_used": {
+    "eps": 4.5772,
+    "bvps": 46.948,
+    "fcf_per_share": -6.25,
+    "dividend_per_share": 2.93,
+    "revenue_growth_pct": 15.8,
+    "current_pe": 18.3,
+    "sector_median_pe": 17.4
+  }
+}

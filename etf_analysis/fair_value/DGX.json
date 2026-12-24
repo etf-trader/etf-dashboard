@@ -1,0 +1,52 @@
+{
+  "ticker": "DGX",
+  "generated": "2026-12-24 05:07",
+  "last_close": 270.49,
+  "fair_value_range": {
+    "low": 165.48,
+    "high": 217.08
+  },
+  "midpoint": 191.28,
+  "upside_to_midpoint_pct": -29.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 136.78,
+      "high": 136.78
+    },
+    "pe_multiple": {
+      "low": 187.43,
+      "high": 297.92
+    },
+    "peg": {
+      "low": 107.86,
+      "high": 131.82
+    },
+    "dcf": {
+      "low": 121.68,
+      "high": 164.62
+    },
+    "bollinger": {
+      "low": 260.6768,
+      "high": 274.1212
+    },
+    "ma_band": {
+      "low": 215.38,
+      "high": 272.78
+    },
+    "52w_range": {
+      "low": 170.62,
+      "high": 271.81
+    }
+  },
+  "inputs_used": {
+    "eps": 11.98411,
+    "bvps": 69.382,
+    "fcf_per_share": 7.93,
+    "dividend_per_share": 3.52,
+    "revenue_growth_pct": 10.0,
+    "current_pe": 22.6,
+    "sector_median_pe": 18.4
+  }
+}

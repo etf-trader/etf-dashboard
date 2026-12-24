@@ -1,0 +1,52 @@
+{
+  "ticker": "HIG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 127.76,
+  "fair_value_range": {
+    "low": 166.09,
+    "high": 216.26
+  },
+  "midpoint": 191.18,
+  "upside_to_midpoint_pct": 49.64,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 32.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 145.06,
+      "high": 145.06
+    },
+    "pe_multiple": {
+      "low": 108.16,
+      "high": 182.42
+    },
+    "peg": {
+      "low": 47.52,
+      "high": 58.08
+    },
+    "dcf": {
+      "low": 379.68,
+      "high": 513.68
+    },
+    "bollinger": {
+      "low": 119.5454,
+      "high": 141.8482
+    },
+    "ma_band": {
+      "low": 126.92,
+      "high": 138.35
+    },
+    "52w_range": {
+      "low": 121.76,
+      "high": 144.34
+    }
+  },
+  "inputs_used": {
+    "eps": 13.53732,
+    "bvps": 69.087,
+    "fcf_per_share": 27.61,
+    "dividend_per_share": 2.81,
+    "revenue_growth_pct": 3.9,
+    "current_pe": 9.4,
+    "sector_median_pe": 12.25
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ticker": "PFG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 97.92,
+  "fair_value_range": {
+    "low": 126.34,
+    "high": 163.08
+  },
+  "midpoint": 144.71,
+  "upside_to_midpoint_pct": 47.78,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 111.86,
+      "high": 111.86
+    },
+    "pe_multiple": {
+      "low": 83.42,
+      "high": 134.94
+    },
+    "peg": {
+      "low": 228.92,
+      "high": 279.8
+    },
+    "dcf": {
+      "low": 162.0,
+      "high": 219.18
+    },
+    "bollinger": {
+      "low": 87.1918,
+      "high": 116.562
+    },
+    "ma_band": {
+      "low": 98.13,
+      "high": 110.96
+    },
+    "52w_range": {
+      "low": 83.11,
+      "high": 117.59
+    }
+  },
+  "inputs_used": {
+    "eps": 10.01414,
+    "bvps": 55.537,
+    "fcf_per_share": 8.18,
+    "dividend_per_share": 3.53,
+    "revenue_growth_pct": 25.4,
+    "current_pe": 9.8,
+    "sector_median_pe": 12.25
+  }
+}

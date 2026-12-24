@@ -1,0 +1,52 @@
+{
+  "ticker": "AEE",
+  "generated": "2026-12-24 05:07",
+  "last_close": 108.6,
+  "fair_value_range": {
+    "low": 76.43,
+    "high": 91.11
+  },
+  "midpoint": 83.77,
+  "upside_to_midpoint_pct": -22.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 82.07,
+      "high": 82.07
+    },
+    "pe_multiple": {
+      "low": 86.29,
+      "high": 119.37
+    },
+    "peg": {
+      "low": 35.18,
+      "high": 43.0
+    },
+    "ddm": {
+      "low": 43.16,
+      "high": 52.75
+    },
+    "bollinger": {
+      "low": 102.7817,
+      "high": 116.8546
+    },
+    "ma_band": {
+      "low": 102.11,
+      "high": 113.4
+    },
+    "52w_range": {
+      "low": 96.38,
+      "high": 116.71
+    }
+  },
+  "inputs_used": {
+    "eps": 5.83433,
+    "bvps": 51.307,
+    "fcf_per_share": -9.19,
+    "dividend_per_share": 3.04,
+    "revenue_growth_pct": 6.7,
+    "current_pe": 18.6,
+    "sector_median_pe": 17.4
+  }
+}

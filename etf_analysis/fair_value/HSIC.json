@@ -1,0 +1,40 @@
+{
+  "ticker": "HSIC",
+  "generated": "2026-12-24 05:08",
+  "last_close": 85.94,
+  "fair_value_range": {
+    "low": 73.85,
+    "high": 80.16
+  },
+  "midpoint": 77.01,
+  "upside_to_midpoint_pct": -10.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.11,
+      "high": 62.11
+    },
+    "bollinger": {
+      "low": 82.5446,
+      "high": 88.4924
+    },
+    "ma_band": {
+      "low": 81.94,
+      "high": 87.04
+    },
+    "52w_range": {
+      "low": 68.99,
+      "high": 90.86
+    }
+  },
+  "inputs_used": {
+    "eps": 5.99894,
+    "bvps": 28.578,
+    "fcf_per_share": 4.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 23.545206,
+    "sector_median_pe": null
+  }
+}

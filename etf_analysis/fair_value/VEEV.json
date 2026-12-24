@@ -1,0 +1,36 @@
+{
+  "ticker": "VEEV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 272.27,
+  "fair_value_range": {
+    "low": 220.38,
+    "high": 297.58
+  },
+  "midpoint": 258.98,
+  "upside_to_midpoint_pct": -4.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.0 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 260.1529,
+      "high": 280.3301
+    },
+    "ma_band": {
+      "low": 227.01,
+      "high": 296.92
+    },
+    "52w_range": {
+      "low": 151.43,
+      "high": 323.04
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.5,
+    "current_pe": 26.5,
+    "sector_median_pe": 18.4
+  }
+}

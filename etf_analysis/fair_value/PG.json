@@ -1,0 +1,40 @@
+{
+  "ticker": "PG",
+  "generated": "2026-12-24 05:03",
+  "last_close": 175.13,
+  "fair_value_range": {
+    "low": 122.88,
+    "high": 145.61
+  },
+  "midpoint": 134.25,
+  "upside_to_midpoint_pct": -23.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.9 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 62.14,
+      "high": 75.94
+    },
+    "bollinger": {
+      "low": 170.6922,
+      "high": 177.2318
+    },
+    "ma_band": {
+      "low": 144.52,
+      "high": 177.41
+    },
+    "52w_range": {
+      "low": 134.15,
+      "high": 177.08
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.38,
+    "revenue_growth_pct": 4.0,
+    "current_pe": 23.5,
+    "sector_median_pe": 18.2
+  }
+}

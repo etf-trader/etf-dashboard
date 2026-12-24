@@ -1,0 +1,40 @@
+{
+  "ticker": "HD",
+  "generated": "2026-12-24 05:03",
+  "last_close": 331.41,
+  "fair_value_range": {
+    "low": 250.43,
+    "high": 302.11
+  },
+  "midpoint": 276.27,
+  "upside_to_midpoint_pct": -16.64,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 25.8 — 단기 과매도권",
+  "methods": {
+    "ddm": {
+      "low": 131.7,
+      "high": 160.96
+    },
+    "bollinger": {
+      "low": 321.0277,
+      "high": 367.2636
+    },
+    "ma_band": {
+      "low": 305.3,
+      "high": 358.6
+    },
+    "52w_range": {
+      "low": 279.31,
+      "high": 380.24
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 9.28,
+    "revenue_growth_pct": 4.9,
+    "current_pe": 21.1,
+    "sector_median_pe": 19.3
+  }
+}

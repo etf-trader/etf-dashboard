@@ -1,0 +1,36 @@
+{
+  "ticker": "WYNN",
+  "generated": "2026-12-24 05:08",
+  "last_close": 78.89,
+  "fair_value_range": {
+    "low": 76.42,
+    "high": 100.13
+  },
+  "midpoint": 88.28,
+  "upside_to_midpoint_pct": 11.9,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 77.9875,
+      "high": 88.2425
+    },
+    "ma_band": {
+      "low": 77.94,
+      "high": 96.65
+    },
+    "52w_range": {
+      "low": 71.17,
+      "high": 123.75
+    }
+  },
+  "inputs_used": {
+    "eps": 4.03437,
+    "bvps": -2.148,
+    "fcf_per_share": 3.69,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 22.28531,
+    "sector_median_pe": null
+  }
+}

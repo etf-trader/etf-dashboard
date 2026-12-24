@@ -1,0 +1,36 @@
+{
+  "ticker": "GD",
+  "generated": "2026-12-24 05:05",
+  "last_close": 379.17,
+  "fair_value_range": {
+    "low": 338.41,
+    "high": 384.33
+  },
+  "midpoint": 361.37,
+  "upside_to_midpoint_pct": -4.69,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.4 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 356.5979,
+      "high": 384.4501
+    },
+    "ma_band": {
+      "low": 340.06,
+      "high": 379.38
+    },
+    "52w_range": {
+      "low": 309.66,
+      "high": 394.06
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.83,
+    "revenue_growth_pct": 12.9,
+    "current_pe": 20.0,
+    "sector_median_pe": 20.45
+  }
+}

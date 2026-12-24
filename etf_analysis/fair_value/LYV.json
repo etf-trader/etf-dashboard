@@ -1,0 +1,52 @@
+{
+  "ticker": "LYV",
+  "generated": "2026-12-24 05:07",
+  "last_close": 195.89,
+  "fair_value_range": {
+    "low": 81.12,
+    "high": 138.73
+  },
+  "midpoint": 109.93,
+  "upside_to_midpoint_pct": -43.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 9.18,
+      "high": 9.18
+    },
+    "pe_multiple": {
+      "low": 23.69,
+      "high": 215.39
+    },
+    "peg": {
+      "low": 32.25,
+      "high": 39.41
+    },
+    "dcf": {
+      "low": 97.04,
+      "high": 131.3
+    },
+    "bollinger": {
+      "low": 182.5881,
+      "high": 198.8469
+    },
+    "ma_band": {
+      "low": 164.69,
+      "high": 193.1
+    },
+    "52w_range": {
+      "low": 138.14,
+      "high": 195.93
+    }
+  },
+  "inputs_used": {
+    "eps": 1.89558,
+    "bvps": 1.976,
+    "fcf_per_share": 5.42,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.9,
+    "current_pe": 103.3,
+    "sector_median_pe": 14.7
+  }
+}

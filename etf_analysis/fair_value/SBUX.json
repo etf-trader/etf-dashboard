@@ -1,0 +1,40 @@
+{
+  "ticker": "SBUX",
+  "generated": "2026-12-24 05:05",
+  "last_close": 105.4,
+  "fair_value_range": {
+    "low": 75.91,
+    "high": 90.44
+  },
+  "midpoint": 83.17,
+  "upside_to_midpoint_pct": -21.09,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.9 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 37.39,
+      "high": 45.7
+    },
+    "bollinger": {
+      "low": 100.37,
+      "high": 112.233
+    },
+    "ma_band": {
+      "low": 94.27,
+      "high": 110.13
+    },
+    "52w_range": {
+      "low": 81.99,
+      "high": 110.01
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.63,
+    "revenue_growth_pct": -4.5,
+    "current_pe": 28.3,
+    "sector_median_pe": 19.3
+  }
+}

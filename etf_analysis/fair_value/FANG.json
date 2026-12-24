@@ -1,0 +1,56 @@
+{
+  "ticker": "FANG",
+  "generated": "2026-12-24 05:07",
+  "last_close": 172.18,
+  "fair_value_range": {
+    "low": 256.46,
+    "high": 337.02
+  },
+  "midpoint": 296.74,
+  "upside_to_midpoint_pct": 72.34,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 37.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 256.09,
+      "high": 256.09
+    },
+    "pe_multiple": {
+      "low": 145.59,
+      "high": 287.21
+    },
+    "peg": {
+      "low": 601.57,
+      "high": 735.25
+    },
+    "ddm": {
+      "low": 68.42,
+      "high": 83.62
+    },
+    "dcf": {
+      "low": 405.84,
+      "high": 549.08
+    },
+    "bollinger": {
+      "low": 160.2013,
+      "high": 191.9707
+    },
+    "ma_band": {
+      "low": 168.98,
+      "high": 194.48
+    },
+    "52w_range": {
+      "low": 137.19,
+      "high": 210.7
+    }
+  },
+  "inputs_used": {
+    "eps": 20.88779,
+    "bvps": 139.542,
+    "fcf_per_share": 20.49,
+    "dividend_per_share": 4.82,
+    "revenue_growth_pct": 32.0,
+    "current_pe": 8.2,
+    "sector_median_pe": 12.5
+  }
+}

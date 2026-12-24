@@ -1,0 +1,40 @@
+{
+  "ticker": "O",
+  "generated": "2026-12-24 05:05",
+  "last_close": 59.1,
+  "fair_value_range": {
+    "low": 53.14,
+    "high": 60.26
+  },
+  "midpoint": 56.7,
+  "upside_to_midpoint_pct": -4.06,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.0 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 46.97,
+      "high": 57.41
+    },
+    "bollinger": {
+      "low": 57.7636,
+      "high": 60.4537
+    },
+    "ma_band": {
+      "low": 56.21,
+      "high": 60.65
+    },
+    "52w_range": {
+      "low": 52.86,
+      "high": 64.89
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.31,
+    "revenue_growth_pct": 10.2,
+    "current_pe": 38.1,
+    "sector_median_pe": 34.3
+  }
+}

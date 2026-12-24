@@ -1,0 +1,36 @@
+{
+  "ticker": "ECL",
+  "generated": "2026-12-24 05:05",
+  "last_close": 304.65,
+  "fair_value_range": {
+    "low": 272.8,
+    "high": 312.87
+  },
+  "midpoint": 292.84,
+  "upside_to_midpoint_pct": -3.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.1 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 294.5371,
+      "high": 315.4041
+    },
+    "ma_band": {
+      "low": 272.12,
+      "high": 310.46
+    },
+    "52w_range": {
+      "low": 243.74,
+      "high": 314.14
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.35,
+    "revenue_growth_pct": 12.7,
+    "current_pe": 32.3,
+    "sector_median_pe": 18.5
+  }
+}

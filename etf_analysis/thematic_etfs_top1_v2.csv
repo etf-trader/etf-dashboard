@@ -1,3 +1,27 @@
 ﻿theme,symbol,name,category,family,exchange,aum
-Equities,CGBL,Capital Group Core Balanced ETF,Allocation,Capital Group,PCX,8080648704.0
-Real Estate,VNQ,Vanguard Real Estate Index Fund ETF Shares,REITs,Vanguard Asset Management,PCX,70354272256.0
+AI & Robotics,BAI,iShares A.I. Innovation and Tech Active ETF,Developed Markets,BlackRock Asset Management,PCX,11448133632.0
+Aerospace & Defense,ITA,iShares U.S. Aerospace & Defense ETF,Developed Markets,BlackRock Asset Management,BTS,11694785536.0
+Agriculture,MOO,VanEck Vectors Agribusiness ETF,Developed Markets,VanEck Asset Management,PCX,997450112.0
+Banks & Insurance,KBWB,Invesco KBW Bank ETF,Developed Markets,Invesco Investment Management,NMS,6365427712.0
+Battery & EV,LIT,Global X Lithium & Battery Tech ETF,Developed Markets,Global X Funds,PCX,992483456.0
+Biotech & Genomics,IBB,iShares Nasdaq Biotechnology ETF,Developed Markets,BlackRock Asset Management,NMS,11644025856.0
+Clean Energy,ICLN,iShares Global Clean Energy ETF,Developed Markets,BlackRock Asset Management,NGM,1818168576.0
+Cybersecurity,CIBR,First Trust NASDAQ Cybersecurity ETF,Developed Markets,First Trust Advisors,NMS,18459965440.0
+Fintech & Blockchain,ARKF,ARK Fintech Innovation ETF,Developed Markets,ARK ETF Trust,BTS,778113792.0
+Gaming,ESPO,VanEck Vectors Video Gaming and eSports ETF,Developed Markets,VanEck Asset Management,NGM,258744800.0
+Gold & Silver Miners,GDX,VanEck Vectors Gold Miners ETF,Developed Markets,VanEck Asset Management,PCX,24550414336.0
+Homebuilders,ITB,iShares U.S. Home Construction ETF,Developed Markets,BlackRock Asset Management,BTS,2140030848.0
+Infrastructure,PAVE,Global X U.S. Infrastructure Development ETF,Developed Markets,Global X Funds,BTS,13139466240.0
+Innovation,ARKK,ARK Innovation ETF,Developed Markets,ARK ETF Trust,BTS,5837249536.0
+Internet & E-commerce,FDN,First Trust Dow Jones Internet Index Fund,Developed Markets,First Trust Advisors,PCX,4924574208.0
+Metals & Mining,COPX,Global X Copper Miners ETF,Developed Markets,Global X Funds,PCX,4709425664.0
+Natural Resources,GUNR,FlexShares Morningstar Global Upstream Natural Resources Index Fund,Developed Markets,Flexshares Trust,PCX,6598621696.0
+Nuclear & Uranium,URA,Global X Uranium ETF,Developed Markets,Global X Funds,PCX,4174357248.0
+"Oil, Gas & Pipelines",AMLP,Alerian MLP ETF,Developed Markets,ALPS ETF Trust,PCX,11863266304.0
+Pharma & Devices,IHI,iShares U.S. Medical Devices ETF,Developed Markets,BlackRock Asset Management,PCX,3847859712.0
+Quantum,QTUM,Defiance Quantum ETF,Developed Markets,Defiance ETFs,NGM,4499788288.0
+Retail,XRT,SPDR S&P Retail ETF,Developed Markets,State Street Global Advisors,PCX,958989312.0
+Semiconductors,SMH,VanEck Vectors Semiconductor ETF,Developed Markets,VanEck Asset Management,NMS,60126281728.0
+Software & Cloud,IGV,iShares Expanded Tech-Software Sector ETF,Developed Markets,BlackRock Asset Management,BTS,11991692288.0
+Transportation,IYT,iShares Transportation Average ETF,Developed Markets,BlackRock Asset Management,BTS,1999798144.0
+Water,PHO,Invesco Water Resources ETF,Developed Markets,Invesco Investment Management,NGM,2146324992.0

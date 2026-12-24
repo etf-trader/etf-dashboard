@@ -1,0 +1,36 @@
+{
+  "ticker": "HUM",
+  "generated": "2026-12-24 05:05",
+  "last_close": 434.76,
+  "fair_value_range": {
+    "low": 322.31,
+    "high": 443.57
+  },
+  "midpoint": 382.94,
+  "upside_to_midpoint_pct": -11.92,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.6 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 402.528,
+      "high": 442.678
+    },
+    "ma_band": {
+      "low": 346.26,
+      "high": 435.36
+    },
+    "52w_range": {
+      "low": 162.12,
+      "high": 461.25
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.48,
+    "revenue_growth_pct": 26.1,
+    "current_pe": 21.0,
+    "sector_median_pe": 18.4
+  }
+}

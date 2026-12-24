@@ -1,0 +1,36 @@
+{
+  "ticker": "GEV",
+  "generated": "2026-12-24 05:04",
+  "last_close": 814.77,
+  "fair_value_range": {
+    "low": 678.57,
+    "high": 982.48
+  },
+  "midpoint": 830.53,
+  "upside_to_midpoint_pct": 1.93,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.2 — 중립",
+  "methods": {
+    "bollinger": {
+      "low": 665.7801,
+      "high": 864.2289
+    },
+    "ma_band": {
+      "low": 716.08,
+      "high": 969.42
+    },
+    "52w_range": {
+      "low": 621.44,
+      "high": 1174.17
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.07,
+    "revenue_growth_pct": 26.8,
+    "current_pe": 30.8,
+    "sector_median_pe": 20.45
+  }
+}

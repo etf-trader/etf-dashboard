@@ -1,0 +1,40 @@
+{
+  "ticker": "JBHT",
+  "generated": "2026-12-24 05:08",
+  "last_close": 224.59,
+  "fair_value_range": {
+    "low": 174.32,
+    "high": 204.91
+  },
+  "midpoint": 189.61,
+  "upside_to_midpoint_pct": -15.57,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 34.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 92.92,
+      "high": 92.92
+    },
+    "bollinger": {
+      "low": 208.7884,
+      "high": 244.4216
+    },
+    "ma_band": {
+      "low": 222.31,
+      "high": 243.04
+    },
+    "52w_range": {
+      "low": 192.87,
+      "high": 297.3
+    }
+  },
+  "inputs_used": {
+    "eps": 9.84523,
+    "bvps": 38.98,
+    "fcf_per_share": 9.03,
+    "dividend_per_share": null,
+    "revenue_growth_pct": null,
+    "current_pe": 31.455183,
+    "sector_median_pe": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ticker": "F",
+  "generated": "2026-12-24 05:05",
+  "last_close": 12.59,
+  "fair_value_range": {
+    "low": 10.65,
+    "high": 13.07
+  },
+  "midpoint": 11.86,
+  "upside_to_midpoint_pct": -5.78,
+  "verdict": "fair",
+  "rsi_note": "RSI 69.4 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 9.29,
+      "high": 11.35
+    },
+    "bollinger": {
+      "low": 11.0306,
+      "high": 12.7554
+    },
+    "ma_band": {
+      "low": 11.67,
+      "high": 13.02
+    },
+    "52w_range": {
+      "low": 10.82,
+      "high": 17.05
+    }
+  },
+  "inputs_used": {
+    "eps": null,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.65,
+    "revenue_growth_pct": -2.0,
+    "current_pe": 6.7,
+    "sector_median_pe": 19.3
+  }
+}
