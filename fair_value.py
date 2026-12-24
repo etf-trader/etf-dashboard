@@ -7,6 +7,7 @@ fair_value.py
 
 입력:
   etf_analysis/stocks/{TICKER}.json   ← build_stock.py 산출물 (OHLCV + 지표 + fundamentals)
+  etf_analysis/financials/{TICKER}.json ← 연 매출 (장기 성장률 계산용, 없으면 최근 성장률만 사용)
   etf_analysis/stocks/manifest.json   ← 섹터 중앙값 PE 계산용 (있으면 사용, 없으면 스킵)
 
 출력:
@@ -33,6 +34,7 @@ warnings.filterwarnings('ignore')
 
 VALUATION_KEYS = ['trailingEps', 'forwardEps', 'bookValue', 'freeCashflow', 'sharesOutstanding', 'trailingPE']
 STOCKS_DIR = 'etf_analysis/stocks'
+FINANCIALS_DIR = 'etf_analysis/financials'
 OUT_DIR = 'etf_analysis/fair_value'
 ERROR_LOG_PATH = os.path.join(OUT_DIR, 'run_errors.log')
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -47,6 +49,9 @@ DCF_HORIZON_YEARS = 5
 DCF_GROWTH_TAPER = True     # 성장률을 영구성장률로 선형 수렴시킬지 여부
 MAX_GROWTH_ASSUMPTION = 0.25  # 비정상적으로 높은 성장률 입력값 캡핑
 MIN_GROWTH_ASSUMPTION = -0.10
+PEG_MIN_GROWTH_PCT = 10     # PEG는 성장주용 지표 — 저성장 기업은 적정 PE가 1~3배로 나와 왜곡되므로 제외
+PEG_MAX_GROWTH_PCT = 25
+MAX_BOOK_TO_PRICE = 10      # 주당 장부가치가 주가의 10배를 넘으면 단위 오류로 봄 (예: BRK-B에 A주 기준 값)
 
 
 def safe_float(x):
@@ -82,6 +87,24 @@ class NoFundamentals(ValueError):
     """재무 기반 방법을 하나도 쓸 수 없음 — 차트 지표만으로는 적정가를 말할 수 없다."""
 
 
+def revenue_cagr_pct(ticker: str):
+    """연 매출의 연평균 성장률(%). 3개년 미만이면 None."""
+    try:
+        with open(os.path.join(FINANCIALS_DIR, f'{ticker}.json'), 'r', encoding='utf-8') as f:
+            rev = [v for v in json.load(f)['revenue'] if v is not None]
+    except Exception:
+        return None
+    if len(rev) < 3 or rev[0] <= 0 or rev[-1] <= 0:
+        return None
+    return round(((rev[-1] / rev[0]) ** (1 / (len(rev) - 1)) - 1) * 100, 2)
+
+
+def sustainable_growth_pct(latest_pct, cagr_pct):
+    """최근 성장률과 장기 평균 중 낮은 값 — 인수나 업황으로 한 해 급증한 매출이 계속된다고 가정하지 않기 위함."""
+    known = [g for g in (latest_pct, cagr_pct) if g is not None]
+    return min(known) if known else None
+
+
 @functools.lru_cache(maxsize=None)
 def sector_median_forward_pe(sector: str) -> float:
     """manifest.json + 개별 종목 JSON에서 같은 섹터 forwardPE 중앙값 계산 (없으면 None)."""
@@ -107,9 +130,11 @@ def sector_median_forward_pe(sector: str) -> float:
 # ─────────────────────────────────────────────
 # 2. 펀더멘털 밸류에이션 방법론
 # ─────────────────────────────────────────────
-def method_graham_number(eps, bvps):
+def method_graham_number(eps, bvps, price):
     """벤저민 그레이엄 공식: sqrt(22.5 * EPS * BVPS). 보수적 하한선 성격."""
     if eps is None or bvps is None or eps <= 0 or bvps <= 0:
+        return None
+    if bvps > price * MAX_BOOK_TO_PRICE:
         return None
     return round(math.sqrt(22.5 * eps * bvps), 2)
 
@@ -129,12 +154,11 @@ def method_pe_multiple(eps, current_pe, sector_pe):
     return {'low': round(eps * low_pe, 2), 'high': round(eps * high_pe, 2)}
 
 
-def method_peg_fair_pe(eps, revenue_growth_pct):
-    """PEG=1을 '적정'으로 가정: fair PE = 성장률(%). 고성장주에 왜곡되기 쉬워 캡을 둠."""
-    if eps is None or eps <= 0 or revenue_growth_pct is None:
+def method_peg_fair_pe(eps, growth_pct):
+    """PEG=1을 '적정'으로 가정: fair PE = 성장률(%). 성장 기업에만 적용."""
+    if eps is None or eps <= 0 or growth_pct is None or growth_pct < PEG_MIN_GROWTH_PCT:
         return None
-    g = max(min(revenue_growth_pct, 40), 1)  # 1%~40% 캡
-    return round(eps * g, 2)
+    return round(eps * min(growth_pct, PEG_MAX_GROWTH_PCT), 2)
 
 
 def method_ddm(dividend_per_share, payout_pct, required_return=REQUIRED_RETURN, growth=TERMINAL_GROWTH):
@@ -250,11 +274,12 @@ def build_fair_value(ticker: str) -> dict:
     fcf_ps = (extra['freeCashflow'] / extra['sharesOutstanding']
               if extra['freeCashflow'] and extra['sharesOutstanding'] else None)
     dps = (last_close * (fnd.get('dividendYield') or 0) / 100) if fnd.get('dividendYield') else None
-    growth_pct = fnd.get('revenueGrowth')
+    latest_growth, cagr = fnd.get('revenueGrowth'), revenue_cagr_pct(ticker)
+    growth_pct = sustainable_growth_pct(latest_growth, cagr)
     current_pe = fnd.get('forwardPE') or extra['trailingPE']
 
     methods = {}
-    graham = method_graham_number(eps, bvps)
+    graham = method_graham_number(eps, bvps, last_close)
     if graham:
         methods['graham'] = {'low': graham, 'high': graham}
     pe_band = method_pe_multiple(eps, current_pe, sector_pe)
@@ -314,7 +339,8 @@ def build_fair_value(ticker: str) -> dict:
         'inputs_used': {
             'eps': eps, 'bvps': bvps, 'fcf_per_share': round(fcf_ps, 2) if fcf_ps else None,
             'dividend_per_share': round(dps, 2) if dps else None,
-            'revenue_growth_pct': growth_pct, 'current_pe': current_pe,
+            'revenue_growth_pct': growth_pct, 'latest_growth_pct': latest_growth, 'revenue_cagr_pct': cagr,
+            'current_pe': current_pe,
             'sector_median_pe': sector_pe,
         },
     }
