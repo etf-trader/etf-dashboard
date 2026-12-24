@@ -19,7 +19,7 @@ import datetime
 import warnings
 import os
 
-from market_data import clean_daily, calc_returns
+from market_data import clean_daily, get_daily, get_info, calc_returns
 
 warnings.filterwarnings('ignore')
 
@@ -99,23 +99,11 @@ print(f"  총 {len(tickers)}개 종목 로드")
 
 
 
-def fetch_info(ticker: str) -> dict:
-    for attempt in range(2):
-        try:
-            return yf.Ticker(ticker).info or {}
-        except Exception:
-            if attempt == 0:
-                time.sleep(1)
-    return {}
-
 # ─────────────────────────────────────────────
 # 2. SPY(Index) 다운로드
 # ─────────────────────────────────────────────
 print("SPY(벤치마크) 다운로드 중...")
-spy_df = yf.download('SPY', start=from_date, end=to_date, progress=False, auto_adjust=True)
-if isinstance(spy_df.columns, pd.MultiIndex):
-    spy_df.columns = spy_df.columns.get_level_values(0)
-spy_close = clean_daily(spy_df, fetch_info('SPY'))['Close']
+spy_close = get_daily('SPY', start=from_date)['Close']
 spy_close.name = 'SPY'
 
 # ─────────────────────────────────────────────
@@ -270,6 +258,32 @@ def fetch_fundamentals(info: dict) -> dict:
     result['returnOnEquity'] = fmt('returnOnEquity', 1, 100)
     return result
 
+# fair_value.py가 쓰는 입력값 — 같은 .info에서 함께 저장해 야후 재조회를 없앰
+VALUATION_KEYS = ['trailingEps', 'forwardEps', 'bookValue', 'freeCashflow', 'sharesOutstanding', 'trailingPE']
+MAX_FUNDAMENTALS_AGE = 7   # 조회 실패 시 재사용할 직전 재무 정보의 최대 경과일
+
+def load_fundamentals(ticker: str, info: dict, sector: str) -> dict:
+    """재무 정보. 이번 조회가 실패했으면 최근 저장분을 재사용한다."""
+    today = datetime.date.today()
+    if not info:
+        try:
+            with open(os.path.join(OUT_DIR, f'{ticker}.json'), 'r', encoding='utf-8') as f:
+                old = json.load(f)
+            age = (today - datetime.date.fromisoformat(old['fundamentals_date'])).days
+            if age <= MAX_FUNDAMENTALS_AGE:
+                return {k: old[k] for k in ('sector', 'industry', 'fundamentals', 'valuation', 'fundamentals_date')}
+        except Exception:
+            pass   # 저장분이 없거나 날짜가 없는 이전 형식
+    fundamentals = fetch_fundamentals(info)
+    industry = fundamentals.pop('industry')
+    # SSGA 파일은 섹터가 '-'로 비어 있어 야후 섹터로 대체 (fair_value.py의 섹터 PE에 필요)
+    sector = fundamentals.pop('sector') or (sector if sector != '-' else '')
+    return {
+        'sector': sector, 'industry': industry, 'fundamentals': fundamentals,
+        'valuation': {k: safe(info.get(k)) for k in VALUATION_KEYS},
+        'fundamentals_date': today.isoformat() if info else None,
+    }
+
 # ─────────────────────────────────────────────
 # 4. 배치 다운로드 + 지표 계산 + JSON 저장
 # ─────────────────────────────────────────────
@@ -283,8 +297,14 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
     """단일 티커의 OHLCV로 지표 계산 + JSON 저장. 실패 시 예외를 그대로 던짐(호출부에서 사유 기록)."""
     if isinstance(ohlcv.columns, pd.MultiIndex):
         ohlcv.columns = ohlcv.columns.get_level_values(0)
-    info = fetch_info(ticker)
+    info = get_info(ticker)
     ohlcv = clean_daily(ohlcv, info)
+    if ohlcv.empty or ohlcv.index[-1] < spy_close.index[-1]:
+        # 인증이 필요 없는 차트 API의 시세로 마지막 거래일을 한 번 더 보정
+        try:
+            ohlcv = get_daily(ticker, start=from_date)[['Open', 'High', 'Low', 'Close', 'Volume']]
+        except Exception as e:
+            print(f"\n  ⚠ {ticker} 시세 보정 실패: {e}")
     if len(ohlcv) < 60:
         raise ValueError(f'insufficient_history ({len(ohlcv)}행 < 60일)')
 
@@ -293,22 +313,22 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
     ret_1d, ret_1w = returns['ret_1d'], returns['ret_1w']
     last_close = ohlcv['Close'].iloc[-1]
 
-    fundamentals = fetch_fundamentals(info)
-    industry = fundamentals.pop('industry')
-    # SSGA 파일은 섹터가 '-'로 비어 있어 야후 섹터로 대체 (fair_value.py의 섹터 PE에 필요)
-    sector = fundamentals.pop('sector') or (sector if sector != '-' else '')
+    fnd = load_fundamentals(ticker, info, sector)
+    sector = fnd['sector']
     time.sleep(0.1)
 
     payload = {
         'ticker': ticker,
         'name': name,
         'sector': sector,
-        'industry': industry,
+        'industry': fnd['industry'],
         'ret_1d': ret_1d,
         'ret_1w': ret_1w,
         'last_close': round(float(last_close), 2),
         'last_date': returns['date'],
-        'fundamentals': fundamentals,
+        'fundamentals': fnd['fundamentals'],
+        'valuation': fnd['valuation'],
+        'fundamentals_date': fnd['fundamentals_date'],
         'data': data,
     }
 
@@ -324,6 +344,7 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
         'ret_1w': ret_1w,
         'last_close': round(float(last_close), 2),
         'last_date': returns['date'],
+        'fundamentals_date': fnd['fundamentals_date'],
     }
 
 total_batches = math.ceil(len(tickers) / BATCH_SIZE)
@@ -418,6 +439,9 @@ as_of = max((s['last_date'] for s in manifest), default=None)
 stale = [s['ticker'] for s in manifest if s['last_date'] != as_of]
 if stale:
     print(f"\n⚠ 기준일 {as_of}보다 오래된 시세 {len(stale)}개: {stale}")
+no_fnd = [s['ticker'] for s in manifest if not s['fundamentals_date']]
+if no_fnd:
+    print(f"\n⚠ 재무 정보가 없는 종목 {len(no_fnd)}개: {no_fnd}")
 with open(manifest_path, 'w', encoding='utf-8') as f:
     json.dump({
         'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),

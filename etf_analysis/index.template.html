@@ -1209,7 +1209,7 @@ async function loadValuation(ticker) {
     renderValuation(payload);
   } catch (e) {
     document.getElementById('valuationSummary').innerHTML =
-      '<p class="no-data">Valuation 데이터가 없습니다 (fair_value.py 실행 필요).</p>';
+      '<p class="no-data">적정가치를 계산할 재무 정보가 없습니다.</p>';
   }
 }
 

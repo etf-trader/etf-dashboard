@@ -12,7 +12,7 @@ import math
 import time
 import warnings
 
-from market_data import get_daily, calc_returns
+from market_data import get_daily, get_info, calc_returns
 
 warnings.filterwarnings('ignore')
 
@@ -267,7 +267,7 @@ for i, sym in enumerate(all_syms):
                                      'weight':round(float(row.get('Holding Percent',0))*100,2)})
         except Exception:
             pass
-        info = t.info
+        info = get_info(sym)
         
         # 이제 전역 ret_1d와 ret_1w가 완벽하게 딕셔너리로 유지되므로 안심하고 원래 코드 그대로 사용 가능합니다.
         detail[sym] = {

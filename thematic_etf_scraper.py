@@ -12,8 +12,10 @@ import re
 
 import financedatabase as fd
 import pandas as pd
-import yfinance as yf
 import warnings
+
+from market_data import get_info
+
 warnings.filterwarnings('ignore')
 
 pd.set_option('display.max_rows', None)
@@ -101,15 +103,18 @@ BATCH = 50
 for i in range(0, len(tickers), BATCH):
     batch = tickers[i:i+BATCH]
     for sym in batch:
-        try:
-            info = yf.Ticker(sym).info
-            aum_map[sym] = info.get('totalAssets', None)
-        except Exception:
-            aum_map[sym] = None
+        aum_map[sym] = get_info(sym).get('totalAssets')
     print(f"  {min(i+BATCH, len(tickers))}/{len(tickers)} 완료", end='\r')
 
 print()
 df['aum'] = pd.to_numeric(df['symbol'].map(aum_map), errors='coerce')
+
+# 이번에 조회하지 못한 AUM은 직전 결과로 채움
+try:
+    prev = pd.read_csv('etf_analysis/thematic_etfs_v2.csv').set_index('symbol')['aum']
+    df['aum'] = df['aum'].fillna(df['symbol'].map(prev))
+except Exception as e:
+    print(f"  직전 AUM 재사용 불가: {e}")
 
 n_large = int((df['aum'] >= MIN_AUM).sum())
 if n_large < MIN_ETFS:

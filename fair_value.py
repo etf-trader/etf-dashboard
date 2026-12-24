@@ -19,14 +19,11 @@ fair_value.py
   python fair_value.py --all           # manifest.json 전체 종목
 """
 
-import ssl; ssl._create_default_https_context = ssl._create_unverified_context
-import yfinance as yf
 import numpy as np
 import json
 import math
 import os
 import sys
-import time
 import datetime
 import functools
 import traceback
@@ -34,6 +31,7 @@ import warnings
 
 warnings.filterwarnings('ignore')
 
+VALUATION_KEYS = ['trailingEps', 'forwardEps', 'bookValue', 'freeCashflow', 'sharesOutstanding', 'trailingPE']
 STOCKS_DIR = 'etf_analysis/stocks'
 OUT_DIR = 'etf_analysis/fair_value'
 ERROR_LOG_PATH = os.path.join(OUT_DIR, 'run_errors.log')
@@ -80,28 +78,8 @@ def load_stock_json(ticker: str) -> dict:
         return json.load(f)
 
 
-def fetch_extra_fundamentals(ticker: str) -> dict:
-    """build_stock.py의 fetch_fundamentals에 없는 밸류에이션 필수 필드 추가 조회."""
-    out = {
-        'trailingEps': None, 'forwardEps': None, 'bookValue': None,
-        'freeCashflow': None, 'sharesOutstanding': None,
-        'trailingPE': None, 'beta': None, 'sector': '',
-    }
-    info = None
-    for attempt in range(2):
-        try:
-            info = yf.Ticker(ticker).info
-            break
-        except Exception:
-            time.sleep(1)
-    if not info:
-        return out
-    for k in out:
-        if k == 'sector':
-            out[k] = info.get('sector', '') or ''
-        else:
-            out[k] = safe_float(info.get(k))
-    return out
+class NoFundamentals(ValueError):
+    """재무 기반 방법을 하나도 쓸 수 없음 — 차트 지표만으로는 적정가를 말할 수 없다."""
 
 
 @functools.lru_cache(maxsize=None)
@@ -264,7 +242,7 @@ def build_fair_value(ticker: str) -> dict:
     data = stock['data']
     fnd = stock['fundamentals']
     last_close = stock['last_close']
-    extra = fetch_extra_fundamentals(ticker)
+    extra = {k: safe_float(stock.get('valuation', {}).get(k)) for k in VALUATION_KEYS}
     sector_pe = sector_median_forward_pe(stock.get('sector', ''))
 
     eps = extra['forwardEps'] or extra['trailingEps']
@@ -291,6 +269,8 @@ def build_fair_value(ticker: str) -> dict:
     dcf = method_simple_dcf(fcf_ps, growth_pct)
     if dcf:
         methods['dcf'] = {'low': round(dcf * 0.85, 2), 'high': round(dcf * 1.15, 2)}
+    if not methods:
+        raise NoFundamentals(f'{ticker}: 재무 정보로 계산할 수 있는 방법이 없음')
     boll = method_bollinger_range(data)
     if boll:
         methods['bollinger'] = boll
@@ -300,9 +280,6 @@ def build_fair_value(ticker: str) -> dict:
     w52 = method_52w_range(data)
     if w52:
         methods['52w_range'] = w52
-
-    if not methods:
-        raise ValueError('사용 가능한 밸류에이션 방법이 하나도 없음 (데이터 부족)')
 
     lows, highs, weights = [], [], []
     for name, band in methods.items():
@@ -377,6 +354,7 @@ def run_all():
         os.remove(ERROR_LOG_PATH)
 
     summary = []
+    skipped = []
     error_count = 0
     for row in manifest.get('stocks', []):
         ticker = row['ticker']
@@ -389,19 +367,29 @@ def run_all():
                 'verdict': r['verdict'],
             })
             print(f"  ✓ {ticker}: {r['verdict']} (range {r['fair_value_range']['low']}–{r['fair_value_range']['high']}, close {r['last_close']})")
+        except NoFundamentals:
+            skipped.append(ticker)
         except Exception as e:
             error_count += 1
             print(f"  ✗ {ticker}: {e}  (상세 내용은 {ERROR_LOG_PATH} 참고)")
             log_error(f'{ticker} 처리 실패', e)
-        time.sleep(0.1)
+
+    # 이번에 계산하지 못한 종목의 이전 결과가 최신처럼 남지 않도록 삭제
+    keep = {f"{r['ticker']}.json" for r in summary} | {'summary.json'}
+    for name in os.listdir(OUT_DIR):
+        if name.endswith('.json') and name not in keep:
+            os.remove(os.path.join(OUT_DIR, name))
 
     with open(os.path.join(OUT_DIR, 'summary.json'), 'w', encoding='utf-8') as f:
         json.dump({
             'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
             'count': len(summary),
+            'skipped_no_fundamentals': skipped,
             'stocks': summary,
         }, f, ensure_ascii=False, indent=2)
     print(f"\n✓ 완료: {len(summary)}개 종목 fair value 계산, {error_count}개 실패")
+    if skipped:
+        print(f"  재무 정보 부족으로 제외 {len(skipped)}개: {skipped}")
     if error_count:
         print(f"  실패 상세: {ERROR_LOG_PATH}")
 
