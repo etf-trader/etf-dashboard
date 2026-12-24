@@ -8,6 +8,7 @@ build_etf.py / build_stock.py 공용 시세 보정 + 수익률 계산
   2) 장중에 실행되면 현재가가 '종가'처럼 들어옴 → 마감 전 행은 버림
 """
 import datetime
+import time
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -86,3 +87,60 @@ def calc_returns(close: pd.Series) -> dict:
         'ret_1w': round((last / week - 1) * 100, 2),
         'date': day(-1), 'prev_date': day(-2), 'week_date': day(-1 - WEEK_SESSIONS),
     }
+
+
+# ─────────────────────────────────────────────
+# 종목 정보(.info) — 인증(crumb)이 필요한 조회
+# ─────────────────────────────────────────────
+PROBE_SYMBOL = 'SPY'            # 항상 존재하는 종목: 이것도 실패하면 종목이 아니라 인증 문제
+RETRY_WAITS = [5, 20, 60]       # 인증 갱신 후 대기(초)
+MAX_TOTAL_WAIT = 300            # 실행 전체에서 대기에 쓰는 최대 시간(초)
+_waited = 0
+
+
+def _info_once(symbol: str) -> dict:
+    try:
+        info = yf.Ticker(symbol).info or {}
+    except Exception:
+        return {}
+    # .info는 두 API를 합친 결과라 한쪽만 거부돼도 일부 값이 온다.
+    # maxAge는 재무 API, regularMarketTime은 시세 API에만 있으므로 둘 다 있어야 완전한 응답
+    return info if info.get('maxAge') and info.get('regularMarketTime') else {}
+
+
+def _reset_auth():
+    """거부된 쿠키/crumb을 버려 다음 요청에서 새로 받게 한다 (yfinance 공개 API가 없어 내부 속성 사용)"""
+    try:
+        from yfinance import cache
+        from yfinance.data import YfData
+        cache.get_cookie_cache().store('curlCffi', None)
+        d = YfData()
+        d._session.cookies.clear()
+        d._cookie = d._crumb = None
+    except Exception as e:
+        print(f"  ⚠ 야후 인증 초기화 실패: {type(e).__name__}: {e}")
+
+
+def get_info(symbol: str) -> dict:
+    """
+    yfinance .info. 실패하면 {}.
+    yfinance는 401을 예외 없이 빈 결과로 돌려주고 거부된 crumb을 계속 재사용하므로,
+    인증 문제로 확인되면 인증을 새로 받아 간격을 두고 재시도한다.
+    """
+    global _waited
+    info = _info_once(symbol)
+    if info:
+        return info
+    for wait in RETRY_WAITS:
+        if _waited + wait > MAX_TOTAL_WAIT:
+            return {}
+        if _info_once(PROBE_SYMBOL):
+            return _info_once(symbol)    # 인증은 정상 → 종목 자체에 정보가 없거나 일시 오류
+        print(f"\n  ⚠ 야후 인증 거부 ({symbol}) — 인증을 새로 받고 {wait}초 후 재시도")
+        _reset_auth()
+        time.sleep(wait)
+        _waited += wait
+        info = _info_once(symbol)
+        if info:
+            return info
+    return {}
