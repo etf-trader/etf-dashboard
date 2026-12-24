@@ -8,7 +8,6 @@ SPY 구성종목 전체 다운로드 → 트레이더 지표 계산 → JSON 저
   etf_analysis/stocks/{TICKER}.json  ← 종목별 OHLCV + 필수 지표 데이터
 """
 
-import ssl; ssl._create_default_https_context = ssl._create_unverified_context
 import yfinance as yf
 import pandas as pd
 import numpy as np
