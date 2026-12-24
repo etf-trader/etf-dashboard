@@ -774,7 +774,7 @@ document.addEventListener('keydown', e => {
 
   sectors.forEach((etf, i) => {
     const btn = document.createElement('button');
-    btn.className   = 'sector-pill' + (i === 0 ? ' active' : '');
+    btn.className   = 'sector-btn' + (i === 0 ? ' active' : '');
     btn.textContent = etf;
     btn.onclick     = () => selectSectorWL(etf);
     wrap.appendChild(btn);
@@ -793,7 +793,7 @@ document.addEventListener('keydown', e => {
 
   function selectSectorWL(etf) {
     currentSector = etf;
-    wrap.querySelectorAll('.sector-pill').forEach(b =>
+    wrap.querySelectorAll('.sector-btn').forEach(b =>
       b.classList.toggle('active', b.textContent === etf));
     renderCurrentSWL();
   }

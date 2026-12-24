@@ -21,12 +21,8 @@ import datetime
 import warnings
 import os
 import sys
-import ssl
 
 warnings.filterwarnings('ignore')
-
-# build_stock.py와 동일한 SSL 우회 설정
-ssl._create_default_https_context = ssl._create_unverified_context
 
 # ─────────────────────────────────────────────
 # 설정
