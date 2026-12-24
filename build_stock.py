@@ -19,6 +19,8 @@ import datetime
 import warnings
 import os
 
+from market_data import clean_daily, calc_returns
+
 warnings.filterwarnings('ignore')
 
 # ─────────────────────────────────────────────
@@ -97,12 +99,23 @@ print(f"  총 {len(tickers)}개 종목 로드")
 
 
 
+def fetch_info(ticker: str) -> dict:
+    for attempt in range(2):
+        try:
+            return yf.Ticker(ticker).info or {}
+        except Exception:
+            if attempt == 0:
+                time.sleep(1)
+    return {}
+
 # ─────────────────────────────────────────────
 # 2. SPY(Index) 다운로드
 # ─────────────────────────────────────────────
 print("SPY(벤치마크) 다운로드 중...")
 spy_df = yf.download('SPY', start=from_date, end=to_date, progress=False, auto_adjust=True)
-spy_close = spy_df['Close'].squeeze()
+if isinstance(spy_df.columns, pd.MultiIndex):
+    spy_df.columns = spy_df.columns.get_level_values(0)
+spy_close = clean_daily(spy_df, fetch_info('SPY'))['Close']
 spy_close.name = 'SPY'
 
 # ─────────────────────────────────────────────
@@ -218,9 +231,10 @@ def calc_indicators(ohlcv: pd.DataFrame, spy: pd.Series) -> dict:
         'obv_ema': series_to_list(obv_ema),
     }
 
-def fetch_fundamentals(ticker: str) -> dict:
+def fetch_fundamentals(info: dict) -> dict:
     result = {
         'industry': '',
+        'sector': '',
         'marketCap': None,
         'forwardPE': None,
         'returnOnEquity': None,
@@ -231,15 +245,6 @@ def fetch_fundamentals(ticker: str) -> dict:
         'dividendYield': None,
         'payoutRatio': None,
     }
-    info = None
-    for attempt in range(2):
-        try:
-            info = yf.Ticker(ticker).info
-            break
-        except Exception:
-            if attempt == 0:
-                time.sleep(1)
-            continue
     if not info:
         return result
 
@@ -253,6 +258,7 @@ def fetch_fundamentals(ticker: str) -> dict:
             return None
 
     result['industry'] = info.get('industry', '') or ''
+    result['sector'] = info.get('sector', '') or ''
     result['forwardPE'] = fmt('forwardPE')
     result['marketCap'] = fmt('marketCap', 1e9)
     result['dividendYield'] = fmt('dividendYield')
@@ -275,21 +281,22 @@ failed_details = {}  # {ticker: reason} — 어떤 이유로 실패했는지 추
 
 def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> dict:
     """단일 티커의 OHLCV로 지표 계산 + JSON 저장. 실패 시 예외를 그대로 던짐(호출부에서 사유 기록)."""
-    ohlcv = ohlcv.dropna(subset=['Close'])
+    if isinstance(ohlcv.columns, pd.MultiIndex):
+        ohlcv.columns = ohlcv.columns.get_level_values(0)
+    info = fetch_info(ticker)
+    ohlcv = clean_daily(ohlcv, info)
     if len(ohlcv) < 60:
         raise ValueError(f'insufficient_history ({len(ohlcv)}행 < 60일)')
 
     data = calc_indicators(ohlcv, spy_close)
-
+    returns = calc_returns(ohlcv['Close'])
+    ret_1d, ret_1w = returns['ret_1d'], returns['ret_1w']
     last_close = ohlcv['Close'].iloc[-1]
-    prev_close = ohlcv['Close'].iloc[-2] if len(ohlcv) >= 2 else last_close
-    ret_1d = round((float(last_close) / float(prev_close) - 1) * 100, 2)
 
-    week_ago = ohlcv['Close'].iloc[-6] if len(ohlcv) >= 6 else ohlcv['Close'].iloc[0]
-    ret_1w = round((float(last_close) / float(week_ago) - 1) * 100, 2)
-
-    fundamentals = fetch_fundamentals(ticker)
+    fundamentals = fetch_fundamentals(info)
     industry = fundamentals.pop('industry')
+    # SSGA 파일은 섹터가 '-'로 비어 있어 야후 섹터로 대체 (fair_value.py의 섹터 PE에 필요)
+    sector = fundamentals.pop('sector') or (sector if sector != '-' else '')
     time.sleep(0.1)
 
     payload = {
@@ -300,6 +307,7 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
         'ret_1d': ret_1d,
         'ret_1w': ret_1w,
         'last_close': round(float(last_close), 2),
+        'last_date': returns['date'],
         'fundamentals': fundamentals,
         'data': data,
     }
@@ -315,6 +323,7 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
         'ret_1d': ret_1d,
         'ret_1w': ret_1w,
         'last_close': round(float(last_close), 2),
+        'last_date': returns['date'],
     }
 
 total_batches = math.ceil(len(tickers) / BATCH_SIZE)
@@ -405,9 +414,14 @@ if failed_details:
 # 5. manifest.json + 실패 진단 로그 저장
 # ─────────────────────────────────────────────
 manifest_path = os.path.join(OUT_DIR, 'manifest.json')
+as_of = max((s['last_date'] for s in manifest), default=None)
+stale = [s['ticker'] for s in manifest if s['last_date'] != as_of]
+if stale:
+    print(f"\n⚠ 기준일 {as_of}보다 오래된 시세 {len(stale)}개: {stale}")
 with open(manifest_path, 'w', encoding='utf-8') as f:
     json.dump({
         'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
+        'as_of': as_of,
         'count': len(manifest),
         'stocks': manifest,
     }, f, ensure_ascii=False)

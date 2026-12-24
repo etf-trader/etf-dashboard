@@ -11,6 +11,9 @@ import json
 import math
 import time
 import warnings
+
+from market_data import get_daily, calc_returns
+
 warnings.filterwarnings('ignore')
 
 # ─────────────────────────────────────────────
@@ -47,66 +50,56 @@ print(f"총 {len(tickers)}개 티커 로드")
 # 2. 수익률 계산
 # ─────────────────────────────────────────────
 print("수익률 다운로드 중...")
-ret_1d = {}; ret_1w = {}
-date_1d_from = date_1d_to = date_1w_from = date_1w_to = None
 
-for i, sym in enumerate(tickers):
-    print(f"  [{i+1}/{len(tickers)}] {sym}", end='\r')
+def fetch_returns(sym):
+    """1D/1W 수익률. 3회 재시도 후에도 실패하면 None"""
     for attempt in range(3):
         try:
-            hist = yf.Ticker(sym).history(period='1mo', interval='1d', auto_adjust=True)
-            if hist is None or len(hist) < 2: break
-            hist = hist.dropna(subset=['Close'])
-            if len(hist) < 2: break
-            r1d = (hist['Close'].iloc[-1] / hist['Close'].iloc[-2] - 1) * 100
-            if not math.isnan(float(r1d)):
-                ret_1d[sym] = round(float(r1d), 2)
-            if date_1d_from is None:
-                date_1d_from = hist.index[-2].strftime('%Y-%m-%d')
-                date_1d_to   = hist.index[-1].strftime('%Y-%m-%d')
-            hist_week = hist.tail(5)
-            r1w = (hist_week['Close'].iloc[-1] / hist_week['Close'].iloc[0] - 1) * 100
-            if not math.isnan(float(r1w)):
-                ret_1w[sym] = round(float(r1w), 2)
-            if date_1w_from is None:
-                date_1w_from = hist_week.index[0].strftime('%Y-%m-%d')
-                date_1w_to   = hist_week.index[-1].strftime('%Y-%m-%d')
-            break
-        except Exception:
+            return calc_returns(get_daily(sym, period='1mo')['Close'])
+        except ValueError as e:
+            print(f"\n  ⚠ {e} ({sym})")
+            return None
+        except Exception as e:
+            err = e
             time.sleep(1)
+    print(f"\n  ⚠ {sym} 실패: {err}")
+    return None
 
-ret_1d_series = pd.Series(ret_1d).sort_values()
-ret_1w_series = pd.Series(ret_1w).sort_values()
-print(f"\n  1D: {len(ret_1d_series)}개 / 1W: {len(ret_1w_series)}개 완료")
+def only_current(results, as_of):
+    """기준일(as_of)보다 오래된 시세는 제외 — 서로 다른 날의 수익률을 한 순위에 섞지 않기 위함"""
+    stale = [s for s, r in results.items() if r['date'] != as_of]
+    if stale:
+        print(f"  ⚠ 기준일 {as_of} 시세가 없어 제외: {stale}")
+    return {s: r for s, r in results.items() if r['date'] == as_of}
 
-winners_1d = ret_1d_series.nlargest(TOP_N).sort_values()
-losers_1d  = ret_1d_series.nsmallest(TOP_N).sort_values(ascending=False)
-winners_1w = ret_1w_series.nlargest(TOP_N).sort_values()
-losers_1w  = ret_1w_series.nsmallest(TOP_N).sort_values(ascending=False)
+returns = {}
+for i, sym in enumerate(dict.fromkeys(tickers + SECTOR_TICKERS)):
+    print(f"  [{i+1}] {sym}", end='\r')
+    r = fetch_returns(sym)
+    if r: returns[sym] = r
+if not returns:
+    raise SystemExit("✗ 수익률을 하나도 받지 못함 — 기존 index.html 유지")
 
-# ─────────────────────────────────────────────
-# 2-1. 섹터 수익률
-# ─────────────────────────────────────────────
-print("섹터 수익률 다운로드 중...")
-sector_1d = {}; sector_1w = {}
-for sym in SECTOR_TICKERS:
-    for attempt in range(3):
-        try:
-            hist = yf.Ticker(sym).history(period='1mo', interval='1d', auto_adjust=True)
-            if hist is None or len(hist) < 2: break
-            hist = hist.dropna(subset=['Close'])
-            if len(hist) < 2: break
-            r1d = (hist['Close'].iloc[-1] / hist['Close'].iloc[-2] - 1) * 100
-            if not math.isnan(float(r1d)): sector_1d[sym] = round(float(r1d), 2)
-            hist_week = hist.tail(5)
-            r1w = (hist_week['Close'].iloc[-1] / hist_week['Close'].iloc[0] - 1) * 100
-            if not math.isnan(float(r1w)): sector_1w[sym] = round(float(r1w), 2)
-            break
-        except Exception:
-            time.sleep(1)
-print(f"  섹터 완료: {len(sector_1d)}개")
-ret_1d.update(sector_1d)
-ret_1w.update(sector_1w)
+as_of   = max(r['date'] for r in returns.values())
+returns = only_current(returns, as_of)
+ref     = next(iter(returns.values()))
+date_1d_from, date_1d_to = ref['prev_date'], as_of
+date_1w_from, date_1w_to = ref['week_date'], as_of
+
+ret_1d = {s: r['ret_1d'] for s, r in returns.items()}
+ret_1w = {s: r['ret_1w'] for s, r in returns.items()}
+sector_1d = {s: ret_1d[s] for s in SECTOR_TICKERS if s in ret_1d}
+sector_1w = {s: ret_1w[s] for s in SECTOR_TICKERS if s in ret_1w}
+ret_1d_series = pd.Series({s: ret_1d[s] for s in tickers if s in ret_1d}, dtype=float).sort_values()
+ret_1w_series = pd.Series({s: ret_1w[s] for s in tickers if s in ret_1w}, dtype=float).sort_values()
+print(f"\n  기준일 {as_of} / 테마 ETF {len(ret_1d_series)}개 / 섹터 {len(sector_1d)}개 완료")
+
+# 같은 ETF가 Top과 Bottom에 동시에 나오지 않도록 절반까지만 사용
+TOP_ETF = min(TOP_N, len(ret_1d_series) // 2)
+winners_1d = ret_1d_series.nlargest(TOP_ETF).sort_values()
+losers_1d  = ret_1d_series.nsmallest(TOP_ETF).sort_values(ascending=False)
+winners_1w = ret_1w_series.nlargest(TOP_ETF).sort_values()
+losers_1w  = ret_1w_series.nsmallest(TOP_ETF).sort_values(ascending=False)
 
 # ─────────────────────────────────────────────
 # 2-2. RRG 데이터
@@ -114,15 +107,23 @@ ret_1w.update(sector_1w)
 import datetime
 print("RRG 데이터 계산 중...")
 from_date = datetime.datetime.today() - datetime.timedelta(days=RRG_DAYS)
-to_date   = datetime.datetime.today()
 
-rrg_price     = yf.download(RRG_TICKERS,   start=from_date, end=to_date, auto_adjust=True, progress=False)['Close']
-rrg_benchmark = yf.download(RRG_BENCHMARK, start=from_date, end=to_date, auto_adjust=True, progress=False)['Close']
-common_idx    = rrg_price.index.intersection(rrg_benchmark.index)
-rrg_price     = rrg_price.loc[common_idx]
-rrg_benchmark = rrg_benchmark.loc[common_idx]
-if isinstance(rrg_benchmark, pd.DataFrame):
-    rrg_benchmark = rrg_benchmark.iloc[:, 0]
+def rrg_close(sym):
+    for attempt in range(3):
+        try:
+            return get_daily(sym, start=from_date)['Close']
+        except Exception as e:
+            print(f"  ⚠ RRG {sym}: {e}")
+            time.sleep(1)
+    return None
+
+rrg_benchmark = rrg_close(RRG_BENCHMARK)
+rrg_closes    = {t: c for t in RRG_TICKERS if (c := rrg_close(t)) is not None}
+if rrg_benchmark is None or not rrg_closes:
+    raise SystemExit("✗ RRG 데이터를 받지 못함 — 기존 index.html 유지")
+# 모든 섹터와 벤치마크에 값이 있는 날짜만 사용 (섹터마다 끝 날짜가 달라지는 것 방지)
+rrg_price     = pd.DataFrame({**rrg_closes, '_bench': rrg_benchmark}).dropna()
+rrg_benchmark = rrg_price.pop('_bench')
 
 def resample_by_period(df, p):
     rev = df.iloc[::-1]
@@ -171,34 +172,16 @@ from io import BytesIO
 print("섹터 내 종목 Winner/Loser 계산 중...")
 sector_stocks = {}
 
-def get_stock_returns(ticker):
-    """1D, 1W 수익률을 한 번의 다운로드로 함께 계산"""
-    hist = yf.Ticker(ticker).history(period='1mo', interval='1d', auto_adjust=True)
-    if hist is None or len(hist) < 2:
-        raise ValueError(f"데이터 없음: {ticker}")
-    hist = hist.dropna(subset=['Close'])
-    if len(hist) < 2:
-        raise ValueError(f"데이터 부족: {ticker}")
-
-    ret_1d = float(hist['Close'].iloc[-1] / hist['Close'].iloc[-2] - 1)
-
-    hist_week = hist.tail(5)
-    if len(hist_week) < 2:
-        raise ValueError(f"1W 데이터 부족: {ticker}")
-    ret_1w = float(hist_week['Close'].iloc[-1] / hist_week['Close'].iloc[0] - 1)
-
-    return ret_1d, ret_1w
-
 for etf in RRG_TICKERS:  # XLB~XLRE (SPY 제외)
     try:
         holdings_url = f"https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-{etf.lower()}.xlsx"
-        r = requests.get(holdings_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=10)
+        resp = requests.get(holdings_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=10)
 
-        if r.status_code != 200:
-            print(f"  [{etf}] holdings 다운로드 실패: HTTP {r.status_code}")
+        if resp.status_code != 200:
+            print(f"  [{etf}] holdings 다운로드 실패: HTTP {resp.status_code}")
             continue
 
-        h = pd.read_excel(BytesIO(r.content), skiprows=4)
+        h = pd.read_excel(BytesIO(resp.content), skiprows=4)
 
         if 'Local Currency' in h.columns:
             h = h[h['Local Currency'] == 'USD']
@@ -218,19 +201,20 @@ for etf in RRG_TICKERS:  # XLB~XLRE (SPY 제외)
         h = h[h['Ticker'] != '']
 
         stock_returns = []
+        stale = []
         for _, row in h.iterrows():
             ticker = row['Ticker']
             name   = row['Name']
-            try:
-                stock_ret_1d, stock_ret_1w = get_stock_returns(ticker)   # 변수명 변경
-                stock_returns.append({
-                    'ticker': ticker,
-                    'name':   name,
-                    'ret_1d': round(stock_ret_1d * 100, 2),
-                    'ret_1w': round(stock_ret_1w * 100, 2),
-                })
-            except Exception:
+            r = fetch_returns(ticker)
+            if r is None:
                 continue
+            if r['date'] != as_of:
+                stale.append(ticker)
+                continue
+            stock_returns.append({'ticker': ticker, 'name': name,
+                                  'ret_1d': r['ret_1d'], 'ret_1w': r['ret_1w']})
+        if stale:
+            print(f"  [{etf}] 기준일 {as_of} 시세가 없어 제외: {stale}")
 
         if not stock_returns:
             print(f"  [{etf}] 종목 수익률 없음")
@@ -271,7 +255,7 @@ for i, sym in enumerate(all_syms):
     print(f"  [{i+1}/{len(all_syms)}] {sym}", end='\r')
     try:
         t = yf.Ticker(sym)
-        daily  = t.history(period=DAILY_DAYS,  interval='1d',  auto_adjust=True)
+        daily  = get_daily(sym, period=DAILY_DAYS)
         weekly = t.history(period=WEEKLY_DAYS, interval='1wk', auto_adjust=True)
         holdings = []
         try:
