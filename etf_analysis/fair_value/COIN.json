@@ -1,13 +1,13 @@
 {
   "ticker": "COIN",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 98.23,
   "fair_value_range": {
-    "low": 75.88,
+    "low": 75.91,
     "high": 135.08
   },
-  "midpoint": 105.48,
-  "upside_to_midpoint_pct": 7.38,
+  "midpoint": 105.49,
+  "upside_to_midpoint_pct": 7.39,
   "verdict": "fair",
   "rsi_note": "RSI 50.8 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 54.32
     },
     "pe_multiple": {
-      "low": 25.93,
+      "low": 26.04,
       "high": 107.94
     },
     "peg": {
@@ -47,6 +47,6 @@
     "dividend_per_share": null,
     "revenue_growth_pct": -34.2,
     "current_pe": 39.4,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

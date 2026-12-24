@@ -1,16 +1,28 @@
 {
   "ticker": "ADBE",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 205.06,
   "fair_value_range": {
-    "low": 199.02,
-    "high": 276.76
+    "low": 201.4,
+    "high": 339.6
   },
-  "midpoint": 237.89,
-  "upside_to_midpoint_pct": 16.01,
+  "midpoint": 270.5,
+  "upside_to_midpoint_pct": 31.91,
   "verdict": "fair",
   "rsi_note": "RSI 38.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 147.58,
+      "high": 147.58
+    },
+    "pe_multiple": {
+      "low": 175.44,
+      "high": 542.18
+    },
+    "peg": {
+      "low": 299.43,
+      "high": 365.97
+    },
     "bollinger": {
       "low": 190.8012,
       "high": 234.9328
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 30.8057,
+    "bvps": 31.424,
     "fcf_per_share": null,
     "dividend_per_share": null,
     "revenue_growth_pct": 10.8,
     "current_pe": 6.7,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

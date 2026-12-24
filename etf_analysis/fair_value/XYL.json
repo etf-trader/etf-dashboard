@@ -1,13 +1,13 @@
 {
   "ticker": "XYL",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 97.35,
   "fair_value_range": {
     "low": 69.92,
-    "high": 92.35
+    "high": 91.75
   },
-  "midpoint": 81.13,
-  "upside_to_midpoint_pct": -16.66,
+  "midpoint": 80.83,
+  "upside_to_midpoint_pct": -16.97,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 82.92,
-      "high": 130.62
+      "high": 127.74
     },
     "peg": {
       "low": 5.23,
@@ -47,6 +47,6 @@
     "dividend_per_share": 1.75,
     "revenue_growth_pct": -3.0,
     "current_pe": 16.8,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

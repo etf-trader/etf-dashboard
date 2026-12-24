@@ -1,13 +1,13 @@
 {
   "ticker": "IR",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 85.22,
   "fair_value_range": {
-    "low": 55.04,
+    "low": 54.72,
     "high": 68.06
   },
-  "midpoint": 61.55,
-  "upside_to_midpoint_pct": -27.78,
+  "midpoint": 61.39,
+  "upside_to_midpoint_pct": -27.96,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.7 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 49.32
     },
     "pe_multiple": {
-      "low": 68.72,
+      "low": 67.2,
       "high": 93.93
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.95312,
+    "eps": 3.9531,
     "bvps": 27.35,
     "fcf_per_share": 2.65,
     "dividend_per_share": 0.09,
     "revenue_growth_pct": 5.6,
     "current_pe": 21.6,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

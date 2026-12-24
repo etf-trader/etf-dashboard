@@ -1,19 +1,35 @@
 {
   "ticker": "KDP",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 33.16,
   "fair_value_range": {
-    "low": 24.24,
-    "high": 30.07
+    "low": 41.02,
+    "high": 52.86
   },
-  "midpoint": 27.16,
-  "upside_to_midpoint_pct": -18.1,
-  "verdict": "overvalued",
+  "midpoint": 46.94,
+  "upside_to_midpoint_pct": 41.55,
+  "verdict": "undervalued",
   "rsi_note": "RSI 32.9 — 중립",
   "methods": {
+    "graham": {
+      "low": 32.46,
+      "high": 32.46
+    },
+    "pe_multiple": {
+      "low": 28.12,
+      "high": 44.94
+    },
+    "peg": {
+      "low": 90.23,
+      "high": 110.28
+    },
     "ddm": {
       "low": 13.18,
       "high": 16.1
+    },
+    "dcf": {
+      "low": 62.61,
+      "high": 84.71
     },
     "bollinger": {
       "low": 31.6059,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.5063,
+    "bvps": 18.683,
+    "fcf_per_share": 3.16,
     "dividend_per_share": 0.93,
     "revenue_growth_pct": 70.6,
     "current_pe": 13.2,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

@@ -1,16 +1,32 @@
 {
   "ticker": "AMD",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 487.62,
   "fair_value_range": {
-    "low": 336.41,
-    "high": 565.03
+    "low": 276.9,
+    "high": 434.67
   },
-  "midpoint": 450.72,
-  "upside_to_midpoint_pct": -7.57,
-  "verdict": "fair",
+  "midpoint": 355.78,
+  "upside_to_midpoint_pct": -27.04,
+  "verdict": "overvalued",
   "rsi_note": "RSI 49.5 — 중립",
   "methods": {
+    "graham": {
+      "low": 128.53,
+      "high": 128.53
+    },
+    "pe_multiple": {
+      "low": 239.44,
+      "high": 536.46
+    },
+    "peg": {
+      "low": 633.82,
+      "high": 774.66
+    },
+    "dcf": {
+      "low": 88.03,
+      "high": 119.09
+    },
     "bollinger": {
       "low": 378.348,
       "high": 521.808
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 17.6061,
+    "bvps": 41.701,
+    "fcf_per_share": 4.45,
     "dividend_per_share": null,
     "revenue_growth_pct": 44.7,
     "current_pe": 27.7,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

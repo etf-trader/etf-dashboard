@@ -1,19 +1,35 @@
 {
   "ticker": "MAA",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 121.38,
   "fair_value_range": {
-    "low": 96.91,
-    "high": 105.19
+    "low": 85.74,
+    "high": 105.09
   },
-  "midpoint": 101.05,
-  "upside_to_midpoint_pct": -16.75,
+  "midpoint": 95.41,
+  "upside_to_midpoint_pct": -21.39,
   "verdict": "overvalued",
   "rsi_note": "RSI 64.1 — 중립",
   "methods": {
     "graham": {
       "low": 57.98,
       "high": 57.98
+    },
+    "pe_multiple": {
+      "low": 95.9,
+      "high": 133.48
+    },
+    "peg": {
+      "low": 2.95,
+      "high": 3.61
+    },
+    "ddm": {
+      "low": 89.58,
+      "high": 109.48
+    },
+    "dcf": {
+      "low": 104.37,
+      "high": 141.21
     },
     "bollinger": {
       "low": 114.261,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.27957,
+    "eps": 3.2796,
     "bvps": 45.557,
     "fcf_per_share": 8.01,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 36.341316,
-    "sector_median_pe": null
+    "dividend_per_share": 6.31,
+    "revenue_growth_pct": 1.0,
+    "current_pe": 37.0,
+    "sector_median_pe": 34.4
   }
 }

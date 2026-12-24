@@ -1,13 +1,13 @@
 {
   "ticker": "DG",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 140.65,
   "fair_value_range": {
-    "low": 97.5,
-    "high": 122.5
+    "low": 96.91,
+    "high": 119.61
   },
-  "midpoint": 110.0,
-  "upside_to_midpoint_pct": -21.79,
+  "midpoint": 108.26,
+  "upside_to_midpoint_pct": -23.03,
   "verdict": "overvalued",
   "rsi_note": "RSI 63.4 — 중립",
   "methods": {
@@ -16,8 +16,8 @@
       "high": 89.36
     },
     "pe_multiple": {
-      "low": 119.44,
-      "high": 168.45
+      "low": 116.58,
+      "high": 154.57
     },
     "peg": {
       "low": 34.07,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 8.41407,
+    "eps": 8.4141,
     "bvps": 42.175,
     "fcf_per_share": 6.41,
     "dividend_per_share": 2.39,
     "revenue_growth_pct": 4.5,
     "current_pe": 16.7,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

@@ -1,16 +1,32 @@
 {
   "ticker": "CMG",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 37.04,
   "fair_value_range": {
-    "low": 31.5,
-    "high": 40.09
+    "low": 19.12,
+    "high": 27.75
   },
-  "midpoint": 35.79,
-  "upside_to_midpoint_pct": -3.36,
-  "verdict": "fair",
+  "midpoint": 23.44,
+  "upside_to_midpoint_pct": -36.72,
+  "verdict": "overvalued",
   "rsi_note": "RSI 44.0 — 중립",
   "methods": {
+    "graham": {
+      "low": 7.6,
+      "high": 7.6
+    },
+    "pe_multiple": {
+      "low": 18.66,
+      "high": 40.74
+    },
+    "peg": {
+      "low": 11.43,
+      "high": 13.97
+    },
+    "dcf": {
+      "low": 14.26,
+      "high": 19.3
+    },
     "bollinger": {
       "low": 34.5989,
       "high": 40.6871
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 1.3228,
+    "bvps": 1.941,
+    "fcf_per_share": 0.94,
     "dividend_per_share": null,
     "revenue_growth_pct": 9.6,
     "current_pe": 28.0,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

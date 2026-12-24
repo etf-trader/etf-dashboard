@@ -1,19 +1,31 @@
 {
   "ticker": "GEN",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 32.23,
   "fair_value_range": {
-    "low": 22.38,
-    "high": 28.64
+    "low": 30.92,
+    "high": 44.91
   },
-  "midpoint": 25.51,
-  "upside_to_midpoint_pct": -20.85,
-  "verdict": "overvalued",
+  "midpoint": 37.91,
+  "upside_to_midpoint_pct": 17.63,
+  "verdict": "fair",
   "rsi_note": "RSI 55.9 — 중립",
   "methods": {
     "graham": {
       "low": 18.63,
       "high": 18.63
+    },
+    "pe_multiple": {
+      "low": 27.52,
+      "high": 58.74
+    },
+    "peg": {
+      "low": 36.65,
+      "high": 44.79
+    },
+    "dcf": {
+      "low": 48.69,
+      "high": 65.87
     },
     "bollinger": {
       "low": 29.6375,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.33736,
+    "eps": 3.3374,
     "bvps": 4.622,
     "fcf_per_share": 3.05,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 16.277777,
-    "sector_median_pe": null
+    "dividend_per_share": 0.52,
+    "revenue_growth_pct": 12.2,
+    "current_pe": 9.7,
+    "sector_median_pe": 16.0
   }
 }

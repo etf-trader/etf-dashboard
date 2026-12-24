@@ -1,19 +1,31 @@
 {
   "ticker": "KEY",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 18.05,
   "fair_value_range": {
-    "low": 20.59,
-    "high": 23.46
+    "low": 18.39,
+    "high": 24.12
   },
-  "midpoint": 22.03,
-  "upside_to_midpoint_pct": 22.02,
+  "midpoint": 21.25,
+  "upside_to_midpoint_pct": 17.74,
   "verdict": "undervalued",
   "rsi_note": "RSI 29.2 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 27.14,
       "high": 27.14
+    },
+    "pe_multiple": {
+      "low": 15.25,
+      "high": 29.61
+    },
+    "peg": {
+      "low": 22.65,
+      "high": 27.69
+    },
+    "ddm": {
+      "low": 11.78,
+      "high": 14.4
     },
     "bollinger": {
       "low": 16.7073,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.18835,
+    "eps": 2.1883,
     "bvps": 14.963,
     "fcf_per_share": null,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 9.972376,
-    "sector_median_pe": null
+    "dividend_per_share": 0.83,
+    "revenue_growth_pct": 11.5,
+    "current_pe": 8.2,
+    "sector_median_pe": 12.3
   }
 }

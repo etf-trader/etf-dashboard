@@ -1,19 +1,35 @@
 {
   "ticker": "AOS",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 61.24,
   "fair_value_range": {
-    "low": 50.38,
-    "high": 58.75
+    "low": 41.5,
+    "high": 54.4
   },
-  "midpoint": 54.57,
-  "upside_to_midpoint_pct": -10.9,
+  "midpoint": 47.95,
+  "upside_to_midpoint_pct": -21.7,
   "verdict": "overvalued",
   "rsi_note": "RSI 28.9 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 33.97,
       "high": 33.97
+    },
+    "pe_multiple": {
+      "low": 52.04,
+      "high": 83.14
+    },
+    "peg": {
+      "low": 3.4,
+      "high": 4.16
+    },
+    "ddm": {
+      "low": 21.73,
+      "high": 26.55
+    },
+    "dcf": {
+      "low": 50.6,
+      "high": 68.46
     },
     "bollinger": {
       "low": 58.6229,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.77926,
+    "eps": 3.7793,
     "bvps": 13.572,
     "fcf_per_share": 3.97,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 17.348442,
-    "sector_median_pe": null
+    "dividend_per_share": 1.53,
+    "revenue_growth_pct": -0.2,
+    "current_pe": 16.2,
+    "sector_median_pe": 20.0
   }
 }

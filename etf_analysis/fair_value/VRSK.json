@@ -1,18 +1,18 @@
 {
   "ticker": "VRSK",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 212.48,
   "fair_value_range": {
-    "low": 132.04,
+    "low": 131.24,
     "high": 175.14
   },
-  "midpoint": 153.59,
-  "upside_to_midpoint_pct": -27.71,
+  "midpoint": 153.19,
+  "upside_to_midpoint_pct": -27.9,
   "verdict": "overvalued",
   "rsi_note": "RSI 73.3 — 단기 과매수권",
   "methods": {
     "pe_multiple": {
-      "low": 151.25,
+      "low": 147.93,
       "high": 233.55
     },
     "peg": {
@@ -37,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": 8.70147,
+    "eps": 8.7015,
     "bvps": -8.682,
     "fcf_per_share": 7.3,
     "dividend_per_share": 2.12,
     "revenue_growth_pct": 5.3,
     "current_pe": 24.4,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

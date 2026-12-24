@@ -1,16 +1,32 @@
 {
   "ticker": "LITE",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 643.99,
   "fair_value_range": {
-    "low": 440.15,
-    "high": 901.37
+    "low": 485.25,
+    "high": 706.57
   },
-  "midpoint": 670.76,
-  "upside_to_midpoint_pct": 4.16,
+  "midpoint": 595.91,
+  "upside_to_midpoint_pct": -7.47,
   "verdict": "fair",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
+    "graham": {
+      "low": 213.56,
+      "high": 213.56
+    },
+    "pe_multiple": {
+      "low": 546.2,
+      "high": 706.85
+    },
+    "peg": {
+      "low": 1445.82,
+      "high": 1767.12
+    },
+    "dcf": {
+      "low": 31.2,
+      "high": 42.2
+    },
     "bollinger": {
       "low": 477.794,
       "high": 708.872
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 40.1617,
+    "bvps": 50.47,
+    "fcf_per_share": 1.58,
     "dividend_per_share": null,
     "revenue_growth_pct": 136.5,
     "current_pe": 16.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

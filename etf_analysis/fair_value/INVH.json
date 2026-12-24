@@ -1,27 +1,43 @@
 {
   "ticker": "INVH",
-  "generated": "2026-12-24 05:08",
-  "last_close": 27.44,
+  "generated": "2026-12-24 05:41",
+  "last_close": 27.75,
   "fair_value_range": {
-    "low": 22.69,
-    "high": 24.35
+    "low": 19.66,
+    "high": 24.45
   },
-  "midpoint": 23.52,
-  "upside_to_midpoint_pct": -14.3,
+  "midpoint": 22.06,
+  "upside_to_midpoint_pct": -20.52,
   "verdict": "overvalued",
-  "rsi_note": "RSI 39.6 — 중립",
+  "rsi_note": "RSI 54.2 — 중립",
   "methods": {
     "graham": {
       "low": 15.28,
       "high": 15.28
     },
+    "pe_multiple": {
+      "low": 20.01,
+      "high": 30.49
+    },
+    "peg": {
+      "low": 0.8,
+      "high": 0.98
+    },
+    "ddm": {
+      "low": 18.12,
+      "high": 22.14
+    },
+    "dcf": {
+      "low": 26.45,
+      "high": 35.79
+    },
     "bollinger": {
-      "low": 26.825,
-      "high": 28.005
+      "low": 26.8384,
+      "high": 28.0426
     },
     "ma_band": {
-      "low": 26.74,
-      "high": 27.9
+      "low": 26.75,
+      "high": 27.91
     },
     "52w_range": {
       "low": 23.59,
@@ -32,9 +48,9 @@
     "eps": 0.6845,
     "bvps": 15.161,
     "fcf_per_share": 2.02,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 24.342106,
-    "sector_median_pe": null
+    "dividend_per_share": 1.28,
+    "revenue_growth_pct": 1.3,
+    "current_pe": 40.5,
+    "sector_median_pe": 34.4
   }
 }

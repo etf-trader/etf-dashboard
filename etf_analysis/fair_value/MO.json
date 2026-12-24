@@ -1,19 +1,31 @@
 {
   "ticker": "MO",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 76.83,
   "fair_value_range": {
-    "low": 65.29,
-    "high": 78.88
+    "low": 57.36,
+    "high": 76.9
   },
-  "midpoint": 72.08,
-  "upside_to_midpoint_pct": -6.18,
+  "midpoint": 67.13,
+  "upside_to_midpoint_pct": -12.62,
   "verdict": "fair",
   "rsi_note": "RSI 48.9 — 중립",
   "methods": {
+    "pe_multiple": {
+      "low": 65.21,
+      "high": 106.63
+    },
+    "peg": {
+      "low": 19.27,
+      "high": 23.55
+    },
     "ddm": {
       "low": 64.33,
       "high": 78.63
+    },
+    "dcf": {
+      "low": 58.02,
+      "high": 78.5
     },
     "bollinger": {
       "low": 73.7395,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 5.947,
+    "bvps": -1.337,
+    "fcf_per_share": 4.24,
     "dividend_per_share": 4.53,
     "revenue_growth_pct": 3.6,
     "current_pe": 12.9,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

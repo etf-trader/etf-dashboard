@@ -1,16 +1,28 @@
 {
   "ticker": "HLT",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 351.93,
   "fair_value_range": {
-    "low": 317.99,
-    "high": 377.8
+    "low": 180.11,
+    "high": 269.4
   },
-  "midpoint": 347.89,
-  "upside_to_midpoint_pct": -1.15,
-  "verdict": "fair",
+  "midpoint": 224.75,
+  "upside_to_midpoint_pct": -36.14,
+  "verdict": "overvalued",
   "rsi_note": "RSI 25.0 — 단기 과매도권",
   "methods": {
+    "pe_multiple": {
+      "low": 147.5,
+      "high": 387.51
+    },
+    "peg": {
+      "low": 54.57,
+      "high": 66.69
+    },
+    "dcf": {
+      "low": 94.2,
+      "high": 127.44
+    },
     "bollinger": {
       "low": 344.1153,
       "high": 381.5247
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 10.4536,
+    "bvps": -29.553,
+    "fcf_per_share": 6.62,
     "dividend_per_share": 0.7,
     "revenue_growth_pct": 5.8,
     "current_pe": 33.7,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

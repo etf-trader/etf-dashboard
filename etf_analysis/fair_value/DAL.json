@@ -1,16 +1,32 @@
 {
   "ticker": "DAL",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 83.6,
   "fair_value_range": {
-    "low": 72.76,
-    "high": 87.67
+    "low": 81.96,
+    "high": 115.49
   },
-  "midpoint": 80.21,
-  "upside_to_midpoint_pct": -4.05,
+  "midpoint": 98.72,
+  "upside_to_midpoint_pct": 18.09,
   "verdict": "fair",
   "rsi_note": "RSI 49.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 76.04,
+      "high": 76.04
+    },
+    "pe_multiple": {
+      "low": 71.11,
+      "high": 164.34
+    },
+    "peg": {
+      "low": 141.85,
+      "high": 173.37
+    },
+    "dcf": {
+      "low": 70.32,
+      "high": 95.14
+    },
     "bollinger": {
       "low": 78.661,
       "high": 85.759
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 7.4699,
+    "bvps": 34.405,
+    "fcf_per_share": 3.79,
     "dividend_per_share": 0.92,
     "revenue_growth_pct": 21.1,
     "current_pe": 11.2,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

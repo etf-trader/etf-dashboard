@@ -1,19 +1,35 @@
 {
   "ticker": "EQIX",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 1061.93,
   "fair_value_range": {
-    "low": 720.59,
-    "high": 849.49
+    "low": 535.78,
+    "high": 727.86
   },
-  "midpoint": 785.04,
-  "upside_to_midpoint_pct": -26.07,
+  "midpoint": 631.82,
+  "upside_to_midpoint_pct": -40.5,
   "verdict": "overvalued",
   "rsi_note": "RSI 62.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 259.43,
+      "high": 259.43
+    },
+    "pe_multiple": {
+      "low": 595.57,
+      "high": 1167.31
+    },
+    "peg": {
+      "low": 190.65,
+      "high": 233.01
+    },
     "ddm": {
       "low": 301.43,
       "high": 368.41
+    },
+    "dcf": {
+      "low": 496.05,
+      "high": 671.13
     },
     "bollinger": {
       "low": 956.5916,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 20.3683,
+    "bvps": 146.856,
+    "fcf_per_share": 32.1,
     "dividend_per_share": 21.24,
     "revenue_growth_pct": 10.4,
     "current_pe": 52.1,
-    "sector_median_pe": 34.3
+    "sector_median_pe": 34.4
   }
 }

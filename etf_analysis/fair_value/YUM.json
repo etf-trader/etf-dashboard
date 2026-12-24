@@ -1,16 +1,28 @@
 {
   "ticker": "YUM",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 165.73,
   "fair_value_range": {
-    "low": 147.8,
-    "high": 170.68
+    "low": 95.51,
+    "high": 131.47
   },
-  "midpoint": 159.24,
-  "upside_to_midpoint_pct": -3.92,
-  "verdict": "fair",
+  "midpoint": 113.49,
+  "upside_to_midpoint_pct": -31.52,
+  "verdict": "overvalued",
   "rsi_note": "RSI 47.5 — 중립",
   "methods": {
+    "pe_multiple": {
+      "low": 94.76,
+      "high": 182.47
+    },
+    "peg": {
+      "low": 22.97,
+      "high": 28.07
+    },
+    "dcf": {
+      "low": 67.92,
+      "high": 91.9
+    },
     "bollinger": {
       "low": 161.9858,
       "high": 170.9652
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 6.7157,
+    "bvps": -22.918,
+    "fcf_per_share": 4.95,
     "dividend_per_share": 2.98,
     "revenue_growth_pct": 3.8,
     "current_pe": 24.7,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

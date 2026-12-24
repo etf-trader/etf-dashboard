@@ -1,19 +1,35 @@
 {
   "ticker": "DOC",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 20.67,
   "fair_value_range": {
-    "low": 14.21,
-    "high": 16.38
+    "low": 16.05,
+    "high": 23.44
   },
-  "midpoint": 15.3,
-  "upside_to_midpoint_pct": -26.0,
-  "verdict": "overvalued",
+  "midpoint": 19.74,
+  "upside_to_midpoint_pct": -4.48,
+  "verdict": "fair",
   "rsi_note": "RSI 53.9 — 중립",
   "methods": {
     "graham": {
       "low": 5.99,
       "high": 5.99
+    },
+    "pe_multiple": {
+      "low": 4.09,
+      "high": 22.73
+    },
+    "peg": {
+      "low": 2.05,
+      "high": 2.51
+    },
+    "ddm": {
+      "low": 17.89,
+      "high": 21.87
+    },
+    "dcf": {
+      "low": 40.05,
+      "high": 54.19
     },
     "bollinger": {
       "low": 19.5175,
@@ -32,9 +48,9 @@
     "eps": 0.14,
     "bvps": 11.408,
     "fcf_per_share": 2.34,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 37.581818,
-    "sector_median_pe": null
+    "dividend_per_share": 1.26,
+    "revenue_growth_pct": 16.3,
+    "current_pe": 147.6,
+    "sector_median_pe": 34.4
   }
 }

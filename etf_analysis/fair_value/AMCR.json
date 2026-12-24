@@ -1,13 +1,13 @@
 {
   "ticker": "AMCR",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 41.01,
   "fair_value_range": {
     "low": 35.51,
-    "high": 50.99
+    "high": 48.72
   },
-  "midpoint": 43.25,
-  "upside_to_midpoint_pct": 5.46,
+  "midpoint": 42.11,
+  "upside_to_midpoint_pct": 2.69,
   "verdict": "fair",
   "rsi_note": "RSI 24.1 — 단기 과매도권",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 34.8,
-      "high": 88.69
+      "high": 76.29
     },
     "peg": {
       "low": 25.19,
@@ -51,6 +51,6 @@
     "dividend_per_share": 2.67,
     "revenue_growth_pct": 6.7,
     "current_pe": 9.8,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

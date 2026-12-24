@@ -1,16 +1,32 @@
 {
   "ticker": "PH",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 954.22,
   "fair_value_range": {
-    "low": 887.14,
-    "high": 991.68
+    "low": 639.97,
+    "high": 793.95
   },
-  "midpoint": 939.41,
-  "upside_to_midpoint_pct": -1.55,
-  "verdict": "fair",
+  "midpoint": 716.96,
+  "upside_to_midpoint_pct": -24.86,
+  "verdict": "overvalued",
   "rsi_note": "RSI 48.0 — 중립",
   "methods": {
+    "graham": {
+      "low": 343.24,
+      "high": 343.24
+    },
+    "pe_multiple": {
+      "low": 702.94,
+      "high": 1050.69
+    },
+    "peg": {
+      "low": 666.13,
+      "high": 814.17
+    },
+    "dcf": {
+      "low": 394.85,
+      "high": 534.21
+    },
     "bollinger": {
       "low": 900.0639,
       "high": 975.2971
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 41.3494,
+    "bvps": 126.633,
+    "fcf_per_share": 22.45,
     "dividend_per_share": 8.59,
     "revenue_growth_pct": 17.9,
     "current_pe": 23.1,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

@@ -1,19 +1,35 @@
 {
   "ticker": "REG",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 72.95,
   "fair_value_range": {
-    "low": 62.69,
-    "high": 66.91
+    "low": 54.49,
+    "high": 68.04
   },
-  "midpoint": 64.8,
-  "upside_to_midpoint_pct": -11.17,
+  "midpoint": 61.27,
+  "upside_to_midpoint_pct": -16.02,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.7 — 중립",
   "methods": {
     "graham": {
       "low": 45.53,
       "high": 45.53
+    },
+    "pe_multiple": {
+      "low": 62.02,
+      "high": 96.54
+    },
+    "peg": {
+      "low": 17.22,
+      "high": 21.04
+    },
+    "ddm": {
+      "low": 45.56,
+      "high": 55.68
+    },
+    "dcf": {
+      "low": 60.27,
+      "high": 81.53
     },
     "bollinger": {
       "low": 71.883,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.55133,
+    "eps": 2.5513,
     "bvps": 36.114,
     "fcf_per_share": 4.11,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 26.146954,
-    "sector_median_pe": null
+    "dividend_per_share": 3.21,
+    "revenue_growth_pct": 7.5,
+    "current_pe": 28.6,
+    "sector_median_pe": 34.4
   }
 }

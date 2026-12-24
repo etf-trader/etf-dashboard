@@ -1,13 +1,13 @@
 {
   "ticker": "DXCM",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 80.56,
   "fair_value_range": {
-    "low": 46.07,
+    "low": 45.82,
     "high": 63.05
   },
-  "midpoint": 54.56,
-  "upside_to_midpoint_pct": -32.28,
+  "midpoint": 54.43,
+  "upside_to_midpoint_pct": -32.43,
   "verdict": "overvalued",
   "rsi_note": "RSI 79.2 — 단기 과매수권",
   "methods": {
@@ -16,8 +16,8 @@
       "high": 21.92
     },
     "pe_multiple": {
-      "low": 49.12,
-      "high": 88.45
+      "low": 47.92,
+      "high": 88.44
     },
     "peg": {
       "low": 31.66,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.14085,
+    "eps": 3.1408,
     "bvps": 6.797,
     "fcf_per_share": 2.18,
     "dividend_per_share": null,
     "revenue_growth_pct": 11.2,
     "current_pe": 25.6,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

@@ -1,19 +1,31 @@
 {
   "ticker": "GNRC",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 225.12,
   "fair_value_range": {
-    "low": 164.32,
-    "high": 208.99
+    "low": 161.58,
+    "high": 219.87
   },
-  "midpoint": 186.66,
-  "upside_to_midpoint_pct": -17.09,
+  "midpoint": 190.73,
+  "upside_to_midpoint_pct": -15.28,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.0 — 중립",
   "methods": {
     "graham": {
       "low": 127.34,
       "high": 127.34
+    },
+    "pe_multiple": {
+      "low": 190.76,
+      "high": 310.52
+    },
+    "peg": {
+      "low": 205.79,
+      "high": 251.53
+    },
+    "dcf": {
+      "low": 97.08,
+      "high": 131.34
     },
     "bollinger": {
       "low": 198.3183,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 14.11466,
+    "eps": 14.1147,
     "bvps": 51.063,
     "fcf_per_share": 5.68,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 43.45946,
-    "sector_median_pe": null
+    "revenue_growth_pct": 16.2,
+    "current_pe": 15.9,
+    "sector_median_pe": 20.0
   }
 }

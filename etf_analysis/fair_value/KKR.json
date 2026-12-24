@@ -1,16 +1,28 @@
 {
   "ticker": "KKR",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 93.0,
   "fair_value_range": {
-    "low": 86.73,
-    "high": 109.22
+    "low": 66.73,
+    "high": 82.92
   },
-  "midpoint": 97.98,
-  "upside_to_midpoint_pct": 5.35,
-  "verdict": "fair",
+  "midpoint": 74.83,
+  "upside_to_midpoint_pct": -19.54,
+  "verdict": "overvalued",
   "rsi_note": "RSI 43.0 — 중립",
   "methods": {
+    "graham": {
+      "low": 70.64,
+      "high": 70.64
+    },
+    "pe_multiple": {
+      "low": 74.98,
+      "high": 102.55
+    },
+    "peg": {
+      "low": 6.45,
+      "high": 7.89
+    },
     "bollinger": {
       "low": 85.1573,
       "high": 99.4957
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 7.1714,
+    "bvps": 30.922,
     "fcf_per_share": null,
     "dividend_per_share": 0.84,
     "revenue_growth_pct": -28.3,
     "current_pe": 13.0,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

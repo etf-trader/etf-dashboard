@@ -1,16 +1,32 @@
 {
   "ticker": "ROP",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 446.64,
   "fair_value_range": {
-    "low": 374.88,
-    "high": 498.94
+    "low": 328.28,
+    "high": 430.83
   },
-  "midpoint": 436.91,
-  "upside_to_midpoint_pct": -2.18,
-  "verdict": "fair",
+  "midpoint": 379.55,
+  "upside_to_midpoint_pct": -15.02,
+  "verdict": "overvalued",
   "rsi_note": "RSI 24.9 — 단기 과매도권",
   "methods": {
+    "graham": {
+      "low": 327.22,
+      "high": 327.22
+    },
+    "pe_multiple": {
+      "low": 334.2,
+      "high": 491.96
+    },
+    "peg": {
+      "low": 168.08,
+      "high": 205.44
+    },
+    "dcf": {
+      "low": 361.52,
+      "high": 489.12
+    },
     "bollinger": {
       "low": 434.3891,
       "high": 505.4919
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 24.5732,
+    "bvps": 193.663,
+    "fcf_per_share": 24.59,
     "dividend_per_share": 4.02,
     "revenue_growth_pct": 7.6,
     "current_pe": 18.2,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

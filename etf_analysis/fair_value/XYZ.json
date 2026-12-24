@@ -1,16 +1,32 @@
 {
   "ticker": "XYZ",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 73.88,
   "fair_value_range": {
-    "low": 65.94,
-    "high": 82.41
+    "low": 54.28,
+    "high": 69.23
   },
-  "midpoint": 74.18,
-  "upside_to_midpoint_pct": 0.4,
-  "verdict": "fair",
+  "midpoint": 61.75,
+  "upside_to_midpoint_pct": -16.41,
+  "verdict": "overvalued",
   "rsi_note": "RSI 33.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 67.88,
+      "high": 67.88
+    },
+    "pe_multiple": {
+      "low": 62.92,
+      "high": 95.1
+    },
+    "peg": {
+      "low": 48.15,
+      "high": 58.85
+    },
+    "dcf": {
+      "low": 23.54,
+      "high": 31.85
+    },
     "bollinger": {
       "low": 70.96,
       "high": 80.454
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 5.4036,
+    "bvps": 37.894,
+    "fcf_per_share": 1.54,
     "dividend_per_share": null,
     "revenue_growth_pct": 9.9,
     "current_pe": 13.7,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

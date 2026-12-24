@@ -1,16 +1,32 @@
 {
   "ticker": "GRMN",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 281.4,
   "fair_value_range": {
-    "low": 246.29,
-    "high": 294.58
+    "low": 155.28,
+    "high": 210.87
   },
-  "midpoint": 270.43,
-  "upside_to_midpoint_pct": -3.9,
-  "verdict": "fair",
+  "midpoint": 183.08,
+  "upside_to_midpoint_pct": -34.94,
+  "verdict": "overvalued",
   "rsi_note": "RSI 39.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 113.05,
+      "high": 113.05
+    },
+    "pe_multiple": {
+      "low": 155.92,
+      "high": 308.97
+    },
+    "peg": {
+      "low": 125.88,
+      "high": 153.86
+    },
+    "dcf": {
+      "low": 68.92,
+      "high": 93.24
+    },
     "bollinger": {
       "low": 268.5993,
       "high": 293.3493
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 11.4644,
+    "bvps": 49.542,
+    "fcf_per_share": 4.32,
     "dividend_per_share": 4.22,
     "revenue_growth_pct": 12.2,
     "current_pe": 24.5,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

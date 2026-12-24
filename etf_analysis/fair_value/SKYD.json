@@ -1,19 +1,35 @@
 {
   "ticker": "SKYD",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 8.48,
   "fair_value_range": {
-    "low": 5.44,
-    "high": 8.47
+    "low": 10.94,
+    "high": 16.7
   },
-  "midpoint": 6.95,
-  "upside_to_midpoint_pct": -17.99,
-  "verdict": "overvalued",
+  "midpoint": 13.82,
+  "upside_to_midpoint_pct": 62.97,
+  "verdict": "undervalued",
   "rsi_note": "RSI 85.0 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 3.76,
       "high": 3.76
+    },
+    "pe_multiple": {
+      "low": 0.74,
+      "high": 9.33
+    },
+    "peg": {
+      "low": 0.25,
+      "high": 0.31
+    },
+    "ddm": {
+      "low": 2.89,
+      "high": 3.53
+    },
+    "dcf": {
+      "low": 45.35,
+      "high": 61.35
     },
     "bollinger": {
       "low": 5.4944,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 0.05911,
+    "eps": 0.0591,
     "bvps": 10.645,
     "fcf_per_share": 3.24,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": null,
-    "sector_median_pe": null
+    "dividend_per_share": 0.2,
+    "revenue_growth_pct": 4.8,
+    "current_pe": 143.5,
+    "sector_median_pe": 14.7
   }
 }

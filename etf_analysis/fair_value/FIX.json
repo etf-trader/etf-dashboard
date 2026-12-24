@@ -1,16 +1,32 @@
 {
   "ticker": "FIX",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 1207.88,
   "fair_value_range": {
-    "low": 1010.03,
-    "high": 1616.51
+    "low": 1162.37,
+    "high": 1606.21
   },
-  "midpoint": 1313.27,
-  "upside_to_midpoint_pct": 8.73,
+  "midpoint": 1384.29,
+  "upside_to_midpoint_pct": 14.6,
   "verdict": "fair",
   "rsi_note": "RSI 45.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 380.25,
+      "high": 380.25
+    },
+    "pe_multiple": {
+      "low": 1024.16,
+      "high": 1480.88
+    },
+    "peg": {
+      "low": 2423.26,
+      "high": 2961.76
+    },
+    "dcf": {
+      "low": 1204.81,
+      "high": 1630.03
+    },
     "bollinger": {
       "low": 1056.0805,
       "high": 1270.8025
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 67.3128,
+    "bvps": 95.467,
+    "fcf_per_share": 60.84,
     "dividend_per_share": 3.62,
     "revenue_growth_pct": 53.7,
     "current_pe": 17.9,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

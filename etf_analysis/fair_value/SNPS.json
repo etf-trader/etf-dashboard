@@ -1,16 +1,32 @@
 {
   "ticker": "SNPS",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 422.41,
   "fair_value_range": {
-    "low": 395.54,
-    "high": 489.73
+    "low": 339.34,
+    "high": 431.69
   },
-  "midpoint": 442.63,
-  "upside_to_midpoint_pct": 4.79,
+  "midpoint": 385.52,
+  "upside_to_midpoint_pct": -8.73,
   "verdict": "fair",
   "rsi_note": "RSI 49.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 291.59,
+      "high": 291.59
+    },
+    "pe_multiple": {
+      "low": 319.89,
+      "high": 465.72
+    },
+    "peg": {
+      "low": 336.59,
+      "high": 411.39
+    },
+    "dcf": {
+      "low": 310.05,
+      "high": 419.49
+    },
     "bollinger": {
       "low": 389.8816,
       "high": 482.7984
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 23.5211,
+    "bvps": 160.664,
+    "fcf_per_share": 18.24,
     "dividend_per_share": null,
     "revenue_growth_pct": 15.9,
     "current_pe": 18.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

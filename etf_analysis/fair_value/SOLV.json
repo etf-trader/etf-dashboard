@@ -1,27 +1,39 @@
 {
   "ticker": "SOLV",
-  "generated": "2026-12-24 05:08",
-  "last_close": 88.32,
+  "generated": "2026-12-24 05:41",
+  "last_close": 88.77,
   "fair_value_range": {
-    "low": 75.17,
-    "high": 83.38
+    "low": 52.53,
+    "high": 72.75
   },
-  "midpoint": 79.27,
-  "upside_to_midpoint_pct": -10.24,
+  "midpoint": 62.64,
+  "upside_to_midpoint_pct": -29.44,
   "verdict": "overvalued",
-  "rsi_note": "RSI 62.5 — 중립",
+  "rsi_note": "RSI 61.7 — 중립",
   "methods": {
     "graham": {
       "low": 69.42,
       "high": 69.42
     },
+    "pe_multiple": {
+      "low": 75.34,
+      "high": 149.58
+    },
+    "peg": {
+      "low": 6.82,
+      "high": 8.34
+    },
+    "dcf": {
+      "low": 11.87,
+      "high": 16.07
+    },
     "bollinger": {
-      "low": 83.6584,
-      "high": 89.4156
+      "low": 83.6048,
+      "high": 89.5302
     },
     "ma_band": {
-      "low": 81.32,
-      "high": 88.57
+      "low": 81.39,
+      "high": 88.64
     },
     "52w_range": {
       "low": 62.49,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 7.57546,
+    "eps": 7.5755,
     "bvps": 28.272,
     "fcf_per_share": 1.06,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 99.74157,
-    "sector_median_pe": null
+    "revenue_growth_pct": -7.0,
+    "current_pe": 11.7,
+    "sector_median_pe": 17.95
   }
 }

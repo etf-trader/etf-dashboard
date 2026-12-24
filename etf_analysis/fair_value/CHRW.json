@@ -1,19 +1,35 @@
 {
   "ticker": "CHRW",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 147.37,
   "fair_value_range": {
-    "low": 106.79,
-    "high": 130.52
+    "low": 105.31,
+    "high": 132.51
   },
-  "midpoint": 118.66,
-  "upside_to_midpoint_pct": -19.48,
+  "midpoint": 118.91,
+  "upside_to_midpoint_pct": -19.31,
   "verdict": "overvalued",
   "rsi_note": "RSI 50.4 — 중립",
   "methods": {
     "graham": {
       "low": 47.97,
       "high": 47.97
+    },
+    "pe_multiple": {
+      "low": 125.08,
+      "high": 165.17
+    },
+    "peg": {
+      "low": 199.33,
+      "high": 243.63
+    },
+    "ddm": {
+      "low": 37.65,
+      "high": 46.01
+    },
+    "dcf": {
+      "low": 64.8,
+      "high": 87.66
     },
     "bollinger": {
       "low": 138.0552,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 7.50768,
+    "eps": 7.5077,
     "bvps": 13.623,
     "fcf_per_share": 3.27,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 26.843351,
-    "sector_median_pe": null
+    "dividend_per_share": 2.65,
+    "revenue_growth_pct": 29.5,
+    "current_pe": 19.6,
+    "sector_median_pe": 20.0
   }
 }

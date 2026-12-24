@@ -1,16 +1,28 @@
 {
   "ticker": "ORCL",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 117.82,
   "fair_value_range": {
-    "low": 96.94,
-    "high": 166.94
+    "low": 141.72,
+    "high": 207.16
   },
-  "midpoint": 131.94,
-  "upside_to_midpoint_pct": 11.99,
-  "verdict": "fair",
+  "midpoint": 174.44,
+  "upside_to_midpoint_pct": 48.05,
+  "verdict": "undervalued",
   "rsi_note": "RSI 60.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 77.09,
+      "high": 77.09
+    },
+    "pe_multiple": {
+      "low": 99.77,
+      "high": 191.28
+    },
+    "peg": {
+      "low": 367.78,
+      "high": 449.51
+    },
     "bollinger": {
       "low": 89.4349,
       "high": 125.0671
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 10.8684,
+    "bvps": 24.301,
+    "fcf_per_share": -17.16,
     "dividend_per_share": 2.0,
     "revenue_growth_pct": 37.6,
     "current_pe": 10.8,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

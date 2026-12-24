@@ -1,13 +1,13 @@
 {
   "ticker": "CFG",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 55.31,
   "fair_value_range": {
     "low": 60.97,
-    "high": 79.66
+    "high": 79.75
   },
-  "midpoint": 70.32,
-  "upside_to_midpoint_pct": 27.13,
+  "midpoint": 70.36,
+  "upside_to_midpoint_pct": 27.22,
   "verdict": "undervalued",
   "rsi_note": "RSI 27.8 — 단기 과매도권",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 46.9,
-      "high": 87.46
+      "high": 87.82
     },
     "peg": {
       "low": 69.52,
@@ -37,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": 6.49067,
+    "eps": 6.4907,
     "bvps": 54.489,
     "fcf_per_share": null,
     "dividend_per_share": 2.1,
     "revenue_growth_pct": 11.9,
     "current_pe": 8.5,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

@@ -1,27 +1,39 @@
 {
   "ticker": "ALLE",
-  "generated": "2026-12-24 05:08",
-  "last_close": 180.62,
+  "generated": "2026-12-24 05:41",
+  "last_close": 180.92,
   "fair_value_range": {
-    "low": 127.99,
-    "high": 157.84
+    "low": 122.94,
+    "high": 160.86
   },
-  "midpoint": 142.91,
-  "upside_to_midpoint_pct": -20.88,
+  "midpoint": 141.9,
+  "upside_to_midpoint_pct": -21.57,
   "verdict": "overvalued",
-  "rsi_note": "RSI 29.2 — 단기 과매도권",
+  "rsi_note": "RSI 27.3 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 76.56,
       "high": 76.56
     },
+    "pe_multiple": {
+      "low": 153.84,
+      "high": 222.45
+    },
+    "peg": {
+      "low": 87.36,
+      "high": 106.78
+    },
+    "dcf": {
+      "low": 104.97,
+      "high": 142.02
+    },
     "bollinger": {
-      "low": 176.329,
-      "high": 196.0312
+      "low": 175.7593,
+      "high": 195.7541
     },
     "ma_band": {
-      "low": 147.41,
-      "high": 195.23
+      "low": 147.85,
+      "high": 195.02
     },
     "52w_range": {
       "low": 124.32,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 10.11131,
+    "eps": 10.1113,
     "bvps": 25.764,
     "fcf_per_share": 6.89,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 22.785894,
-    "sector_median_pe": null
+    "dividend_per_share": 2.17,
+    "revenue_growth_pct": 9.6,
+    "current_pe": 17.9,
+    "sector_median_pe": 20.0
   }
 }

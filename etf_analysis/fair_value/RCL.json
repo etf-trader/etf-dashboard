@@ -1,16 +1,28 @@
 {
   "ticker": "RCL",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 309.61,
   "fair_value_range": {
-    "low": 272.69,
-    "high": 336.93
+    "low": 227.98,
+    "high": 288.39
   },
-  "midpoint": 304.81,
-  "upside_to_midpoint_pct": -1.55,
-  "verdict": "fair",
+  "midpoint": 258.19,
+  "upside_to_midpoint_pct": -16.61,
+  "verdict": "overvalued",
   "rsi_note": "RSI 37.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 142.17,
+      "high": 142.17
+    },
+    "pe_multiple": {
+      "low": 263.29,
+      "high": 374.57
+    },
+    "peg": {
+      "low": 162.47,
+      "high": 198.57
+    },
     "bollinger": {
       "low": 301.5657,
       "high": 340.8163
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 20.5132,
+    "bvps": 43.792,
+    "fcf_per_share": -0.19,
     "dividend_per_share": 5.88,
     "revenue_growth_pct": 8.8,
     "current_pe": 15.1,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

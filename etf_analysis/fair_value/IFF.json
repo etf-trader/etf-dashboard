@@ -1,13 +1,13 @@
 {
   "ticker": "IFF",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 78.51,
   "fair_value_range": {
-    "low": 53.11,
+    "low": 50.25,
     "high": 65.19
   },
-  "midpoint": 59.15,
-  "upside_to_midpoint_pct": -24.66,
+  "midpoint": 57.72,
+  "upside_to_midpoint_pct": -26.48,
   "verdict": "overvalued",
   "rsi_note": "RSI 28.0 — 단기 과매도권",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 67.79
     },
     "pe_multiple": {
-      "low": 60.65,
+      "low": 47.87,
       "high": 86.56
     },
     "peg": {
@@ -47,6 +47,6 @@
     "dividend_per_share": 1.57,
     "revenue_growth_pct": 3.9,
     "current_pe": 20.4,
-    "sector_median_pe": 18.5
+    "sector_median_pe": 14.6
   }
 }

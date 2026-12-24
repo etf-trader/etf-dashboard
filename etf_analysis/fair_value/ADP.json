@@ -1,19 +1,35 @@
 {
   "ticker": "ADP",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 312.5,
   "fair_value_range": {
-    "low": 208.14,
-    "high": 262.73
+    "low": 174.42,
+    "high": 242.08
   },
-  "midpoint": 235.44,
-  "upside_to_midpoint_pct": -24.66,
+  "midpoint": 208.25,
+  "upside_to_midpoint_pct": -33.36,
   "verdict": "overvalued",
   "rsi_note": "RSI 49.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 62.58,
+      "high": 62.58
+    },
+    "pe_multiple": {
+      "low": 183.91,
+      "high": 343.61
+    },
+    "peg": {
+      "low": 74.24,
+      "high": 90.74
+    },
     "ddm": {
       "low": 110.88,
       "high": 135.52
+    },
+    "dcf": {
+      "low": 234.33,
+      "high": 317.03
     },
     "bollinger": {
       "low": 302.2902,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 13.5225,
+    "bvps": 12.872,
+    "fcf_per_share": 16.37,
     "dividend_per_share": 7.81,
     "revenue_growth_pct": 6.1,
     "current_pe": 23.1,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

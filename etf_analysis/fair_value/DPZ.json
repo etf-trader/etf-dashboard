@@ -1,16 +1,32 @@
 {
   "ticker": "DPZ",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 372.15,
   "fair_value_range": {
-    "low": 317.93,
-    "high": 382.04
+    "low": 231.47,
+    "high": 298.74
   },
-  "midpoint": 349.98,
-  "upside_to_midpoint_pct": -5.96,
-  "verdict": "fair",
+  "midpoint": 265.1,
+  "upside_to_midpoint_pct": -28.76,
+  "verdict": "overvalued",
   "rsi_note": "RSI 69.1 — 중립",
   "methods": {
+    "pe_multiple": {
+      "low": 290.79,
+      "high": 410.32
+    },
+    "peg": {
+      "low": 63.06,
+      "high": 77.08
+    },
+    "ddm": {
+      "low": 116.2,
+      "high": 142.02
+    },
+    "dcf": {
+      "low": 234.47,
+      "high": 317.23
+    },
     "bollinger": {
       "low": 347.3753,
       "high": 373.9835
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 20.60846,
+    "eps": 20.6085,
     "bvps": -120.235,
     "fcf_per_share": 17.21,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 20.127096,
-    "sector_median_pe": null
+    "dividend_per_share": 8.19,
+    "revenue_growth_pct": 3.4,
+    "current_pe": 18.1,
+    "sector_median_pe": 16.6
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "OXY",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 51.93,
   "fair_value_range": {
     "low": 62.89,
-    "high": 81.75
+    "high": 81.16
   },
-  "midpoint": 72.32,
-  "upside_to_midpoint_pct": 39.27,
+  "midpoint": 72.02,
+  "upside_to_midpoint_pct": 38.7,
   "verdict": "undervalued",
   "rsi_note": "RSI 38.2 — 중립",
   "methods": {
@@ -17,11 +17,11 @@
     },
     "pe_multiple": {
       "low": 43.92,
-      "high": 71.06
+      "high": 68.21
     },
     "peg": {
-      "low": 88.37,
-      "high": 108.01
+      "low": 88.36,
+      "high": 108.0
     },
     "dcf": {
       "low": 87.99,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 5.16764,
+    "eps": 5.1676,
     "bvps": 34.887,
     "fcf_per_share": 4.91,
     "dividend_per_share": 1.19,
     "revenue_growth_pct": 19.0,
     "current_pe": 10.0,
-    "sector_median_pe": 12.5
+    "sector_median_pe": 12.0
   }
 }

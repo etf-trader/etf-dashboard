@@ -1,16 +1,28 @@
 {
   "ticker": "AXP",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 302.54,
   "fair_value_range": {
-    "low": 294.23,
-    "high": 340.92
+    "low": 232.52,
+    "high": 290.7
   },
-  "midpoint": 317.57,
-  "upside_to_midpoint_pct": 4.97,
-  "verdict": "fair",
+  "midpoint": 261.61,
+  "upside_to_midpoint_pct": -13.53,
+  "verdict": "overvalued",
   "rsi_note": "RSI 39.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 155.73,
+      "high": 155.73
+    },
+    "pe_multiple": {
+      "low": 211.24,
+      "high": 333.38
+    },
+    "peg": {
+      "low": 205.49,
+      "high": 251.15
+    },
     "bollinger": {
       "low": 288.403,
       "high": 323.185
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 20.205,
+    "bvps": 53.349,
     "fcf_per_share": null,
     "dividend_per_share": 3.93,
     "revenue_growth_pct": 11.3,
     "current_pe": 15.0,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

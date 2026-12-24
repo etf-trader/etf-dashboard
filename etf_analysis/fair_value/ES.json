@@ -1,13 +1,13 @@
 {
   "ticker": "ES",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 69.27,
   "fair_value_range": {
     "low": 52.45,
-    "high": 64.27
+    "high": 64.4
   },
-  "midpoint": 58.36,
-  "upside_to_midpoint_pct": -15.75,
+  "midpoint": 58.42,
+  "upside_to_midpoint_pct": -15.66,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 58.88,
-      "high": 94.03
+      "high": 94.58
     },
     "peg": {
       "low": 4.42,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 4.91295,
+    "eps": 4.913,
     "bvps": 43.563,
     "fcf_per_share": -2.12,
     "dividend_per_share": 3.19,
     "revenue_growth_pct": -7.5,
     "current_pe": 14.1,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

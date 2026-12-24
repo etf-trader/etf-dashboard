@@ -1,13 +1,13 @@
 {
   "ticker": "DHI",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 131.24,
   "fair_value_range": {
     "low": 106.15,
-    "high": 146.9
+    "high": 140.28
   },
-  "midpoint": 126.53,
-  "upside_to_midpoint_pct": -3.59,
+  "midpoint": 123.22,
+  "upside_to_midpoint_pct": -6.11,
   "verdict": "fair",
   "rsi_note": "RSI 27.0 — 단기 과매도권",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 111.9,
-      "high": 227.22
+      "high": 195.43
     },
     "peg": {
       "low": 9.63,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 10.70289,
+    "eps": 10.7029,
     "bvps": 85.138,
     "fcf_per_share": 8.75,
     "dividend_per_share": 1.97,
     "revenue_growth_pct": -3.2,
     "current_pe": 12.3,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

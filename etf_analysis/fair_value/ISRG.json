@@ -1,16 +1,32 @@
 {
   "ticker": "ISRG",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 436.0,
   "fair_value_range": {
-    "low": 384.5,
-    "high": 480.48
+    "low": 245.5,
+    "high": 356.13
   },
-  "midpoint": 432.49,
-  "upside_to_midpoint_pct": -0.81,
-  "verdict": "fair",
+  "midpoint": 300.81,
+  "upside_to_midpoint_pct": -31.01,
+  "verdict": "overvalued",
   "rsi_note": "RSI 59.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 113.79,
+      "high": 113.79
+    },
+    "pe_multiple": {
+      "low": 190.35,
+      "high": 478.96
+    },
+    "peg": {
+      "low": 243.66,
+      "high": 297.8
+    },
+    "dcf": {
+      "low": 185.8,
+      "high": 251.38
+    },
     "bollinger": {
       "low": 396.0037,
       "high": 440.1843
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 12.4761,
+    "bvps": 46.123,
+    "fcf_per_share": 9.91,
     "dividend_per_share": null,
     "revenue_growth_pct": 21.7,
     "current_pe": 34.9,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

@@ -1,27 +1,39 @@
 {
   "ticker": "FOX",
-  "generated": "2026-12-24 05:08",
-  "last_close": 65.37,
+  "generated": "2026-12-24 05:41",
+  "last_close": 65.04,
   "fair_value_range": {
-    "low": 54.47,
-    "high": 62.04
+    "low": 70.41,
+    "high": 88.9
   },
-  "midpoint": 58.25,
-  "upside_to_midpoint_pct": -10.88,
-  "verdict": "overvalued",
-  "rsi_note": "RSI 69.3 — 중립",
+  "midpoint": 79.65,
+  "upside_to_midpoint_pct": 22.47,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 72.0 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 56.29,
       "high": 56.29
     },
+    "pe_multiple": {
+      "low": 55.08,
+      "high": 77.05
+    },
+    "peg": {
+      "low": 95.63,
+      "high": 116.89
+    },
+    "dcf": {
+      "low": 102.77,
+      "high": 139.05
+    },
     "bollinger": {
-      "low": 57.6427,
-      "high": 65.5843
+      "low": 57.9768,
+      "high": 65.9062
     },
     "ma_band": {
       "low": 55.58,
-      "high": 62.79
+      "high": 63.05
     },
     "52w_range": {
       "low": 44.17,
@@ -32,9 +44,9 @@
     "eps": 4.765,
     "bvps": 29.558,
     "fcf_per_share": 5.43,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 13.838299,
-    "sector_median_pe": null
+    "dividend_per_share": 0.59,
+    "revenue_growth_pct": 22.3,
+    "current_pe": 13.6,
+    "sector_median_pe": 14.7
   }
 }

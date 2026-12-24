@@ -1,16 +1,32 @@
 {
   "ticker": "PWR",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 664.85,
   "fair_value_range": {
-    "low": 528.33,
-    "high": 705.12
+    "low": 458.67,
+    "high": 642.58
   },
-  "midpoint": 616.72,
-  "upside_to_midpoint_pct": -7.24,
-  "verdict": "fair",
+  "midpoint": 550.63,
+  "upside_to_midpoint_pct": -17.18,
+  "verdict": "overvalued",
   "rsi_note": "RSI 46.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 184.89,
+      "high": 184.89
+    },
+    "pe_multiple": {
+      "low": 369.29,
+      "high": 731.2
+    },
+    "peg": {
+      "low": 782.03,
+      "high": 955.81
+    },
+    "dcf": {
+      "low": 412.84,
+      "high": 558.55
+    },
     "bollinger": {
       "low": 555.3186,
       "high": 700.6874
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 21.7231,
+    "bvps": 69.943,
+    "fcf_per_share": 20.85,
     "dividend_per_share": 0.66,
     "revenue_growth_pct": 57.4,
     "current_pe": 30.6,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

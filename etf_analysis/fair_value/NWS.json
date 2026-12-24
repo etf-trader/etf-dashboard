@@ -1,27 +1,39 @@
 {
   "ticker": "NWS",
-  "generated": "2026-12-24 05:08",
-  "last_close": 29.91,
+  "generated": "2026-12-24 05:41",
+  "last_close": 30.14,
   "fair_value_range": {
-    "low": 26.25,
-    "high": 29.51
+    "low": 29.48,
+    "high": 38.67
   },
-  "midpoint": 27.88,
-  "upside_to_midpoint_pct": -6.79,
-  "verdict": "overvalued",
-  "rsi_note": "RSI 63.9 — 중립",
+  "midpoint": 34.07,
+  "upside_to_midpoint_pct": 13.05,
+  "verdict": "fair",
+  "rsi_note": "RSI 64.9 — 중립",
   "methods": {
     "graham": {
       "low": 23.13,
       "high": 23.13
     },
+    "pe_multiple": {
+      "low": 18.87,
+      "high": 33.23
+    },
+    "peg": {
+      "low": 8.7,
+      "high": 10.64
+    },
+    "dcf": {
+      "low": 60.83,
+      "high": 82.29
+    },
     "bollinger": {
-      "low": 28.1683,
-      "high": 30.4217
+      "low": 28.2099,
+      "high": 30.5201
     },
     "ma_band": {
       "low": 28.41,
-      "high": 32.39
+      "high": 32.38
     },
     "52w_range": {
       "low": 25.48,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 1.51039,
+    "eps": 1.5104,
     "bvps": 15.741,
     "fcf_per_share": 4.23,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 26.910713,
-    "sector_median_pe": null
+    "dividend_per_share": 0.21,
+    "revenue_growth_pct": 6.4,
+    "current_pe": 20.0,
+    "sector_median_pe": 14.7
   }
 }

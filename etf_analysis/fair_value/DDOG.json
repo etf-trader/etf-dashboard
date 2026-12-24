@@ -1,16 +1,32 @@
 {
   "ticker": "DDOG",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 195.2,
   "fair_value_range": {
-    "low": 144.07,
-    "high": 247.14
+    "low": 84.46,
+    "high": 159.33
   },
-  "midpoint": 195.61,
-  "upside_to_midpoint_pct": 0.21,
-  "verdict": "fair",
+  "midpoint": 121.89,
+  "upside_to_midpoint_pct": -37.56,
+  "verdict": "overvalued",
   "rsi_note": "RSI 52.3 — 중립",
   "methods": {
+    "graham": {
+      "low": 30.66,
+      "high": 30.66
+    },
+    "pe_multiple": {
+      "low": 43.49,
+      "high": 214.59
+    },
+    "peg": {
+      "low": 101.31,
+      "high": 123.83
+    },
+    "dcf": {
+      "low": 62.61,
+      "high": 84.71
+    },
     "bollinger": {
       "low": 158.11,
       "high": 210.128
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 3.198,
+    "bvps": 13.062,
+    "fcf_per_share": 3.16,
     "dividend_per_share": null,
     "revenue_growth_pct": 35.2,
     "current_pe": 61.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

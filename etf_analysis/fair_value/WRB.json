@@ -1,19 +1,31 @@
 {
   "ticker": "WRB",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 73.98,
   "fair_value_range": {
-    "low": 62.57,
-    "high": 69.51
+    "low": 56.6,
+    "high": 72.49
   },
-  "midpoint": 66.04,
-  "upside_to_midpoint_pct": -10.73,
+  "midpoint": 64.54,
+  "upside_to_midpoint_pct": -12.76,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.1 — 중립",
   "methods": {
     "graham": {
       "low": 51.94,
       "high": 51.94
+    },
+    "pe_multiple": {
+      "low": 50.71,
+      "high": 81.64
+    },
+    "peg": {
+      "low": 4.37,
+      "high": 5.33
+    },
+    "dcf": {
+      "low": 84.58,
+      "high": 114.44
     },
     "bollinger": {
       "low": 70.5373,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 4.85061,
+    "eps": 4.8506,
     "bvps": 24.716,
     "fcf_per_share": 6.71,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 15.640593,
-    "sector_median_pe": null
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": -0.8,
+    "current_pe": 15.3,
+    "sector_median_pe": 12.3
   }
 }

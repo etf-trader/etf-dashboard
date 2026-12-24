@@ -1,16 +1,32 @@
 {
   "ticker": "QCOM",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 164.19,
   "fair_value_range": {
-    "low": 145.39,
-    "high": 194.51
+    "low": 106.53,
+    "high": 144.19
   },
-  "midpoint": 169.95,
-  "upside_to_midpoint_pct": 3.51,
-  "verdict": "fair",
+  "midpoint": 125.36,
+  "upside_to_midpoint_pct": -23.65,
+  "verdict": "overvalued",
   "rsi_note": "RSI 46.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 88.02,
+      "high": 88.02
+    },
+    "pe_multiple": {
+      "low": 139.34,
+      "high": 213.72
+    },
+    "peg": {
+      "low": 10.93,
+      "high": 13.35
+    },
+    "dcf": {
+      "low": 92.79,
+      "high": 125.53
+    },
     "bollinger": {
       "low": 145.9148,
       "high": 178.3795
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 12.143,
+    "bvps": 28.359,
+    "fcf_per_share": 8.51,
     "dividend_per_share": 3.61,
     "revenue_growth_pct": -8.4,
     "current_pe": 13.5,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

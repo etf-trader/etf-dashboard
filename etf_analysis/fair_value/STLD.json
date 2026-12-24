@@ -1,13 +1,13 @@
 {
   "ticker": "STLD",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 222.39,
   "fair_value_range": {
     "low": 246.33,
-    "high": 354.75
+    "high": 332.73
   },
-  "midpoint": 300.54,
-  "upside_to_midpoint_pct": 35.14,
+  "midpoint": 289.53,
+  "upside_to_midpoint_pct": 30.19,
   "verdict": "undervalued",
   "rsi_note": "RSI 48.0 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 188.47,
-      "high": 501.36
+      "high": 395.67
     },
     "peg": {
       "low": 771.63,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 24.63704,
+    "eps": 24.637,
     "bvps": 69.092,
     "fcf_per_share": 3.02,
     "dividend_per_share": 2.22,
     "revenue_growth_pct": 34.8,
     "current_pe": 9.0,
-    "sector_median_pe": 18.5
+    "sector_median_pe": 14.6
   }
 }

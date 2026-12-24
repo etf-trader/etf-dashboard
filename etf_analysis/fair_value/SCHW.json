@@ -1,16 +1,28 @@
 {
   "ticker": "SCHW",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 95.33,
   "fair_value_range": {
-    "low": 88.76,
-    "high": 101.28
+    "low": 88.0,
+    "high": 103.66
   },
-  "midpoint": 95.02,
-  "upside_to_midpoint_pct": -0.33,
+  "midpoint": 95.83,
+  "upside_to_midpoint_pct": 0.53,
   "verdict": "fair",
   "rsi_note": "RSI 63.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 67.52,
+      "high": 67.52
+    },
+    "pe_multiple": {
+      "low": 80.81,
+      "high": 104.58
+    },
+    "peg": {
+      "low": 117.57,
+      "high": 143.69
+    },
     "bollinger": {
       "low": 88.6975,
       "high": 96.0775
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 7.7293,
+    "bvps": 26.215,
     "fcf_per_share": null,
     "dividend_per_share": 1.33,
     "revenue_growth_pct": 16.9,
     "current_pe": 12.3,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

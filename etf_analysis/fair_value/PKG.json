@@ -1,13 +1,13 @@
 {
   "ticker": "PKG",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 230.23,
   "fair_value_range": {
     "low": 160.42,
-    "high": 203.24
+    "high": 195.52
   },
-  "midpoint": 181.83,
-  "upside_to_midpoint_pct": -21.02,
+  "midpoint": 177.97,
+  "upside_to_midpoint_pct": -22.7,
   "verdict": "overvalued",
   "rsi_note": "RSI 22.9 — 단기 과매도권",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 195.86,
-      "high": 301.97
+      "high": 259.73
     },
     "peg": {
       "low": 160.02,
@@ -45,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 14.22391,
+    "eps": 14.2239,
     "bvps": 54.261,
     "fcf_per_share": 6.87,
     "dividend_per_share": 5.99,
     "revenue_growth_pct": 12.5,
     "current_pe": 16.2,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

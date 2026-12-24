@@ -1,6 +1,6 @@
 {
   "ticker": "FOXA",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 72.78,
   "fair_value_range": {
     "low": 67.9,
@@ -41,7 +41,7 @@
     }
   },
   "inputs_used": {
-    "eps": 5.32503,
+    "eps": 5.325,
     "bvps": 29.558,
     "fcf_per_share": 3.44,
     "dividend_per_share": 0.58,

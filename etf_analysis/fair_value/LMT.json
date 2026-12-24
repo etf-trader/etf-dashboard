@@ -1,19 +1,35 @@
 {
   "ticker": "LMT",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 620.56,
   "fair_value_range": {
-    "low": 430.66,
-    "high": 524.59
+    "low": 397.99,
+    "high": 506.31
   },
-  "midpoint": 477.63,
-  "upside_to_midpoint_pct": -23.03,
+  "midpoint": 452.15,
+  "upside_to_midpoint_pct": -27.14,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.0 — 중립",
   "methods": {
+    "graham": {
+      "low": 181.09,
+      "high": 181.09
+    },
+    "pe_multiple": {
+      "low": 526.68,
+      "high": 732.89
+    },
+    "peg": {
+      "low": 338.8,
+      "high": 414.08
+    },
     "ddm": {
       "low": 220.18,
       "high": 269.1
+    },
+    "dcf": {
+      "low": 383.65,
+      "high": 519.05
     },
     "bollinger": {
       "low": 580.3941,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 33.3133,
+    "bvps": 43.752,
+    "fcf_per_share": 24.44,
     "dividend_per_share": 15.51,
     "revenue_growth_pct": 11.3,
     "current_pe": 18.6,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

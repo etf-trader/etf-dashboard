@@ -1,16 +1,28 @@
 {
   "ticker": "APO",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 115.67,
   "fair_value_range": {
-    "low": 83.79,
-    "high": 103.85
+    "low": 75.4,
+    "high": 95.14
   },
-  "midpoint": 93.82,
-  "upside_to_midpoint_pct": -18.89,
+  "midpoint": 85.27,
+  "upside_to_midpoint_pct": -26.28,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.6 — 중립",
   "methods": {
+    "graham": {
+      "low": 79.96,
+      "high": 79.96
+    },
+    "pe_multiple": {
+      "low": 98.4,
+      "high": 142.39
+    },
+    "peg": {
+      "low": 9.47,
+      "high": 11.57
+    },
     "ddm": {
       "low": 32.83,
       "high": 40.13
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 10.5243,
+    "bvps": 27.002,
     "fcf_per_share": null,
     "dividend_per_share": 2.31,
     "revenue_growth_pct": -52.3,
     "current_pe": 11.0,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "ILMN",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 231.91,
   "fair_value_range": {
-    "low": 97.31,
+    "low": 96.82,
     "high": 165.73
   },
-  "midpoint": 131.52,
-  "upside_to_midpoint_pct": -43.29,
+  "midpoint": 131.27,
+  "upside_to_midpoint_pct": -43.39,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.7 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 53.65
     },
     "pe_multiple": {
-      "low": 96.69,
+      "low": 94.33,
       "high": 255.02
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 6.18226,
+    "eps": 6.1823,
     "bvps": 20.691,
     "fcf_per_share": 5.68,
     "dividend_per_share": null,
     "revenue_growth_pct": 4.2,
     "current_pe": 37.5,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

@@ -1,16 +1,28 @@
 {
   "ticker": "SO",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 93.43,
   "fair_value_range": {
-    "low": 73.39,
-    "high": 83.01
+    "low": 69.67,
+    "high": 82.75
   },
-  "midpoint": 78.2,
-  "upside_to_midpoint_pct": -16.3,
+  "midpoint": 76.21,
+  "upside_to_midpoint_pct": -18.43,
   "verdict": "overvalued",
   "rsi_note": "RSI 33.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 63.45,
+      "high": 63.45
+    },
+    "pe_multiple": {
+      "low": 73.69,
+      "high": 103.0
+    },
+    "peg": {
+      "low": 57.96,
+      "high": 70.84
+    },
     "ddm": {
       "low": 43.76,
       "high": 53.48
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 4.9541,
+    "bvps": 36.122,
+    "fcf_per_share": -4.37,
     "dividend_per_share": 3.08,
     "revenue_growth_pct": 13.0,
     "current_pe": 18.9,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

@@ -1,16 +1,32 @@
 {
   "ticker": "ICE",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 180.26,
   "fair_value_range": {
-    "low": 151.23,
-    "high": 182.53
+    "low": 98.36,
+    "high": 134.12
   },
-  "midpoint": 166.88,
-  "upside_to_midpoint_pct": -7.42,
-  "verdict": "fair",
+  "midpoint": 116.24,
+  "upside_to_midpoint_pct": -35.52,
+  "verdict": "overvalued",
   "rsi_note": "RSI 58.5 — 중립",
   "methods": {
+    "graham": {
+      "low": 103.78,
+      "high": 103.78
+    },
+    "pe_multiple": {
+      "low": 93.4,
+      "high": 198.49
+    },
+    "peg": {
+      "low": 118.19,
+      "high": 144.45
+    },
+    "dcf": {
+      "low": 8.92,
+      "high": 12.07
+    },
     "bollinger": {
       "low": 172.9921,
       "high": 182.661
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 8.9331,
+    "bvps": 53.582,
+    "fcf_per_share": 0.54,
     "dividend_per_share": 2.16,
     "revenue_growth_pct": 14.7,
     "current_pe": 20.2,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

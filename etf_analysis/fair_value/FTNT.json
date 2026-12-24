@@ -1,16 +1,32 @@
 {
   "ticker": "FTNT",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 199.41,
   "fair_value_range": {
-    "low": 112.34,
-    "high": 197.38
+    "low": 70.62,
+    "high": 138.04
   },
-  "midpoint": 154.86,
-  "upside_to_midpoint_pct": -22.34,
+  "midpoint": 104.33,
+  "upside_to_midpoint_pct": -47.68,
   "verdict": "overvalued",
   "rsi_note": "RSI 69.3 — 중립",
   "methods": {
+    "graham": {
+      "low": 16.39,
+      "high": 16.39
+    },
+    "pe_multiple": {
+      "low": 53.06,
+      "high": 219.3
+    },
+    "peg": {
+      "low": 71.98,
+      "high": 87.98
+    },
+    "dcf": {
+      "low": 62.24,
+      "high": 84.2
+    },
     "bollinger": {
       "low": 131.8203,
       "high": 208.4757
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 3.9014,
+    "bvps": 3.059,
+    "fcf_per_share": 3.39,
     "dividend_per_share": null,
     "revenue_growth_pct": 20.5,
     "current_pe": 51.1,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

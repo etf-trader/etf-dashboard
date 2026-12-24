@@ -1,13 +1,13 @@
 {
   "ticker": "INCY",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 114.28,
   "fair_value_range": {
     "low": 99.8,
-    "high": 132.44
+    "high": 131.54
   },
-  "midpoint": 116.12,
-  "upside_to_midpoint_pct": 1.61,
+  "midpoint": 115.67,
+  "upside_to_midpoint_pct": 1.22,
   "verdict": "fair",
   "rsi_note": "RSI 45.1 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 97.19,
-      "high": 175.32
+      "high": 171.03
     },
     "peg": {
       "low": 109.14,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 8.66193,
+    "eps": 8.6619,
     "bvps": 27.661,
     "fcf_per_share": 6.31,
     "dividend_per_share": null,
     "revenue_growth_pct": 14.0,
     "current_pe": 13.2,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

@@ -1,19 +1,35 @@
 {
   "ticker": "WELL",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 262.81,
   "fair_value_range": {
-    "low": 164.28,
-    "high": 196.97
+    "low": 143.51,
+    "high": 211.11
   },
-  "midpoint": 180.63,
-  "upside_to_midpoint_pct": -31.27,
+  "midpoint": 177.31,
+  "upside_to_midpoint_pct": -32.53,
   "verdict": "overvalued",
   "rsi_note": "RSI 72.9 — 단기 과매수권",
   "methods": {
+    "graham": {
+      "low": 66.65,
+      "high": 66.65
+    },
+    "pe_multiple": {
+      "low": 86.99,
+      "high": 288.96
+    },
+    "peg": {
+      "low": 102.82,
+      "high": 125.66
+    },
     "ddm": {
       "low": 48.49,
       "high": 59.27
+    },
+    "dcf": {
+      "low": 234.1,
+      "high": 316.72
     },
     "bollinger": {
       "low": 242.4134,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.975,
+    "bvps": 66.369,
+    "fcf_per_share": 11.82,
     "dividend_per_share": 3.42,
     "revenue_growth_pct": 38.4,
     "current_pe": 88.3,
-    "sector_median_pe": 34.3
+    "sector_median_pe": 34.4
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "SW",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 38.33,
   "fair_value_range": {
     "low": 30.39,
-    "high": 41.43
+    "high": 39.71
   },
-  "midpoint": 35.91,
-  "upside_to_midpoint_pct": -6.31,
+  "midpoint": 35.05,
+  "upside_to_midpoint_pct": -8.56,
   "verdict": "fair",
   "rsi_note": "RSI 30.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 32.64,
-      "high": 67.37
+      "high": 57.95
     },
     "peg": {
       "low": 5.71,
@@ -45,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.17336,
+    "eps": 3.1734,
     "bvps": 34.35,
     "fcf_per_share": 1.88,
     "dividend_per_share": 1.84,
     "revenue_growth_pct": 2.0,
     "current_pe": 12.1,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

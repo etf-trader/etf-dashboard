@@ -1,16 +1,32 @@
 {
   "ticker": "ELV",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 383.4,
   "fair_value_range": {
-    "low": 340.08,
-    "high": 417.18
+    "low": 330.62,
+    "high": 447.53
   },
-  "midpoint": 378.63,
-  "upside_to_midpoint_pct": -1.24,
+  "midpoint": 389.07,
+  "upside_to_midpoint_pct": 1.48,
   "verdict": "fair",
   "rsi_note": "RSI 48.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 375.35,
+      "high": 375.35
+    },
+    "pe_multiple": {
+      "low": 326.94,
+      "high": 598.01
+    },
+    "peg": {
+      "low": 38.16,
+      "high": 46.64
+    },
+    "dcf": {
+      "low": 485.56,
+      "high": 656.94
+    },
     "bollinger": {
       "low": 357.0857,
       "high": 399.1508
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 30.2865,
+    "bvps": 206.747,
+    "fcf_per_share": 36.97,
     "dividend_per_share": 7.28,
     "revenue_growth_pct": 1.4,
     "current_pe": 12.7,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "RMD",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 241.81,
   "fair_value_range": {
-    "low": 161.7,
-    "high": 197.28
+    "low": 160.87,
+    "high": 196.98
   },
-  "midpoint": 179.49,
-  "upside_to_midpoint_pct": -25.77,
+  "midpoint": 178.93,
+  "upside_to_midpoint_pct": -26.01,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.9 — 중립",
   "methods": {
@@ -16,8 +16,8 @@
       "high": 112.27
     },
     "pe_multiple": {
-      "low": 206.05,
-      "high": 268.12
+      "low": 202.11,
+      "high": 266.66
     },
     "peg": {
       "low": 70.34,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 13.24681,
+    "eps": 13.2468,
     "bvps": 42.29,
     "fcf_per_share": 9.24,
     "dividend_per_share": 2.66,
     "revenue_growth_pct": 5.9,
     "current_pe": 18.3,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

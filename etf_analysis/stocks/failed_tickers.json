@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "count": 1,
   "failures": {
-    "VYLR": "insufficient_history (58행 < 60일)"
+    "VYLR": "insufficient_history (59행 < 60일)"
   }
 }

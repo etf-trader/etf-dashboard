@@ -1,19 +1,35 @@
 {
   "ticker": "CVX",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 208.5,
   "fair_value_range": {
-    "low": 156.03,
-    "high": 193.85
+    "low": 224.92,
+    "high": 282.08
   },
-  "midpoint": 174.94,
-  "upside_to_midpoint_pct": -16.1,
-  "verdict": "overvalued",
+  "midpoint": 253.5,
+  "upside_to_midpoint_pct": 21.58,
+  "verdict": "undervalued",
   "rsi_note": "RSI 45.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 190.84,
+      "high": 190.84
+    },
+    "pe_multiple": {
+      "low": 165.78,
+      "high": 228.84
+    },
+    "peg": {
+      "low": 509.04,
+      "high": 622.16
+    },
     "ddm": {
       "low": 106.52,
       "high": 130.2
+    },
+    "dcf": {
+      "low": 264.35,
+      "high": 357.65
     },
     "bollinger": {
       "low": 191.3933,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 16.2529,
+    "bvps": 99.591,
+    "fcf_per_share": 13.35,
     "dividend_per_share": 7.51,
     "revenue_growth_pct": 34.8,
     "current_pe": 12.8,
-    "sector_median_pe": 12.5
+    "sector_median_pe": 12.0
   }
 }

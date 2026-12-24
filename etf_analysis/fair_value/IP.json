@@ -1,19 +1,35 @@
 {
   "ticker": "IP",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 29.55,
   "fair_value_range": {
-    "low": 31.54,
-    "high": 37.9
+    "low": 30.44,
+    "high": 41.01
   },
-  "midpoint": 34.72,
-  "upside_to_midpoint_pct": 17.49,
+  "midpoint": 35.72,
+  "upside_to_midpoint_pct": 20.88,
   "verdict": "undervalued",
   "rsi_note": "RSI 34.7 — 중립",
   "methods": {
     "graham": {
       "low": 37.35,
       "high": 37.35
+    },
+    "pe_multiple": {
+      "low": 25.04,
+      "high": 45.6
+    },
+    "peg": {
+      "low": 2.25,
+      "high": 2.75
+    },
+    "ddm": {
+      "low": 26.42,
+      "high": 32.3
+    },
+    "dcf": {
+      "low": 54.95,
+      "high": 74.35
     },
     "bollinger": {
       "low": 27.6264,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.49702,
+    "eps": 2.497,
     "bvps": 24.827,
     "fcf_per_share": 4.33,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": null,
-    "sector_median_pe": null
+    "dividend_per_share": 1.86,
+    "revenue_growth_pct": -0.4,
+    "current_pe": 11.8,
+    "sector_median_pe": 16.6
   }
 }

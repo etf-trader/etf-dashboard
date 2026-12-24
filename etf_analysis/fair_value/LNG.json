@@ -1,16 +1,32 @@
 {
   "ticker": "LNG",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 309.48,
   "fair_value_range": {
-    "low": 252.67,
-    "high": 325.37
+    "low": 295.02,
+    "high": 377.83
   },
-  "midpoint": 289.02,
-  "upside_to_midpoint_pct": -6.61,
+  "midpoint": 336.42,
+  "upside_to_midpoint_pct": 8.71,
   "verdict": "fair",
   "rsi_note": "RSI 39.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 128.62,
+      "high": 128.62
+    },
+    "pe_multiple": {
+      "low": 234.66,
+      "high": 341.63
+    },
+    "peg": {
+      "low": 826.13,
+      "high": 1009.71
+    },
+    "dcf": {
+      "low": 174.33,
+      "high": 235.86
+    },
     "bollinger": {
       "low": 296.9606,
       "high": 331.0444
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 23.0055,
+    "bvps": 31.96,
+    "fcf_per_share": 8.8,
     "dividend_per_share": 2.48,
     "revenue_growth_pct": 39.9,
     "current_pe": 13.5,
-    "sector_median_pe": 12.5
+    "sector_median_pe": 12.0
   }
 }

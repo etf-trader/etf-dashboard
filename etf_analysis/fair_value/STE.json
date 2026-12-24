@@ -1,13 +1,13 @@
 {
   "ticker": "STE",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 250.5,
   "fair_value_range": {
-    "low": 168.53,
+    "low": 167.53,
     "high": 210.95
   },
-  "midpoint": 189.74,
-  "upside_to_midpoint_pct": -24.26,
+  "midpoint": 189.24,
+  "upside_to_midpoint_pct": -24.46,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.0 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 145.03
     },
     "pe_multiple": {
-      "low": 195.62,
+      "low": 190.83,
       "high": 275.17
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 12.50752,
+    "eps": 12.5075,
     "bvps": 74.74,
     "fcf_per_share": 8.47,
     "dividend_per_share": 2.76,
     "revenue_growth_pct": 8.8,
     "current_pe": 20.0,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

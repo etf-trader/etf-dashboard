@@ -1,16 +1,28 @@
 {
   "ticker": "WFC",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 79.41,
   "fair_value_range": {
-    "low": 75.03,
-    "high": 87.38
+    "low": 65.02,
+    "high": 80.82
   },
-  "midpoint": 81.21,
-  "upside_to_midpoint_pct": 2.26,
+  "midpoint": 72.92,
+  "upside_to_midpoint_pct": -8.17,
   "verdict": "fair",
   "rsi_note": "RSI 44.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 97.48,
+      "high": 97.48
+    },
+    "pe_multiple": {
+      "low": 67.24,
+      "high": 108.11
+    },
+    "peg": {
+      "low": 7.19,
+      "high": 8.79
+    },
     "bollinger": {
       "low": 73.1657,
       "high": 84.1713
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 7.9902,
+    "bvps": 52.858,
     "fcf_per_share": null,
     "dividend_per_share": 2.06,
     "revenue_growth_pct": 0.4,
     "current_pe": 9.9,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

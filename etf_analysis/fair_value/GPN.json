@@ -1,13 +1,13 @@
 {
   "ticker": "GPN",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 89.46,
   "fair_value_range": {
     "low": 231.0,
-    "high": 342.04
+    "high": 340.57
   },
-  "midpoint": 286.52,
-  "upside_to_midpoint_pct": 220.28,
+  "midpoint": 285.79,
+  "upside_to_midpoint_pct": 219.46,
   "verdict": "undervalued",
   "rsi_note": "RSI 30.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 75.68,
-      "high": 364.15
+      "high": 356.13
     },
     "peg": {
       "low": 582.77,
@@ -45,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 16.18789,
+    "eps": 16.1879,
     "bvps": 87.452,
     "fcf_per_share": 28.22,
     "dividend_per_share": 1.07,
     "revenue_growth_pct": 63.7,
     "current_pe": 5.5,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

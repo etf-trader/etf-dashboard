@@ -1,16 +1,28 @@
 {
   "ticker": "BNY",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 141.28,
   "fair_value_range": {
-    "low": 130.4,
-    "high": 154.13
+    "low": 118.25,
+    "high": 143.91
   },
-  "midpoint": 142.27,
-  "upside_to_midpoint_pct": 0.7,
+  "midpoint": 131.08,
+  "upside_to_midpoint_pct": -7.22,
   "verdict": "fair",
   "rsi_note": "RSI 39.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 116.84,
+      "high": 116.84
+    },
+    "pe_multiple": {
+      "low": 108.56,
+      "high": 155.34
+    },
+    "peg": {
+      "low": 107.48,
+      "high": 131.36
+    },
     "bollinger": {
       "low": 132.2955,
       "high": 153.5135
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 10.384,
+    "bvps": 58.428,
     "fcf_per_share": null,
     "dividend_per_share": 2.4,
     "revenue_growth_pct": 11.5,
     "current_pe": 13.6,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

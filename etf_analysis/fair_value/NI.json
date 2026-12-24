@@ -1,13 +1,13 @@
 {
   "ticker": "NI",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 43.18,
   "fair_value_range": {
-    "low": 30.0,
+    "low": 30.04,
     "high": 35.96
   },
-  "midpoint": 32.98,
-  "upside_to_midpoint_pct": -23.62,
+  "midpoint": 33.0,
+  "upside_to_midpoint_pct": -23.57,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.1 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 31.85
     },
     "pe_multiple": {
-      "low": 33.41,
+      "low": 33.6,
       "high": 47.46
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.25876,
+    "eps": 2.2588,
     "bvps": 19.957,
     "fcf_per_share": -4.64,
     "dividend_per_share": 1.21,
     "revenue_growth_pct": 6.0,
     "current_pe": 19.1,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

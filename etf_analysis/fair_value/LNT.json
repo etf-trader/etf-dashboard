@@ -1,13 +1,13 @@
 {
   "ticker": "LNT",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 70.4,
   "fair_value_range": {
-    "low": 49.01,
+    "low": 49.08,
     "high": 58.78
   },
-  "midpoint": 53.9,
-  "upside_to_midpoint_pct": -23.44,
+  "midpoint": 53.93,
+  "upside_to_midpoint_pct": -23.39,
   "verdict": "overvalued",
   "rsi_note": "RSI 26.0 — 단기 과매도권",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 49.97
     },
     "pe_multiple": {
-      "low": 54.51,
+      "low": 54.83,
       "high": 77.44
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 3.68582,
+    "eps": 3.6858,
     "bvps": 30.105,
     "fcf_per_share": -5.89,
     "dividend_per_share": 2.18,
     "revenue_growth_pct": 6.2,
     "current_pe": 19.1,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

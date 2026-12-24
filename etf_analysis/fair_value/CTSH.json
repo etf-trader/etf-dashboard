@@ -1,13 +1,13 @@
 {
   "ticker": "CTSH",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 59.72,
   "fair_value_range": {
     "low": 53.38,
-    "high": 77.72
+    "high": 76.57
   },
-  "midpoint": 65.55,
-  "upside_to_midpoint_pct": 9.75,
+  "midpoint": 64.97,
+  "upside_to_midpoint_pct": 8.79,
   "verdict": "fair",
   "rsi_note": "RSI 31.6 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 50.69,
-      "high": 116.01
+      "high": 110.49
     },
     "peg": {
       "low": 25.99,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 6.27763,
+    "eps": 6.2776,
     "bvps": 32.871,
     "fcf_per_share": 4.65,
     "dividend_per_share": 1.37,
     "revenue_growth_pct": 4.6,
     "current_pe": 9.5,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

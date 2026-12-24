@@ -1,16 +1,32 @@
 {
   "ticker": "MSI",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 564.58,
   "fair_value_range": {
-    "low": 448.31,
-    "high": 567.45
+    "low": 273.03,
+    "high": 403.66
   },
-  "midpoint": 507.88,
-  "upside_to_midpoint_pct": -10.04,
-  "verdict": "fair",
+  "midpoint": 338.35,
+  "upside_to_midpoint_pct": -40.07,
+  "verdict": "overvalued",
   "rsi_note": "RSI 50.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 90.31,
+      "high": 90.31
+    },
+    "pe_multiple": {
+      "low": 265.87,
+      "high": 621.47
+    },
+    "peg": {
+      "low": 214.65,
+      "high": 262.35
+    },
+    "dcf": {
+      "low": 183.85,
+      "high": 248.73
+    },
     "bollinger": {
       "low": 534.813,
       "high": 569.9695
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 19.5491,
+    "bvps": 18.544,
+    "fcf_per_share": 11.53,
     "dividend_per_share": 5.65,
     "revenue_growth_pct": 12.2,
     "current_pe": 28.9,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

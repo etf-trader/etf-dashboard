@@ -1,13 +1,13 @@
 {
   "ticker": "TWLO",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 174.3,
   "fair_value_range": {
-    "low": 122.53,
+    "low": 121.56,
     "high": 183.67
   },
-  "midpoint": 153.1,
-  "upside_to_midpoint_pct": -12.16,
+  "midpoint": 152.62,
+  "upside_to_midpoint_pct": -12.44,
   "verdict": "fair",
   "rsi_note": "RSI 36.9 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 95.69
     },
     "pe_multiple": {
-      "low": 98.06,
+      "low": 93.39,
       "high": 191.86
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 6.86703,
+    "eps": 6.867,
     "bvps": 59.261,
     "fcf_per_share": 6.97,
     "dividend_per_share": null,
     "revenue_growth_pct": 19.9,
     "current_pe": 25.4,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "EIX",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 64.36,
   "fair_value_range": {
     "low": 52.06,
-    "high": 74.98
+    "high": 75.17
   },
-  "midpoint": 63.52,
-  "upside_to_midpoint_pct": -1.31,
+  "midpoint": 63.61,
+  "upside_to_midpoint_pct": -1.16,
   "verdict": "fair",
   "rsi_note": "RSI 50.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 54.65,
-      "high": 124.29
+      "high": 125.01
     },
     "peg": {
       "low": 5.84,
@@ -37,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": 6.49392,
+    "eps": 6.4939,
     "bvps": 46.275,
     "fcf_per_share": -0.46,
     "dividend_per_share": 3.8,
     "revenue_growth_pct": -15.0,
     "current_pe": 9.9,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

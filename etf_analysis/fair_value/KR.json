@@ -1,13 +1,13 @@
 {
   "ticker": "KR",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 68.28,
   "fair_value_range": {
     "low": 48.79,
-    "high": 67.39
+    "high": 65.0
   },
-  "midpoint": 58.09,
-  "upside_to_midpoint_pct": -14.92,
+  "midpoint": 56.89,
+  "upside_to_midpoint_pct": -16.68,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.8 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 57.99,
-      "high": 110.16
+      "high": 98.66
     },
     "peg": {
       "low": 14.86,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 5.50225,
+    "eps": 5.5023,
     "bvps": 9.448,
     "fcf_per_share": 4.04,
     "dividend_per_share": 1.57,
     "revenue_growth_pct": 3.0,
     "current_pe": 12.4,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

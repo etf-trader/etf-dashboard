@@ -1,16 +1,32 @@
 {
   "ticker": "KLAC",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 140.57,
   "fair_value_range": {
-    "low": 128.41,
-    "high": 203.63
+    "low": 97.92,
+    "high": 141.87
   },
-  "midpoint": 166.02,
-  "upside_to_midpoint_pct": 18.1,
+  "midpoint": 119.89,
+  "upside_to_midpoint_pct": -14.71,
   "verdict": "fair",
   "rsi_note": "RSI 41.2 — 중립",
   "methods": {
+    "graham": {
+      "low": 28.3,
+      "high": 28.3
+    },
+    "pe_multiple": {
+      "low": 96.7,
+      "high": 154.86
+    },
+    "peg": {
+      "low": 184.93,
+      "high": 226.03
+    },
+    "dcf": {
+      "low": 42.81,
+      "high": 57.91
+    },
     "bollinger": {
       "low": 130.2762,
       "high": 155.8718
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 7.1101,
+    "bvps": 5.005,
+    "fcf_per_share": 2.16,
     "dividend_per_share": 0.84,
     "revenue_growth_pct": 28.9,
     "current_pe": 19.8,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

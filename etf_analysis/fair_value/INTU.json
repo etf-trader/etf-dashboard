@@ -1,16 +1,32 @@
 {
   "ticker": "INTU",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 279.0,
   "fair_value_range": {
-    "low": 263.73,
-    "high": 415.76
+    "low": 284.24,
+    "high": 415.57
   },
-  "midpoint": 339.74,
-  "upside_to_midpoint_pct": 21.77,
-  "verdict": "fair",
+  "midpoint": 349.9,
+  "upside_to_midpoint_pct": 25.41,
+  "verdict": "undervalued",
   "rsi_note": "RSI 57.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 200.42,
+      "high": 200.42
+    },
+    "pe_multiple": {
+      "low": 237.77,
+      "high": 455.86
+    },
+    "peg": {
+      "low": 282.07,
+      "high": 344.75
+    },
+    "dcf": {
+      "low": 418.1,
+      "high": 565.66
+    },
     "bollinger": {
       "low": 268.0207,
       "high": 283.5633
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 25.9014,
+    "bvps": 68.928,
+    "fcf_per_share": 26.26,
     "dividend_per_share": 5.58,
     "revenue_growth_pct": 12.1,
     "current_pe": 10.8,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

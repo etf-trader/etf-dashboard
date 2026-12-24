@@ -1,19 +1,31 @@
 {
   "ticker": "FSLR",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 150.71,
   "fair_value_range": {
-    "low": 168.71,
-    "high": 223.0
+    "low": 118.54,
+    "high": 206.4
   },
-  "midpoint": 195.86,
-  "upside_to_midpoint_pct": 29.96,
-  "verdict": "undervalued",
+  "midpoint": 162.47,
+  "upside_to_midpoint_pct": 7.81,
+  "verdict": "fair",
   "rsi_note": "RSI 47.1 — 중립",
   "methods": {
     "graham": {
       "low": 229.39,
       "high": 229.39
+    },
+    "pe_multiple": {
+      "low": 127.64,
+      "high": 406.59
+    },
+    "peg": {
+      "low": 20.79,
+      "high": 25.41
+    },
+    "dcf": {
+      "low": 67.6,
+      "high": 91.46
     },
     "bollinger": {
       "low": 138.4888,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 23.10172,
+    "eps": 23.1017,
     "bvps": 101.234,
     "fcf_per_share": 6.4,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 8.762209,
-    "sector_median_pe": null
+    "revenue_growth_pct": -22.8,
+    "current_pe": 6.5,
+    "sector_median_pe": 16.0
   }
 }

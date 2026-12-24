@@ -1,19 +1,35 @@
 {
   "ticker": "UNH",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 346.31,
   "fair_value_range": {
-    "low": 259.89,
-    "high": 321.06
+    "low": 256.18,
+    "high": 336.23
   },
-  "midpoint": 290.47,
-  "upside_to_midpoint_pct": -16.12,
+  "midpoint": 296.21,
+  "upside_to_midpoint_pct": -14.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 35.8 — 중립",
   "methods": {
+    "graham": {
+      "low": 241.29,
+      "high": 241.29
+    },
+    "pe_multiple": {
+      "low": 295.31,
+      "high": 466.66
+    },
+    "peg": {
+      "low": 21.27,
+      "high": 25.99
+    },
     "ddm": {
       "low": 132.7,
       "high": 162.19
+    },
+    "dcf": {
+      "low": 375.7,
+      "high": 508.3
     },
     "bollinger": {
       "low": 334.1841,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 23.6342,
+    "bvps": 109.482,
+    "fcf_per_share": 29.58,
     "dividend_per_share": 9.35,
     "revenue_growth_pct": -0.4,
     "current_pe": 14.7,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

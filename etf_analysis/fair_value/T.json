@@ -1,19 +1,35 @@
 {
   "ticker": "T",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 24.18,
   "fair_value_range": {
-    "low": 20.03,
-    "high": 23.7
+    "low": 21.36,
+    "high": 28.67
   },
-  "midpoint": 21.87,
-  "upside_to_midpoint_pct": -9.57,
-  "verdict": "overvalued",
+  "midpoint": 25.02,
+  "upside_to_midpoint_pct": 3.46,
+  "verdict": "fair",
   "rsi_note": "RSI 70.2 — 단기 과매수권",
   "methods": {
+    "graham": {
+      "low": 30.36,
+      "high": 30.36
+    },
+    "pe_multiple": {
+      "low": 20.51,
+      "high": 41.95
+    },
+    "peg": {
+      "low": 12.38,
+      "high": 15.13
+    },
     "ddm": {
       "low": 16.81,
       "high": 20.55
+    },
+    "dcf": {
+      "low": 25.05,
+      "high": 33.89
     },
     "bollinger": {
       "low": 21.9303,
@@ -29,9 +45,9 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.5945,
+    "bvps": 15.792,
+    "fcf_per_share": 1.78,
     "dividend_per_share": 1.18,
     "revenue_growth_pct": 5.3,
     "current_pe": 9.3,

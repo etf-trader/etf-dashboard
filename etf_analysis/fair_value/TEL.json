@@ -1,16 +1,32 @@
 {
   "ticker": "TEL",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 218.13,
   "fair_value_range": {
-    "low": 201.16,
-    "high": 225.95
+    "low": 166.08,
+    "high": 204.7
   },
-  "midpoint": 213.56,
-  "upside_to_midpoint_pct": -2.1,
-  "verdict": "fair",
+  "midpoint": 185.39,
+  "upside_to_midpoint_pct": -15.01,
+  "verdict": "overvalued",
   "rsi_note": "RSI 51.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 126.84,
+      "high": 126.84
+    },
+    "pe_multiple": {
+      "low": 185.38,
+      "high": 266.56
+    },
+    "peg": {
+      "low": 162.21,
+      "high": 198.25
+    },
+    "dcf": {
+      "low": 124.08,
+      "high": 167.88
+    },
     "bollinger": {
       "low": 199.1666,
       "high": 224.1734
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 15.1457,
+    "bvps": 47.21,
+    "fcf_per_share": 7.82,
     "dividend_per_share": 3.27,
     "revenue_growth_pct": 11.9,
     "current_pe": 14.4,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

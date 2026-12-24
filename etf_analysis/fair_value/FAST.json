@@ -1,19 +1,35 @@
 {
   "ticker": "FAST",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 52.06,
   "fair_value_range": {
-    "low": 36.66,
-    "high": 42.98
+    "low": 24.91,
+    "high": 34.84
   },
-  "midpoint": 39.82,
-  "upside_to_midpoint_pct": -23.51,
+  "midpoint": 29.87,
+  "upside_to_midpoint_pct": -42.62,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 10.74,
+      "high": 10.74
+    },
+    "pe_multiple": {
+      "low": 24.11,
+      "high": 57.25
+    },
+    "peg": {
+      "low": 19.78,
+      "high": 24.18
+    },
     "ddm": {
       "low": 14.78,
       "high": 18.06
+    },
+    "dcf": {
+      "low": 13.49,
+      "high": 18.25
     },
     "bollinger": {
       "low": 50.6786,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 1.4182,
+    "bvps": 3.617,
+    "fcf_per_share": 0.8,
     "dividend_per_share": 1.04,
     "revenue_growth_pct": 15.5,
     "current_pe": 36.7,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

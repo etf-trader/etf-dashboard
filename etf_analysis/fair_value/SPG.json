@@ -1,19 +1,35 @@
 {
   "ticker": "SPG",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 222.38,
   "fair_value_range": {
-    "low": 177.48,
-    "high": 211.51
+    "low": 145.69,
+    "high": 184.04
   },
-  "midpoint": 194.5,
-  "upside_to_midpoint_pct": -12.54,
+  "midpoint": 164.86,
+  "upside_to_midpoint_pct": -25.86,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.3 — 중립",
   "methods": {
+    "graham": {
+      "low": 44.32,
+      "high": 44.32
+    },
+    "pe_multiple": {
+      "low": 189.31,
+      "high": 263.37
+    },
+    "peg": {
+      "low": 83.31,
+      "high": 101.83
+    },
     "ddm": {
       "low": 132.55,
       "high": 162.01
+    },
+    "dcf": {
+      "low": 143.41,
+      "high": 194.03
     },
     "bollinger": {
       "low": 217.3587,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 6.96,
+    "bvps": 12.544,
+    "fcf_per_share": 8.82,
     "dividend_per_share": 9.34,
     "revenue_growth_pct": 13.3,
     "current_pe": 32.0,
-    "sector_median_pe": 34.3
+    "sector_median_pe": 34.4
   }
 }

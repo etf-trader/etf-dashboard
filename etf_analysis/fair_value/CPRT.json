@@ -1,13 +1,13 @@
 {
   "ticker": "CPRT",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 33.83,
   "fair_value_range": {
     "low": 20.9,
-    "high": 26.79
+    "high": 26.61
   },
-  "midpoint": 23.84,
-  "upside_to_midpoint_pct": -29.52,
+  "midpoint": 23.75,
+  "upside_to_midpoint_pct": -29.79,
   "verdict": "overvalued",
   "rsi_note": "RSI 92.6 — 단기 과매수권",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 28.81,
-      "high": 39.51
+      "high": 38.64
     },
     "peg": {
       "low": 7.59,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 1.75635,
+    "eps": 1.7564,
     "bvps": 9.701,
     "fcf_per_share": 0.89,
     "dividend_per_share": null,
     "revenue_growth_pct": 4.8,
     "current_pe": 19.3,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

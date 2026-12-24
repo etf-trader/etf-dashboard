@@ -1,19 +1,31 @@
 {
   "ticker": "APA",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 41.57,
   "fair_value_range": {
-    "low": 39.16,
-    "high": 50.09
+    "low": 72.92,
+    "high": 100.12
   },
-  "midpoint": 44.62,
-  "upside_to_midpoint_pct": 7.34,
-  "verdict": "fair",
+  "midpoint": 86.52,
+  "upside_to_midpoint_pct": 108.13,
+  "verdict": "undervalued",
   "rsi_note": "RSI 34.9 — 중립",
   "methods": {
     "graham": {
       "low": 51.85,
       "high": 51.85
+    },
+    "pe_multiple": {
+      "low": 35.1,
+      "high": 74.68
+    },
+    "peg": {
+      "low": 160.38,
+      "high": 196.02
+    },
+    "dcf": {
+      "low": 124.46,
+      "high": 168.38
     },
     "bollinger": {
       "low": 36.6102,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 5.65719,
+    "eps": 5.6572,
     "bvps": 21.124,
     "fcf_per_share": 6.29,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 6.7593493,
-    "sector_median_pe": null
+    "dividend_per_share": 1.04,
+    "revenue_growth_pct": 31.5,
+    "current_pe": 7.3,
+    "sector_median_pe": 12.0
   }
 }

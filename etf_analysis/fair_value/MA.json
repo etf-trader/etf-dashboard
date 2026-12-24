@@ -1,16 +1,32 @@
 {
   "ticker": "MA",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 673.37,
   "fair_value_range": {
-    "low": 561.72,
-    "high": 679.47
+    "low": 337.48,
+    "high": 509.34
   },
-  "midpoint": 620.59,
-  "upside_to_midpoint_pct": -7.84,
-  "verdict": "fair",
+  "midpoint": 423.41,
+  "upside_to_midpoint_pct": -37.12,
+  "verdict": "overvalued",
   "rsi_note": "RSI 54.0 — 중립",
   "methods": {
+    "graham": {
+      "low": 63.56,
+      "high": 63.56
+    },
+    "pe_multiple": {
+      "low": 242.43,
+      "high": 739.69
+    },
+    "peg": {
+      "low": 292.17,
+      "high": 357.09
+    },
+    "dcf": {
+      "low": 316.45,
+      "high": 428.14
+    },
     "bollinger": {
       "low": 641.167,
       "high": 684.286
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 23.1877,
+    "bvps": 7.743,
+    "fcf_per_share": 19.23,
     "dividend_per_share": 4.04,
     "revenue_growth_pct": 14.0,
     "current_pe": 29.0,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

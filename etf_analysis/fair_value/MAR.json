@@ -1,16 +1,28 @@
 {
   "ticker": "MAR",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 399.05,
   "fair_value_range": {
-    "low": 353.26,
-    "high": 431.96
+    "low": 232.81,
+    "high": 339.52
   },
-  "midpoint": 392.61,
-  "upside_to_midpoint_pct": -1.61,
-  "verdict": "fair",
+  "midpoint": 286.16,
+  "upside_to_midpoint_pct": -28.29,
+  "verdict": "overvalued",
   "rsi_note": "RSI 28.3 — 단기 과매도권",
   "methods": {
+    "pe_multiple": {
+      "low": 191.02,
+      "high": 439.3
+    },
+    "peg": {
+      "low": 137.67,
+      "high": 168.27
+    },
+    "dcf": {
+      "low": 161.36,
+      "high": 218.32
+    },
     "bollinger": {
       "low": 389.777,
       "high": 439.018
@@ -25,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 13.5376,
+    "bvps": -19.675,
+    "fcf_per_share": 10.28,
     "dividend_per_share": 2.79,
     "revenue_growth_pct": 11.3,
     "current_pe": 29.5,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

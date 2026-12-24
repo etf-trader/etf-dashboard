@@ -1,19 +1,35 @@
 {
   "ticker": "SLB",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 46.38,
   "fair_value_range": {
-    "low": 34.51,
-    "high": 43.5
+    "low": 30.87,
+    "high": 40.33
   },
-  "midpoint": 39.0,
-  "upside_to_midpoint_pct": -15.9,
+  "midpoint": 35.6,
+  "upside_to_midpoint_pct": -23.24,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 34.96,
+      "high": 34.96
+    },
+    "pe_multiple": {
+      "low": 31.4,
+      "high": 51.13
+    },
+    "peg": {
+      "low": 16.07,
+      "high": 19.64
+    },
     "ddm": {
       "low": 17.78,
       "high": 21.73
+    },
+    "dcf": {
+      "low": 29.69,
+      "high": 40.17
     },
     "bollinger": {
       "low": 41.2833,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 3.0782,
+    "bvps": 17.649,
+    "fcf_per_share": 2.09,
     "dividend_per_share": 1.25,
     "revenue_growth_pct": 5.8,
     "current_pe": 15.1,
-    "sector_median_pe": 12.5
+    "sector_median_pe": 12.0
   }
 }

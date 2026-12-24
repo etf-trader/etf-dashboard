@@ -1,16 +1,32 @@
 {
   "ticker": "CSX",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 49.09,
   "fair_value_range": {
-    "low": 42.93,
-    "high": 52.55
+    "low": 32.14,
+    "high": 40.33
   },
-  "midpoint": 47.74,
-  "upside_to_midpoint_pct": -2.75,
-  "verdict": "fair",
+  "midpoint": 36.23,
+  "upside_to_midpoint_pct": -26.19,
+  "verdict": "overvalued",
   "rsi_note": "RSI 28.9 — 단기 과매도권",
   "methods": {
+    "graham": {
+      "low": 20.31,
+      "high": 20.31
+    },
+    "pe_multiple": {
+      "low": 39.96,
+      "high": 54.03
+    },
+    "peg": {
+      "low": 25.38,
+      "high": 31.02
+    },
+    "dcf": {
+      "low": 20.88,
+      "high": 28.24
+    },
     "bollinger": {
       "low": 45.6934,
       "high": 53.7666
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.3503,
+    "bvps": 7.804,
+    "fcf_per_share": 1.31,
     "dividend_per_share": 0.59,
     "revenue_growth_pct": 12.0,
     "current_pe": 20.9,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

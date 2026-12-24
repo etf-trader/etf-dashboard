@@ -1,19 +1,27 @@
 {
   "ticker": "ECHO",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 103.05,
   "fair_value_range": {
-    "low": 106.87,
-    "high": 124.56
+    "low": 85.74,
+    "high": 146.28
   },
-  "midpoint": 115.71,
-  "upside_to_midpoint_pct": 12.29,
-  "verdict": "undervalued",
+  "midpoint": 116.01,
+  "upside_to_midpoint_pct": 12.57,
+  "verdict": "fair",
   "rsi_note": "RSI 69.7 — 중립",
   "methods": {
     "graham": {
       "low": 150.0,
       "high": 150.0
+    },
+    "pe_multiple": {
+      "low": 87.53,
+      "high": 277.53
+    },
+    "peg": {
+      "low": 15.44,
+      "high": 18.88
     },
     "bollinger": {
       "low": 86.0621,
@@ -29,12 +37,12 @@
     }
   },
   "inputs_used": {
-    "eps": 17.16333,
+    "eps": 17.1633,
     "bvps": 58.262,
     "fcf_per_share": -14.28,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 3.7364032,
-    "sector_median_pe": null
+    "revenue_growth_pct": -68.8,
+    "current_pe": 6.0,
+    "sector_median_pe": 14.7
   }
 }

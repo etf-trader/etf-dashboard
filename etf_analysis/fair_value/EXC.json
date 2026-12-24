@@ -1,16 +1,28 @@
 {
   "ticker": "EXC",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 43.69,
   "fair_value_range": {
-    "low": 36.2,
-    "high": 41.57
+    "low": 36.01,
+    "high": 44.09
   },
-  "midpoint": 38.89,
-  "upside_to_midpoint_pct": -11.0,
-  "verdict": "overvalued",
+  "midpoint": 40.05,
+  "upside_to_midpoint_pct": -8.34,
+  "verdict": "fair",
   "rsi_note": "RSI 24.9 — 단기 과매도권",
   "methods": {
+    "graham": {
+      "low": 44.5,
+      "high": 44.5
+    },
+    "pe_multiple": {
+      "low": 37.25,
+      "high": 58.18
+    },
+    "peg": {
+      "low": 25.02,
+      "high": 30.58
+    },
     "ddm": {
       "low": 24.18,
       "high": 29.56
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 3.0221,
+    "bvps": 29.116,
+    "fcf_per_share": -3.18,
     "dividend_per_share": 1.7,
     "revenue_growth_pct": 9.2,
     "current_pe": 14.5,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

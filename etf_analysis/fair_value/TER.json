@@ -1,13 +1,13 @@
 {
   "ticker": "TER",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 226.39,
   "fair_value_range": {
-    "low": 184.02,
+    "low": 182.3,
     "high": 269.76
   },
-  "midpoint": 226.89,
-  "upside_to_midpoint_pct": 0.22,
+  "midpoint": 226.03,
+  "upside_to_midpoint_pct": -0.16,
   "verdict": "fair",
   "rsi_note": "RSI 40.6 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 80.39
     },
     "pe_multiple": {
-      "low": 173.65,
+      "low": 165.38,
       "high": 248.8
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 12.16034,
+    "eps": 12.1603,
     "bvps": 23.618,
     "fcf_per_share": 3.85,
     "dividend_per_share": 0.45,
     "revenue_growth_pct": 69.8,
     "current_pe": 18.6,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

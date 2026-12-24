@@ -1,19 +1,35 @@
 {
   "ticker": "EMR",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 164.4,
   "fair_value_range": {
-    "low": 108.94,
-    "high": 129.12
+    "low": 101.92,
+    "high": 125.58
   },
-  "midpoint": 119.03,
-  "upside_to_midpoint_pct": -27.6,
+  "midpoint": 113.75,
+  "upside_to_midpoint_pct": -30.81,
   "verdict": "overvalued",
   "rsi_note": "RSI 43.3 — 중립",
   "methods": {
+    "graham": {
+      "low": 82.18,
+      "high": 82.18
+    },
+    "pe_multiple": {
+      "low": 137.12,
+      "high": 180.99
+    },
+    "peg": {
+      "low": 51.54,
+      "high": 63.0
+    },
     "ddm": {
       "low": 35.0,
       "high": 42.78
+    },
+    "dcf": {
+      "low": 98.51,
+      "high": 133.27
     },
     "bollinger": {
       "low": 150.2134,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 8.0657,
+    "bvps": 37.215,
+    "fcf_per_share": 6.76,
     "dividend_per_share": 2.47,
     "revenue_growth_pct": 7.1,
     "current_pe": 20.4,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

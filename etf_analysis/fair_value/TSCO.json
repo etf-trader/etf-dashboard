@@ -1,19 +1,35 @@
 {
   "ticker": "TSCO",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 35.36,
   "fair_value_range": {
-    "low": 26.73,
-    "high": 34.31
+    "low": 19.17,
+    "high": 24.79
   },
-  "midpoint": 30.52,
-  "upside_to_midpoint_pct": -13.68,
+  "midpoint": 21.98,
+  "upside_to_midpoint_pct": -37.84,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.4 — 중립",
   "methods": {
     "graham": {
       "low": 15.4,
       "high": 15.4
+    },
+    "pe_multiple": {
+      "low": 29.02,
+      "high": 38.91
+    },
+    "peg": {
+      "low": 9.44,
+      "high": 11.54
+    },
+    "ddm": {
+      "low": 13.55,
+      "high": 16.57
+    },
+    "dcf": {
+      "low": 3.43,
+      "high": 4.65
     },
     "bollinger": {
       "low": 32.3889,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.05663,
+    "eps": 2.0566,
     "bvps": 5.123,
     "fcf_per_share": 0.24,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 18.909092,
-    "sector_median_pe": null
+    "dividend_per_share": 0.95,
+    "revenue_growth_pct": 5.1,
+    "current_pe": 17.2,
+    "sector_median_pe": 16.6
   }
 }

@@ -1,16 +1,32 @@
 {
   "ticker": "DE",
-  "generated": "2026-12-24 05:04",
+  "generated": "2026-12-24 05:41",
   "last_close": 638.08,
   "fair_value_range": {
-    "low": 565.73,
-    "high": 679.72
+    "low": 325.0,
+    "high": 420.74
   },
-  "midpoint": 622.73,
-  "upside_to_midpoint_pct": -2.41,
-  "verdict": "fair",
+  "midpoint": 372.87,
+  "upside_to_midpoint_pct": -41.56,
+  "verdict": "overvalued",
   "rsi_note": "RSI 39.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 249.19,
+      "high": 249.19
+    },
+    "pe_multiple": {
+      "low": 447.78,
+      "high": 701.17
+    },
+    "peg": {
+      "low": 23.71,
+      "high": 28.97
+    },
+    "dcf": {
+      "low": 100.55,
+      "high": 136.04
+    },
     "bollinger": {
       "low": 601.3308,
       "high": 679.1422
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 26.34,
+    "bvps": 104.773,
+    "fcf_per_share": 8.2,
     "dividend_per_share": 7.02,
     "revenue_growth_pct": -2.3,
     "current_pe": 24.2,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

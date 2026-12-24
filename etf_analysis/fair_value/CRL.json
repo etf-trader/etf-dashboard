@@ -1,19 +1,31 @@
 {
   "ticker": "CRL",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 352.73,
   "fair_value_range": {
-    "low": 215.51,
-    "high": 293.44
+    "low": 162.29,
+    "high": 245.26
   },
-  "midpoint": 254.48,
-  "upside_to_midpoint_pct": -27.86,
+  "midpoint": 203.78,
+  "upside_to_midpoint_pct": -42.23,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.8 — 중립",
   "methods": {
     "graham": {
       "low": 140.25,
       "high": 140.25
+    },
+    "pe_multiple": {
+      "low": 197.88,
+      "high": 388.05
+    },
+    "peg": {
+      "low": 11.67,
+      "high": 14.27
+    },
+    "dcf": {
+      "low": 113.59,
+      "high": 153.69
     },
     "bollinger": {
       "low": 317.7313,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 12.96959,
+    "eps": 12.9696,
     "bvps": 67.404,
     "fcf_per_share": 9.25,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 383.4022,
-    "sector_median_pe": null
+    "revenue_growth_pct": -2.2,
+    "current_pe": 27.2,
+    "sector_median_pe": 17.95
   }
 }

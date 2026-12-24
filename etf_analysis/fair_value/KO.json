@@ -1,19 +1,35 @@
 {
   "ticker": "KO",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 93.59,
   "fair_value_range": {
-    "low": 65.7,
-    "high": 78.83
+    "low": 43.38,
+    "high": 59.98
   },
-  "midpoint": 72.27,
-  "upside_to_midpoint_pct": -22.78,
+  "midpoint": 51.68,
+  "upside_to_midpoint_pct": -44.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.6 — 중립",
   "methods": {
+    "graham": {
+      "low": 26.28,
+      "high": 26.28
+    },
+    "pe_multiple": {
+      "low": 48.96,
+      "high": 103.0
+    },
+    "peg": {
+      "low": 23.54,
+      "high": 28.77
+    },
     "ddm": {
       "low": 30.55,
       "high": 37.33
+    },
+    "dcf": {
+      "low": 14.81,
+      "high": 20.03
     },
     "bollinger": {
       "low": 91.708,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 3.5336,
+    "bvps": 8.687,
+    "fcf_per_share": 1.01,
     "dividend_per_share": 2.15,
     "revenue_growth_pct": 7.4,
     "current_pe": 26.5,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

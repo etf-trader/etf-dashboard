@@ -1,19 +1,31 @@
 {
   "ticker": "LDOS",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 139.44,
   "fair_value_range": {
-    "low": 115.98,
-    "high": 141.19
+    "low": 105.8,
+    "high": 145.38
   },
-  "midpoint": 128.59,
-  "upside_to_midpoint_pct": -7.78,
+  "midpoint": 125.59,
+  "upside_to_midpoint_pct": -9.93,
   "verdict": "fair",
   "rsi_note": "RSI 48.1 — 중립",
   "methods": {
     "graham": {
-      "low": 106.19,
-      "high": 106.19
+      "low": 106.18,
+      "high": 106.18
+    },
+    "pe_multiple": {
+      "low": 118.56,
+      "high": 208.04
+    },
+    "peg": {
+      "low": 38.3,
+      "high": 46.8
+    },
+    "dcf": {
+      "low": 116.31,
+      "high": 157.37
     },
     "bollinger": {
       "low": 127.9402,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 11.82032,
+    "eps": 11.8203,
     "bvps": 42.395,
     "fcf_per_share": 8.5,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 12.461126,
-    "sector_median_pe": null
+    "dividend_per_share": 1.81,
+    "revenue_growth_pct": 3.6,
+    "current_pe": 11.8,
+    "sector_median_pe": 16.0
   }
 }

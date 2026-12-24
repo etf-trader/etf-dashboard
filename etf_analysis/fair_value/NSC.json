@@ -1,19 +1,35 @@
 {
   "ticker": "NSC",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 329.78,
   "fair_value_range": {
-    "low": 231.67,
-    "high": 264.74
+    "low": 198.02,
+    "high": 244.3
   },
-  "midpoint": 248.21,
-  "upside_to_midpoint_pct": -24.74,
+  "midpoint": 221.16,
+  "upside_to_midpoint_pct": -32.94,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.9 — 중립",
   "methods": {
+    "graham": {
+      "low": 156.21,
+      "high": 156.21
+    },
+    "pe_multiple": {
+      "low": 247.55,
+      "high": 362.0
+    },
+    "peg": {
+      "low": 178.24,
+      "high": 217.84
+    },
     "ddm": {
       "low": 79.57,
       "high": 97.25
+    },
+    "dcf": {
+      "low": 117.78,
+      "high": 159.36
     },
     "bollinger": {
       "low": 308.0234,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 14.5616,
+    "bvps": 74.482,
+    "fcf_per_share": 7.21,
     "dividend_per_share": 5.61,
     "revenue_growth_pct": 13.6,
     "current_pe": 22.6,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

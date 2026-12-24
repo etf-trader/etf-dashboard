@@ -1,27 +1,39 @@
 {
   "ticker": "RDDT",
-  "generated": "2026-12-24 05:08",
-  "last_close": 114.23,
+  "generated": "2026-12-24 05:41",
+  "last_close": 115.46,
   "fair_value_range": {
-    "low": 77.5,
-    "high": 137.89
+    "low": 123.24,
+    "high": 178.58
   },
-  "midpoint": 107.7,
-  "upside_to_midpoint_pct": -5.72,
-  "verdict": "fair",
-  "rsi_note": "RSI 81.9 — 단기 과매수권",
+  "midpoint": 150.91,
+  "upside_to_midpoint_pct": 30.7,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 82.4 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 61.63,
       "high": 61.63
     },
+    "pe_multiple": {
+      "low": 98.24,
+      "high": 147.15
+    },
+    "peg": {
+      "low": 327.62,
+      "high": 400.42
+    },
+    "dcf": {
+      "low": 109.38,
+      "high": 147.98
+    },
     "bollinger": {
-      "low": 85.3427,
-      "high": 111.0703
+      "low": 85.0238,
+      "high": 113.9012
     },
     "ma_band": {
-      "low": 83.98,
-      "high": 172.41
+      "low": 84.44,
+      "high": 171.85
     },
     "52w_range": {
       "low": 85.33,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 9.10039,
+    "eps": 9.1004,
     "bvps": 18.547,
     "fcf_per_share": 5.52,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 23.563265,
-    "sector_median_pe": null
+    "revenue_growth_pct": 53.0,
+    "current_pe": 12.7,
+    "sector_median_pe": 14.7
   }
 }

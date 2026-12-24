@@ -1,13 +1,13 @@
 {
   "ticker": "BRO",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 73.06,
   "fair_value_range": {
-    "low": 56.15,
+    "low": 56.19,
     "high": 72.24
   },
-  "midpoint": 64.2,
-  "upside_to_midpoint_pct": -12.13,
+  "midpoint": 64.22,
+  "upside_to_midpoint_pct": -12.1,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.1 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 64.11
     },
     "pe_multiple": {
-      "low": 49.42,
+      "low": 49.63,
       "high": 80.41
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 4.74668,
+    "eps": 4.7467,
     "bvps": 38.48,
     "fcf_per_share": 3.65,
     "dividend_per_share": 0.66,
     "revenue_growth_pct": 9.7,
     "current_pe": 15.4,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

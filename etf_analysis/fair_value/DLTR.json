@@ -1,13 +1,13 @@
 {
   "ticker": "DLTR",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 148.06,
   "fair_value_range": {
-    "low": 95.28,
+    "low": 92.59,
     "high": 122.61
   },
-  "midpoint": 108.94,
-  "upside_to_midpoint_pct": -26.42,
+  "midpoint": 107.6,
+  "upside_to_midpoint_pct": -27.33,
   "verdict": "overvalued",
   "rsi_note": "RSI 49.6 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 57.91
     },
     "pe_multiple": {
-      "low": 123.64,
+      "low": 110.73,
       "high": 162.64
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 7.99219,
+    "eps": 7.9922,
     "bvps": 18.651,
     "fcf_per_share": 6.22,
     "dividend_per_share": null,
     "revenue_growth_pct": 6.9,
     "current_pe": 18.5,
-    "sector_median_pe": 18.2
+    "sector_median_pe": 16.3
   }
 }

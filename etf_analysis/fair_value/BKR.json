@@ -1,16 +1,32 @@
 {
   "ticker": "BKR",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 48.28,
   "fair_value_range": {
-    "low": 44.54,
-    "high": 58.33
+    "low": 47.47,
+    "high": 64.1
   },
-  "midpoint": 51.43,
-  "upside_to_midpoint_pct": 6.53,
+  "midpoint": 55.78,
+  "upside_to_midpoint_pct": 15.54,
   "verdict": "fair",
   "rsi_note": "RSI 45.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 35.99,
+      "high": 35.99
+    },
+    "pe_multiple": {
+      "low": 28.95,
+      "high": 53.08
+    },
+    "peg": {
+      "low": 37.04,
+      "high": 45.28
+    },
+    "dcf": {
+      "low": 84.9,
+      "high": 114.86
+    },
     "bollinger": {
       "low": 43.924,
       "high": 50.687
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.8385,
+    "bvps": 20.281,
+    "fcf_per_share": 5.12,
     "dividend_per_share": 0.97,
     "revenue_growth_pct": 14.5,
     "current_pe": 17.0,
-    "sector_median_pe": 12.5
+    "sector_median_pe": 12.0
   }
 }

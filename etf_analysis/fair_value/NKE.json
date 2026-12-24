@@ -1,16 +1,28 @@
 {
   "ticker": "NKE",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 33.01,
   "fair_value_range": {
-    "low": 29.37,
-    "high": 40.09
+    "low": 20.84,
+    "high": 30.1
   },
-  "midpoint": 34.73,
-  "upside_to_midpoint_pct": 5.21,
-  "verdict": "fair",
+  "midpoint": 25.47,
+  "upside_to_midpoint_pct": -22.85,
+  "verdict": "overvalued",
   "rsi_note": "RSI 33.7 — 중립",
   "methods": {
+    "graham": {
+      "low": 17.37,
+      "high": 17.37
+    },
+    "pe_multiple": {
+      "low": 18.09,
+      "high": 36.38
+    },
+    "peg": {
+      "low": 1.15,
+      "high": 1.41
+    },
     "ddm": {
       "low": 22.49,
       "high": 27.49
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
+    "eps": 1.2819,
+    "bvps": 10.463,
     "fcf_per_share": null,
     "dividend_per_share": 1.58,
     "revenue_growth_pct": -11.3,
     "current_pe": 25.8,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

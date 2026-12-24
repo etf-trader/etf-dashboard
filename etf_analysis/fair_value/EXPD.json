@@ -1,13 +1,13 @@
 {
   "ticker": "EXPD",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 201.35,
   "fair_value_range": {
-    "low": 169.63,
+    "low": 168.86,
     "high": 210.84
   },
-  "midpoint": 190.23,
-  "upside_to_midpoint_pct": -5.52,
+  "midpoint": 189.85,
+  "upside_to_midpoint_pct": -5.71,
   "verdict": "fair",
   "rsi_note": "RSI 36.8 — 중립",
   "methods": {
@@ -16,7 +16,7 @@
       "high": 62.62
     },
     "pe_multiple": {
-      "low": 167.65,
+      "low": 163.96,
       "high": 221.73
     },
     "peg": {
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 9.64451,
+    "eps": 9.6445,
     "bvps": 18.073,
     "fcf_per_share": 6.11,
     "dividend_per_share": 1.61,
     "revenue_growth_pct": 41.9,
     "current_pe": 20.9,
-    "sector_median_pe": 20.45
+    "sector_median_pe": 20.0
   }
 }

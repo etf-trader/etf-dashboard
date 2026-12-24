@@ -1,6 +1,6 @@
 {
   "ticker": "OMC",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 89.52,
   "fair_value_range": {
     "low": 160.6,
@@ -45,7 +45,7 @@
     }
   },
   "inputs_used": {
-    "eps": 10.95385,
+    "eps": 10.9538,
     "bvps": 36.47,
     "fcf_per_share": 16.84,
     "dividend_per_share": 3.31,

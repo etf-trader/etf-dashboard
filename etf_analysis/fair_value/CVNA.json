@@ -1,16 +1,32 @@
 {
   "ticker": "CVNA",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 81.49,
   "fair_value_range": {
-    "low": 63.55,
-    "high": 84.35
+    "low": 42.52,
+    "high": 64.92
   },
-  "midpoint": 73.95,
-  "upside_to_midpoint_pct": -9.25,
-  "verdict": "fair",
+  "midpoint": 53.72,
+  "upside_to_midpoint_pct": -34.07,
+  "verdict": "overvalued",
   "rsi_note": "RSI 75.3 — 단기 과매수권",
   "methods": {
+    "graham": {
+      "low": 17.05,
+      "high": 17.05
+    },
+    "pe_multiple": {
+      "low": 30.23,
+      "high": 89.54
+    },
+    "peg": {
+      "low": 77.11,
+      "high": 94.25
+    },
+    "dcf": {
+      "low": 17.88,
+      "high": 24.18
+    },
     "bollinger": {
       "low": 67.7421,
       "high": 83.3349
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 2.1421,
+    "bvps": 6.029,
+    "fcf_per_share": 0.9,
     "dividend_per_share": null,
     "revenue_growth_pct": 42.4,
     "current_pe": 38.0,
-    "sector_median_pe": 19.3
+    "sector_median_pe": 16.6
   }
 }

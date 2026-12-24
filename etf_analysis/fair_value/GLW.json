@@ -1,19 +1,35 @@
 {
   "ticker": "GLW",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 109.1,
   "fair_value_range": {
-    "low": 69.75,
-    "high": 120.15
+    "low": 55.8,
+    "high": 89.33
   },
-  "midpoint": 94.95,
-  "upside_to_midpoint_pct": -12.97,
-  "verdict": "fair",
+  "midpoint": 72.56,
+  "upside_to_midpoint_pct": -33.49,
+  "verdict": "overvalued",
   "rsi_note": "RSI 38.4 — 중립",
   "methods": {
+    "graham": {
+      "low": 39.31,
+      "high": 39.31
+    },
+    "pe_multiple": {
+      "low": 61.89,
+      "high": 120.14
+    },
+    "peg": {
+      "low": 75.36,
+      "high": 92.1
+    },
     "ddm": {
       "low": 15.48,
       "high": 18.92
+    },
+    "dcf": {
+      "low": 17.92,
+      "high": 24.24
     },
     "bollinger": {
       "low": 96.247,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 4.5507,
+    "bvps": 15.089,
+    "fcf_per_share": 1.01,
     "dividend_per_share": 1.09,
     "revenue_growth_pct": 18.4,
     "current_pe": 24.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

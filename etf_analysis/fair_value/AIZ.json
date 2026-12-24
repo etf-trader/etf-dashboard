@@ -1,19 +1,31 @@
 {
   "ticker": "AIZ",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 303.78,
   "fair_value_range": {
-    "low": 257.25,
-    "high": 304.46
+    "low": 358.38,
+    "high": 459.24
   },
-  "midpoint": 280.86,
-  "upside_to_midpoint_pct": -7.55,
-  "verdict": "fair",
+  "midpoint": 408.81,
+  "upside_to_midpoint_pct": 34.57,
+  "verdict": "undervalued",
   "rsi_note": "RSI 38.7 — 중립",
   "methods": {
     "graham": {
       "low": 258.99,
       "high": 258.99
+    },
+    "pe_multiple": {
+      "low": 255.73,
+      "high": 333.64
+    },
+    "peg": {
+      "low": 202.53,
+      "high": 247.53
+    },
+    "dcf": {
+      "low": 780.67,
+      "high": 1056.19
     },
     "bollinger": {
       "low": 288.7901,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 24.46013,
+    "eps": 24.4601,
     "bvps": 121.876,
     "fcf_per_share": 51.61,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 14.438212,
-    "sector_median_pe": null
+    "dividend_per_share": 3.95,
+    "revenue_growth_pct": 9.2,
+    "current_pe": 12.4,
+    "sector_median_pe": 12.3
   }
 }

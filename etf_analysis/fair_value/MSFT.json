@@ -1,16 +1,32 @@
 {
   "ticker": "MSFT",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 460.21,
   "fair_value_range": {
-    "low": 409.14,
-    "high": 519.58
+    "low": 277.9,
+    "high": 361.68
   },
-  "midpoint": 464.36,
-  "upside_to_midpoint_pct": 0.9,
-  "verdict": "fair",
+  "midpoint": 319.79,
+  "upside_to_midpoint_pct": -30.51,
+  "verdict": "overvalued",
   "rsi_note": "RSI 47.5 — 중립",
   "methods": {
+    "graham": {
+      "low": 185.83,
+      "high": 185.83
+    },
+    "pe_multiple": {
+      "low": 329.5,
+      "high": 506.36
+    },
+    "peg": {
+      "low": 409.93,
+      "high": 501.03
+    },
+    "dcf": {
+      "low": 7.2,
+      "high": 9.74
+    },
     "bollinger": {
       "low": 415.078,
       "high": 500.515
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 24.2278,
+    "bvps": 63.351,
+    "fcf_per_share": 0.4,
     "dividend_per_share": 4.14,
     "revenue_growth_pct": 18.8,
     "current_pe": 19.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

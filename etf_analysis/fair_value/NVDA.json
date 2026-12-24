@@ -1,16 +1,32 @@
 {
   "ticker": "NVDA",
-  "generated": "2026-12-24 05:03",
+  "generated": "2026-12-24 05:41",
   "last_close": 140.81,
   "fair_value_range": {
-    "low": 119.78,
-    "high": 209.33
+    "low": 166.97,
+    "high": 253.42
   },
-  "midpoint": 164.56,
-  "upside_to_midpoint_pct": 16.86,
-  "verdict": "fair",
+  "midpoint": 210.19,
+  "upside_to_midpoint_pct": 49.27,
+  "verdict": "undervalued",
   "rsi_note": "RSI 43.6 — 중립",
   "methods": {
+    "graham": {
+      "low": 64.38,
+      "high": 64.38
+    },
+    "pe_multiple": {
+      "low": 120.1,
+      "high": 292.55
+    },
+    "peg": {
+      "low": 598.41,
+      "high": 731.39
+    },
+    "dcf": {
+      "low": 63.81,
+      "high": 86.33
+    },
     "bollinger": {
       "low": 115.4873,
       "high": 160.3205
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 16.6224,
+    "bvps": 11.082,
+    "fcf_per_share": 3.22,
     "dividend_per_share": 0.99,
     "revenue_growth_pct": 103.2,
     "current_pe": 8.5,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }

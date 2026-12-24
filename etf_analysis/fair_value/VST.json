@@ -1,16 +1,32 @@
 {
   "ticker": "VST",
-  "generated": "2026-12-24 05:06",
+  "generated": "2026-12-24 05:41",
   "last_close": 147.92,
   "fair_value_range": {
-    "low": 118.73,
-    "high": 159.62
+    "low": 114.43,
+    "high": 151.69
   },
-  "midpoint": 139.17,
-  "upside_to_midpoint_pct": -5.91,
+  "midpoint": 133.06,
+  "upside_to_midpoint_pct": -10.05,
   "verdict": "fair",
   "rsi_note": "RSI 64.9 — 중립",
   "methods": {
+    "graham": {
+      "low": 50.31,
+      "high": 50.31
+    },
+    "pe_multiple": {
+      "low": 125.39,
+      "high": 189.31
+    },
+    "peg": {
+      "low": 245.17,
+      "high": 299.65
+    },
+    "dcf": {
+      "low": 52.75,
+      "high": 71.37
+    },
     "bollinger": {
       "low": 116.8588,
       "high": 148.8563
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 9.8344,
+    "bvps": 11.441,
+    "fcf_per_share": 2.66,
     "dividend_per_share": 1.04,
     "revenue_growth_pct": 27.7,
     "current_pe": 15.0,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

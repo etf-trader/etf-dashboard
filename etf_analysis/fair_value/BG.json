@@ -1,19 +1,31 @@
 {
   "ticker": "BG",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 87.41,
   "fair_value_range": {
-    "low": 104.16,
-    "high": 120.45
+    "low": 83.41,
+    "high": 122.25
   },
-  "midpoint": 112.31,
-  "upside_to_midpoint_pct": 28.48,
-  "verdict": "undervalued",
+  "midpoint": 102.83,
+  "upside_to_midpoint_pct": 17.64,
+  "verdict": "fair",
   "rsi_note": "RSI 31.7 — 중립",
   "methods": {
     "graham": {
       "low": 144.54,
       "high": 144.54
+    },
+    "pe_multiple": {
+      "low": 74.45,
+      "high": 196.31
+    },
+    "peg": {
+      "low": 72.92,
+      "high": 89.12
+    },
+    "ddm": {
+      "low": 40.94,
+      "high": 50.04
     },
     "bollinger": {
       "low": 84.8383,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 10.94863,
+    "eps": 10.9486,
     "bvps": 84.812,
     "fcf_per_share": -15.7,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 15.018901,
-    "sector_median_pe": null
+    "dividend_per_share": 2.88,
+    "revenue_growth_pct": 7.4,
+    "current_pe": 8.0,
+    "sector_median_pe": 16.3
   }
 }

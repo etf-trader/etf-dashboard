@@ -1,16 +1,32 @@
 {
   "ticker": "AFL",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 115.27,
   "fair_value_range": {
-    "low": 109.0,
-    "high": 128.0
+    "low": 82.13,
+    "high": 103.68
   },
-  "midpoint": 118.5,
-  "upside_to_midpoint_pct": 2.8,
-  "verdict": "fair",
+  "midpoint": 92.9,
+  "upside_to_midpoint_pct": -19.4,
+  "verdict": "overvalued",
   "rsi_note": "RSI 28.0 — 단기 과매도권",
   "methods": {
+    "graham": {
+      "low": 101.47,
+      "high": 101.47
+    },
+    "pe_multiple": {
+      "low": 80.98,
+      "high": 126.96
+    },
+    "peg": {
+      "low": 6.98,
+      "high": 8.53
+    },
+    "dcf": {
+      "low": 81.05,
+      "high": 109.65
+    },
     "bollinger": {
       "low": 108.0268,
       "high": 131.6432
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 7.746,
+    "bvps": 59.08,
+    "fcf_per_share": 7.67,
     "dividend_per_share": 2.65,
     "revenue_growth_pct": -31.0,
     "current_pe": 14.9,
-    "sector_median_pe": 12.25
+    "sector_median_pe": 12.3
   }
 }

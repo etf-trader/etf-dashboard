@@ -1,13 +1,13 @@
 {
   "ticker": "DTE",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 136.13,
   "fair_value_range": {
     "low": 99.42,
-    "high": 115.79
+    "high": 115.99
   },
-  "midpoint": 107.61,
-  "upside_to_midpoint_pct": -20.95,
+  "midpoint": 107.71,
+  "upside_to_midpoint_pct": -20.88,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.9 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 115.67,
-      "high": 151.44
+      "high": 152.31
     },
     "peg": {
       "low": 40.59,
@@ -41,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 7.91209,
+    "eps": 7.9121,
     "bvps": 60.847,
     "fcf_per_share": -12.98,
     "dividend_per_share": 4.76,
     "revenue_growth_pct": 5.7,
     "current_pe": 17.2,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

@@ -1,19 +1,35 @@
 {
   "ticker": "BAX",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 26.4,
   "fair_value_range": {
-    "low": 22.45,
-    "high": 26.2
+    "low": 20.15,
+    "high": 27.32
   },
-  "midpoint": 24.33,
-  "upside_to_midpoint_pct": -7.86,
-  "verdict": "overvalued",
+  "midpoint": 23.74,
+  "upside_to_midpoint_pct": -10.09,
+  "verdict": "fair",
   "rsi_note": "RSI 54.4 — 중립",
   "methods": {
     "graham": {
       "low": 24.08,
       "high": 24.08
+    },
+    "pe_multiple": {
+      "low": 22.48,
+      "high": 40.48
+    },
+    "peg": {
+      "low": 9.22,
+      "high": 11.28
+    },
+    "ddm": {
+      "low": 0.75,
+      "high": 0.91
+    },
+    "dcf": {
+      "low": 33.15,
+      "high": 44.85
     },
     "bollinger": {
       "low": 24.9006,
@@ -29,12 +45,12 @@
     }
   },
   "inputs_used": {
-    "eps": 2.05025,
+    "eps": 2.0503,
     "bvps": 12.568,
     "fcf_per_share": 2.36,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": null,
-    "sector_median_pe": null
+    "dividend_per_share": 0.05,
+    "revenue_growth_pct": 5.0,
+    "current_pe": 12.9,
+    "sector_median_pe": 17.95
   }
 }

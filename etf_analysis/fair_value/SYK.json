@@ -1,16 +1,32 @@
 {
   "ticker": "SYK",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 295.44,
   "fair_value_range": {
-    "low": 279.98,
-    "high": 344.64
+    "low": 203.41,
+    "high": 253.26
   },
-  "midpoint": 312.31,
-  "upside_to_midpoint_pct": 5.71,
-  "verdict": "fair",
+  "midpoint": 228.33,
+  "upside_to_midpoint_pct": -22.71,
+  "verdict": "overvalued",
   "rsi_note": "RSI 30.3 — 중립",
   "methods": {
+    "graham": {
+      "low": 150.22,
+      "high": 150.22
+    },
+    "pe_multiple": {
+      "low": 248.36,
+      "high": 325.88
+    },
+    "peg": {
+      "low": 111.34,
+      "high": 136.08
+    },
+    "dcf": {
+      "low": 142.98,
+      "high": 193.44
+    },
     "bollinger": {
       "low": 276.472,
       "high": 334.952
@@ -25,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 16.2777,
+    "bvps": 61.617,
+    "fcf_per_share": 9.72,
     "dividend_per_share": 3.84,
     "revenue_growth_pct": 7.6,
     "current_pe": 18.2,
-    "sector_median_pe": 18.4
+    "sector_median_pe": 17.95
   }
 }

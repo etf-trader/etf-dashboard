@@ -1,19 +1,31 @@
 {
   "ticker": "PODD",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 141.85,
   "fair_value_range": {
-    "low": 110.77,
-    "high": 152.51
+    "low": 99.48,
+    "high": 131.89
   },
-  "midpoint": 131.64,
-  "upside_to_midpoint_pct": -7.2,
-  "verdict": "fair",
+  "midpoint": 115.69,
+  "upside_to_midpoint_pct": -18.44,
+  "verdict": "overvalued",
   "rsi_note": "RSI 62.2 — 중립",
   "methods": {
     "graham": {
-      "low": 63.69,
-      "high": 63.69
+      "low": 63.7,
+      "high": 63.7
+    },
+    "pe_multiple": {
+      "low": 120.52,
+      "high": 156.4
+    },
+    "peg": {
+      "low": 136.87,
+      "high": 167.29
+    },
+    "dcf": {
+      "low": 29.43,
+      "high": 39.81
     },
     "bollinger": {
       "low": 131.2067,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 7.92098,
+    "eps": 7.921,
     "bvps": 22.764,
     "fcf_per_share": 1.64,
     "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 23.178106,
-    "sector_median_pe": null
+    "revenue_growth_pct": 19.2,
+    "current_pe": 17.9,
+    "sector_median_pe": 17.95
   }
 }

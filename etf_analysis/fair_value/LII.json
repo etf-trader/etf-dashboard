@@ -1,19 +1,31 @@
 {
   "ticker": "LII",
-  "generated": "2026-12-24 05:08",
+  "generated": "2026-12-24 05:41",
   "last_close": 352.25,
   "fair_value_range": {
-    "low": 278.11,
-    "high": 347.74
+    "low": 249.85,
+    "high": 343.31
   },
-  "midpoint": 312.92,
-  "upside_to_midpoint_pct": -11.16,
+  "midpoint": 296.58,
+  "upside_to_midpoint_pct": -15.8,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.3 — 중립",
   "methods": {
     "graham": {
       "low": 141.63,
       "high": 141.63
+    },
+    "pe_multiple": {
+      "low": 299.2,
+      "high": 509.47
+    },
+    "peg": {
+      "low": 212.59,
+      "high": 259.83
+    },
+    "dcf": {
+      "low": 165.08,
+      "high": 223.34
     },
     "bollinger": {
       "low": 336.519,
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": 23.15773,
+    "eps": 23.1577,
     "bvps": 38.497,
     "fcf_per_share": 10.72,
-    "dividend_per_share": null,
-    "revenue_growth_pct": null,
-    "current_pe": 15.9317045,
-    "sector_median_pe": null
+    "dividend_per_share": 5.64,
+    "revenue_growth_pct": 10.2,
+    "current_pe": 15.2,
+    "sector_median_pe": 20.0
   }
 }

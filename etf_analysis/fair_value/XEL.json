@@ -1,16 +1,28 @@
 {
   "ticker": "XEL",
-  "generated": "2026-12-24 05:05",
+  "generated": "2026-12-24 05:41",
   "last_close": 79.4,
   "fair_value_range": {
-    "low": 61.37,
-    "high": 69.98
+    "low": 58.09,
+    "high": 67.66
   },
-  "midpoint": 65.67,
-  "upside_to_midpoint_pct": -17.29,
+  "midpoint": 62.87,
+  "upside_to_midpoint_pct": -20.82,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.1 — 중립",
   "methods": {
+    "graham": {
+      "low": 64.26,
+      "high": 64.26
+    },
+    "pe_multiple": {
+      "low": 67.59,
+      "high": 87.97
+    },
+    "peg": {
+      "low": 27.14,
+      "high": 33.18
+    },
     "ddm": {
       "low": 34.93,
       "high": 42.69
@@ -29,12 +41,12 @@
     }
   },
   "inputs_used": {
-    "eps": null,
-    "bvps": null,
-    "fcf_per_share": null,
+    "eps": 4.5701,
+    "bvps": 40.152,
+    "fcf_per_share": -13.01,
     "dividend_per_share": 2.46,
     "revenue_growth_pct": 6.6,
     "current_pe": 17.4,
-    "sector_median_pe": 17.4
+    "sector_median_pe": 17.5
   }
 }

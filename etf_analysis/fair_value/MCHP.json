@@ -1,13 +1,13 @@
 {
   "ticker": "MCHP",
-  "generated": "2026-12-24 05:07",
+  "generated": "2026-12-24 05:41",
   "last_close": 66.85,
   "fair_value_range": {
     "low": 62.8,
-    "high": 82.99
+    "high": 82.27
   },
-  "midpoint": 72.89,
-  "upside_to_midpoint_pct": 9.04,
+  "midpoint": 72.53,
+  "upside_to_midpoint_pct": 8.5,
   "verdict": "fair",
   "rsi_note": "RSI 50.0 — 중립",
   "methods": {
@@ -17,7 +17,7 @@
     },
     "pe_multiple": {
       "low": 56.83,
-      "high": 82.37
+      "high": 78.45
     },
     "peg": {
       "low": 160.47,
@@ -51,6 +51,6 @@
     "dividend_per_share": 1.94,
     "revenue_growth_pct": 42.2,
     "current_pe": 15.0,
-    "sector_median_pe": 16.8
+    "sector_median_pe": 16.0
   }
 }
