@@ -1,13 +1,13 @@
 {
   "ticker": "AVY",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 173.58,
   "fair_value_range": {
-    "low": 128.02,
-    "high": 159.86
+    "low": 134.74,
+    "high": 168.04
   },
-  "midpoint": 143.94,
-  "upside_to_midpoint_pct": -17.08,
+  "midpoint": 151.39,
+  "upside_to_midpoint_pct": -12.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 26.2 — 단기 과매도권",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 147.37,
       "high": 201.65
     },
-    "peg": {
-      "low": 51.69,
-      "high": 63.17
-    },
     "ddm": {
       "low": 56.66,
       "high": 69.26
     },
     "dcf": {
-      "low": 181.41,
-      "high": 245.43
+      "low": 162.79,
+      "high": 220.25
     },
     "bollinger": {
       "low": 167.0803,
@@ -49,7 +45,9 @@
     "bvps": 31.593,
     "fcf_per_share": 12.88,
     "dividend_per_share": 3.99,
-    "revenue_growth_pct": 5.2,
+    "revenue_growth_pct": -0.68,
+    "latest_growth_pct": 5.2,
+    "revenue_cagr_pct": -0.68,
     "current_pe": 15.7,
     "sector_median_pe": 16.6
   }

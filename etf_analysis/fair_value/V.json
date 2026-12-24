@@ -1,13 +1,13 @@
 {
   "ticker": "V",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 440.76,
   "fair_value_range": {
-    "low": 229.19,
-    "high": 337.75
+    "low": 225.82,
+    "high": 333.52
   },
-  "midpoint": 283.47,
-  "upside_to_midpoint_pct": -35.69,
+  "midpoint": 279.67,
+  "upside_to_midpoint_pct": -36.55,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.4 — 중립",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 484.85
     },
     "peg": {
-      "low": 203.75,
-      "high": 249.03
+      "low": 185.53,
+      "high": 226.77
     },
     "dcf": {
-      "low": 197.63,
-      "high": 267.39
+      "low": 193.6,
+      "high": 261.94
     },
     "bollinger": {
       "low": 417.3708,
@@ -45,7 +45,9 @@
     "bvps": 19.167,
     "fcf_per_share": 12.18,
     "dividend_per_share": 3.09,
-    "revenue_growth_pct": 13.2,
+    "revenue_growth_pct": 12.02,
+    "latest_growth_pct": 13.2,
+    "revenue_cagr_pct": 12.02,
     "current_pe": 25.7,
     "sector_median_pe": 12.3
   }

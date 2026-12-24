@@ -1,13 +1,13 @@
 {
   "ticker": "PGR",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 227.47,
   "fair_value_range": {
-    "low": 189.63,
-    "high": 238.84
+    "low": 209.99,
+    "high": 264.71
   },
-  "midpoint": 214.24,
-  "upside_to_midpoint_pct": -5.82,
+  "midpoint": 237.35,
+  "upside_to_midpoint_pct": 4.34,
   "verdict": "fair",
   "rsi_note": "RSI 48.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 166.61,
       "high": 250.67
-    },
-    "peg": {
-      "low": 43.03,
-      "high": 52.59
     },
     "ddm": {
       "low": 200.16,
@@ -50,6 +46,8 @@
     "fcf_per_share": 22.55,
     "dividend_per_share": 14.1,
     "revenue_growth_pct": 3.0,
+    "latest_growth_pct": 3.0,
+    "revenue_cagr_pct": 20.9,
     "current_pe": 14.3,
     "sector_median_pe": 12.3
   }

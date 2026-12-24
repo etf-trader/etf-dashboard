@@ -1,13 +1,13 @@
 {
   "ticker": "USB",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 52.99,
   "fair_value_range": {
-    "low": 48.81,
-    "high": 62.42
+    "low": 49.59,
+    "high": 63.85
   },
-  "midpoint": 55.62,
-  "upside_to_midpoint_pct": 4.96,
+  "midpoint": 56.72,
+  "upside_to_midpoint_pct": 7.04,
   "verdict": "fair",
   "rsi_note": "RSI 27.9 — 단기 과매도권",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 44.91,
       "high": 79.44
-    },
-    "peg": {
-      "low": 44.39,
-      "high": 54.25
     },
     "ddm": {
       "low": 31.59,
@@ -46,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 2.23,
     "revenue_growth_pct": 8.4,
+    "latest_growth_pct": 8.4,
+    "revenue_cagr_pct": null,
     "current_pe": 9.0,
     "sector_median_pe": 12.3
   }

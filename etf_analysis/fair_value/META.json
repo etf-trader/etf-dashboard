@@ -1,13 +1,13 @@
 {
   "ticker": "META",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 730.22,
   "fair_value_range": {
-    "low": 456.72,
-    "high": 616.14
+    "low": 426.56,
+    "high": 578.96
   },
-  "midpoint": 536.43,
-  "upside_to_midpoint_pct": -26.54,
+  "midpoint": 502.76,
+  "upside_to_midpoint_pct": -31.15,
   "verdict": "overvalued",
   "rsi_note": "RSI 77.0 — 단기 과매수권",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 801.83
     },
     "peg": {
-      "low": 835.25,
-      "high": 1020.87
+      "low": 636.52,
+      "high": 777.98
     },
     "dcf": {
-      "low": 150.66,
-      "high": 203.84
+      "low": 138.41,
+      "high": 187.27
     },
     "bollinger": {
       "low": 590.8922,
@@ -45,7 +45,9 @@
     "bvps": 106.567,
     "fcf_per_share": 7.61,
     "dividend_per_share": 2.19,
-    "revenue_growth_pct": 26.1,
+    "revenue_growth_pct": 19.89,
+    "latest_growth_pct": 26.1,
+    "revenue_cagr_pct": 19.89,
     "current_pe": 20.5,
     "sector_median_pe": 14.7
   }

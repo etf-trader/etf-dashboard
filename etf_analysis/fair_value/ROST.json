@@ -1,13 +1,13 @@
 {
   "ticker": "ROST",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 196.16,
   "fair_value_range": {
-    "low": 124.18,
-    "high": 166.2
+    "low": 127.17,
+    "high": 171.95
   },
-  "midpoint": 145.19,
-  "upside_to_midpoint_pct": -25.99,
+  "midpoint": 149.56,
+  "upside_to_midpoint_pct": -23.76,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.8 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 127.1,
       "high": 216.01
     },
-    "peg": {
-      "low": 94.85,
-      "high": 115.93
-    },
     "dcf": {
-      "low": 85.75,
-      "high": 116.01
+      "low": 78.56,
+      "high": 106.28
     },
     "bollinger": {
       "low": 180.8589,
@@ -45,7 +41,9 @@
     "bvps": 21.743,
     "fcf_per_share": 5.42,
     "dividend_per_share": 1.77,
-    "revenue_growth_pct": 11.7,
+    "revenue_growth_pct": 6.76,
+    "latest_growth_pct": 11.7,
+    "revenue_cagr_pct": 6.76,
     "current_pe": 21.8,
     "sector_median_pe": 16.6
   }

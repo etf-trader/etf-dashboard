@@ -1,13 +1,13 @@
 {
   "ticker": "WY",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 19.21,
   "fair_value_range": {
-    "low": 12.45,
-    "high": 16.53
+    "low": 13.04,
+    "high": 17.34
   },
-  "midpoint": 14.49,
-  "upside_to_midpoint_pct": -24.57,
+  "midpoint": 15.19,
+  "upside_to_midpoint_pct": -20.94,
   "verdict": "overvalued",
   "rsi_note": "RSI 35.2 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 11.33,
       "high": 21.15
     },
-    "peg": {
-      "low": 2.93,
-      "high": 3.59
-    },
     "ddm": {
       "low": 12.0,
       "high": 14.66
     },
     "dcf": {
-      "low": 12.07,
-      "high": 16.33
+      "low": 8.55,
+      "high": 11.57
     },
     "bollinger": {
       "low": 18.6183,
@@ -49,7 +45,9 @@
     "bvps": 13.024,
     "fcf_per_share": 0.81,
     "dividend_per_share": 0.85,
-    "revenue_growth_pct": 8.4,
+    "revenue_growth_pct": -12.15,
+    "latest_growth_pct": 8.4,
+    "revenue_cagr_pct": -12.15,
     "current_pe": 49.6,
     "sector_median_pe": 34.4
   }

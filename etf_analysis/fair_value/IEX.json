@@ -1,13 +1,13 @@
 {
   "ticker": "IEX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 230.11,
   "fair_value_range": {
-    "low": 135.65,
-    "high": 170.3
+    "low": 141.94,
+    "high": 178.31
   },
-  "midpoint": 152.98,
-  "upside_to_midpoint_pct": -33.52,
+  "midpoint": 160.12,
+  "upside_to_midpoint_pct": -30.41,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.3 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 167.44,
       "high": 253.52
     },
-    "peg": {
-      "low": 73.58,
-      "high": 89.93
-    },
     "ddm": {
       "low": 42.45,
       "high": 51.89
     },
     "dcf": {
-      "low": 118.43,
-      "high": 160.23
+      "low": 107.24,
+      "high": 145.08
     },
     "bollinger": {
       "low": 220.09,
@@ -49,7 +45,9 @@
     "bvps": 54.498,
     "fcf_per_share": 7.96,
     "dividend_per_share": 2.99,
-    "revenue_growth_pct": 8.3,
+    "revenue_growth_pct": 2.81,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": 2.81,
     "current_pe": 23.4,
     "sector_median_pe": 20.0
   }

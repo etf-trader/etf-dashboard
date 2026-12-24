@@ -1,13 +1,13 @@
 {
   "ticker": "TSN",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 63.1,
   "fair_value_range": {
-    "low": 53.1,
-    "high": 66.99
+    "low": 56.68,
+    "high": 71.55
   },
-  "midpoint": 60.04,
-  "upside_to_midpoint_pct": -4.85,
+  "midpoint": 64.12,
+  "upside_to_midpoint_pct": 1.61,
   "verdict": "fair",
   "rsi_note": "RSI 52.9 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 53.57,
       "high": 81.88
     },
-    "peg": {
-      "low": 21.38,
-      "high": 26.13
-    },
     "ddm": {
       "low": 29.56,
       "high": 36.12
     },
     "dcf": {
-      "low": 73.3,
-      "high": 99.16
+      "low": 69.36,
+      "high": 93.84
     },
     "bollinger": {
       "low": 61.6336,
@@ -49,7 +45,9 @@
     "bvps": 50.761,
     "fcf_per_share": 5.21,
     "dividend_per_share": 2.08,
-    "revenue_growth_pct": 5.2,
+    "revenue_growth_pct": 2.18,
+    "latest_growth_pct": 5.2,
+    "revenue_cagr_pct": 2.18,
     "current_pe": 13.8,
     "sector_median_pe": 16.3
   }

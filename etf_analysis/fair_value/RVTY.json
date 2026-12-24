@@ -1,13 +1,13 @@
 {
   "ticker": "RVTY",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 157.83,
   "fair_value_range": {
-    "low": 88.82,
-    "high": 124.14
+    "low": 96.45,
+    "high": 135.59
   },
-  "midpoint": 106.48,
-  "upside_to_midpoint_pct": -32.53,
+  "midpoint": 116.02,
+  "upside_to_midpoint_pct": -26.49,
   "verdict": "overvalued",
   "rsi_note": "RSI 53.7 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 91.07,
       "high": 173.34
     },
-    "peg": {
-      "low": 23.1,
-      "high": 28.24
-    },
     "dcf": {
-      "low": 78.48,
-      "high": 106.18
+      "low": 66.2,
+      "high": 89.56
     },
     "bollinger": {
       "low": 145.4872,
@@ -45,7 +41,9 @@
     "bvps": 65.14,
     "fcf_per_share": 5.67,
     "dividend_per_share": 0.32,
-    "revenue_growth_pct": 4.3,
+    "revenue_growth_pct": -4.82,
+    "latest_growth_pct": 4.3,
+    "revenue_cagr_pct": -4.82,
     "current_pe": 26.4,
     "sector_median_pe": 17.95
   }

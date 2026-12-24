@@ -1,13 +1,13 @@
 {
   "ticker": "TT",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 397.47,
   "fair_value_range": {
-    "low": 294.08,
-    "high": 375.81
+    "low": 270.0,
+    "high": 345.43
   },
-  "midpoint": 334.94,
-  "upside_to_midpoint_pct": -15.73,
+  "midpoint": 307.72,
+  "upside_to_midpoint_pct": -22.58,
   "verdict": "overvalued",
   "rsi_note": "RSI 29.4 — 단기 과매도권",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 436.6
     },
     "peg": {
-      "low": 282.27,
-      "high": 344.99
+      "low": 160.43,
+      "high": 196.08
     },
     "dcf": {
-      "low": 277.51,
-      "high": 375.45
+      "low": 243.13,
+      "high": 328.93
     },
     "bollinger": {
       "low": 378.9195,
@@ -45,7 +45,9 @@
     "bvps": 41.579,
     "fcf_per_share": 15.83,
     "dividend_per_share": 4.37,
-    "revenue_growth_pct": 17.7,
+    "revenue_growth_pct": 10.06,
+    "latest_growth_pct": 17.7,
+    "revenue_cagr_pct": 10.06,
     "current_pe": 22.4,
     "sector_median_pe": 20.0
   }

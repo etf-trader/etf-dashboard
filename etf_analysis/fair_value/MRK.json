@@ -1,13 +1,13 @@
 {
   "ticker": "MRK",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 137.88,
   "fair_value_range": {
-    "low": 87.22,
-    "high": 111.74
+    "low": 93.59,
+    "high": 120.19
   },
-  "midpoint": 99.48,
-  "upside_to_midpoint_pct": -27.85,
+  "midpoint": 106.89,
+  "upside_to_midpoint_pct": -22.48,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.1 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 117.35,
       "high": 177.01
     },
-    "peg": {
-      "low": 37.93,
-      "high": 46.35
-    },
     "ddm": {
       "low": 48.92,
       "high": 59.8
     },
     "dcf": {
-      "low": 79.38,
-      "high": 107.4
+      "low": 77.12,
+      "high": 104.34
     },
     "bollinger": {
       "low": 133.847,
@@ -49,7 +45,9 @@
     "bvps": 18.199,
     "fcf_per_share": 5.69,
     "dividend_per_share": 3.45,
-    "revenue_growth_pct": 4.7,
+    "revenue_growth_pct": 3.12,
+    "latest_growth_pct": 4.7,
+    "revenue_cagr_pct": 3.12,
     "current_pe": 15.4,
     "sector_median_pe": 17.95
   }

@@ -1,14 +1,14 @@
 {
   "ticker": "KEYS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 312.86,
   "fair_value_range": {
-    "low": 262.27,
-    "high": 344.32
+    "low": 195.74,
+    "high": 265.74
   },
-  "midpoint": 303.29,
-  "upside_to_midpoint_pct": -3.06,
-  "verdict": "fair",
+  "midpoint": 230.74,
+  "upside_to_midpoint_pct": -26.25,
+  "verdict": "overvalued",
   "rsi_note": "RSI 54.8 — 중립",
   "methods": {
     "graham": {
@@ -19,13 +19,9 @@
       "low": 235.15,
       "high": 344.25
     },
-    "peg": {
-      "low": 622.45,
-      "high": 760.77
-    },
     "dcf": {
-      "low": 149.42,
-      "high": 202.16
+      "low": 114.57,
+      "high": 155.01
     },
     "bollinger": {
       "low": 268.1335,
@@ -45,7 +41,9 @@
     "bvps": 40.921,
     "fcf_per_share": 7.55,
     "dividend_per_share": null,
-    "revenue_growth_pct": 40.5,
+    "revenue_growth_pct": 9.41,
+    "latest_growth_pct": 40.5,
+    "revenue_cagr_pct": 9.41,
     "current_pe": 18.1,
     "sector_median_pe": 16.0
   }

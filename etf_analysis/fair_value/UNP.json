@@ -1,13 +1,13 @@
 {
   "ticker": "UNP",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 288.9,
   "fair_value_range": {
-    "low": 188.17,
-    "high": 230.7
+    "low": 179.26,
+    "high": 218.94
   },
-  "midpoint": 209.43,
-  "upside_to_midpoint_pct": -27.51,
+  "midpoint": 199.1,
+  "upside_to_midpoint_pct": -31.08,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.2 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 246.05,
       "high": 318.42
     },
-    "peg": {
-      "low": 199.31,
-      "high": 243.59
-    },
     "ddm": {
       "low": 82.0,
       "high": 100.22
     },
     "dcf": {
-      "low": 143.56,
-      "high": 194.22
+      "low": 108.19,
+      "high": 146.37
     },
     "bollinger": {
       "low": 273.0971,
@@ -49,7 +45,9 @@
     "bvps": 37.053,
     "fcf_per_share": 8.53,
     "dividend_per_share": 5.78,
-    "revenue_growth_pct": 15.3,
+    "revenue_growth_pct": -0.49,
+    "latest_growth_pct": 15.3,
+    "revenue_cagr_pct": -0.49,
     "current_pe": 20.0,
     "sector_median_pe": 20.0
   }

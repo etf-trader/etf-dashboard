@@ -1,13 +1,13 @@
 {
   "ticker": "MNST",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 44.4,
   "fair_value_range": {
-    "low": 23.2,
-    "high": 33.05
+    "low": 23.44,
+    "high": 34.05
   },
-  "midpoint": 28.13,
-  "upside_to_midpoint_pct": -36.65,
+  "midpoint": 28.74,
+  "upside_to_midpoint_pct": -35.27,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.1 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 18.0,
       "high": 48.88
     },
-    "peg": {
-      "low": 19.53,
-      "high": 23.87
-    },
     "dcf": {
-      "low": 12.77,
-      "high": 17.27
+      "low": 11.28,
+      "high": 15.26
     },
     "bollinger": {
       "low": 41.8879,
@@ -45,7 +41,9 @@
     "bvps": 5.027,
     "fcf_per_share": 0.74,
     "dividend_per_share": null,
-    "revenue_growth_pct": 16.7,
+    "revenue_growth_pct": 9.54,
+    "latest_growth_pct": 16.7,
+    "revenue_cagr_pct": 9.54,
     "current_pe": 34.2,
     "sector_median_pe": 16.3
   }

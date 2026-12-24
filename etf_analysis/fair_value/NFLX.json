@@ -1,6 +1,6 @@
 {
   "ticker": "NFLX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 64.75,
   "fair_value_range": {
     "low": 56.9,
@@ -46,6 +46,8 @@
     "fcf_per_share": 6.2,
     "dividend_per_share": null,
     "revenue_growth_pct": 11.8,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 12.64,
     "current_pe": 17.2,
     "sector_median_pe": 14.7
   }

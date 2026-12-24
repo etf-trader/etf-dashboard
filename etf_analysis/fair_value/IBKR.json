@@ -1,6 +1,6 @@
 {
   "ticker": "IBKR",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 82.13,
   "fair_value_range": {
     "low": 49.29,
@@ -42,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 0.66,
     "revenue_growth_pct": 13.5,
+    "latest_growth_pct": 13.5,
+    "revenue_cagr_pct": null,
     "current_pe": 25.1,
     "sector_median_pe": 12.3
   }

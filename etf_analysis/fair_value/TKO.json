@@ -1,6 +1,6 @@
 {
   "ticker": "TKO",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 223.87,
   "fair_value_range": {
     "low": 122.05,
@@ -50,6 +50,8 @@
     "fcf_per_share": 11.49,
     "dividend_per_share": 3.36,
     "revenue_growth_pct": 21.5,
+    "latest_growth_pct": 21.5,
+    "revenue_cagr_pct": 60.74,
     "current_pe": 51.1,
     "sector_median_pe": 14.7
   }

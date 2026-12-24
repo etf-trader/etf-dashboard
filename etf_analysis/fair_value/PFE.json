@@ -1,13 +1,13 @@
 {
   "ticker": "PFE",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 26.45,
   "fair_value_range": {
-    "low": 23.36,
-    "high": 33.76
+    "low": 25.22,
+    "high": 36.62
   },
-  "midpoint": 28.56,
-  "upside_to_midpoint_pct": 7.98,
+  "midpoint": 30.92,
+  "upside_to_midpoint_pct": 16.91,
   "verdict": "fair",
   "rsi_note": "RSI 33.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 22.52,
       "high": 58.14
     },
-    "peg": {
-      "low": 2.65,
-      "high": 3.23
-    },
     "ddm": {
       "low": 24.78,
       "high": 30.28
     },
     "dcf": {
-      "low": 28.98,
-      "high": 39.21
+      "low": 24.11,
+      "high": 32.61
     },
     "bollinger": {
       "low": 25.2401,
@@ -49,7 +45,9 @@
     "bvps": 15.614,
     "fcf_per_share": 2.28,
     "dividend_per_share": 1.75,
-    "revenue_growth_pct": -0.4,
+    "revenue_growth_pct": -14.8,
+    "latest_growth_pct": -0.4,
+    "revenue_cagr_pct": -14.8,
     "current_pe": 9.0,
     "sector_median_pe": 17.95
   }

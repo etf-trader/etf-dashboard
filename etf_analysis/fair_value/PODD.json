@@ -1,6 +1,6 @@
 {
   "ticker": "PODD",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 141.85,
   "fair_value_range": {
     "low": 99.48,
@@ -46,6 +46,8 @@
     "fcf_per_share": 1.64,
     "dividend_per_share": null,
     "revenue_growth_pct": 19.2,
+    "latest_growth_pct": 19.2,
+    "revenue_cagr_pct": 27.54,
     "current_pe": 17.9,
     "sector_median_pe": 17.95
   }

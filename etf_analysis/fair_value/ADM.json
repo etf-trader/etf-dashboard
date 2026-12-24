@@ -1,13 +1,13 @@
 {
   "ticker": "ADM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 61.35,
   "fair_value_range": {
-    "low": 54.93,
-    "high": 75.1
+    "low": 55.87,
+    "high": 77.64
   },
-  "midpoint": 65.02,
-  "upside_to_midpoint_pct": 5.98,
+  "midpoint": 66.76,
+  "upside_to_midpoint_pct": 8.81,
   "verdict": "fair",
   "rsi_note": "RSI 15.6 — 단기 과매도권",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 52.21,
       "high": 102.93
-    },
-    "peg": {
-      "low": 49.6,
-      "high": 60.62
     },
     "ddm": {
       "low": 29.6,
@@ -45,7 +41,9 @@
     "bvps": 49.897,
     "fcf_per_share": -2.37,
     "dividend_per_share": 2.09,
-    "revenue_growth_pct": 9.6,
+    "revenue_growth_pct": -7.54,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": -7.54,
     "current_pe": 10.7,
     "sector_median_pe": 16.3
   }

@@ -1,6 +1,6 @@
 {
   "ticker": "GRMN",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 281.4,
   "fair_value_range": {
     "low": 155.28,
@@ -46,6 +46,8 @@
     "fcf_per_share": 4.32,
     "dividend_per_share": 4.22,
     "revenue_growth_pct": 12.2,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 14.24,
     "current_pe": 24.5,
     "sector_median_pe": 16.0
   }

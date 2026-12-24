@@ -1,13 +1,13 @@
 {
   "ticker": "CMI",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 452.29,
   "fair_value_range": {
-    "low": 359.23,
-    "high": 514.43
+    "low": 343.2,
+    "high": 505.93
   },
-  "midpoint": 436.83,
-  "upside_to_midpoint_pct": -3.42,
+  "midpoint": 424.57,
+  "upside_to_midpoint_pct": -6.13,
   "verdict": "fair",
   "rsi_note": "RSI 47.7 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 385.6,
       "high": 739.28
     },
-    "peg": {
-      "low": 408.28,
-      "high": 499.02
-    },
     "dcf": {
-      "low": 278.88,
-      "high": 377.31
+      "low": 245.34,
+      "high": 331.94
     },
     "bollinger": {
       "low": 413.545,
@@ -45,7 +41,9 @@
     "bvps": 97.251,
     "fcf_per_share": 17.1,
     "dividend_per_share": 9.05,
-    "revenue_growth_pct": 13.5,
+    "revenue_growth_pct": 6.25,
+    "latest_growth_pct": 13.5,
+    "revenue_cagr_pct": 6.25,
     "current_pe": 13.5,
     "sector_median_pe": 20.0
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "CASY",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 792.37,
   "fair_value_range": {
-    "low": 442.76,
-    "high": 640.34
+    "low": 391.73,
+    "high": 591.82
   },
-  "midpoint": 541.55,
-  "upside_to_midpoint_pct": -31.65,
+  "midpoint": 491.78,
+  "upside_to_midpoint_pct": -37.94,
   "verdict": "overvalued",
   "rsi_note": "RSI 75.4 — 단기 과매수권",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 337.74,
       "high": 871.51
     },
-    "peg": {
-      "low": 657.04,
-      "high": 803.06
-    },
     "dcf": {
-      "low": 235.22,
-      "high": 318.24
+      "low": 167.17,
+      "high": 226.17
     },
     "bollinger": {
       "low": 675.6189,
@@ -45,7 +41,9 @@
     "bvps": 115.237,
     "fcf_per_share": 11.88,
     "dividend_per_share": 2.38,
-    "revenue_growth_pct": 30.5,
+    "revenue_growth_pct": 5.17,
+    "latest_growth_pct": 30.5,
+    "revenue_cagr_pct": 5.17,
     "current_pe": 33.1,
     "sector_median_pe": 16.6
   }

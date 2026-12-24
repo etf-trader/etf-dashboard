@@ -1,6 +1,6 @@
 {
   "ticker": "SCHW",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 95.33,
   "fair_value_range": {
     "low": 88.0,
@@ -42,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 1.33,
     "revenue_growth_pct": 16.9,
+    "latest_growth_pct": 16.9,
+    "revenue_cagr_pct": null,
     "current_pe": 12.3,
     "sector_median_pe": 12.3
   }

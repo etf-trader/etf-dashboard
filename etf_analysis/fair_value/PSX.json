@@ -1,14 +1,14 @@
 {
   "ticker": "PSX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 251.76,
   "fair_value_range": {
-    "low": 379.31,
-    "high": 503.38
+    "low": 223.77,
+    "high": 312.89
   },
-  "midpoint": 441.35,
-  "upside_to_midpoint_pct": 75.3,
-  "verdict": "undervalued",
+  "midpoint": 268.33,
+  "upside_to_midpoint_pct": 6.58,
+  "verdict": "fair",
   "rsi_note": "RSI 50.5 — 중립",
   "methods": {
     "graham": {
@@ -19,13 +19,9 @@
       "low": 214.57,
       "high": 374.39
     },
-    "peg": {
-      "low": 1021.08,
-      "high": 1247.98
-    },
     "dcf": {
-      "low": 483.12,
-      "high": 653.64
+      "low": 268.06,
+      "high": 362.66
     },
     "bollinger": {
       "low": 230.8065,
@@ -45,7 +41,9 @@
     "bvps": 88.012,
     "fcf_per_share": 24.4,
     "dividend_per_share": 5.54,
-    "revenue_growth_pct": 46.4,
+    "revenue_growth_pct": -8.0,
+    "latest_growth_pct": 46.4,
+    "revenue_cagr_pct": -8.0,
     "current_pe": 8.9,
     "sector_median_pe": 12.0
   }

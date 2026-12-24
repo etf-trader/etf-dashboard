@@ -1,6 +1,6 @@
 {
   "ticker": "PCAR",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 106.28,
   "fair_value_range": {
     "low": 89.28,
@@ -46,6 +46,8 @@
     "fcf_per_share": 3.3,
     "dividend_per_share": 1.49,
     "revenue_growth_pct": 19.0,
+    "latest_growth_pct": 19.0,
+    "revenue_cagr_pct": null,
     "current_pe": 15.5,
     "sector_median_pe": 20.0
   }

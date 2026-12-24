@@ -1,13 +1,13 @@
 {
   "ticker": "DHR",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 236.64,
   "fair_value_range": {
-    "low": 139.22,
-    "high": 184.37
+    "low": 146.01,
+    "high": 194.39
   },
-  "midpoint": 161.79,
-  "upside_to_midpoint_pct": -31.63,
+  "midpoint": 170.2,
+  "upside_to_midpoint_pct": -28.08,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.9 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 142.14,
       "high": 260.29
     },
-    "peg": {
-      "low": 69.59,
-      "high": 85.05
-    },
     "dcf": {
-      "low": 100.44,
-      "high": 135.88
+      "low": 82.12,
+      "high": 111.1
     },
     "bollinger": {
       "low": 219.1842,
@@ -45,7 +41,9 @@
     "bvps": 76.231,
     "fcf_per_share": 6.75,
     "dividend_per_share": 1.66,
-    "revenue_growth_pct": 8.3,
+    "revenue_growth_pct": -2.67,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": -2.67,
     "current_pe": 25.4,
     "sector_median_pe": 17.95
   }

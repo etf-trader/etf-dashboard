@@ -1,13 +1,13 @@
 {
   "ticker": "MU",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 771.03,
   "fair_value_range": {
-    "low": 1624.43,
-    "high": 2661.44
+    "low": 1238.66,
+    "high": 2189.95
   },
-  "midpoint": 2142.94,
-  "upside_to_midpoint_pct": 177.93,
+  "midpoint": 1714.31,
+  "upside_to_midpoint_pct": 122.34,
   "verdict": "undervalued",
   "rsi_note": "RSI 51.1 — 중립",
   "methods": {
@@ -20,8 +20,8 @@
       "high": 3621.04
     },
     "peg": {
-      "low": 7406.68,
-      "high": 9052.6
+      "low": 4629.18,
+      "high": 5657.88
     },
     "dcf": {
       "low": 828.9,
@@ -45,7 +45,9 @@
     "bvps": 162.288,
     "fcf_per_share": 41.86,
     "dividend_per_share": 0.77,
-    "revenue_growth_pct": 366.3,
+    "revenue_growth_pct": 104.65,
+    "latest_growth_pct": 366.3,
+    "revenue_cagr_pct": 104.65,
     "current_pe": 3.7,
     "sector_median_pe": 16.0
   }

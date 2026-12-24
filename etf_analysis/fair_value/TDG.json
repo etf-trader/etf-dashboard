@@ -1,13 +1,13 @@
 {
   "ticker": "TDG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 1292.21,
   "fair_value_range": {
-    "low": 927.52,
-    "high": 1189.31
+    "low": 872.32,
+    "high": 1120.57
   },
-  "midpoint": 1058.41,
-  "upside_to_midpoint_pct": -18.09,
+  "midpoint": 996.44,
+  "upside_to_midpoint_pct": -22.89,
   "verdict": "overvalued",
   "rsi_note": "RSI 64.0 — 중립",
   "methods": {
@@ -16,12 +16,12 @@
       "high": 1423.88
     },
     "peg": {
-      "low": 1144.73,
-      "high": 1399.11
+      "low": 863.11,
+      "high": 1054.91
     },
     "dcf": {
-      "low": 452.92,
-      "high": 612.78
+      "low": 412.52,
+      "high": 558.12
     },
     "bollinger": {
       "low": 1150.7166,
@@ -41,7 +41,9 @@
     "bvps": -183.223,
     "fcf_per_share": 23.8,
     "dividend_per_share": null,
-    "revenue_growth_pct": 22.6,
+    "revenue_growth_pct": 17.04,
+    "latest_growth_pct": 22.6,
+    "revenue_cagr_pct": 17.04,
     "current_pe": 23.0,
     "sector_median_pe": 20.0
   }

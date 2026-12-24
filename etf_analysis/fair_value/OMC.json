@@ -1,13 +1,13 @@
 {
   "ticker": "OMC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 89.52,
   "fair_value_range": {
-    "low": 160.6,
-    "high": 217.39
+    "low": 109.25,
+    "high": 155.1
   },
-  "midpoint": 188.99,
-  "upside_to_midpoint_pct": 111.12,
+  "midpoint": 132.18,
+  "upside_to_midpoint_pct": 47.65,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 76.35,
       "high": 177.12
     },
-    "peg": {
-      "low": 394.33,
-      "high": 481.97
-    },
     "ddm": {
       "low": 47.01,
       "high": 57.45
     },
     "dcf": {
-      "low": 333.44,
-      "high": 451.12
+      "low": 242.81,
+      "high": 328.51
     },
     "bollinger": {
       "low": 84.1758,
@@ -49,7 +45,9 @@
     "bvps": 36.47,
     "fcf_per_share": 16.84,
     "dividend_per_share": 3.31,
-    "revenue_growth_pct": 59.1,
+    "revenue_growth_pct": 6.52,
+    "latest_growth_pct": 59.1,
+    "revenue_cagr_pct": 6.52,
     "current_pe": 8.2,
     "sector_median_pe": 14.7
   }

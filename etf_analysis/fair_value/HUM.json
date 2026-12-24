@@ -1,14 +1,14 @@
 {
   "ticker": "HUM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 434.76,
   "fair_value_range": {
-    "low": 382.19,
-    "high": 507.9
+    "low": 322.47,
+    "high": 431.95
   },
-  "midpoint": 445.04,
-  "upside_to_midpoint_pct": 2.36,
-  "verdict": "fair",
+  "midpoint": 377.21,
+  "upside_to_midpoint_pct": -13.24,
+  "verdict": "overvalued",
   "rsi_note": "RSI 51.6 — 중립",
   "methods": {
     "graham": {
@@ -20,12 +20,12 @@
       "high": 477.43
     },
     "peg": {
-      "low": 485.49,
-      "high": 593.37
+      "low": 218.93,
+      "high": 267.59
     },
     "dcf": {
-      "low": 542.78,
-      "high": 734.34
+      "low": 433.84,
+      "high": 586.96
     },
     "bollinger": {
       "low": 402.528,
@@ -45,7 +45,9 @@
     "bvps": 156.74,
     "fcf_per_share": 27.41,
     "dividend_per_share": 3.48,
-    "revenue_growth_pct": 26.1,
+    "revenue_growth_pct": 11.77,
+    "latest_growth_pct": 26.1,
+    "revenue_cagr_pct": 11.77,
     "current_pe": 21.0,
     "sector_median_pe": 17.95
   }

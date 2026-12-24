@@ -1,23 +1,19 @@
 {
   "ticker": "DVA",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 163.18,
   "fair_value_range": {
-    "low": 144.75,
-    "high": 228.17
+    "low": 159.12,
+    "high": 255.58
   },
-  "midpoint": 186.46,
-  "upside_to_midpoint_pct": 14.26,
+  "midpoint": 207.35,
+  "upside_to_midpoint_pct": 27.07,
   "verdict": "fair",
   "rsi_note": "RSI 50.7 — 중립",
   "methods": {
     "pe_multiple": {
       "low": 138.06,
       "high": 334.06
-    },
-    "peg": {
-      "low": 70.05,
-      "high": 85.61
     },
     "dcf": {
       "low": 200.42,
@@ -42,6 +38,8 @@
     "fcf_per_share": 14.39,
     "dividend_per_share": null,
     "revenue_growth_pct": 4.6,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": 5.53,
     "current_pe": 9.6,
     "sector_median_pe": 17.95
   }

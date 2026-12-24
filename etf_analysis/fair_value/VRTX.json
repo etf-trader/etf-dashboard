@@ -1,13 +1,13 @@
 {
   "ticker": "VRTX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 522.31,
   "fair_value_range": {
-    "low": 295.85,
-    "high": 392.4
+    "low": 291.48,
+    "high": 386.96
   },
-  "midpoint": 344.13,
-  "upside_to_midpoint_pct": -34.11,
+  "midpoint": 339.22,
+  "upside_to_midpoint_pct": -35.05,
   "verdict": "overvalued",
   "rsi_note": "RSI 44.2 — 중립",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 574.01
     },
     "peg": {
-      "low": 211.52,
-      "high": 258.52
+      "low": 185.53,
+      "high": 226.75
     },
     "dcf": {
-      "low": 146.02,
-      "high": 197.56
+      "low": 142.35,
+      "high": 192.59
     },
     "bollinger": {
       "low": 505.6047,
@@ -45,7 +45,9 @@
     "bvps": 82.468,
     "fcf_per_share": 9.22,
     "dividend_per_share": null,
-    "revenue_growth_pct": 11.8,
+    "revenue_growth_pct": 10.35,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 10.35,
     "current_pe": 26.2,
     "sector_median_pe": 17.95
   }

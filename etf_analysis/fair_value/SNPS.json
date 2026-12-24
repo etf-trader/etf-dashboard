@@ -1,6 +1,6 @@
 {
   "ticker": "SNPS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 422.41,
   "fair_value_range": {
     "low": 339.34,
@@ -46,6 +46,8 @@
     "fcf_per_share": 18.24,
     "dividend_per_share": null,
     "revenue_growth_pct": 15.9,
+    "latest_growth_pct": 15.9,
+    "revenue_cagr_pct": 22.49,
     "current_pe": 18.0,
     "sector_median_pe": 16.0
   }

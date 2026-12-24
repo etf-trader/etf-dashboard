@@ -1,13 +1,13 @@
 {
   "ticker": "GILD",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 161.97,
   "fair_value_range": {
-    "low": 104.08,
-    "high": 137.16
+    "low": 108.01,
+    "high": 143.09
   },
-  "midpoint": 120.62,
-  "upside_to_midpoint_pct": -25.53,
+  "midpoint": 125.55,
+  "upside_to_midpoint_pct": -22.49,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 137.73,
       "high": 199.96
     },
-    "peg": {
-      "low": 61.97,
-      "high": 75.75
-    },
     "ddm": {
       "low": 48.28,
       "high": 59.0
     },
     "dcf": {
-      "low": 124.75,
-      "high": 168.79
+      "low": 115.53,
+      "high": 156.31
     },
     "bollinger": {
       "low": 150.1911,
@@ -49,7 +45,9 @@
     "bvps": 10.508,
     "fcf_per_share": 8.61,
     "dividend_per_share": 3.4,
-    "revenue_growth_pct": 6.8,
+    "revenue_growth_pct": 2.57,
+    "latest_growth_pct": 6.8,
+    "revenue_cagr_pct": 2.57,
     "current_pe": 16.0,
     "sector_median_pe": 17.95
   }

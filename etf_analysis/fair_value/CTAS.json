@@ -1,13 +1,13 @@
 {
   "ticker": "CTAS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 225.12,
   "fair_value_range": {
-    "low": 106.87,
-    "high": 153.54
+    "low": 115.35,
+    "high": 167.57
   },
-  "midpoint": 130.2,
-  "upside_to_midpoint_pct": -42.16,
+  "midpoint": 141.46,
+  "upside_to_midpoint_pct": -37.16,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.2 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 104.74,
       "high": 247.36
     },
-    "peg": {
-      "low": 52.68,
-      "high": 64.38
-    },
     "dcf": {
-      "low": 61.06,
-      "high": 82.62
+      "low": 59.99,
+      "high": 81.17
     },
     "bollinger": {
       "low": 216.4761,
@@ -45,7 +41,9 @@
     "bvps": 13.027,
     "fcf_per_share": 4.02,
     "dividend_per_share": 2.03,
-    "revenue_growth_pct": 9.5,
+    "revenue_growth_pct": 8.51,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 8.51,
     "current_pe": 36.5,
     "sector_median_pe": 20.0
   }

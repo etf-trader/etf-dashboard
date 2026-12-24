@@ -1,13 +1,13 @@
 {
   "ticker": "COST",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 1046.57,
   "fair_value_range": {
-    "low": 564.37,
-    "high": 851.42
+    "low": 592.28,
+    "high": 909.33
   },
-  "midpoint": 707.9,
-  "upside_to_midpoint_pct": -32.36,
+  "midpoint": 750.8,
+  "upside_to_midpoint_pct": -28.26,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.9 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 347.27,
       "high": 1152.46
     },
-    "peg": {
-      "low": 284.23,
-      "high": 347.39
-    },
     "dcf": {
-      "low": 713.66,
-      "high": 965.54
+      "low": 642.22,
+      "high": 868.88
     },
     "bollinger": {
       "low": 1001.8871,
@@ -45,7 +41,9 @@
     "bvps": 53.776,
     "fcf_per_share": 44.44,
     "dividend_per_share": 6.28,
-    "revenue_growth_pct": 12.6,
+    "revenue_growth_pct": 6.64,
+    "latest_growth_pct": 12.6,
+    "revenue_cagr_pct": 6.64,
     "current_pe": 41.8,
     "sector_median_pe": 16.3
   }

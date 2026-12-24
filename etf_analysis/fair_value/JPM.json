@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 308.99,
   "fair_value_range": {
     "low": 272.53,
@@ -42,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 6.8,
     "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 12.34,
     "current_pe": 12.1,
     "sector_median_pe": 12.3
   }

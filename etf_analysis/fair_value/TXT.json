@@ -1,13 +1,13 @@
 {
   "ticker": "TXT",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 82.39,
   "fair_value_range": {
-    "low": 66.06,
-    "high": 92.03
+    "low": 72.69,
+    "high": 101.95
   },
-  "midpoint": 79.04,
-  "upside_to_midpoint_pct": -4.06,
+  "midpoint": 87.32,
+  "upside_to_midpoint_pct": 5.99,
   "verdict": "fair",
   "rsi_note": "RSI 46.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 70.09,
       "high": 148.7
-    },
-    "peg": {
-      "low": 24.94,
-      "high": 30.48
     },
     "dcf": {
       "low": 61.63,
@@ -46,6 +42,8 @@
     "fcf_per_share": 4.47,
     "dividend_per_share": 0.08,
     "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 4.1,
+    "revenue_cagr_pct": 4.77,
     "current_pe": 12.2,
     "sector_median_pe": 20.0
   }

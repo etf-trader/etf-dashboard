@@ -1,13 +1,13 @@
 {
   "ticker": "COF",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 170.83,
   "fair_value_range": {
-    "low": 179.52,
-    "high": 249.52
+    "low": 189.45,
+    "high": 268.05
   },
-  "midpoint": 214.52,
-  "upside_to_midpoint_pct": 25.58,
+  "midpoint": 228.75,
+  "upside_to_midpoint_pct": 33.9,
   "verdict": "undervalued",
   "rsi_note": "RSI 33.8 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 145.75,
       "high": 322.23
-    },
-    "peg": {
-      "low": 132.89,
-      "high": 162.43
     },
     "bollinger": {
       "low": 161.0069,
@@ -42,6 +38,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 3.25,
     "revenue_growth_pct": 6.2,
+    "latest_growth_pct": 6.2,
+    "revenue_cagr_pct": null,
     "current_pe": 7.2,
     "sector_median_pe": 12.3
   }

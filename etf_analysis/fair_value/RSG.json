@@ -1,13 +1,13 @@
 {
   "ticker": "RSG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 246.42,
   "fair_value_range": {
-    "low": 134.38,
-    "high": 182.8
+    "low": 146.08,
+    "high": 200.03
   },
-  "midpoint": 158.59,
-  "upside_to_midpoint_pct": -35.64,
+  "midpoint": 173.06,
+  "upside_to_midpoint_pct": -29.77,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.2 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 136.01,
       "high": 271.05
     },
-    "peg": {
-      "low": 59.04,
-      "high": 72.16
-    },
     "dcf": {
-      "low": 94.1,
-      "high": 127.32
+      "low": 92.23,
+      "high": 124.79
     },
     "bollinger": {
       "low": 238.8084,
@@ -45,7 +41,9 @@
     "bvps": 40.125,
     "fcf_per_share": 6.33,
     "dividend_per_share": 2.71,
-    "revenue_growth_pct": 8.2,
+    "revenue_growth_pct": 7.08,
+    "latest_growth_pct": 8.2,
+    "revenue_cagr_pct": 7.08,
     "current_pe": 30.8,
     "sector_median_pe": 20.0
   }

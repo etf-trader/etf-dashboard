@@ -1,13 +1,13 @@
 {
   "ticker": "SOLV",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 88.77,
   "fair_value_range": {
-    "low": 52.53,
-    "high": 72.75
+    "low": 59.9,
+    "high": 83.13
   },
-  "midpoint": 62.64,
-  "upside_to_midpoint_pct": -29.44,
+  "midpoint": 71.52,
+  "upside_to_midpoint_pct": -19.43,
   "verdict": "overvalued",
   "rsi_note": "RSI 61.7 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 75.34,
       "high": 149.58
-    },
-    "peg": {
-      "low": 6.82,
-      "high": 8.34
     },
     "dcf": {
       "low": 11.87,
@@ -46,6 +42,8 @@
     "fcf_per_share": 1.06,
     "dividend_per_share": null,
     "revenue_growth_pct": -7.0,
+    "latest_growth_pct": -7.0,
+    "revenue_cagr_pct": 0.79,
     "current_pe": 11.7,
     "sector_median_pe": 17.95
   }

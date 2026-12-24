@@ -1,14 +1,14 @@
 {
   "ticker": "LRCX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 181.28,
   "fair_value_range": {
-    "low": 167.49,
-    "high": 240.6
+    "low": 118.27,
+    "high": 180.0
   },
-  "midpoint": 204.04,
-  "upside_to_midpoint_pct": 12.56,
-  "verdict": "fair",
+  "midpoint": 149.14,
+  "upside_to_midpoint_pct": -17.73,
+  "verdict": "overvalued",
   "rsi_note": "RSI 35.6 — 중립",
   "methods": {
     "graham": {
@@ -20,12 +20,12 @@
       "high": 215.62
     },
     "peg": {
-      "low": 441.04,
-      "high": 539.04
+      "low": 110.92,
+      "high": 135.58
     },
     "dcf": {
-      "low": 72.11,
-      "high": 97.55
+      "low": 55.93,
+      "high": 75.67
     },
     "bollinger": {
       "low": 168.9829,
@@ -45,7 +45,9 @@
     "bvps": 11.134,
     "fcf_per_share": 3.64,
     "dividend_per_share": 1.27,
-    "revenue_growth_pct": 54.4,
+    "revenue_growth_pct": 10.06,
+    "latest_growth_pct": 54.4,
+    "revenue_cagr_pct": 10.06,
     "current_pe": 14.8,
     "sector_median_pe": 16.0
   }

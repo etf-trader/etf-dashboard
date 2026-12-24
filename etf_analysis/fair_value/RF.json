@@ -1,13 +1,13 @@
 {
   "ticker": "RF",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 24.34,
   "fair_value_range": {
-    "low": 22.27,
-    "high": 29.17
+    "low": 23.83,
+    "high": 31.42
   },
-  "midpoint": 25.72,
-  "upside_to_midpoint_pct": 5.66,
+  "midpoint": 27.62,
+  "upside_to_midpoint_pct": 13.5,
   "verdict": "fair",
   "rsi_note": "RSI 24.4 — 단기 과매도권",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 20.62,
       "high": 38.61
-    },
-    "peg": {
-      "low": 13.36,
-      "high": 16.32
     },
     "ddm": {
       "low": 17.27,
@@ -46,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": 1.22,
     "revenue_growth_pct": 5.2,
+    "latest_growth_pct": 5.2,
+    "revenue_cagr_pct": null,
     "current_pe": 8.5,
     "sector_median_pe": 12.3
   }

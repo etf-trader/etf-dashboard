@@ -1,13 +1,13 @@
 {
   "ticker": "TSLA",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 394.02,
   "fair_value_range": {
-    "low": 117.89,
-    "high": 232.79
+    "low": 136.59,
+    "high": 269.95
   },
-  "midpoint": 175.34,
-  "upside_to_midpoint_pct": -55.5,
+  "midpoint": 203.27,
+  "upside_to_midpoint_pct": -48.41,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.3 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 30.48,
       "high": 433.44
-    },
-    "peg": {
-      "low": 1.94,
-      "high": 2.38
     },
     "dcf": {
       "low": 16.8,
@@ -46,6 +42,8 @@
     "fcf_per_share": 1.32,
     "dividend_per_share": null,
     "revenue_growth_pct": -0.2,
+    "latest_growth_pct": -0.2,
+    "revenue_cagr_pct": 5.19,
     "current_pe": 182.4,
     "sector_median_pe": 16.6
   }

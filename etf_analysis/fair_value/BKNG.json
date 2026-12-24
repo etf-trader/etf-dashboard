@@ -1,23 +1,19 @@
 {
   "ticker": "BKNG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 151.22,
   "fair_value_range": {
-    "low": 116.01,
-    "high": 161.78
+    "low": 136.21,
+    "high": 190.3
   },
-  "midpoint": 138.9,
-  "upside_to_midpoint_pct": -8.15,
+  "midpoint": 163.25,
+  "upside_to_midpoint_pct": 7.96,
   "verdict": "fair",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
     "pe_multiple": {
       "low": 128.92,
       "high": 223.35
-    },
-    "peg": {
-      "low": 11.01,
-      "high": 13.45
     },
     "dcf": {
       "low": 127.79,
@@ -42,6 +38,8 @@
     "fcf_per_share": 10.23,
     "dividend_per_share": 1.66,
     "revenue_growth_pct": -1.3,
+    "latest_growth_pct": -1.3,
+    "revenue_cagr_pct": 16.35,
     "current_pe": 12.4,
     "sector_median_pe": 16.6
   }

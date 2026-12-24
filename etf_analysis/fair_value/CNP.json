@@ -1,13 +1,13 @@
 {
   "ticker": "CNP",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 40.42,
   "fair_value_range": {
-    "low": 28.82,
-    "high": 34.31
+    "low": 30.51,
+    "high": 36.21
   },
-  "midpoint": 31.56,
-  "upside_to_midpoint_pct": -21.91,
+  "midpoint": 33.36,
+  "upside_to_midpoint_pct": -17.46,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.8 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 31.09,
       "high": 44.37
-    },
-    "peg": {
-      "low": 19.19,
-      "high": 23.45
     },
     "ddm": {
       "low": 14.34,
@@ -45,7 +41,9 @@
     "bvps": 17.714,
     "fcf_per_share": -7.52,
     "dividend_per_share": 1.01,
-    "revenue_growth_pct": 10.2,
+    "revenue_growth_pct": 0.13,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 0.13,
     "current_pe": 19.3,
     "sector_median_pe": 17.5
   }

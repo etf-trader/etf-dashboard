@@ -1,13 +1,13 @@
 {
   "ticker": "MSCI",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 643.56,
   "fair_value_range": {
-    "low": 327.69,
-    "high": 489.23
+    "low": 325.1,
+    "high": 485.97
   },
-  "midpoint": 408.46,
-  "upside_to_midpoint_pct": -36.53,
+  "midpoint": 405.54,
+  "upside_to_midpoint_pct": -36.99,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.7 — 중립",
   "methods": {
@@ -16,16 +16,16 @@
       "high": 707.59
     },
     "peg": {
-      "low": 250.14,
-      "high": 305.72
+      "low": 236.21,
+      "high": 288.71
     },
     "ddm": {
       "low": 118.74,
       "high": 145.12
     },
     "dcf": {
-      "low": 265.45,
-      "high": 359.14
+      "low": 262.28,
+      "high": 354.84
     },
     "bollinger": {
       "low": 619.3123,
@@ -45,7 +45,9 @@
     "bvps": -42.07,
     "fcf_per_share": 16.59,
     "dividend_per_share": 8.37,
-    "revenue_growth_pct": 12.4,
+    "revenue_growth_pct": 11.71,
+    "latest_growth_pct": 12.4,
+    "revenue_cagr_pct": 11.71,
     "current_pe": 28.7,
     "sector_median_pe": 12.3
   }

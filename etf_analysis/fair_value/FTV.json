@@ -1,13 +1,13 @@
 {
   "ticker": "FTV",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 64.68,
   "fair_value_range": {
-    "low": 45.66,
-    "high": 58.81
+    "low": 45.91,
+    "high": 59.16
   },
-  "midpoint": 52.24,
-  "upside_to_midpoint_pct": -19.24,
+  "midpoint": 52.54,
+  "upside_to_midpoint_pct": -18.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 35.5 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 45.25,
       "high": 71.01
     },
-    "peg": {
-      "low": 23.36,
-      "high": 28.55
-    },
     "dcf": {
-      "low": 48.73,
-      "high": 65.93
+      "low": 34.88,
+      "high": 47.2
     },
     "bollinger": {
       "low": 61.4571,
@@ -45,7 +41,9 @@
     "bvps": 19.95,
     "fcf_per_share": 3.3,
     "dividend_per_share": 0.26,
-    "revenue_growth_pct": 7.8,
+    "revenue_growth_pct": -10.62,
+    "latest_growth_pct": 7.8,
+    "revenue_cagr_pct": -10.62,
     "current_pe": 19.4,
     "sector_median_pe": 16.0
   }

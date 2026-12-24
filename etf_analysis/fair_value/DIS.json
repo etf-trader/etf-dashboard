@@ -1,13 +1,13 @@
 {
   "ticker": "DIS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 134.94,
   "fair_value_range": {
-    "low": 102.33,
-    "high": 128.32
+    "low": 96.35,
+    "high": 121.12
   },
-  "midpoint": 115.33,
-  "upside_to_midpoint_pct": -14.53,
+  "midpoint": 108.73,
+  "upside_to_midpoint_pct": -19.42,
   "verdict": "overvalued",
   "rsi_note": "RSI 65.9 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 107.44,
       "high": 148.49
     },
-    "peg": {
-      "low": 119.94,
-      "high": 146.6
-    },
     "dcf": {
-      "low": 73.66,
-      "high": 99.66
+      "low": 60.66,
+      "high": 82.08
     },
     "bollinger": {
       "low": 124.5962,
@@ -45,7 +41,9 @@
     "bvps": 64.323,
     "fcf_per_share": 4.36,
     "dividend_per_share": 2.16,
-    "revenue_growth_pct": 15.5,
+    "revenue_growth_pct": 4.51,
+    "latest_growth_pct": 15.5,
+    "revenue_cagr_pct": 4.51,
     "current_pe": 15.7,
     "sector_median_pe": 14.7
   }

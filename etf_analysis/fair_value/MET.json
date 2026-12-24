@@ -1,14 +1,14 @@
 {
   "ticker": "MET",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 91.29,
   "fair_value_range": {
-    "low": 100.35,
-    "high": 135.29
+    "low": 82.72,
+    "high": 116.43
   },
-  "midpoint": 117.82,
-  "upside_to_midpoint_pct": 29.06,
-  "verdict": "undervalued",
+  "midpoint": 99.58,
+  "upside_to_midpoint_pct": 9.08,
+  "verdict": "fair",
   "rsi_note": "RSI 31.1 — 중립",
   "methods": {
     "graham": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 77.96,
       "high": 151.33
-    },
-    "peg": {
-      "low": 183.21,
-      "high": 223.93
     },
     "bollinger": {
       "low": 82.7694,
@@ -41,7 +37,9 @@
     "bvps": 35.218,
     "fcf_per_share": -5.63,
     "dividend_per_share": 2.46,
-    "revenue_growth_pct": 18.2,
+    "revenue_growth_pct": 3.88,
+    "latest_growth_pct": 18.2,
+    "revenue_cagr_pct": 3.88,
     "current_pe": 8.2,
     "sector_median_pe": 12.3
   }

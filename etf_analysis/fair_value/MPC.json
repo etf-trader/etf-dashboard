@@ -1,13 +1,13 @@
 {
   "ticker": "MPC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 364.73,
   "fair_value_range": {
-    "low": 692.63,
-    "high": 958.75
+    "low": 376.72,
+    "high": 573.61
   },
-  "midpoint": 825.69,
-  "upside_to_midpoint_pct": 126.38,
+  "midpoint": 475.16,
+  "upside_to_midpoint_pct": 30.28,
   "verdict": "undervalued",
   "rsi_note": "RSI 43.4 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 308.3,
       "high": 674.32
     },
-    "peg": {
-      "low": 1839.04,
-      "high": 2247.72
-    },
     "dcf": {
-      "low": 1181.32,
-      "high": 1598.26
+      "low": 639.84,
+      "high": 865.66
     },
     "bollinger": {
       "low": 334.9016,
@@ -45,7 +41,9 @@
     "bvps": 84.396,
     "fcf_per_share": 59.66,
     "dividend_per_share": 4.38,
-    "revenue_growth_pct": 60.9,
+    "revenue_growth_pct": -9.23,
+    "latest_growth_pct": 60.9,
+    "revenue_cagr_pct": -9.23,
     "current_pe": 7.1,
     "sector_median_pe": 12.0
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "IDXX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 724.43,
   "fair_value_range": {
-    "low": 307.31,
-    "high": 488.71
+    "low": 331.4,
+    "high": 536.24
   },
-  "midpoint": 398.01,
-  "upside_to_midpoint_pct": -45.06,
+  "midpoint": 433.82,
+  "upside_to_midpoint_pct": -40.12,
   "verdict": "overvalued",
   "rsi_note": "RSI 57.0 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 257.57,
       "high": 796.63
     },
-    "peg": {
-      "low": 150.42,
-      "high": 183.84
-    },
     "dcf": {
-      "low": 206.86,
-      "high": 279.88
+      "low": 201.87,
+      "high": 273.11
     },
     "bollinger": {
       "low": 692.6282,
@@ -45,7 +41,9 @@
     "bvps": 23.724,
     "fcf_per_share": 13.51,
     "dividend_per_share": null,
-    "revenue_growth_pct": 9.9,
+    "revenue_growth_pct": 8.52,
+    "latest_growth_pct": 9.9,
+    "revenue_cagr_pct": 8.52,
     "current_pe": 42.9,
     "sector_median_pe": 17.95
   }

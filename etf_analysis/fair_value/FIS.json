@@ -1,13 +1,13 @@
 {
   "ticker": "FIS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 24.6,
   "fair_value_range": {
-    "low": 56.43,
-    "high": 88.43
+    "low": 37.74,
+    "high": 67.84
   },
-  "midpoint": 72.43,
-  "upside_to_midpoint_pct": 194.42,
+  "midpoint": 52.79,
+  "upside_to_midpoint_pct": 114.59,
   "verdict": "undervalued",
   "rsi_note": "RSI 41.3 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 20.89,
       "high": 94.04
     },
-    "peg": {
-      "low": 130.32,
-      "high": 159.28
-    },
     "dcf": {
-      "low": 88.99,
-      "high": 120.39
+      "low": 61.0,
+      "high": 82.52
     },
     "bollinger": {
       "low": 21.7221,
@@ -45,7 +41,9 @@
     "bvps": 31.45,
     "fcf_per_share": 4.49,
     "dividend_per_share": 1.8,
-    "revenue_growth_pct": 27.1,
+    "revenue_growth_pct": 3.18,
+    "latest_growth_pct": 27.1,
+    "revenue_cagr_pct": 3.18,
     "current_pe": 4.6,
     "sector_median_pe": 16.0
   }

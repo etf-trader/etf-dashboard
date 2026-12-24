@@ -1,13 +1,13 @@
 {
   "ticker": "ABNB",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 183.6,
   "fair_value_range": {
-    "low": 115.08,
-    "high": 163.47
+    "low": 108.14,
+    "high": 154.64
   },
-  "midpoint": 139.27,
-  "upside_to_midpoint_pct": -24.14,
+  "midpoint": 131.39,
+  "upside_to_midpoint_pct": -28.44,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.9 — 중립",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 202.24
     },
     "peg": {
-      "low": 107.84,
-      "high": 131.8
+      "low": 76.35,
+      "high": 93.31
     },
     "dcf": {
-      "low": 136.95,
-      "high": 185.29
+      "low": 124.6,
+      "high": 168.58
     },
     "bollinger": {
       "low": 175.295,
@@ -45,7 +45,9 @@
     "bvps": 15.81,
     "fcf_per_share": 7.65,
     "dividend_per_share": null,
-    "revenue_growth_pct": 18.9,
+    "revenue_growth_pct": 13.38,
+    "latest_growth_pct": 18.9,
+    "revenue_cagr_pct": 13.38,
     "current_pe": 29.0,
     "sector_median_pe": 16.6
   }

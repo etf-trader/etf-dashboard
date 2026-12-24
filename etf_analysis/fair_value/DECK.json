@@ -1,13 +1,13 @@
 {
   "ticker": "DECK",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 75.37,
   "fair_value_range": {
-    "low": 64.55,
-    "high": 96.76
+    "low": 70.81,
+    "high": 107.3
   },
-  "midpoint": 80.65,
-  "upside_to_midpoint_pct": 7.01,
+  "midpoint": 89.05,
+  "upside_to_midpoint_pct": 18.15,
   "verdict": "fair",
   "rsi_note": "RSI 35.6 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 63.87,
       "high": 149.15
-    },
-    "peg": {
-      "low": 25.73,
-      "high": 31.45
     },
     "dcf": {
       "low": 83.43,
@@ -46,6 +42,8 @@
     "fcf_per_share": 6.11,
     "dividend_per_share": null,
     "revenue_growth_pct": 3.5,
+    "latest_growth_pct": 3.5,
+    "revenue_cagr_pct": 14.69,
     "current_pe": 9.2,
     "sector_median_pe": 16.6
   }

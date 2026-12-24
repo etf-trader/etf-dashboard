@@ -1,13 +1,13 @@
 {
   "ticker": "MCO",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 481.99,
   "fair_value_range": {
-    "low": 231.61,
-    "high": 335.2
+    "low": 266.27,
+    "high": 385.97
   },
-  "midpoint": 283.41,
-  "upside_to_midpoint_pct": -41.2,
+  "midpoint": 326.12,
+  "upside_to_midpoint_pct": -32.34,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.8 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 194.38,
       "high": 529.69
-    },
-    "peg": {
-      "low": 16.73,
-      "high": 20.45
     },
     "dcf": {
       "low": 190.94,
@@ -46,6 +42,8 @@
     "fcf_per_share": 14.7,
     "dividend_per_share": 4.34,
     "revenue_growth_pct": 0.8,
+    "latest_growth_pct": 0.8,
+    "revenue_cagr_pct": 12.17,
     "current_pe": 25.9,
     "sector_median_pe": 12.3
   }

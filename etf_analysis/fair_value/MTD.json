@@ -1,13 +1,13 @@
 {
   "ticker": "MTD",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 1670.86,
   "fair_value_range": {
-    "low": 748.93,
-    "high": 1111.47
+    "low": 809.92,
+    "high": 1216.19
   },
-  "midpoint": 930.2,
-  "upside_to_midpoint_pct": -44.33,
+  "midpoint": 1013.05,
+  "upside_to_midpoint_pct": -39.37,
   "verdict": "overvalued",
   "rsi_note": "RSI 44.9 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 812.06,
       "high": 1838.34
     },
-    "peg": {
-      "low": 301.78,
-      "high": 368.84
-    },
     "dcf": {
-      "low": 489.6,
-      "high": 662.4
+      "low": 443.6,
+      "high": 600.16
     },
     "bollinger": {
       "low": 1626.1247,
@@ -45,7 +41,9 @@
     "bvps": 3.904,
     "fcf_per_share": 34.09,
     "dividend_per_share": null,
-    "revenue_growth_pct": 6.3,
+    "revenue_growth_pct": 0.9,
+    "latest_growth_pct": 6.3,
+    "revenue_cagr_pct": 0.9,
     "current_pe": 31.4,
     "sector_median_pe": 17.95
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "CL",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 95.81,
   "fair_value_range": {
-    "low": 50.65,
-    "high": 68.56
+    "low": 55.27,
+    "high": 75.11
   },
-  "midpoint": 59.6,
-  "upside_to_midpoint_pct": -37.79,
+  "midpoint": 65.19,
+  "upside_to_midpoint_pct": -31.96,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 56.63,
       "high": 105.21
     },
-    "peg": {
-      "low": 16.92,
-      "high": 20.68
-    },
     "ddm": {
       "low": 29.92,
       "high": 36.56
     },
     "dcf": {
-      "low": 59.11,
-      "high": 79.97
+      "low": 58.78,
+      "high": 79.52
     },
     "bollinger": {
       "low": 93.1455,
@@ -49,7 +45,9 @@
     "bvps": 0.362,
     "fcf_per_share": 4.24,
     "dividend_per_share": 2.11,
-    "revenue_growth_pct": 4.6,
+    "revenue_growth_pct": 4.29,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": 4.29,
     "current_pe": 23.4,
     "sector_median_pe": 16.3
   }

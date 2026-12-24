@@ -1,13 +1,13 @@
 {
   "ticker": "CDNS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 278.68,
   "fair_value_range": {
-    "low": 176.4,
-    "high": 249.71
+    "low": 163.59,
+    "high": 233.65
   },
-  "midpoint": 213.06,
-  "upside_to_midpoint_pct": -23.55,
+  "midpoint": 198.62,
+  "upside_to_midpoint_pct": -28.73,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.7 — 중립",
   "methods": {
@@ -20,12 +20,12 @@
       "high": 306.91
     },
     "peg": {
-      "low": 195.21,
-      "high": 238.59
+      "low": 125.46,
+      "high": 153.34
     },
     "dcf": {
-      "low": 119.95,
-      "high": 162.29
+      "low": 104.98,
+      "high": 142.04
     },
     "bollinger": {
       "low": 278.2082,
@@ -45,7 +45,9 @@
     "bvps": 25.057,
     "fcf_per_share": 6.37,
     "dividend_per_share": null,
-    "revenue_growth_pct": 22.0,
+    "revenue_growth_pct": 14.14,
+    "latest_growth_pct": 22.0,
+    "revenue_cagr_pct": 14.14,
     "current_pe": 28.3,
     "sector_median_pe": 16.0
   }

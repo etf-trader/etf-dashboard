@@ -1,13 +1,13 @@
 {
   "ticker": "LIN",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 504.7,
   "fair_value_range": {
-    "low": 249.18,
-    "high": 340.3
+    "low": 257.14,
+    "high": 354.46
   },
-  "midpoint": 294.74,
-  "upside_to_midpoint_pct": -41.6,
+  "midpoint": 305.8,
+  "upside_to_midpoint_pct": -39.41,
   "verdict": "overvalued",
   "rsi_note": "RSI 31.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 242.74,
       "high": 555.12
     },
-    "peg": {
-      "low": 161.95,
-      "high": 197.94
-    },
     "ddm": {
       "low": 93.11,
       "high": 113.81
     },
     "dcf": {
-      "low": 138.15,
-      "high": 186.91
+      "low": 118.23,
+      "high": 159.96
     },
     "bollinger": {
       "low": 482.1678,
@@ -49,7 +45,9 @@
     "bvps": 85.871,
     "fcf_per_share": 9.13,
     "dividend_per_share": 6.56,
-    "revenue_growth_pct": 9.2,
+    "revenue_growth_pct": 0.62,
+    "latest_growth_pct": 9.2,
+    "revenue_cagr_pct": 0.62,
     "current_pe": 25.8,
     "sector_median_pe": 14.6
   }

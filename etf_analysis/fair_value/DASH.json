@@ -1,14 +1,14 @@
 {
   "ticker": "DASH",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 174.54,
   "fair_value_range": {
-    "low": 176.73,
-    "high": 236.27
+    "low": 168.15,
+    "high": 225.79
   },
-  "midpoint": 206.5,
-  "upside_to_midpoint_pct": 18.31,
-  "verdict": "undervalued",
+  "midpoint": 196.97,
+  "upside_to_midpoint_pct": 12.85,
+  "verdict": "fair",
   "rsi_note": "RSI 50.0 — 중립",
   "methods": {
     "graham": {
@@ -20,8 +20,8 @@
       "high": 192.11
     },
     "peg": {
-      "low": 233.37,
-      "high": 285.23
+      "low": 171.59,
+      "high": 209.73
     },
     "dcf": {
       "low": 306.23,
@@ -45,7 +45,9 @@
     "bvps": 24.583,
     "fcf_per_share": 15.46,
     "dividend_per_share": null,
-    "revenue_growth_pct": 34.0,
+    "revenue_growth_pct": 27.73,
+    "latest_growth_pct": 34.0,
+    "revenue_cagr_pct": 27.73,
     "current_pe": 22.9,
     "sector_median_pe": 16.6
   }

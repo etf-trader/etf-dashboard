@@ -1,13 +1,13 @@
 {
   "ticker": "LH",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 379.71,
   "fair_value_range": {
-    "low": 242.39,
-    "high": 310.29
+    "low": 260.76,
+    "high": 334.86
   },
-  "midpoint": 276.34,
-  "upside_to_midpoint_pct": -27.22,
+  "midpoint": 297.81,
+  "upside_to_midpoint_pct": -21.57,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 299.03,
       "high": 418.23
     },
-    "peg": {
-      "low": 121.71,
-      "high": 148.75
-    },
     "dcf": {
-      "low": 189.02,
-      "high": 255.74
+      "low": 184.48,
+      "high": 249.6
     },
     "bollinger": {
       "low": 368.2452,
@@ -45,7 +41,9 @@
     "bvps": 108.963,
     "fcf_per_share": 13.02,
     "dividend_per_share": 3.04,
-    "revenue_growth_pct": 6.9,
+    "revenue_growth_pct": 5.55,
+    "latest_growth_pct": 6.9,
+    "revenue_cagr_pct": 5.55,
     "current_pe": 19.4,
     "sector_median_pe": 17.95
   }

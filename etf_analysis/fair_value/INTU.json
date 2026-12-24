@@ -1,6 +1,6 @@
 {
   "ticker": "INTU",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 279.0,
   "fair_value_range": {
     "low": 284.24,
@@ -46,6 +46,8 @@
     "fcf_per_share": 26.26,
     "dividend_per_share": 5.58,
     "revenue_growth_pct": 12.1,
+    "latest_growth_pct": 12.1,
+    "revenue_cagr_pct": 14.29,
     "current_pe": 10.8,
     "sector_median_pe": 16.0
   }

@@ -1,31 +1,23 @@
 {
   "ticker": "BRK-B",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 585.42,
   "fair_value_range": {
-    "low": 2663.88,
-    "high": 2823.71
+    "low": 441.21,
+    "high": 648.55
   },
-  "midpoint": 2743.8,
-  "upside_to_midpoint_pct": 368.69,
-  "verdict": "undervalued",
+  "midpoint": 544.88,
+  "upside_to_midpoint_pct": -6.93,
+  "verdict": "fair",
   "rsi_note": "RSI 57.8 — 중립",
   "methods": {
-    "graham": {
-      "low": 16594.58,
-      "high": 16594.58
-    },
     "pe_multiple": {
       "low": 238.55,
       "high": 645.03
     },
-    "peg": {
-      "low": 230.0,
-      "high": 281.11
-    },
     "dcf": {
-      "low": 585.77,
-      "high": 792.51
+      "low": 545.07,
+      "high": 737.45
     },
     "bollinger": {
       "low": 554.78,
@@ -45,7 +37,9 @@
     "bvps": 536413.0,
     "fcf_per_share": 37.38,
     "dividend_per_share": null,
-    "revenue_growth_pct": 11.2,
+    "revenue_growth_pct": 7.14,
+    "latest_growth_pct": 11.2,
+    "revenue_cagr_pct": 7.14,
     "current_pe": 25.7,
     "sector_median_pe": 12.3
   }

@@ -1,6 +1,6 @@
 {
   "ticker": "NEM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 107.8,
   "fair_value_range": {
     "low": 111.13,
@@ -46,6 +46,8 @@
     "fcf_per_share": 8.81,
     "dividend_per_share": 1.08,
     "revenue_growth_pct": 15.2,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 23.91,
     "current_pe": 10.8,
     "sector_median_pe": 14.6
   }

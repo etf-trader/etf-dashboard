@@ -1,13 +1,13 @@
 {
   "ticker": "HSY",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 172.0,
   "fair_value_range": {
-    "low": 118.09,
-    "high": 150.2
+    "low": 130.95,
+    "high": 166.73
   },
-  "midpoint": 134.14,
-  "upside_to_midpoint_pct": -22.01,
+  "midpoint": 148.84,
+  "upside_to_midpoint_pct": -13.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.3 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 130.89,
       "high": 189.13
-    },
-    "peg": {
-      "low": 25.51,
-      "high": 31.17
     },
     "ddm": {
       "low": 83.0,
@@ -50,6 +46,8 @@
     "fcf_per_share": 11.42,
     "dividend_per_share": 5.85,
     "revenue_growth_pct": 3.0,
+    "latest_growth_pct": 3.0,
+    "revenue_cagr_pct": 3.92,
     "current_pe": 18.2,
     "sector_median_pe": 16.3
   }

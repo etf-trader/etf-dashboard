@@ -1,13 +1,13 @@
 {
   "ticker": "PLTR",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 207.83,
   "fair_value_range": {
-    "low": 71.18,
-    "high": 134.31
+    "low": 66.41,
+    "high": 128.48
   },
-  "midpoint": 102.75,
-  "upside_to_midpoint_pct": -50.56,
+  "midpoint": 97.45,
+  "upside_to_midpoint_pct": -53.11,
   "verdict": "overvalued",
   "rsi_note": "RSI 71.0 — 단기 과매수권",
   "methods": {
@@ -20,8 +20,8 @@
       "high": 228.71
     },
     "peg": {
-      "low": 91.62,
-      "high": 111.98
+      "low": 57.26,
+      "high": 69.98
     },
     "dcf": {
       "low": 22.77,
@@ -45,7 +45,9 @@
     "bvps": 4.661,
     "fcf_per_share": 1.15,
     "dividend_per_share": null,
-    "revenue_growth_pct": 95.9,
+    "revenue_growth_pct": 32.92,
+    "latest_growth_pct": 95.9,
+    "revenue_cagr_pct": 32.92,
     "current_pe": 81.7,
     "sector_median_pe": 16.0
   }

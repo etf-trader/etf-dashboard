@@ -1,13 +1,13 @@
 {
   "ticker": "CNC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 63.93,
   "fair_value_range": {
-    "low": 54.89,
-    "high": 78.12
+    "low": 62.93,
+    "high": 89.73
   },
-  "midpoint": 66.5,
-  "upside_to_midpoint_pct": 4.03,
+  "midpoint": 76.33,
+  "upside_to_midpoint_pct": 19.4,
   "verdict": "fair",
   "rsi_note": "RSI 47.3 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 54.45,
       "high": 110.0
-    },
-    "peg": {
-      "low": 5.01,
-      "high": 6.13
     },
     "dcf": {
       "low": 79.98,
@@ -46,6 +42,8 @@
     "fcf_per_share": 6.23,
     "dividend_per_share": null,
     "revenue_growth_pct": 0.2,
+    "latest_growth_pct": 0.2,
+    "revenue_cagr_pct": 10.45,
     "current_pe": 11.5,
     "sector_median_pe": 17.95
   }

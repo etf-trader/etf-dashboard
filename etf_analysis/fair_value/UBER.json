@@ -1,13 +1,13 @@
 {
   "ticker": "UBER",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 61.22,
   "fair_value_range": {
-    "low": 50.74,
-    "high": 66.35
+    "low": 52.78,
+    "high": 69.55
   },
-  "midpoint": 58.54,
-  "upside_to_midpoint_pct": -4.37,
+  "midpoint": 61.17,
+  "upside_to_midpoint_pct": -0.09,
   "verdict": "fair",
   "rsi_note": "RSI 31.8 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 52.03,
       "high": 77.5
-    },
-    "peg": {
-      "low": 38.04,
-      "high": 46.5
     },
     "dcf": {
       "low": 55.31,
@@ -46,6 +42,8 @@
     "fcf_per_share": 3.63,
     "dividend_per_share": null,
     "revenue_growth_pct": 9.6,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": 17.73,
     "current_pe": 13.9,
     "sector_median_pe": 16.0
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "DOW",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 25.73,
   "fair_value_range": {
-    "low": 22.92,
-    "high": 29.16
+    "low": 21.7,
+    "high": 27.63
   },
-  "midpoint": 26.04,
-  "upside_to_midpoint_pct": 1.22,
+  "midpoint": 24.66,
+  "upside_to_midpoint_pct": -4.15,
   "verdict": "fair",
   "rsi_note": "RSI 21.0 — 단기 과매도권",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 21.86,
       "high": 29.29
     },
-    "peg": {
-      "low": 21.34,
-      "high": 26.08
-    },
     "ddm": {
       "low": 19.72,
       "high": 24.1
     },
     "dcf": {
-      "low": 20.05,
-      "high": 27.13
+      "low": 13.1,
+      "high": 17.72
     },
     "bollinger": {
       "low": 23.7517,
@@ -49,7 +45,9 @@
     "bvps": 22.314,
     "fcf_per_share": 1.24,
     "dividend_per_share": 1.39,
-    "revenue_growth_pct": 13.0,
+    "revenue_growth_pct": -11.11,
+    "latest_growth_pct": 13.0,
+    "revenue_cagr_pct": -11.11,
     "current_pe": 14.1,
     "sector_median_pe": 14.6
   }

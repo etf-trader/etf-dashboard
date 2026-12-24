@@ -1,13 +1,13 @@
 {
   "ticker": "GM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 90.61,
   "fair_value_range": {
-    "low": 161.76,
-    "high": 240.62
+    "low": 181.63,
+    "high": 271.82
   },
-  "midpoint": 201.19,
-  "upside_to_midpoint_pct": 122.04,
+  "midpoint": 226.73,
+  "upside_to_midpoint_pct": 150.22,
   "verdict": "undervalued",
   "rsi_note": "RSI 68.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 76.61,
       "high": 269.8
-    },
-    "peg": {
-      "low": 38.57,
-      "high": 47.14
     },
     "dcf": {
       "low": 456.49,
@@ -46,6 +42,8 @@
     "fcf_per_share": 33.81,
     "dividend_per_share": 0.82,
     "revenue_growth_pct": 2.9,
+    "latest_growth_pct": 2.9,
+    "revenue_cagr_pct": 5.69,
     "current_pe": 6.1,
     "sector_median_pe": 16.6
   }

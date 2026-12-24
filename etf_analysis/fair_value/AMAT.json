@@ -1,13 +1,13 @@
 {
   "ticker": "AMAT",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 302.12,
   "fair_value_range": {
-    "low": 293.95,
-    "high": 428.32
+    "low": 193.94,
+    "high": 316.76
   },
-  "midpoint": 361.14,
-  "upside_to_midpoint_pct": 19.53,
+  "midpoint": 255.35,
+  "upside_to_midpoint_pct": -15.48,
   "verdict": "fair",
   "rsi_note": "RSI 38.1 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 257.13,
       "high": 436.4
     },
-    "peg": {
-      "low": 892.63,
-      "high": 1090.99
-    },
     "dcf": {
-      "low": 60.23,
-      "high": 81.49
+      "low": 45.94,
+      "high": 62.16
     },
     "bollinger": {
       "low": 285.674,
@@ -45,7 +41,9 @@
     "bvps": 33.046,
     "fcf_per_share": 3.04,
     "dividend_per_share": 2.11,
-    "revenue_growth_pct": 53.1,
+    "revenue_growth_pct": 9.11,
+    "latest_growth_pct": 53.1,
+    "revenue_cagr_pct": 9.11,
     "current_pe": 12.2,
     "sector_median_pe": 16.0
   }

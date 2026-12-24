@@ -1,14 +1,14 @@
 {
   "ticker": "GS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 815.61,
   "fair_value_range": {
-    "low": 897.81,
-    "high": 1108.91
+    "low": 757.07,
+    "high": 939.37
   },
-  "midpoint": 1003.36,
-  "upside_to_midpoint_pct": 23.02,
-  "verdict": "undervalued",
+  "midpoint": 848.22,
+  "upside_to_midpoint_pct": 4.0,
+  "verdict": "fair",
   "rsi_note": "RSI 41.9 — 중립",
   "methods": {
     "graham": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 695.23,
       "high": 1006.04
-    },
-    "peg": {
-      "low": 1559.26,
-      "high": 1905.76
     },
     "bollinger": {
       "low": 770.4026,
@@ -41,7 +37,9 @@
     "bvps": 366.927,
     "fcf_per_share": null,
     "dividend_per_share": 20.39,
-    "revenue_growth_pct": 23.3,
+    "revenue_growth_pct": 7.16,
+    "latest_growth_pct": 23.3,
+    "revenue_cagr_pct": 7.16,
     "current_pe": 11.0,
     "sector_median_pe": 12.3
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "EOG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 146.37,
   "fair_value_range": {
-    "low": 212.69,
-    "high": 276.47
+    "low": 181.6,
+    "high": 238.47
   },
-  "midpoint": 244.58,
-  "upside_to_midpoint_pct": 67.1,
+  "midpoint": 210.03,
+  "upside_to_midpoint_pct": 43.5,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.2 — 중립",
   "methods": {
@@ -20,8 +20,8 @@
       "high": 218.87
     },
     "peg": {
-      "low": 596.92,
-      "high": 729.56
+      "low": 373.07,
+      "high": 455.97
     },
     "dcf": {
       "low": 212.36,
@@ -46,6 +46,8 @@
     "fcf_per_share": 10.72,
     "dividend_per_share": 4.68,
     "revenue_growth_pct": 42.7,
+    "latest_growth_pct": 42.7,
+    "revenue_cagr_pct": null,
     "current_pe": 8.8,
     "sector_median_pe": 12.0
   }

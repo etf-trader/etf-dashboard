@@ -1,14 +1,14 @@
 {
   "ticker": "MLM",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 563.74,
   "fair_value_range": {
-    "low": 404.17,
-    "high": 565.54
+    "low": 356.3,
+    "high": 513.34
   },
-  "midpoint": 484.85,
-  "upside_to_midpoint_pct": -13.99,
-  "verdict": "fair",
+  "midpoint": 434.82,
+  "upside_to_midpoint_pct": -22.87,
+  "verdict": "overvalued",
   "rsi_note": "RSI 51.0 — 중립",
   "methods": {
     "graham": {
@@ -19,13 +19,9 @@
       "low": 220.91,
       "high": 620.71
     },
-    "peg": {
-      "low": 453.38,
-      "high": 554.14
-    },
     "dcf": {
-      "low": 465.72,
-      "high": 630.1
+      "low": 300.65,
+      "high": 406.77
     },
     "bollinger": {
       "low": 528.7255,
@@ -45,7 +41,9 @@
     "bvps": 248.305,
     "fcf_per_share": 23.52,
     "dividend_per_share": 3.38,
-    "revenue_growth_pct": 28.3,
+    "revenue_growth_pct": -0.06,
+    "latest_growth_pct": 28.3,
+    "revenue_cagr_pct": -0.06,
     "current_pe": 31.7,
     "sector_median_pe": 14.6
   }

@@ -1,14 +1,14 @@
 {
   "ticker": "MRVL",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 164.58,
   "fair_value_range": {
-    "low": 119.07,
-    "high": 181.3
+    "low": 86.67,
+    "high": 141.5
   },
-  "midpoint": 150.19,
-  "upside_to_midpoint_pct": -8.75,
-  "verdict": "fair",
+  "midpoint": 114.09,
+  "upside_to_midpoint_pct": -30.68,
+  "verdict": "overvalued",
   "rsi_note": "RSI 51.9 — 중립",
   "methods": {
     "graham": {
@@ -20,12 +20,12 @@
       "high": 180.85
     },
     "peg": {
-      "low": 311.52,
-      "high": 380.74
+      "low": 89.17,
+      "high": 108.99
     },
     "dcf": {
-      "low": 35.53,
-      "high": 48.07
+      "low": 28.25,
+      "high": 38.21
     },
     "bollinger": {
       "low": 130.4259,
@@ -45,7 +45,9 @@
     "bvps": 21.714,
     "fcf_per_share": 1.79,
     "dividend_per_share": 0.16,
-    "revenue_growth_pct": 52.1,
+    "revenue_growth_pct": 11.45,
+    "latest_growth_pct": 52.1,
+    "revenue_cagr_pct": 11.45,
     "current_pe": 19.0,
     "sector_median_pe": 16.0
   }

@@ -1,14 +1,14 @@
 {
   "ticker": "EG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 397.74,
   "fair_value_range": {
-    "low": 381.84,
-    "high": 542.54
+    "low": 434.61,
+    "high": 619.28
   },
-  "midpoint": 462.19,
-  "upside_to_midpoint_pct": 16.2,
-  "verdict": "fair",
+  "midpoint": 526.94,
+  "upside_to_midpoint_pct": 32.48,
+  "verdict": "undervalued",
   "rsi_note": "RSI 31.1 — 중립",
   "methods": {
     "graham": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 340.61,
       "high": 821.47
-    },
-    "peg": {
-      "low": 54.64,
-      "high": 66.78
     },
     "dcf": {
       "low": 462.53,
@@ -46,6 +42,8 @@
     "fcf_per_share": 43.78,
     "dividend_per_share": 8.35,
     "revenue_growth_pct": -14.4,
+    "latest_growth_pct": -14.4,
+    "revenue_cagr_pct": 13.2,
     "current_pe": 6.6,
     "sector_median_pe": 12.3
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "SHW",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 344.29,
   "fair_value_range": {
-    "low": 185.25,
-    "high": 258.65
+    "low": 196.4,
+    "high": 276.99
   },
-  "midpoint": 221.95,
-  "upside_to_midpoint_pct": -35.53,
+  "midpoint": 236.7,
+  "upside_to_midpoint_pct": -31.25,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.4 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 163.08,
       "high": 378.73
     },
-    "peg": {
-      "low": 93.44,
-      "high": 114.2
-    },
     "dcf": {
-      "low": 151.62,
-      "high": 205.14
+      "low": 136.48,
+      "high": 184.66
     },
     "bollinger": {
       "low": 330.0142,
@@ -45,7 +41,9 @@
     "bvps": 16.558,
     "fcf_per_share": 10.26,
     "dividend_per_share": 3.1,
-    "revenue_growth_pct": 7.9,
+    "revenue_growth_pct": 2.1,
+    "latest_growth_pct": 7.9,
+    "revenue_cagr_pct": 2.1,
     "current_pe": 26.2,
     "sector_median_pe": 14.6
   }

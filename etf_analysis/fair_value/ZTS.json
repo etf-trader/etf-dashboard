@@ -1,14 +1,14 @@
 {
   "ticker": "ZTS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 82.91,
   "fair_value_range": {
-    "low": 56.06,
-    "high": 79.48
+    "low": 64.17,
+    "high": 91.17
   },
-  "midpoint": 67.77,
-  "upside_to_midpoint_pct": -18.26,
-  "verdict": "overvalued",
+  "midpoint": 77.67,
+  "upside_to_midpoint_pct": -6.31,
+  "verdict": "fair",
   "rsi_note": "RSI 61.1 — 중립",
   "methods": {
     "graham": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 70.31,
       "high": 125.63
-    },
-    "peg": {
-      "low": 5.72,
-      "high": 7.0
     },
     "dcf": {
       "low": 63.11,
@@ -46,6 +42,8 @@
     "fcf_per_share": 5.05,
     "dividend_per_share": 2.32,
     "revenue_growth_pct": -1.3,
+    "latest_growth_pct": -1.3,
+    "revenue_cagr_pct": 5.42,
     "current_pe": 13.0,
     "sector_median_pe": 17.95
   }

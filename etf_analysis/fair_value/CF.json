@@ -1,14 +1,14 @@
 {
   "ticker": "CF",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 109.59,
   "fair_value_range": {
-    "low": 118.22,
-    "high": 164.03
+    "low": 102.05,
+    "high": 145.57
   },
-  "midpoint": 141.12,
-  "upside_to_midpoint_pct": 28.77,
-  "verdict": "undervalued",
+  "midpoint": 123.81,
+  "upside_to_midpoint_pct": 12.97,
+  "verdict": "fair",
   "rsi_note": "RSI 29.0 — 단기 과매도권",
   "methods": {
     "graham": {
@@ -19,13 +19,9 @@
       "low": 93.18,
       "high": 193.47
     },
-    "peg": {
-      "low": 131.19,
-      "high": 160.35
-    },
     "dcf": {
-      "low": 173.01,
-      "high": 234.07
+      "low": 114.8,
+      "high": 155.32
     },
     "bollinger": {
       "low": 102.6241,
@@ -45,7 +41,9 @@
     "bvps": 38.543,
     "fcf_per_share": 10.87,
     "dividend_per_share": 2.41,
-    "revenue_growth_pct": 12.1,
+    "revenue_growth_pct": -14.12,
+    "latest_growth_pct": 12.1,
+    "revenue_cagr_pct": -14.12,
     "current_pe": 9.1,
     "sector_median_pe": 14.6
   }

@@ -1,14 +1,14 @@
 {
   "ticker": "BF-B",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 27.35,
   "fair_value_range": {
-    "low": 21.25,
-    "high": 26.38
+    "low": 23.94,
+    "high": 29.72
   },
-  "midpoint": 23.82,
-  "upside_to_midpoint_pct": -12.91,
-  "verdict": "overvalued",
+  "midpoint": 26.83,
+  "upside_to_midpoint_pct": -1.9,
+  "verdict": "fair",
   "rsi_note": "RSI 27.6 — 단기 과매도권",
   "methods": {
     "graham": {
@@ -19,17 +19,13 @@
       "low": 23.3,
       "high": 30.15
     },
-    "peg": {
-      "low": 1.51,
-      "high": 1.85
-    },
     "ddm": {
       "low": 13.59,
       "high": 16.61
     },
     "dcf": {
-      "low": 33.38,
-      "high": 45.16
+      "low": 33.12,
+      "high": 44.8
     },
     "bollinger": {
       "low": 26.6199,
@@ -49,7 +45,9 @@
     "bvps": 9.022,
     "fcf_per_share": 2.71,
     "dividend_per_share": 0.96,
-    "revenue_growth_pct": -2.0,
+    "revenue_growth_pct": -2.42,
+    "latest_growth_pct": -2.0,
+    "revenue_cagr_pct": -2.42,
     "current_pe": 16.3,
     "sector_median_pe": 16.3
   }

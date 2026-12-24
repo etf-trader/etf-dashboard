@@ -1,13 +1,13 @@
 {
   "ticker": "MDLZ",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 63.27,
   "fair_value_range": {
-    "low": 38.64,
-    "high": 48.51
+    "low": 43.04,
+    "high": 54.07
   },
-  "midpoint": 43.58,
-  "upside_to_midpoint_pct": -31.12,
+  "midpoint": 48.56,
+  "upside_to_midpoint_pct": -23.26,
   "verdict": "overvalued",
   "rsi_note": "RSI 28.7 — 단기 과매도권",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 46.58,
       "high": 69.53
-    },
-    "peg": {
-      "low": 6.96,
-      "high": 8.5
     },
     "ddm": {
       "low": 29.63,
@@ -50,6 +46,8 @@
     "fcf_per_share": 2.2,
     "dividend_per_share": 2.09,
     "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 6.96,
     "current_pe": 18.8,
     "sector_median_pe": 16.3
   }

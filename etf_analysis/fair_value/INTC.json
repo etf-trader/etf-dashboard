@@ -1,13 +1,13 @@
 {
   "ticker": "INTC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 58.0,
   "fair_value_range": {
-    "low": 28.06,
-    "high": 53.84
+    "low": 26.88,
+    "high": 55.53
   },
-  "midpoint": 40.95,
-  "upside_to_midpoint_pct": -29.4,
+  "midpoint": 41.21,
+  "upside_to_midpoint_pct": -28.95,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.6 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 24.4,
       "high": 63.74
     },
-    "peg": {
-      "low": 33.74,
-      "high": 41.24
-    },
     "dcf": {
-      "low": 2.8,
-      "high": 3.79
+      "low": 1.74,
+      "high": 2.36
     },
     "bollinger": {
       "low": 50.5477,
@@ -45,7 +41,9 @@
     "bvps": 21.641,
     "fcf_per_share": 0.15,
     "dividend_per_share": null,
-    "revenue_growth_pct": 20.9,
+    "revenue_growth_pct": -5.71,
+    "latest_growth_pct": 20.9,
+    "revenue_cagr_pct": -5.71,
     "current_pe": 32.3,
     "sector_median_pe": 16.0
   }

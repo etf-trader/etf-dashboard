@@ -1,13 +1,13 @@
 {
   "ticker": "JCI",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 142.66,
   "fair_value_range": {
-    "low": 96.85,
-    "high": 120.29
+    "low": 99.61,
+    "high": 123.76
   },
-  "midpoint": 108.57,
-  "upside_to_midpoint_pct": -23.9,
+  "midpoint": 111.68,
+  "upside_to_midpoint_pct": -21.71,
   "verdict": "overvalued",
   "rsi_note": "RSI 43.3 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 121.21,
       "high": 163.4
     },
-    "peg": {
-      "low": 69.52,
-      "high": 84.96
-    },
     "dcf": {
-      "low": 70.76,
-      "high": 95.74
+      "low": 63.96,
+      "high": 86.54
     },
     "bollinger": {
       "low": 130.5946,
@@ -45,7 +41,9 @@
     "bvps": 22.636,
     "fcf_per_share": 4.58,
     "dividend_per_share": 1.57,
-    "revenue_growth_pct": 10.4,
+    "revenue_growth_pct": 4.75,
+    "latest_growth_pct": 10.4,
+    "revenue_cagr_pct": 4.75,
     "current_pe": 19.2,
     "sector_median_pe": 20.0
   }

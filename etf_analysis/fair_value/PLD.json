@@ -1,6 +1,6 @@
 {
   "ticker": "PLD",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 131.7,
   "fair_value_range": {
     "low": 89.29,
@@ -50,6 +50,8 @@
     "fcf_per_share": 5.98,
     "dividend_per_share": 4.35,
     "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 13.74,
     "current_pe": 36.6,
     "sector_median_pe": 34.4
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "FCX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 51.53,
   "fair_value_range": {
-    "low": 36.84,
-    "high": 49.81
+    "low": 37.64,
+    "high": 51.52
   },
-  "midpoint": 43.33,
-  "upside_to_midpoint_pct": -15.91,
+  "midpoint": 44.58,
+  "upside_to_midpoint_pct": -13.49,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.1 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 43.88,
       "high": 65.29
     },
-    "peg": {
-      "low": 30.0,
-      "high": 36.66
-    },
     "dcf": {
-      "low": 19.34,
-      "high": 26.16
+      "low": 18.05,
+      "high": 24.43
     },
     "bollinger": {
       "low": 47.488,
@@ -45,7 +41,9 @@
     "bvps": 14.621,
     "fcf_per_share": 1.3,
     "dividend_per_share": 0.62,
-    "revenue_growth_pct": 8.2,
+    "revenue_growth_pct": 4.39,
+    "latest_growth_pct": 8.2,
+    "revenue_cagr_pct": 4.39,
     "current_pe": 12.7,
     "sector_median_pe": 14.6
   }

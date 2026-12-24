@@ -1,13 +1,13 @@
 {
   "ticker": "HII",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 317.3,
   "fair_value_range": {
-    "low": 220.07,
-    "high": 292.76
+    "low": 221.63,
+    "high": 298.28
   },
-  "midpoint": 256.42,
-  "upside_to_midpoint_pct": -19.19,
+  "midpoint": 259.96,
+  "upside_to_midpoint_pct": -18.07,
   "verdict": "overvalued",
   "rsi_note": "RSI 55.4 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 269.05,
       "high": 452.19
     },
-    "peg": {
-      "low": 199.78,
-      "high": 244.18
-    },
     "dcf": {
-      "low": 76.36,
-      "high": 103.32
+      "low": 69.28,
+      "high": 93.74
     },
     "bollinger": {
       "low": 292.927,
@@ -45,7 +41,9 @@
     "bvps": 139.371,
     "fcf_per_share": 4.91,
     "dividend_per_share": 6.03,
-    "revenue_growth_pct": 10.8,
+    "revenue_growth_pct": 5.35,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 5.35,
     "current_pe": 15.4,
     "sector_median_pe": 20.0
   }

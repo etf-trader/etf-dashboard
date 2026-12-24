@@ -1,14 +1,14 @@
 {
   "ticker": "FOX",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 65.04,
   "fair_value_range": {
-    "low": 70.41,
-    "high": 88.9
+    "low": 59.8,
+    "high": 75.53
   },
-  "midpoint": 79.65,
-  "upside_to_midpoint_pct": 22.47,
-  "verdict": "undervalued",
+  "midpoint": 67.67,
+  "upside_to_midpoint_pct": 4.04,
+  "verdict": "fair",
   "rsi_note": "RSI 72.0 — 단기 과매수권",
   "methods": {
     "graham": {
@@ -19,13 +19,9 @@
       "low": 55.08,
       "high": 77.05
     },
-    "peg": {
-      "low": 95.63,
-      "high": 116.89
-    },
     "dcf": {
-      "low": 102.77,
-      "high": 139.05
+      "low": 75.74,
+      "high": 102.48
     },
     "bollinger": {
       "low": 57.9768,
@@ -45,7 +41,9 @@
     "bvps": 29.558,
     "fcf_per_share": 5.43,
     "dividend_per_share": 0.59,
-    "revenue_growth_pct": 22.3,
+    "revenue_growth_pct": 4.72,
+    "latest_growth_pct": 22.3,
+    "revenue_cagr_pct": 4.72,
     "current_pe": 13.6,
     "sector_median_pe": 14.7
   }

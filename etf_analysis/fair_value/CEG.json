@@ -1,14 +1,14 @@
 {
   "ticker": "CEG",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 281.66,
   "fair_value_range": {
-    "low": 255.05,
-    "high": 333.13
+    "low": 206.82,
+    "high": 278.74
   },
-  "midpoint": 294.09,
-  "upside_to_midpoint_pct": 4.41,
-  "verdict": "fair",
+  "midpoint": 242.78,
+  "upside_to_midpoint_pct": -13.8,
+  "verdict": "overvalued",
   "rsi_note": "RSI 59.1 — 중립",
   "methods": {
     "graham": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 199.03,
       "high": 310.56
-    },
-    "peg": {
-      "low": 481.7,
-      "high": 588.74
     },
     "bollinger": {
       "low": 217.0424,
@@ -41,7 +37,9 @@
     "bvps": 93.036,
     "fcf_per_share": -15.28,
     "dividend_per_share": 1.69,
-    "revenue_growth_pct": 45.4,
+    "revenue_growth_pct": 1.47,
+    "latest_growth_pct": 45.4,
+    "revenue_cagr_pct": 1.47,
     "current_pe": 21.1,
     "sector_median_pe": 17.5
   }

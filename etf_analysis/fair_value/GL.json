@@ -1,13 +1,13 @@
 {
   "ticker": "GL",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 141.79,
   "fair_value_range": {
-    "low": 162.29,
-    "high": 215.5
+    "low": 174.37,
+    "high": 232.91
   },
-  "midpoint": 188.89,
-  "upside_to_midpoint_pct": 33.22,
+  "midpoint": 203.64,
+  "upside_to_midpoint_pct": 43.62,
   "verdict": "undervalued",
   "rsi_note": "RSI 21.0 — 단기 과매도권",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 121.12,
       "high": 221.6
     },
-    "peg": {
-      "low": 81.07,
-      "high": 99.09
-    },
     "dcf": {
-      "low": 279.73,
-      "high": 378.45
+      "low": 275.55,
+      "high": 372.81
     },
     "bollinger": {
       "low": 134.7805,
@@ -45,7 +41,9 @@
     "bvps": 87.013,
     "fcf_per_share": 19.76,
     "dividend_per_share": 1.28,
-    "revenue_growth_pct": 5.5,
+    "revenue_growth_pct": 4.67,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 4.67,
     "current_pe": 8.7,
     "sector_median_pe": 12.3
   }

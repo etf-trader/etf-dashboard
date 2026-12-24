@@ -1,13 +1,13 @@
 {
   "ticker": "MS",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 167.72,
   "fair_value_range": {
-    "low": 148.01,
-    "high": 178.33
+    "low": 151.38,
+    "high": 181.91
   },
-  "midpoint": 163.17,
-  "upside_to_midpoint_pct": -2.71,
+  "midpoint": 166.65,
+  "upside_to_midpoint_pct": -0.64,
   "verdict": "fair",
   "rsi_note": "RSI 39.9 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 142.12,
       "high": 183.92
-    },
-    "peg": {
-      "low": 132.13,
-      "high": 161.49
     },
     "bollinger": {
       "low": 158.2461,
@@ -41,7 +37,9 @@
     "bvps": 68.591,
     "fcf_per_share": null,
     "dividend_per_share": 4.53,
-    "revenue_growth_pct": 10.8,
+    "revenue_growth_pct": 9.59,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 9.59,
     "current_pe": 12.3,
     "sector_median_pe": 12.3
   }

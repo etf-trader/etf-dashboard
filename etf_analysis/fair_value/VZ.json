@@ -1,13 +1,13 @@
 {
   "ticker": "VZ",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 50.86,
   "fair_value_range": {
-    "low": 41.45,
-    "high": 55.77
+    "low": 45.98,
+    "high": 61.99
   },
-  "midpoint": 48.61,
-  "upside_to_midpoint_pct": -4.42,
+  "midpoint": 53.99,
+  "upside_to_midpoint_pct": 6.15,
   "verdict": "fair",
   "rsi_note": "RSI 74.1 — 단기 과매수권",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 43.33,
       "high": 85.86
     },
-    "peg": {
-      "low": 7.16,
-      "high": 8.76
-    },
     "ddm": {
       "low": 41.87,
       "high": 51.17
     },
     "dcf": {
-      "low": 50.78,
-      "high": 68.7
+      "low": 49.69,
+      "high": 67.23
     },
     "bollinger": {
       "low": 46.1541,
@@ -49,7 +45,9 @@
     "bvps": 25.572,
     "fcf_per_share": 3.86,
     "dividend_per_share": 2.95,
-    "revenue_growth_pct": 1.5,
+    "revenue_growth_pct": 0.33,
+    "latest_growth_pct": 1.5,
+    "revenue_cagr_pct": 0.33,
     "current_pe": 9.6,
     "sector_median_pe": 14.7
   }

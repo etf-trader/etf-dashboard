@@ -1,13 +1,13 @@
 {
   "ticker": "LYB",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 46.8,
   "fair_value_range": {
-    "low": 55.02,
-    "high": 80.03
+    "low": 49.31,
+    "high": 74.11
   },
-  "midpoint": 67.52,
-  "upside_to_midpoint_pct": 44.28,
+  "midpoint": 61.71,
+  "upside_to_midpoint_pct": 31.86,
   "verdict": "undervalued",
   "rsi_note": "RSI 19.6 — 단기 과매도권",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 39.59,
       "high": 101.09
     },
-    "peg": {
-      "low": 56.66,
-      "high": 69.25
-    },
     "ddm": {
       "low": 39.19,
       "high": 47.89
     },
     "dcf": {
-      "low": 84.42,
-      "high": 114.22
+      "low": 58.13,
+      "high": 78.65
     },
     "bollinger": {
       "low": 42.2081,
@@ -49,7 +45,9 @@
     "bvps": 34.811,
     "fcf_per_share": 5.5,
     "dividend_per_share": 2.76,
-    "revenue_growth_pct": 10.0,
+    "revenue_growth_pct": -15.77,
+    "latest_growth_pct": 10.0,
+    "revenue_cagr_pct": -15.77,
     "current_pe": 7.4,
     "sector_median_pe": 14.6
   }

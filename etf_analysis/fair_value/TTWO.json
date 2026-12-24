@@ -1,13 +1,13 @@
 {
   "ticker": "TTWO",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 211.3,
   "fair_value_range": {
-    "low": 107.82,
-    "high": 146.9
+    "low": 123.7,
+    "high": 168.75
   },
-  "midpoint": 127.36,
-  "upside_to_midpoint_pct": -39.72,
+  "midpoint": 146.22,
+  "upside_to_midpoint_pct": -30.8,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.0 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 130.48,
       "high": 232.04
-    },
-    "peg": {
-      "low": 9.4,
-      "high": 11.48
     },
     "dcf": {
       "low": 44.44,
@@ -46,6 +42,8 @@
     "fcf_per_share": 4.21,
     "dividend_per_share": null,
     "revenue_growth_pct": -15.6,
+    "latest_growth_pct": -15.6,
+    "revenue_cagr_pct": 7.56,
     "current_pe": 20.2,
     "sector_median_pe": 14.7
   }

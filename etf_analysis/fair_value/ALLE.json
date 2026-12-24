@@ -1,13 +1,13 @@
 {
   "ticker": "ALLE",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 180.92,
   "fair_value_range": {
-    "low": 122.94,
-    "high": 160.86
+    "low": 127.76,
+    "high": 168.33
   },
-  "midpoint": 141.9,
-  "upside_to_midpoint_pct": -21.57,
+  "midpoint": 148.04,
+  "upside_to_midpoint_pct": -18.17,
   "verdict": "overvalued",
   "rsi_note": "RSI 27.3 — 단기 과매도권",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 153.84,
       "high": 222.45
     },
-    "peg": {
-      "low": 87.36,
-      "high": 106.78
-    },
     "dcf": {
-      "low": 104.97,
-      "high": 142.02
+      "low": 101.16,
+      "high": 136.86
     },
     "bollinger": {
       "low": 175.7593,
@@ -45,7 +41,9 @@
     "bvps": 25.764,
     "fcf_per_share": 6.89,
     "dividend_per_share": 2.17,
-    "revenue_growth_pct": 9.6,
+    "revenue_growth_pct": 7.52,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": 7.52,
     "current_pe": 17.9,
     "sector_median_pe": 20.0
   }

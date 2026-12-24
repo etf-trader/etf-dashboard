@@ -1,13 +1,13 @@
 {
   "ticker": "VMC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 283.45,
   "fair_value_range": {
-    "low": 137.11,
-    "high": 194.07
+    "low": 157.76,
+    "high": 223.58
   },
-  "midpoint": 165.59,
-  "upside_to_midpoint_pct": -41.58,
+  "midpoint": 190.67,
+  "upside_to_midpoint_pct": -32.73,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 125.08,
       "high": 311.54
-    },
-    "peg": {
-      "low": 9.07,
-      "high": 11.09
     },
     "dcf": {
       "low": 64.86,
@@ -46,6 +42,8 @@
     "fcf_per_share": 5.54,
     "dividend_per_share": 2.27,
     "revenue_growth_pct": -4.7,
+    "latest_growth_pct": -4.7,
+    "revenue_cagr_pct": 2.77,
     "current_pe": 28.1,
     "sector_median_pe": 14.6
   }

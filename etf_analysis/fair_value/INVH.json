@@ -1,13 +1,13 @@
 {
   "ticker": "INVH",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 27.75,
   "fair_value_range": {
-    "low": 19.66,
-    "high": 24.45
+    "low": 22.28,
+    "high": 27.71
   },
-  "midpoint": 22.06,
-  "upside_to_midpoint_pct": -20.52,
+  "midpoint": 24.99,
+  "upside_to_midpoint_pct": -9.93,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 20.01,
       "high": 30.49
-    },
-    "peg": {
-      "low": 0.8,
-      "high": 0.98
     },
     "ddm": {
       "low": 18.12,
@@ -50,6 +46,8 @@
     "fcf_per_share": 2.02,
     "dividend_per_share": 1.28,
     "revenue_growth_pct": 1.3,
+    "latest_growth_pct": 1.3,
+    "revenue_cagr_pct": 6.84,
     "current_pe": 40.5,
     "sector_median_pe": 34.4
   }

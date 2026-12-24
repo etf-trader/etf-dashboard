@@ -1,6 +1,6 @@
 {
   "ticker": "HOOD",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 75.76,
   "fair_value_range": {
     "low": 44.18,
@@ -42,6 +42,8 @@
     "fcf_per_share": null,
     "dividend_per_share": null,
     "revenue_growth_pct": 11.8,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 48.79,
     "current_pe": 23.4,
     "sector_median_pe": 12.3
   }

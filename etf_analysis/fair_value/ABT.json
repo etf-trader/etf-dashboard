@@ -1,13 +1,13 @@
 {
   "ticker": "ABT",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 106.77,
   "fair_value_range": {
-    "low": 75.01,
-    "high": 91.09
+    "low": 71.99,
+    "high": 86.97
   },
-  "midpoint": 83.05,
-  "upside_to_midpoint_pct": -22.22,
+  "midpoint": 79.48,
+  "upside_to_midpoint_pct": -25.56,
   "verdict": "overvalued",
   "rsi_note": "RSI 63.6 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 90.5,
       "high": 117.44
     },
-    "peg": {
-      "low": 77.41,
-      "high": 94.61
-    },
     "ddm": {
       "low": 39.4,
       "high": 48.16
     },
     "dcf": {
-      "low": 58.14,
-      "high": 78.66
+      "low": 45.25,
+      "high": 61.23
     },
     "bollinger": {
       "low": 101.8635,
@@ -49,7 +45,9 @@
     "bvps": 29.462,
     "fcf_per_share": 3.5,
     "dividend_per_share": 2.78,
-    "revenue_growth_pct": 14.5,
+    "revenue_growth_pct": 0.51,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": 0.51,
     "current_pe": 18.0,
     "sector_median_pe": 17.95
   }

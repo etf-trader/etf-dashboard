@@ -1,13 +1,13 @@
 {
   "ticker": "GWW",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 1426.35,
   "fair_value_range": {
-    "low": 771.84,
-    "high": 1041.82
+    "low": 800.43,
+    "high": 1091.28
   },
-  "midpoint": 906.83,
-  "upside_to_midpoint_pct": -36.42,
+  "midpoint": 945.85,
+  "upside_to_midpoint_pct": -33.69,
   "verdict": "overvalued",
   "rsi_note": "RSI 44.0 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 886.26,
       "high": 1571.28
     },
-    "peg": {
-      "low": 530.19,
-      "high": 648.01
-    },
     "dcf": {
-      "low": 446.57,
-      "high": 604.19
+      "low": 403.62,
+      "high": 546.08
     },
     "bollinger": {
       "low": 1383.9378,
@@ -45,7 +41,9 @@
     "bvps": 92.585,
     "fcf_per_share": 28.45,
     "dividend_per_share": 9.98,
-    "revenue_growth_pct": 11.3,
+    "revenue_growth_pct": 5.62,
+    "latest_growth_pct": 11.3,
+    "revenue_cagr_pct": 5.62,
     "current_pe": 27.4,
     "sector_median_pe": 20.0
   }

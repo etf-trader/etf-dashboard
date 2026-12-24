@@ -1,13 +1,13 @@
 {
   "ticker": "PEP",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 139.7,
   "fair_value_range": {
-    "low": 96.26,
-    "high": 117.09
+    "low": 102.68,
+    "high": 124.73
   },
-  "midpoint": 106.68,
-  "upside_to_midpoint_pct": -23.64,
+  "midpoint": 113.7,
+  "upside_to_midpoint_pct": -18.61,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.1 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 118.53,
       "high": 153.39
     },
-    "peg": {
-      "low": 43.12,
-      "high": 52.7
-    },
     "ddm": {
       "low": 85.26,
       "high": 104.2
     },
     "dcf": {
-      "low": 94.13,
-      "high": 127.35
+      "low": 89.5,
+      "high": 121.08
     },
     "bollinger": {
       "low": 133.5268,
@@ -49,7 +45,9 @@
     "bvps": 16.343,
     "fcf_per_share": 6.64,
     "dividend_per_share": 6.01,
-    "revenue_growth_pct": 5.6,
+    "revenue_growth_pct": 2.83,
+    "latest_growth_pct": 5.6,
+    "revenue_cagr_pct": 2.83,
     "current_pe": 16.3,
     "sector_median_pe": 16.3
   }

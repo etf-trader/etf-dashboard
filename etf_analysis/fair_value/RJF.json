@@ -1,14 +1,14 @@
 {
   "ticker": "RJF",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 153.73,
   "fair_value_range": {
-    "low": 159.03,
-    "high": 200.41
+    "low": 147.29,
+    "high": 186.06
   },
-  "midpoint": 179.72,
-  "upside_to_midpoint_pct": 16.91,
-  "verdict": "undervalued",
+  "midpoint": 166.67,
+  "upside_to_midpoint_pct": 8.42,
+  "verdict": "fair",
   "rsi_note": "RSI 31.2 — 중립",
   "methods": {
     "graham": {
@@ -20,8 +20,8 @@
       "high": 222.1
     },
     "peg": {
-      "low": 226.04,
-      "high": 276.28
+      "low": 159.11,
+      "high": 194.47
     },
     "bollinger": {
       "low": 144.8814,
@@ -41,7 +41,9 @@
     "bvps": 68.372,
     "fcf_per_share": null,
     "dividend_per_share": 2.46,
-    "revenue_growth_pct": 15.3,
+    "revenue_growth_pct": 10.77,
+    "latest_growth_pct": 15.3,
+    "revenue_cagr_pct": 10.77,
     "current_pe": 9.4,
     "sector_median_pe": 12.3
   }

@@ -1,6 +1,6 @@
 {
   "ticker": "EW",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 105.77,
   "fair_value_range": {
     "low": 53.99,
@@ -46,6 +46,8 @@
     "fcf_per_share": 1.99,
     "dividend_per_share": null,
     "revenue_growth_pct": 10.5,
+    "latest_growth_pct": 10.5,
+    "revenue_cagr_pct": 10.77,
     "current_pe": 31.1,
     "sector_median_pe": 17.95
   }

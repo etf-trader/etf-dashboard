@@ -1,13 +1,13 @@
 {
   "ticker": "ADI",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 362.62,
   "fair_value_range": {
-    "low": 282.84,
-    "high": 362.42
+    "low": 213.22,
+    "high": 278.36
   },
-  "midpoint": 322.63,
-  "upside_to_midpoint_pct": -11.03,
+  "midpoint": 245.79,
+  "upside_to_midpoint_pct": -32.22,
   "verdict": "overvalued",
   "rsi_note": "RSI 49.2 — 중립",
   "methods": {
@@ -19,17 +19,13 @@
       "low": 269.21,
       "high": 398.47
     },
-    "peg": {
-      "low": 712.61,
-      "high": 870.97
-    },
     "ddm": {
       "low": 61.76,
       "high": 75.48
     },
     "dcf": {
-      "low": 181.72,
-      "high": 245.86
+      "low": 134.08,
+      "high": 181.4
     },
     "bollinger": {
       "low": 318.5648,
@@ -49,7 +45,9 @@
     "bvps": 70.251,
     "fcf_per_share": 9.18,
     "dividend_per_share": 4.35,
-    "revenue_growth_pct": 42.2,
+    "revenue_growth_pct": 7.25,
+    "latest_growth_pct": 42.2,
+    "revenue_cagr_pct": 7.25,
     "current_pe": 18.3,
     "sector_median_pe": 16.0
   }

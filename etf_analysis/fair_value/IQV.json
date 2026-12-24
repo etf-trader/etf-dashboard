@@ -1,13 +1,13 @@
 {
   "ticker": "IQV",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 272.32,
   "fair_value_range": {
-    "low": 181.23,
-    "high": 232.84
+    "low": 191.03,
+    "high": 246.25
   },
-  "midpoint": 207.04,
-  "upside_to_midpoint_pct": -23.97,
+  "midpoint": 218.64,
+  "upside_to_midpoint_pct": -19.71,
   "verdict": "overvalued",
   "rsi_note": "RSI 65.3 — 중립",
   "methods": {
@@ -19,13 +19,9 @@
       "low": 215.46,
       "high": 299.8
     },
-    "peg": {
-      "low": 101.67,
-      "high": 124.27
-    },
     "dcf": {
-      "low": 190.12,
-      "high": 257.22
+      "low": 177.56,
+      "high": 240.23
     },
     "bollinger": {
       "low": 246.7545,
@@ -45,7 +41,9 @@
     "bvps": 40.413,
     "fcf_per_share": 12.84,
     "dividend_per_share": null,
-    "revenue_growth_pct": 8.0,
+    "revenue_growth_pct": 4.21,
+    "latest_growth_pct": 8.0,
+    "revenue_cagr_pct": 4.21,
     "current_pe": 19.3,
     "sector_median_pe": 17.95
   }

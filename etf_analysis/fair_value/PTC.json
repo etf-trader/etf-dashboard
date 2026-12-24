@@ -1,13 +1,13 @@
 {
   "ticker": "PTC",
-  "generated": "2026-12-24 05:41",
+  "generated": "2026-12-24 06:11",
   "last_close": 196.43,
   "fair_value_range": {
-    "low": 107.14,
-    "high": 142.48
+    "low": 122.97,
+    "high": 163.68
   },
-  "midpoint": 124.81,
-  "upside_to_midpoint_pct": -36.46,
+  "midpoint": 143.33,
+  "upside_to_midpoint_pct": -27.03,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.2 — 중립",
   "methods": {
@@ -18,10 +18,6 @@
     "pe_multiple": {
       "low": 136.04,
       "high": 215.67
-    },
-    "peg": {
-      "low": 9.0,
-      "high": 11.0
     },
     "dcf": {
       "low": 83.46,
@@ -46,6 +42,8 @@
     "fcf_per_share": 7.9,
     "dividend_per_share": null,
     "revenue_growth_pct": -24.7,
+    "latest_growth_pct": -24.7,
+    "revenue_cagr_pct": 9.24,
     "current_pe": 19.6,
     "sector_median_pe": 16.0
   }
