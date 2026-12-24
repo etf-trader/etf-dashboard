@@ -1,13 +1,13 @@
 {
   "ticker": "FE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 45.43,
   "fair_value_range": {
-    "low": 38.56,
+    "low": 38.53,
     "high": 46.18
   },
-  "midpoint": 42.37,
-  "upside_to_midpoint_pct": -6.74,
+  "midpoint": 42.35,
+  "upside_to_midpoint_pct": -6.77,
   "verdict": "fair",
   "rsi_note": "RSI 32.6 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 48.4422
     },
     "ma_band": {
-      "low": 44.53,
+      "low": 44.38,
       "high": 47.18
     },
     "52w_range": {

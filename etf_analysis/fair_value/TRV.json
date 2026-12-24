@@ -1,13 +1,13 @@
 {
   "ticker": "TRV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 383.15,
   "fair_value_range": {
-    "low": 484.05,
+    "low": 483.71,
     "high": 618.43
   },
-  "midpoint": 551.24,
-  "upside_to_midpoint_pct": 43.87,
+  "midpoint": 551.07,
+  "upside_to_midpoint_pct": 43.83,
   "verdict": "undervalued",
   "rsi_note": "RSI 34.3 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 419.4119
     },
     "ma_band": {
-      "low": 341.01,
+      "low": 338.9,
       "high": 402.67
     },
     "52w_range": {

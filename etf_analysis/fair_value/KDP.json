@@ -1,13 +1,13 @@
 {
   "ticker": "KDP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 33.16,
   "fair_value_range": {
-    "low": 30.5,
+    "low": 30.52,
     "high": 39.9
   },
-  "midpoint": 35.2,
-  "upside_to_midpoint_pct": 6.16,
+  "midpoint": 35.21,
+  "upside_to_midpoint_pct": 6.19,
   "verdict": "fair",
   "rsi_note": "RSI 32.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 36.0671
     },
     "ma_band": {
-      "low": 29.79,
+      "low": 29.94,
       "high": 35.76
     },
     "52w_range": {

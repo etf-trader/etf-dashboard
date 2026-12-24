@@ -1,13 +1,13 @@
 {
   "ticker": "LNG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 309.48,
   "fair_value_range": {
-    "low": 252.17,
+    "low": 252.47,
     "high": 325.46
   },
-  "midpoint": 288.81,
-  "upside_to_midpoint_pct": -6.68,
+  "midpoint": 288.97,
+  "upside_to_midpoint_pct": -6.63,
   "verdict": "fair",
   "rsi_note": "RSI 39.2 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 331.0444
     },
     "ma_band": {
-      "low": 254.24,
+      "low": 256.44,
       "high": 319.29
     },
     "52w_range": {

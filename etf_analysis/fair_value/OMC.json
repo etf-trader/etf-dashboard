@@ -1,13 +1,13 @@
 {
   "ticker": "OMC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 89.52,
   "fair_value_range": {
-    "low": 109.25,
+    "low": 109.21,
     "high": 155.1
   },
-  "midpoint": 132.18,
-  "upside_to_midpoint_pct": 47.65,
+  "midpoint": 132.16,
+  "upside_to_midpoint_pct": 47.63,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 95.4814
     },
     "ma_band": {
-      "low": 74.82,
+      "low": 74.54,
       "high": 92.16
     },
     "52w_range": {

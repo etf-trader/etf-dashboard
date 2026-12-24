@@ -1,13 +1,13 @@
 {
   "ticker": "NVR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 4828.59,
   "fair_value_range": {
     "low": 3947.17,
-    "high": 5416.59
+    "high": 5420.24
   },
-  "midpoint": 4681.88,
-  "upside_to_midpoint_pct": -3.04,
+  "midpoint": 4683.71,
+  "upside_to_midpoint_pct": -3.0,
   "verdict": "fair",
   "rsi_note": "RSI 19.1 — 단기 과매도권",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 6201.5509
     },
     "ma_band": {
-      "low": 5193.18,
-      "high": 6593.7
+      "low": 5193.19,
+      "high": 6616.32
     },
     "52w_range": {
       "low": 4804.88,

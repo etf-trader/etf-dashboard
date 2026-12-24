@@ -1,13 +1,13 @@
 {
   "ticker": "MMM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 185.48,
   "fair_value_range": {
-    "low": 125.88,
+    "low": 125.79,
     "high": 161.28
   },
-  "midpoint": 143.58,
-  "upside_to_midpoint_pct": -22.59,
+  "midpoint": 143.54,
+  "upside_to_midpoint_pct": -22.61,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.1 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 196.4781
     },
     "ma_band": {
-      "low": 159.04,
+      "low": 158.43,
       "high": 192.23
     },
     "52w_range": {

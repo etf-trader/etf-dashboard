@@ -1,13 +1,13 @@
 {
   "ticker": "XOM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 159.18,
   "fair_value_range": {
-    "low": 112.31,
+    "low": 112.22,
     "high": 141.3
   },
-  "midpoint": 126.8,
-  "upside_to_midpoint_pct": -20.34,
+  "midpoint": 126.76,
+  "upside_to_midpoint_pct": -20.37,
   "verdict": "overvalued",
   "rsi_note": "RSI 46.5 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 168.6577
     },
     "ma_band": {
-      "low": 145.32,
-      "high": 170.43
+      "low": 144.71,
+      "high": 170.42
     },
     "52w_range": {
       "low": 115.43,

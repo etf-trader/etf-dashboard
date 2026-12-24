@@ -1,13 +1,13 @@
 {
   "ticker": "STE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 250.5,
   "fair_value_range": {
-    "low": 178.57,
+    "low": 178.39,
     "high": 225.45
   },
-  "midpoint": 202.01,
-  "upside_to_midpoint_pct": -19.36,
+  "midpoint": 201.92,
+  "upside_to_midpoint_pct": -19.39,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 264.3277
     },
     "ma_band": {
-      "low": 215.54,
+      "low": 214.39,
       "high": 263.98
     },
     "52w_range": {

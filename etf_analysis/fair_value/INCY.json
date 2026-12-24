@@ -1,13 +1,13 @@
 {
   "ticker": "INCY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 114.28,
   "fair_value_range": {
-    "low": 99.8,
+    "low": 99.61,
     "high": 131.54
   },
-  "midpoint": 115.67,
-  "upside_to_midpoint_pct": 1.22,
+  "midpoint": 115.58,
+  "upside_to_midpoint_pct": 1.13,
   "verdict": "fair",
   "rsi_note": "RSI 45.1 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 123.4647
     },
     "ma_band": {
-      "low": 110.23,
+      "low": 108.86,
       "high": 121.56
     },
     "52w_range": {

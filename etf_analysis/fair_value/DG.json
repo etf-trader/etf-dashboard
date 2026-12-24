@@ -1,13 +1,13 @@
 {
   "ticker": "DG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 140.65,
   "fair_value_range": {
-    "low": 106.9,
+    "low": 106.51,
     "high": 131.99
   },
-  "midpoint": 119.44,
-  "upside_to_midpoint_pct": -15.08,
+  "midpoint": 119.25,
+  "upside_to_midpoint_pct": -15.21,
   "verdict": "overvalued",
   "rsi_note": "RSI 63.4 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 142.5866
     },
     "ma_band": {
-      "low": 122.43,
+      "low": 120.03,
       "high": 140.81
     },
     "52w_range": {

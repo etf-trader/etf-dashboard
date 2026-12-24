@@ -1,13 +1,13 @@
 {
   "ticker": "CNC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 63.93,
   "fair_value_range": {
-    "low": 62.93,
+    "low": 62.97,
     "high": 89.73
   },
-  "midpoint": 76.33,
-  "upside_to_midpoint_pct": 19.4,
+  "midpoint": 76.35,
+  "upside_to_midpoint_pct": 19.43,
   "verdict": "fair",
   "rsi_note": "RSI 47.3 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 67.3785
     },
     "ma_band": {
-      "low": 56.49,
+      "low": 56.71,
       "high": 68.85
     },
     "52w_range": {

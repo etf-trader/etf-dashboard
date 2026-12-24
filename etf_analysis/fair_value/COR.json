@@ -1,13 +1,13 @@
 {
   "ticker": "COR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 360.89,
   "fair_value_range": {
-    "low": 227.89,
+    "low": 227.45,
     "high": 287.44
   },
-  "midpoint": 257.67,
-  "upside_to_midpoint_pct": -28.6,
+  "midpoint": 257.45,
+  "upside_to_midpoint_pct": -28.66,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 365.3205
     },
     "ma_band": {
-      "low": 312.63,
+      "low": 309.9,
       "high": 360.5
     },
     "52w_range": {

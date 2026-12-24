@@ -1,13 +1,13 @@
 {
   "ticker": "EXPE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 233.08,
   "fair_value_range": {
     "low": 215.23,
-    "high": 328.09
+    "high": 327.12
   },
-  "midpoint": 271.66,
-  "upside_to_midpoint_pct": 16.55,
+  "midpoint": 271.17,
+  "upside_to_midpoint_pct": 16.34,
   "verdict": "fair",
   "rsi_note": "RSI 38.0 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 234.85,
-      "high": 285.15
+      "high": 279.1
     },
     "52w_range": {
       "low": 187.06,

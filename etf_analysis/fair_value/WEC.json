@@ -1,9 +1,9 @@
 {
   "ticker": "WEC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 116.63,
   "fair_value_range": {
-    "low": 88.66,
+    "low": 88.67,
     "high": 106.62
   },
   "midpoint": 97.64,
@@ -28,7 +28,7 @@
       "high": 121.1242
     },
     "ma_band": {
-      "low": 104.4,
+      "low": 104.42,
       "high": 120.23
     },
     "52w_range": {

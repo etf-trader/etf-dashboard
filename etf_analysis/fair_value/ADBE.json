@@ -1,13 +1,13 @@
 {
   "ticker": "ADBE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 205.06,
   "fair_value_range": {
     "low": 200.04,
-    "high": 337.93
+    "high": 338.21
   },
-  "midpoint": 268.99,
-  "upside_to_midpoint_pct": 31.18,
+  "midpoint": 269.13,
+  "upside_to_midpoint_pct": 31.24,
   "verdict": "fair",
   "rsi_note": "RSI 38.2 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 207.57,
-      "high": 267.52
+      "high": 269.1
     },
     "52w_range": {
       "low": 193.41,

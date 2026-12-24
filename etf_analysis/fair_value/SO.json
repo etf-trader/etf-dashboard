@@ -1,13 +1,13 @@
 {
   "ticker": "SO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 93.43,
   "fair_value_range": {
-    "low": 71.72,
+    "low": 71.75,
     "high": 84.84
   },
-  "midpoint": 78.28,
-  "upside_to_midpoint_pct": -16.21,
+  "midpoint": 78.29,
+  "upside_to_midpoint_pct": -16.2,
   "verdict": "overvalued",
   "rsi_note": "RSI 33.2 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 97.0993
     },
     "ma_band": {
-      "low": 86.98,
+      "low": 87.14,
       "high": 95.83
     },
     "52w_range": {

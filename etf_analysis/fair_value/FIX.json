@@ -1,13 +1,13 @@
 {
   "ticker": "FIX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 1207.88,
   "fair_value_range": {
     "low": 1036.16,
-    "high": 1451.95
+    "high": 1449.21
   },
-  "midpoint": 1244.05,
-  "upside_to_midpoint_pct": 2.99,
+  "midpoint": 1242.68,
+  "upside_to_midpoint_pct": 2.88,
   "verdict": "fair",
   "rsi_note": "RSI 45.2 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 1017.24,
-      "high": 1634.93
+      "high": 1615.2
     },
     "52w_range": {
       "low": 931.15,

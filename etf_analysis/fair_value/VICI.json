@@ -1,13 +1,13 @@
 {
   "ticker": "VICI",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 23.77,
   "fair_value_range": {
     "low": 21.68,
-    "high": 42.97
+    "high": 42.99
   },
-  "midpoint": 32.33,
-  "upside_to_midpoint_pct": 36.0,
+  "midpoint": 32.34,
+  "upside_to_midpoint_pct": 36.04,
   "verdict": "fair",
   "rsi_note": "RSI 46.2 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 23.07,
-      "high": 25.49
+      "high": 25.65
     },
     "52w_range": {
       "low": 22.1,

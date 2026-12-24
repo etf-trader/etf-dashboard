@@ -1,13 +1,13 @@
 {
   "ticker": "ORLY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 88.65,
   "fair_value_range": {
     "low": 59.21,
-    "high": 80.1
+    "high": 80.14
   },
-  "midpoint": 69.65,
-  "upside_to_midpoint_pct": -21.43,
+  "midpoint": 69.68,
+  "upside_to_midpoint_pct": -21.4,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.5 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 86.87,
-      "high": 93.03
+      "high": 93.26
     },
     "52w_range": {
       "low": 82.73,

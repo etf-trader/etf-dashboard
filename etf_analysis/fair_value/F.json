@@ -1,13 +1,13 @@
 {
   "ticker": "F",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 12.59,
   "fair_value_range": {
     "low": 12.23,
-    "high": 19.76
+    "high": 19.73
   },
-  "midpoint": 16.0,
-  "upside_to_midpoint_pct": 27.06,
+  "midpoint": 15.98,
+  "upside_to_midpoint_pct": 26.96,
   "verdict": "fair",
   "rsi_note": "RSI 69.4 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 11.67,
-      "high": 13.02
+      "high": 12.88
     },
     "52w_range": {
       "low": 10.82,

@@ -1,13 +1,13 @@
 {
   "ticker": "HWM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 247.61,
   "fair_value_range": {
     "low": 115.58,
-    "high": 171.21
+    "high": 170.78
   },
-  "midpoint": 143.39,
-  "upside_to_midpoint_pct": -42.09,
+  "midpoint": 143.18,
+  "upside_to_midpoint_pct": -42.17,
   "verdict": "overvalued",
   "rsi_note": "RSI 64.0 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 214.64,
-      "high": 249.9
+      "high": 246.85
     },
     "52w_range": {
       "low": 185.78,

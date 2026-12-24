@@ -1,13 +1,13 @@
 {
   "ticker": "ABT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 106.77,
   "fair_value_range": {
-    "low": 71.99,
+    "low": 72.01,
     "high": 86.97
   },
-  "midpoint": 79.48,
-  "upside_to_midpoint_pct": -25.56,
+  "midpoint": 79.49,
+  "upside_to_midpoint_pct": -25.55,
   "verdict": "overvalued",
   "rsi_note": "RSI 63.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 108.5845
     },
     "ma_band": {
-      "low": 100.55,
+      "low": 100.73,
       "high": 108.95
     },
     "52w_range": {

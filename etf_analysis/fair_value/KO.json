@@ -1,13 +1,13 @@
 {
   "ticker": "KO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 93.59,
   "fair_value_range": {
-    "low": 45.94,
+    "low": 45.91,
     "high": 64.05
   },
-  "midpoint": 54.99,
-  "upside_to_midpoint_pct": -41.24,
+  "midpoint": 54.98,
+  "upside_to_midpoint_pct": -41.25,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 97.5923
     },
     "ma_band": {
-      "low": 82.55,
+      "low": 82.4,
       "high": 97.16
     },
     "52w_range": {

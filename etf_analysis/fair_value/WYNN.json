@@ -1,13 +1,13 @@
 {
   "ticker": "WYNN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 78.89,
   "fair_value_range": {
     "low": 60.46,
-    "high": 83.29
+    "high": 83.07
   },
-  "midpoint": 71.87,
-  "upside_to_midpoint_pct": -8.9,
+  "midpoint": 71.76,
+  "upside_to_midpoint_pct": -9.03,
   "verdict": "fair",
   "rsi_note": "RSI 40.9 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 77.94,
-      "high": 96.65
+      "high": 95.52
     },
     "52w_range": {
       "low": 71.17,

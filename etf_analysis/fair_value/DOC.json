@@ -1,13 +1,13 @@
 {
   "ticker": "DOC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 20.67,
   "fair_value_range": {
-    "low": 15.34,
+    "low": 15.35,
     "high": 22.47
   },
   "midpoint": 18.91,
-  "upside_to_midpoint_pct": -8.54,
+  "upside_to_midpoint_pct": -8.5,
   "verdict": "fair",
   "rsi_note": "RSI 53.9 — 중립",
   "methods": {
@@ -36,7 +36,7 @@
       "high": 20.9254
     },
     "ma_band": {
-      "low": 18.32,
+      "low": 18.44,
       "high": 20.65
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "MCD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 284.84,
   "fair_value_range": {
-    "low": 180.42,
-    "high": 238.96
+    "low": 180.36,
+    "high": 238.87
   },
-  "midpoint": 209.69,
-  "upside_to_midpoint_pct": -26.38,
+  "midpoint": 209.61,
+  "upside_to_midpoint_pct": -26.41,
   "verdict": "overvalued",
   "rsi_note": "RSI 56.9 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 288.506
     },
     "ma_band": {
-      "low": 252.65,
-      "high": 292.4
+      "low": 252.25,
+      "high": 291.83
     },
     "52w_range": {
       "low": 229.28,

@@ -1,13 +1,13 @@
 {
   "ticker": "OKTA",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 231.07,
   "fair_value_range": {
-    "low": 91.79,
+    "low": 91.83,
     "high": 167.91
   },
-  "midpoint": 129.85,
-  "upside_to_midpoint_pct": -43.81,
+  "midpoint": 129.87,
+  "upside_to_midpoint_pct": -43.8,
   "verdict": "overvalued",
   "rsi_note": "RSI 49.5 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 236.7888
     },
     "ma_band": {
-      "low": 143.87,
+      "low": 144.15,
       "high": 220.37
     },
     "52w_range": {

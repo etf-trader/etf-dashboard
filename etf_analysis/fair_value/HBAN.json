@@ -1,13 +1,13 @@
 {
   "ticker": "HBAN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 13.39,
   "fair_value_range": {
     "low": 17.54,
-    "high": 23.11
+    "high": 23.09
   },
-  "midpoint": 20.32,
-  "upside_to_midpoint_pct": 51.78,
+  "midpoint": 20.31,
+  "upside_to_midpoint_pct": 51.71,
   "verdict": "undervalued",
   "rsi_note": "RSI 37.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 13.45,
-      "high": 16.59
+      "high": 16.45
     },
     "52w_range": {
       "low": 12.48,

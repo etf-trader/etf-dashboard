@@ -1,13 +1,13 @@
 {
   "ticker": "APTV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 37.31,
   "fair_value_range": {
     "low": 57.24,
-    "high": 92.81
+    "high": 92.79
   },
-  "midpoint": 75.03,
-  "upside_to_midpoint_pct": 101.1,
+  "midpoint": 75.01,
+  "upside_to_midpoint_pct": 101.06,
   "verdict": "undervalued",
   "rsi_note": "RSI 46.4 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 35.86,
-      "high": 54.42
+      "high": 54.24
     },
     "52w_range": {
       "low": 34.17,

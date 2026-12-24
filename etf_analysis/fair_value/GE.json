@@ -1,13 +1,13 @@
 {
   "ticker": "GE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 356.07,
   "fair_value_range": {
-    "low": 174.43,
+    "low": 173.84,
     "high": 251.07
   },
-  "midpoint": 212.75,
-  "upside_to_midpoint_pct": -40.25,
+  "midpoint": 212.46,
+  "upside_to_midpoint_pct": -40.33,
   "verdict": "overvalued",
   "rsi_note": "RSI 57.7 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 356.0701
     },
     "ma_band": {
-      "low": 309.76,
-      "high": 346.16
+      "low": 305.49,
+      "high": 346.15
     },
     "52w_range": {
       "low": 272.5,

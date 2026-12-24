@@ -1,13 +1,13 @@
 {
   "ticker": "NOW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 78.08,
   "fair_value_range": {
     "low": 74.18,
-    "high": 106.65
+    "high": 106.96
   },
-  "midpoint": 90.42,
-  "upside_to_midpoint_pct": 15.8,
+  "midpoint": 90.57,
+  "upside_to_midpoint_pct": 16.0,
   "verdict": "fair",
   "rsi_note": "RSI 32.5 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 70.6,
-      "high": 141.75
+      "high": 143.98
     },
     "52w_range": {
       "low": 75.55,

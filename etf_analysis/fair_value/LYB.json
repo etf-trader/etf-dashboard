@@ -1,13 +1,13 @@
 {
   "ticker": "LYB",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 46.8,
   "fair_value_range": {
     "low": 49.31,
-    "high": 74.11
+    "high": 74.22
   },
-  "midpoint": 61.71,
-  "upside_to_midpoint_pct": 31.86,
+  "midpoint": 61.77,
+  "upside_to_midpoint_pct": 31.98,
   "verdict": "undervalued",
   "rsi_note": "RSI 19.6 — 단기 과매도권",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 49.02,
-      "high": 63.89
+      "high": 64.67
     },
     "52w_range": {
       "low": 40.99,

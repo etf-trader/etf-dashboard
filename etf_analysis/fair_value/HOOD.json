@@ -1,13 +1,13 @@
 {
   "ticker": "HOOD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 75.76,
   "fair_value_range": {
     "low": 44.18,
-    "high": 73.8
+    "high": 73.52
   },
-  "midpoint": 58.99,
-  "upside_to_midpoint_pct": -22.14,
+  "midpoint": 58.85,
+  "upside_to_midpoint_pct": -22.32,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.0 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 63.21,
-      "high": 108.26
+      "high": 106.66
     },
     "52w_range": {
       "low": 62.17,

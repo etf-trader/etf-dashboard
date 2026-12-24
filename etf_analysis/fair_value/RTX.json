@@ -1,13 +1,13 @@
 {
   "ticker": "RTX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 209.39,
   "fair_value_range": {
-    "low": 124.63,
+    "low": 124.27,
     "high": 160.29
   },
-  "midpoint": 142.46,
-  "upside_to_midpoint_pct": -31.96,
+  "midpoint": 142.28,
+  "upside_to_midpoint_pct": -32.05,
   "verdict": "overvalued",
   "rsi_note": "RSI 56.3 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 210.4545
     },
     "ma_band": {
-      "low": 187.73,
+      "low": 185.14,
       "high": 206.75
     },
     "52w_range": {

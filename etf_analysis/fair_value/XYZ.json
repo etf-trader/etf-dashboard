@@ -1,13 +1,13 @@
 {
   "ticker": "XYZ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 73.88,
   "fair_value_range": {
-    "low": 55.27,
+    "low": 55.32,
     "high": 70.9
   },
-  "midpoint": 63.08,
-  "upside_to_midpoint_pct": -14.61,
+  "midpoint": 63.11,
+  "upside_to_midpoint_pct": -14.58,
   "verdict": "overvalued",
   "rsi_note": "RSI 33.4 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 80.454
     },
     "ma_band": {
-      "low": 70.86,
+      "low": 71.17,
       "high": 80.7
     },
     "52w_range": {

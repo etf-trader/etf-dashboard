@@ -1,13 +1,13 @@
 {
   "ticker": "BRO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 73.06,
   "fair_value_range": {
-    "low": 58.57,
+    "low": 58.74,
     "high": 75.73
   },
-  "midpoint": 67.15,
-  "upside_to_midpoint_pct": -8.09,
+  "midpoint": 67.23,
+  "upside_to_midpoint_pct": -7.97,
   "verdict": "fair",
   "rsi_note": "RSI 34.1 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 78.6234
     },
     "ma_band": {
-      "low": 64.99,
+      "low": 66.02,
       "high": 76.76
     },
     "52w_range": {

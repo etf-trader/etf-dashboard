@@ -1,13 +1,13 @@
 {
   "ticker": "TYL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 405.11,
   "fair_value_range": {
-    "low": 260.11,
+    "low": 260.94,
     "high": 372.87
   },
-  "midpoint": 316.49,
-  "upside_to_midpoint_pct": -21.88,
+  "midpoint": 316.9,
+  "upside_to_midpoint_pct": -21.77,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.7 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 431.2499
     },
     "ma_band": {
-      "low": 338.8,
+      "low": 343.92,
       "high": 432.15
     },
     "52w_range": {

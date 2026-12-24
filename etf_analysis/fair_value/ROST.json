@@ -1,13 +1,13 @@
 {
   "ticker": "ROST",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 196.16,
   "fair_value_range": {
     "low": 127.17,
-    "high": 171.95
+    "high": 171.57
   },
-  "midpoint": 149.56,
-  "upside_to_midpoint_pct": -23.76,
+  "midpoint": 149.37,
+  "upside_to_midpoint_pct": -23.85,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.8 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 197.64,
-      "high": 233.9
+      "high": 231.57
     },
     "52w_range": {
       "low": 178.66,

@@ -1,13 +1,13 @@
 {
   "ticker": "SLB",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 46.38,
   "fair_value_range": {
     "low": 32.92,
-    "high": 43.21
+    "high": 43.19
   },
   "midpoint": 38.06,
-  "upside_to_midpoint_pct": -17.93,
+  "upside_to_midpoint_pct": -17.95,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 45.27,
-      "high": 51.46
+      "high": 51.33
     },
     "52w_range": {
       "low": 36.96,

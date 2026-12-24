@@ -1,13 +1,13 @@
 {
   "ticker": "LII",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 352.25,
   "fair_value_range": {
     "low": 251.18,
-    "high": 350.44
+    "high": 350.99
   },
-  "midpoint": 300.81,
-  "upside_to_midpoint_pct": -14.6,
+  "midpoint": 301.09,
+  "upside_to_midpoint_pct": -14.52,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.3 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 346.66,
-      "high": 426.32
+      "high": 429.77
     },
     "52w_range": {
       "low": 332.18,

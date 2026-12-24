@@ -1,13 +1,13 @@
 {
   "ticker": "GEHC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 79.06,
   "fair_value_range": {
-    "low": 62.85,
+    "low": 62.77,
     "high": 84.14
   },
-  "midpoint": 73.49,
-  "upside_to_midpoint_pct": -7.04,
+  "midpoint": 73.45,
+  "upside_to_midpoint_pct": -7.09,
   "verdict": "fair",
   "rsi_note": "RSI 38.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 86.5944
     },
     "ma_band": {
-      "low": 67.03,
+      "low": 66.52,
       "high": 84.74
     },
     "52w_range": {

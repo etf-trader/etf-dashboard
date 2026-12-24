@@ -1,13 +1,13 @@
 {
   "ticker": "SWKS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 78.12,
   "fair_value_range": {
-    "low": 56.48,
+    "low": 56.58,
     "high": 80.82
   },
-  "midpoint": 68.65,
-  "upside_to_midpoint_pct": -12.12,
+  "midpoint": 68.7,
+  "upside_to_midpoint_pct": -12.06,
   "verdict": "fair",
   "rsi_note": "RSI 41.9 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 85.8709
     },
     "ma_band": {
-      "low": 70.06,
+      "low": 70.67,
       "high": 84.23
     },
     "52w_range": {

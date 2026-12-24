@@ -1,13 +1,13 @@
 {
   "ticker": "CARR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 50.56,
   "fair_value_range": {
     "low": 37.41,
-    "high": 49.95
+    "high": 50.04
   },
-  "midpoint": 43.68,
-  "upside_to_midpoint_pct": -13.61,
+  "midpoint": 43.73,
+  "upside_to_midpoint_pct": -13.52,
   "verdict": "overvalued",
   "rsi_note": "RSI 22.3 — 단기 과매도권",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 50.93,
-      "high": 59.48
+      "high": 60.15
     },
     "52w_range": {
       "low": 49.09,

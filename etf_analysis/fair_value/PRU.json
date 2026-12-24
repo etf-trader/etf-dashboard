@@ -1,13 +1,13 @@
 {
   "ticker": "PRU",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 110.05,
   "fair_value_range": {
-    "low": 130.27,
+    "low": 130.17,
     "high": 175.3
   },
-  "midpoint": 152.79,
-  "upside_to_midpoint_pct": 38.84,
+  "midpoint": 152.74,
+  "upside_to_midpoint_pct": 38.79,
   "verdict": "undervalued",
   "rsi_note": "RSI 30.1 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 126.8853
     },
     "ma_band": {
-      "low": 106.71,
+      "low": 106.01,
       "high": 119.52
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "AAPL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 342.43,
   "fair_value_range": {
-    "low": 174.18,
+    "low": 173.77,
     "high": 259.48
   },
-  "midpoint": 216.83,
-  "upside_to_midpoint_pct": -36.68,
+  "midpoint": 216.62,
+  "upside_to_midpoint_pct": -36.74,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.9 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 363.2397
     },
     "ma_band": {
-      "low": 310.63,
+      "low": 308.07,
       "high": 349.82
     },
     "52w_range": {

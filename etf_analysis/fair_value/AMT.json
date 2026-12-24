@@ -1,13 +1,13 @@
 {
   "ticker": "AMT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 201.18,
   "fair_value_range": {
-    "low": 124.82,
+    "low": 125.03,
     "high": 162.92
   },
-  "midpoint": 143.87,
-  "upside_to_midpoint_pct": -28.49,
+  "midpoint": 143.98,
+  "upside_to_midpoint_pct": -28.43,
   "verdict": "overvalued",
   "rsi_note": "RSI 83.7 — 단기 과매수권",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 202.7347
     },
     "ma_band": {
-      "low": 169.1,
-      "high": 196.28
+      "low": 170.62,
+      "high": 196.29
     },
     "52w_range": {
       "low": 160.38,

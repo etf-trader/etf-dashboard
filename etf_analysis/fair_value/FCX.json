@@ -1,13 +1,13 @@
 {
   "ticker": "FCX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 51.53,
   "fair_value_range": {
     "low": 37.64,
-    "high": 51.52
+    "high": 51.39
   },
-  "midpoint": 44.58,
-  "upside_to_midpoint_pct": -13.49,
+  "midpoint": 44.51,
+  "upside_to_midpoint_pct": -13.62,
   "verdict": "overvalued",
   "rsi_note": "RSI 42.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 47.64,
-      "high": 69.88
+      "high": 69.09
     },
     "52w_range": {
       "low": 45.99,

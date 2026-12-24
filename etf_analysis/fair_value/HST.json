@@ -1,13 +1,13 @@
 {
   "ticker": "HST",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 24.04,
   "fair_value_range": {
-    "low": 19.85,
+    "low": 19.83,
     "high": 28.63
   },
-  "midpoint": 24.24,
-  "upside_to_midpoint_pct": 0.83,
+  "midpoint": 24.23,
+  "upside_to_midpoint_pct": 0.79,
   "verdict": "fair",
   "rsi_note": "RSI 27.5 — 단기 과매도권",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 26.4419
     },
     "ma_band": {
-      "low": 21.53,
+      "low": 21.39,
       "high": 25.66
     },
     "52w_range": {

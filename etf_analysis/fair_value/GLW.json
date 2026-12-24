@@ -1,13 +1,13 @@
 {
   "ticker": "GLW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 109.1,
   "fair_value_range": {
     "low": 52.21,
-    "high": 87.76
+    "high": 87.53
   },
-  "midpoint": 69.99,
-  "upside_to_midpoint_pct": -35.85,
+  "midpoint": 69.87,
+  "upside_to_midpoint_pct": -35.95,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 98.05,
-      "high": 154.36
+      "high": 152.7
     },
     "52w_range": {
       "low": 84.58,

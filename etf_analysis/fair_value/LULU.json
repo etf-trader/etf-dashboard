@@ -1,13 +1,13 @@
 {
   "ticker": "LULU",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 95.47,
   "fair_value_range": {
     "low": 92.72,
-    "high": 134.42
+    "high": 134.59
   },
-  "midpoint": 113.57,
-  "upside_to_midpoint_pct": 18.96,
+  "midpoint": 113.66,
+  "upside_to_midpoint_pct": 19.05,
   "verdict": "fair",
   "rsi_note": "RSI 38.2 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 109.1829
     },
     "ma_band": {
-      "low": 93.85,
-      "high": 129.09
+      "low": 93.84,
+      "high": 130.18
     },
     "52w_range": {
       "low": 89.94,

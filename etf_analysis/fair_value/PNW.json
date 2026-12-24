@@ -1,6 +1,6 @@
 {
   "ticker": "PNW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 98.79,
   "fair_value_range": {
     "low": 82.55,
@@ -28,7 +28,7 @@
       "high": 106.3147
     },
     "ma_band": {
-      "low": 95.19,
+      "low": 95.16,
       "high": 104.77
     },
     "52w_range": {

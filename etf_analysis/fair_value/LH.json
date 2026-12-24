@@ -1,13 +1,13 @@
 {
   "ticker": "LH",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 379.71,
   "fair_value_range": {
-    "low": 260.76,
+    "low": 260.79,
     "high": 334.86
   },
-  "midpoint": 297.81,
-  "upside_to_midpoint_pct": -21.57,
+  "midpoint": 297.83,
+  "upside_to_midpoint_pct": -21.56,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 387.9768
     },
     "ma_band": {
-      "low": 290.41,
+      "low": 290.65,
       "high": 390.42
     },
     "52w_range": {

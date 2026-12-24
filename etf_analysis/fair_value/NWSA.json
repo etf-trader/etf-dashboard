@@ -1,13 +1,13 @@
 {
   "ticker": "NWSA",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 26.66,
   "fair_value_range": {
     "low": 24.06,
-    "high": 30.63
+    "high": 30.64
   },
   "midpoint": 27.35,
-  "upside_to_midpoint_pct": 2.57,
+  "upside_to_midpoint_pct": 2.6,
   "verdict": "fair",
   "rsi_note": "RSI 61.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 25.22,
-      "high": 29.1
+      "high": 29.18
     },
     "52w_range": {
       "low": 22.23,

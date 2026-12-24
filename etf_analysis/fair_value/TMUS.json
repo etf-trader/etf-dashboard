@@ -1,13 +1,13 @@
 {
   "ticker": "TMUS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 169.48,
   "fair_value_range": {
     "low": 161.37,
-    "high": 213.21
+    "high": 213.53
   },
-  "midpoint": 187.29,
-  "upside_to_midpoint_pct": 10.51,
+  "midpoint": 187.45,
+  "upside_to_midpoint_pct": 10.6,
   "verdict": "fair",
   "rsi_note": "RSI 51.2 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 156.67,
-      "high": 181.9
+      "high": 183.87
     },
     "52w_range": {
       "low": 145.52,

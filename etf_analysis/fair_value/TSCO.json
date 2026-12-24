@@ -1,13 +1,13 @@
 {
   "ticker": "TSCO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 35.36,
   "fair_value_range": {
     "low": 20.5,
-    "high": 26.59
+    "high": 26.62
   },
-  "midpoint": 23.54,
-  "upside_to_midpoint_pct": -33.42,
+  "midpoint": 23.56,
+  "upside_to_midpoint_pct": -33.37,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 33.09,
-      "high": 39.1
+      "high": 39.33
     },
     "52w_range": {
       "low": 28.76,

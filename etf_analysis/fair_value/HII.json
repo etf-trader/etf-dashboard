@@ -1,13 +1,13 @@
 {
   "ticker": "HII",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 317.3,
   "fair_value_range": {
     "low": 221.63,
-    "high": 298.28
+    "high": 297.19
   },
-  "midpoint": 259.96,
-  "upside_to_midpoint_pct": -18.07,
+  "midpoint": 259.41,
+  "upside_to_midpoint_pct": -18.24,
   "verdict": "overvalued",
   "rsi_note": "RSI 55.4 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 279.79,
-      "high": 328.27
+      "high": 321.48
     },
     "52w_range": {
       "low": 255.84,

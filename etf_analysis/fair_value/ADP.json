@@ -1,13 +1,13 @@
 {
   "ticker": "ADP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 312.5,
   "fair_value_range": {
-    "low": 188.33,
+    "low": 188.58,
     "high": 263.09
   },
-  "midpoint": 225.71,
-  "upside_to_midpoint_pct": -27.77,
+  "midpoint": 225.83,
+  "upside_to_midpoint_pct": -27.73,
   "verdict": "overvalued",
   "rsi_note": "RSI 49.1 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 322.8249
     },
     "ma_band": {
-      "low": 251.04,
+      "low": 252.79,
       "high": 319.26
     },
     "52w_range": {

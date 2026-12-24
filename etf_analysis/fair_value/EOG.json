@@ -1,13 +1,13 @@
 {
   "ticker": "EOG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 146.37,
   "fair_value_range": {
-    "low": 181.6,
+    "low": 181.7,
     "high": 238.47
   },
-  "midpoint": 210.03,
-  "upside_to_midpoint_pct": 43.5,
+  "midpoint": 210.08,
+  "upside_to_midpoint_pct": 43.53,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.2 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 157.4101
     },
     "ma_band": {
-      "low": 132.09,
+      "low": 132.82,
       "high": 154.69
     },
     "52w_range": {

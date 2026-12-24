@@ -1,13 +1,13 @@
 {
   "ticker": "BAX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 26.4,
   "fair_value_range": {
-    "low": 21.52,
+    "low": 21.58,
     "high": 29.35
   },
-  "midpoint": 25.43,
-  "upside_to_midpoint_pct": -3.66,
+  "midpoint": 25.46,
+  "upside_to_midpoint_pct": -3.55,
   "verdict": "fair",
   "rsi_note": "RSI 54.4 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 27.1954
     },
     "ma_band": {
-      "low": 22.43,
+      "low": 22.88,
       "high": 26.57
     },
     "52w_range": {

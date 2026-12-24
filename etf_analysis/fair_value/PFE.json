@@ -1,13 +1,13 @@
 {
   "ticker": "PFE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 26.45,
   "fair_value_range": {
     "low": 25.22,
     "high": 36.62
   },
   "midpoint": 30.92,
-  "upside_to_midpoint_pct": 16.91,
+  "upside_to_midpoint_pct": 16.9,
   "verdict": "fair",
   "rsi_note": "RSI 33.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 29.9799
     },
     "ma_band": {
-      "low": 25.59,
+      "low": 25.55,
       "high": 28.97
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "EW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 105.77,
   "fair_value_range": {
-    "low": 53.99,
+    "low": 53.9,
     "high": 76.94
   },
-  "midpoint": 65.47,
-  "upside_to_midpoint_pct": -38.11,
+  "midpoint": 65.42,
+  "upside_to_midpoint_pct": -38.15,
   "verdict": "overvalued",
   "rsi_note": "RSI 53.8 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 107.8261
     },
     "ma_band": {
-      "low": 83.72,
+      "low": 83.11,
       "high": 110.02
     },
     "52w_range": {

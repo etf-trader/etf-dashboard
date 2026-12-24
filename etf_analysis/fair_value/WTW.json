@@ -1,13 +1,13 @@
 {
   "ticker": "WTW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 350.1,
   "fair_value_range": {
-    "low": 249.55,
+    "low": 249.36,
     "high": 326.27
   },
-  "midpoint": 287.91,
-  "upside_to_midpoint_pct": -17.76,
+  "midpoint": 287.81,
+  "upside_to_midpoint_pct": -17.79,
   "verdict": "overvalued",
   "rsi_note": "RSI 47.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 363.5131
     },
     "ma_band": {
-      "low": 295.63,
+      "low": 294.42,
       "high": 357.93
     },
     "52w_range": {

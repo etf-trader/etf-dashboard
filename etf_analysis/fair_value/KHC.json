@@ -1,13 +1,13 @@
 {
   "ticker": "KHC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 23.9,
   "fair_value_range": {
-    "low": 26.26,
+    "low": 26.28,
     "high": 34.02
   },
-  "midpoint": 30.14,
-  "upside_to_midpoint_pct": 26.1,
+  "midpoint": 30.15,
+  "upside_to_midpoint_pct": 26.15,
   "verdict": "undervalued",
   "rsi_note": "RSI 36.8 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 26.3978
     },
     "ma_band": {
-      "low": 22.45,
+      "low": 22.62,
       "high": 25.41
     },
     "52w_range": {

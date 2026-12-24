@@ -1,13 +1,13 @@
 {
   "ticker": "ROK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 402.88,
   "fair_value_range": {
     "low": 231.93,
-    "high": 301.79
+    "high": 301.14
   },
-  "midpoint": 266.86,
-  "upside_to_midpoint_pct": -33.76,
+  "midpoint": 266.53,
+  "upside_to_midpoint_pct": -33.84,
   "verdict": "overvalued",
   "rsi_note": "RSI 47.8 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 378.42,
-      "high": 440.87
+      "high": 436.19
     },
     "52w_range": {
       "low": 345.12,

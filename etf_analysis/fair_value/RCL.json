@@ -1,13 +1,13 @@
 {
   "ticker": "RCL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 309.61,
   "fair_value_range": {
-    "low": 241.92,
+    "low": 241.63,
     "high": 307.51
   },
-  "midpoint": 274.71,
-  "upside_to_midpoint_pct": -11.27,
+  "midpoint": 274.57,
+  "upside_to_midpoint_pct": -11.32,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.7 — 중립",
   "methods": {
@@ -24,7 +24,7 @@
       "high": 340.8163
     },
     "ma_band": {
-      "low": 273.67,
+      "low": 272.31,
       "high": 331.5
     },
     "52w_range": {

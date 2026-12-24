@@ -1,6 +1,6 @@
 {
   "ticker": "KIM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 24.85,
   "fair_value_range": {
     "low": 19.47,
@@ -32,7 +32,7 @@
       "high": 25.7905
     },
     "ma_band": {
-      "low": 22.06,
+      "low": 22.08,
       "high": 25.89
     },
     "52w_range": {

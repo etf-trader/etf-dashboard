@@ -1,13 +1,13 @@
 {
   "ticker": "MNST",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 44.4,
   "fair_value_range": {
-    "low": 23.44,
+    "low": 23.35,
     "high": 34.05
   },
-  "midpoint": 28.74,
-  "upside_to_midpoint_pct": -35.27,
+  "midpoint": 28.7,
+  "upside_to_midpoint_pct": -35.36,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.1 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 45.3351
     },
     "ma_band": {
-      "low": 42.11,
+      "low": 41.6,
       "high": 46.04
     },
     "52w_range": {

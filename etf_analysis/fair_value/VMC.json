@@ -1,13 +1,13 @@
 {
   "ticker": "VMC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 283.45,
   "fair_value_range": {
-    "low": 157.76,
+    "low": 157.58,
     "high": 223.58
   },
-  "midpoint": 190.67,
-  "upside_to_midpoint_pct": -32.73,
+  "midpoint": 190.58,
+  "upside_to_midpoint_pct": -32.76,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.2 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 296.3124
     },
     "ma_band": {
-      "low": 260.59,
+      "low": 259.48,
       "high": 293.94
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "APP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 496.49,
   "fair_value_range": {
-    "low": 278.59,
-    "high": 443.81
+    "low": 278.58,
+    "high": 441.13
   },
-  "midpoint": 361.2,
-  "upside_to_midpoint_pct": -27.25,
+  "midpoint": 359.86,
+  "upside_to_midpoint_pct": -27.52,
   "verdict": "overvalued",
   "rsi_note": "RSI 80.3 — 단기 과매수권",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 509.9753
     },
     "ma_band": {
-      "low": 314.01,
-      "high": 498.3
+      "low": 314.0,
+      "high": 478.95
     },
     "52w_range": {
       "low": 228.5,

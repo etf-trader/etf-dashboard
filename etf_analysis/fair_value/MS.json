@@ -1,13 +1,13 @@
 {
   "ticker": "MS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 167.72,
   "fair_value_range": {
     "low": 151.38,
-    "high": 181.91
+    "high": 181.33
   },
-  "midpoint": 166.65,
-  "upside_to_midpoint_pct": -0.64,
+  "midpoint": 166.36,
+  "upside_to_midpoint_pct": -0.81,
   "verdict": "fair",
   "rsi_note": "RSI 39.9 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 166.82,
-      "high": 197.43
+      "high": 194.71
     },
     "52w_range": {
       "low": 151.78,

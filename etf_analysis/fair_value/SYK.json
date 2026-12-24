@@ -1,13 +1,13 @@
 {
   "ticker": "SYK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 295.44,
   "fair_value_range": {
     "low": 218.25,
-    "high": 272.16
+    "high": 272.37
   },
-  "midpoint": 245.21,
-  "upside_to_midpoint_pct": -17.0,
+  "midpoint": 245.31,
+  "upside_to_midpoint_pct": -16.97,
   "verdict": "overvalued",
   "rsi_note": "RSI 30.3 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 287.97,
-      "high": 331.66
+      "high": 332.94
     },
     "52w_range": {
       "low": 268.9,

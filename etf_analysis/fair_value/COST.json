@@ -1,13 +1,13 @@
 {
   "ticker": "COST",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 1046.57,
   "fair_value_range": {
-    "low": 592.28,
-    "high": 909.33
+    "low": 593.02,
+    "high": 909.34
   },
-  "midpoint": 750.8,
-  "upside_to_midpoint_pct": -28.26,
+  "midpoint": 751.18,
+  "upside_to_midpoint_pct": -28.22,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.9 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 1123.9599
     },
     "ma_band": {
-      "low": 899.26,
-      "high": 1092.42
+      "low": 903.89,
+      "high": 1092.43
     },
     "52w_range": {
       "low": 826.28,

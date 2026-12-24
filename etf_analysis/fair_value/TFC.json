@@ -1,13 +1,13 @@
 {
   "ticker": "TFC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 42.44,
   "fair_value_range": {
     "low": 43.24,
-    "high": 56.05
+    "high": 55.95
   },
-  "midpoint": 49.65,
-  "upside_to_midpoint_pct": 16.98,
+  "midpoint": 49.6,
+  "upside_to_midpoint_pct": 16.87,
   "verdict": "undervalued",
   "rsi_note": "RSI 27.4 — 단기 과매도권",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 43.16,
-      "high": 50.23
+      "high": 49.68
     },
     "52w_range": {
       "low": 40.27,

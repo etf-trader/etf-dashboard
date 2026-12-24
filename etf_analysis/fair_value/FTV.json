@@ -1,13 +1,13 @@
 {
   "ticker": "FTV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 64.68,
   "fair_value_range": {
-    "low": 45.91,
+    "low": 45.86,
     "high": 59.16
   },
-  "midpoint": 52.54,
-  "upside_to_midpoint_pct": -18.78,
+  "midpoint": 52.51,
+  "upside_to_midpoint_pct": -18.81,
   "verdict": "overvalued",
   "rsi_note": "RSI 35.5 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 69.3499
     },
     "ma_band": {
-      "low": 56.53,
+      "low": 56.25,
       "high": 68.08
     },
     "52w_range": {

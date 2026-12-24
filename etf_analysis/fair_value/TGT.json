@@ -1,13 +1,13 @@
 {
   "ticker": "TGT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 160.39,
   "fair_value_range": {
-    "low": 104.64,
+    "low": 104.66,
     "high": 133.42
   },
-  "midpoint": 119.03,
-  "upside_to_midpoint_pct": -25.79,
+  "midpoint": 119.04,
+  "upside_to_midpoint_pct": -25.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 30.7 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 181.1822
     },
     "ma_band": {
-      "low": 135.96,
+      "low": 136.14,
       "high": 171.09
     },
     "52w_range": {

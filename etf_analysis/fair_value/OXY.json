@@ -1,13 +1,13 @@
 {
   "ticker": "OXY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 51.93,
   "fair_value_range": {
-    "low": 50.04,
-    "high": 65.0
+    "low": 50.07,
+    "high": 65.02
   },
-  "midpoint": 57.52,
-  "upside_to_midpoint_pct": 10.77,
+  "midpoint": 57.55,
+  "upside_to_midpoint_pct": 10.82,
   "verdict": "fair",
   "rsi_note": "RSI 38.2 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 57.4314
     },
     "ma_band": {
-      "low": 50.19,
-      "high": 58.91
+      "low": 50.36,
+      "high": 59.04
     },
     "52w_range": {
       "low": 39.1,

@@ -1,13 +1,13 @@
 {
   "ticker": "BF-B",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 27.35,
   "fair_value_range": {
-    "low": 23.94,
+    "low": 23.98,
     "high": 29.72
   },
-  "midpoint": 26.83,
-  "upside_to_midpoint_pct": -1.9,
+  "midpoint": 26.85,
+  "upside_to_midpoint_pct": -1.83,
   "verdict": "fair",
   "rsi_note": "RSI 27.6 — 단기 과매도권",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 30.3442
     },
     "ma_band": {
-      "low": 25.93,
+      "low": 26.2,
       "high": 29.85
     },
     "52w_range": {

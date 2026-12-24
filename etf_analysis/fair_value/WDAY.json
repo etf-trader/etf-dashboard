@@ -1,13 +1,13 @@
 {
   "ticker": "WDAY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 162.77,
   "fair_value_range": {
-    "low": 158.66,
+    "low": 158.87,
     "high": 215.4
   },
-  "midpoint": 187.03,
-  "upside_to_midpoint_pct": 14.91,
+  "midpoint": 187.13,
+  "upside_to_midpoint_pct": 14.97,
   "verdict": "fair",
   "rsi_note": "RSI 38.7 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 182.9086
     },
     "ma_band": {
-      "low": 161.04,
+      "low": 162.49,
       "high": 191.1
     },
     "52w_range": {

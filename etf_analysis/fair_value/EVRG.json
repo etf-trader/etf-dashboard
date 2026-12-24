@@ -1,13 +1,13 @@
 {
   "ticker": "EVRG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 83.8,
   "fair_value_range": {
-    "low": 67.0,
+    "low": 66.96,
     "high": 79.52
   },
-  "midpoint": 73.26,
-  "upside_to_midpoint_pct": -12.58,
+  "midpoint": 73.24,
+  "upside_to_midpoint_pct": -12.6,
   "verdict": "overvalued",
   "rsi_note": "RSI 31.2 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 90.4768
     },
     "ma_band": {
-      "low": 78.41,
+      "low": 78.2,
       "high": 87.19
     },
     "52w_range": {

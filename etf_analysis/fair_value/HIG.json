@@ -1,13 +1,13 @@
 {
   "ticker": "HIG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 127.76,
   "fair_value_range": {
     "low": 185.21,
-    "high": 241.96
+    "high": 241.78
   },
-  "midpoint": 213.58,
-  "upside_to_midpoint_pct": 67.18,
+  "midpoint": 213.5,
+  "upside_to_midpoint_pct": 67.11,
   "verdict": "undervalued",
   "rsi_note": "RSI 32.0 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 126.92,
-      "high": 138.35
+      "high": 137.26
     },
     "52w_range": {
       "low": 121.76,

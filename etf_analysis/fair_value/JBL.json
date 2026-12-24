@@ -1,13 +1,13 @@
 {
   "ticker": "JBL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 302.65,
   "fair_value_range": {
     "low": 200.97,
-    "high": 311.84
+    "high": 311.33
   },
-  "midpoint": 256.4,
-  "upside_to_midpoint_pct": -15.28,
+  "midpoint": 256.15,
+  "upside_to_midpoint_pct": -15.36,
   "verdict": "fair",
   "rsi_note": "RSI 66.5 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 241.72,
-      "high": 314.62
+      "high": 311.46
     },
     "52w_range": {
       "low": 221.57,

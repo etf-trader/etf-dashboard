@@ -1,13 +1,13 @@
 {
   "ticker": "AZO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 2978.76,
   "fair_value_range": {
     "low": 2254.4,
-    "high": 2886.95
+    "high": 2891.57
   },
-  "midpoint": 2570.68,
-  "upside_to_midpoint_pct": -13.7,
+  "midpoint": 2572.98,
+  "upside_to_midpoint_pct": -13.62,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.2 — 중립",
   "methods": {
@@ -24,8 +24,8 @@
       "high": 3410.8687
     },
     "ma_band": {
-      "low": 2946.34,
-      "high": 3334.55
+      "low": 2946.36,
+      "high": 3358.54
     },
     "52w_range": {
       "low": 2792.03,

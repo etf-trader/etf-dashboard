@@ -1,13 +1,13 @@
 {
   "ticker": "NEE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 83.53,
   "fair_value_range": {
     "low": 63.09,
-    "high": 76.05
+    "high": 75.98
   },
-  "midpoint": 69.57,
-  "upside_to_midpoint_pct": -16.71,
+  "midpoint": 69.54,
+  "upside_to_midpoint_pct": -16.75,
   "verdict": "overvalued",
   "rsi_note": "RSI 35.0 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 79.36,
-      "high": 86.91
+      "high": 86.56
     },
     "52w_range": {
       "low": 74.94,

@@ -1,13 +1,13 @@
 {
   "ticker": "FDS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 303.12,
   "fair_value_range": {
-    "low": 238.76,
+    "low": 239.55,
     "high": 317.23
   },
-  "midpoint": 278.0,
-  "upside_to_midpoint_pct": -8.29,
+  "midpoint": 278.39,
+  "upside_to_midpoint_pct": -8.16,
   "verdict": "fair",
   "rsi_note": "RSI 39.8 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 342.5413
     },
     "ma_band": {
-      "low": 263.25,
+      "low": 268.14,
       "high": 330.19
     },
     "52w_range": {

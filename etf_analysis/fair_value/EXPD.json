@@ -1,13 +1,13 @@
 {
   "ticker": "EXPD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 201.35,
   "fair_value_range": {
-    "low": 126.45,
+    "low": 126.11,
     "high": 157.92
   },
-  "midpoint": 142.18,
-  "upside_to_midpoint_pct": -29.38,
+  "midpoint": 142.01,
+  "upside_to_midpoint_pct": -29.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.8 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 209.5489
     },
     "ma_band": {
-      "low": 174.51,
+      "low": 172.4,
       "high": 202.29
     },
     "52w_range": {

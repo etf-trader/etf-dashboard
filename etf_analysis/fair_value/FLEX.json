@@ -1,13 +1,13 @@
 {
   "ticker": "FLEX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 85.27,
   "fair_value_range": {
     "low": 53.9,
-    "high": 90.75
+    "high": 90.61
   },
-  "midpoint": 72.33,
-  "upside_to_midpoint_pct": -15.18,
+  "midpoint": 72.26,
+  "upside_to_midpoint_pct": -15.26,
   "verdict": "fair",
   "rsi_note": "RSI 55.7 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 67.22,
-      "high": 110.63
+      "high": 109.75
     },
     "52w_range": {
       "low": 58.83,

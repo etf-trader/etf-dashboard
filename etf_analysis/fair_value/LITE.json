@@ -1,13 +1,13 @@
 {
   "ticker": "LITE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 643.99,
   "fair_value_range": {
-    "low": 381.67,
-    "high": 579.89
+    "low": 381.66,
+    "high": 577.34
   },
-  "midpoint": 480.78,
-  "upside_to_midpoint_pct": -25.34,
+  "midpoint": 479.5,
+  "upside_to_midpoint_pct": -25.54,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 708.872
     },
     "ma_band": {
-      "low": 471.74,
-      "high": 920.11
+      "low": 471.73,
+      "high": 901.75
     },
     "52w_range": {
       "low": 324.25,

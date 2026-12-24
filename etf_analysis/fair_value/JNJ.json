@@ -1,13 +1,13 @@
 {
   "ticker": "JNJ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 256.17,
   "fair_value_range": {
-    "low": 153.57,
+    "low": 153.23,
     "high": 199.94
   },
-  "midpoint": 176.75,
-  "upside_to_midpoint_pct": -31.0,
+  "midpoint": 176.58,
+  "upside_to_midpoint_pct": -31.07,
   "verdict": "overvalued",
   "rsi_note": "RSI 34.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 276.9967
     },
     "ma_band": {
-      "low": 242.63,
+      "low": 240.17,
       "high": 273.33
     },
     "52w_range": {

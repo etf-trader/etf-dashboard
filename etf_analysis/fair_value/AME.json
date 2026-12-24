@@ -1,13 +1,13 @@
 {
   "ticker": "AME",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 241.06,
   "fair_value_range": {
-    "low": 157.75,
+    "low": 157.46,
     "high": 200.4
   },
-  "midpoint": 179.08,
-  "upside_to_midpoint_pct": -25.71,
+  "midpoint": 178.93,
+  "upside_to_midpoint_pct": -25.77,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.5 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 247.5948
     },
     "ma_band": {
-      "low": 225.99,
+      "low": 224.18,
       "high": 245.25
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "UBER",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 61.22,
   "fair_value_range": {
     "low": 52.78,
-    "high": 69.55
+    "high": 69.63
   },
-  "midpoint": 61.17,
-  "upside_to_midpoint_pct": -0.09,
+  "midpoint": 61.21,
+  "upside_to_midpoint_pct": -0.02,
   "verdict": "fair",
   "rsi_note": "RSI 31.8 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 61.28,
-      "high": 74.48
+      "high": 74.97
     },
     "52w_range": {
       "low": 57.61,

@@ -1,13 +1,13 @@
 {
   "ticker": "MRVL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 164.58,
   "fair_value_range": {
     "low": 86.67,
-    "high": 141.5
+    "high": 141.44
   },
-  "midpoint": 114.09,
-  "upside_to_midpoint_pct": -30.68,
+  "midpoint": 114.05,
+  "upside_to_midpoint_pct": -30.7,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.9 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 122.84,
-      "high": 233.25
+      "high": 232.77
     },
     "52w_range": {
       "low": 73.66,

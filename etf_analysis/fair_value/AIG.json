@@ -1,13 +1,13 @@
 {
   "ticker": "AIG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 76.48,
   "fair_value_range": {
-    "low": 102.99,
+    "low": 102.9,
     "high": 134.36
   },
-  "midpoint": 118.67,
-  "upside_to_midpoint_pct": 55.17,
+  "midpoint": 118.63,
+  "upside_to_midpoint_pct": 55.11,
   "verdict": "undervalued",
   "rsi_note": "RSI 40.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 83.5645
     },
     "ma_band": {
-      "low": 74.66,
+      "low": 74.05,
       "high": 80.56
     },
     "52w_range": {

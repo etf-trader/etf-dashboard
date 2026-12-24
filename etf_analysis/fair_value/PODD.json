@@ -1,13 +1,13 @@
 {
   "ticker": "PODD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 141.85,
   "fair_value_range": {
     "low": 99.48,
-    "high": 131.89
+    "high": 132.03
   },
-  "midpoint": 115.69,
-  "upside_to_midpoint_pct": -18.44,
+  "midpoint": 115.75,
+  "upside_to_midpoint_pct": -18.4,
   "verdict": "overvalued",
   "rsi_note": "RSI 62.2 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 133.68,
-      "high": 173.69
+      "high": 174.66
     },
     "52w_range": {
       "low": 130.47,

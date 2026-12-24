@@ -1,13 +1,13 @@
 {
   "ticker": "SPG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 222.38,
   "fair_value_range": {
-    "low": 150.9,
+    "low": 150.71,
     "high": 190.78
   },
-  "midpoint": 170.84,
-  "upside_to_midpoint_pct": -23.18,
+  "midpoint": 170.74,
+  "upside_to_midpoint_pct": -23.22,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.3 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 235.1525
     },
     "ma_band": {
-      "low": 196.87,
+      "low": 195.48,
       "high": 233.76
     },
     "52w_range": {

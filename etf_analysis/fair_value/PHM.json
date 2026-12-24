@@ -1,12 +1,12 @@
 {
   "ticker": "PHM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 113.06,
   "fair_value_range": {
     "low": 94.2,
-    "high": 125.1
+    "high": 125.09
   },
-  "midpoint": 109.65,
+  "midpoint": 109.64,
   "upside_to_midpoint_pct": -3.02,
   "verdict": "fair",
   "rsi_note": "RSI 26.9 — 단기 과매도권",
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 114.56,
-      "high": 130.1
+      "high": 130.08
     },
     "52w_range": {
       "low": 109.1,

@@ -1,13 +1,13 @@
 {
   "ticker": "J",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 146.11,
   "fair_value_range": {
-    "low": 102.46,
+    "low": 102.49,
     "high": 135.3
   },
-  "midpoint": 118.88,
-  "upside_to_midpoint_pct": -18.64,
+  "midpoint": 118.89,
+  "upside_to_midpoint_pct": -18.63,
   "verdict": "overvalued",
   "rsi_note": "RSI 32.0 — 중립",
   "methods": {
@@ -36,7 +36,7 @@
       "high": 155.903
     },
     "ma_band": {
-      "low": 133.52,
+      "low": 133.77,
       "high": 155.23
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "RSG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 246.42,
   "fair_value_range": {
-    "low": 146.08,
+    "low": 146.21,
     "high": 200.03
   },
-  "midpoint": 173.06,
-  "upside_to_midpoint_pct": -29.77,
+  "midpoint": 173.12,
+  "upside_to_midpoint_pct": -29.75,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.2 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 255.2686
     },
     "ma_band": {
-      "low": 212.93,
+      "low": 213.71,
       "high": 254.99
     },
     "52w_range": {

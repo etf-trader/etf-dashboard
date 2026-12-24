@@ -1,13 +1,13 @@
 {
   "ticker": "AOS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 61.24,
   "fair_value_range": {
-    "low": 46.79,
+    "low": 46.8,
     "high": 61.38
   },
   "midpoint": 54.09,
-  "upside_to_midpoint_pct": -11.68,
+  "upside_to_midpoint_pct": -11.67,
   "verdict": "fair",
   "rsi_note": "RSI 28.9 — 단기 과매도권",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 69.0361
     },
     "ma_band": {
-      "low": 58.72,
+      "low": 58.78,
       "high": 66.16
     },
     "52w_range": {

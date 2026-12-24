@@ -1,13 +1,13 @@
 {
   "ticker": "AXON",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 423.93,
   "fair_value_range": {
-    "low": 179.78,
-    "high": 308.99
+    "low": 179.79,
+    "high": 309.59
   },
-  "midpoint": 244.39,
-  "upside_to_midpoint_pct": -42.35,
+  "midpoint": 244.69,
+  "upside_to_midpoint_pct": -42.28,
   "verdict": "overvalued",
   "rsi_note": "RSI 69.6 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 450.7973
     },
     "ma_band": {
-      "low": 347.49,
-      "high": 499.63
+      "low": 347.5,
+      "high": 503.94
     },
     "52w_range": {
       "low": 291.14,

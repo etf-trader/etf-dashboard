@@ -1,13 +1,13 @@
 {
   "ticker": "AEE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 108.6,
   "fair_value_range": {
-    "low": 83.8,
+    "low": 83.77,
     "high": 99.55
   },
-  "midpoint": 91.67,
-  "upside_to_midpoint_pct": -15.59,
+  "midpoint": 91.66,
+  "upside_to_midpoint_pct": -15.6,
   "verdict": "overvalued",
   "rsi_note": "RSI 33.1 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 116.8546
     },
     "ma_band": {
-      "low": 102.11,
+      "low": 101.93,
       "high": 113.4
     },
     "52w_range": {

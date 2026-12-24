@@ -1,12 +1,12 @@
 {
   "ticker": "CPAY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 465.88,
   "fair_value_range": {
-    "low": 372.41,
+    "low": 372.39,
     "high": 489.85
   },
-  "midpoint": 431.13,
+  "midpoint": 431.12,
   "upside_to_midpoint_pct": -7.46,
   "verdict": "fair",
   "rsi_note": "RSI 51.2 — 중립",
@@ -28,7 +28,7 @@
       "high": 478.1774
     },
     "ma_band": {
-      "low": 364.71,
+      "low": 364.55,
       "high": 468.16
     },
     "52w_range": {

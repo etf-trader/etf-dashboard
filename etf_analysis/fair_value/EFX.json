@@ -1,13 +1,13 @@
 {
   "ticker": "EFX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 170.62,
   "fair_value_range": {
     "low": 132.43,
-    "high": 173.1
+    "high": 173.32
   },
-  "midpoint": 152.77,
-  "upside_to_midpoint_pct": -10.46,
+  "midpoint": 152.87,
+  "upside_to_midpoint_pct": -10.4,
   "verdict": "fair",
   "rsi_note": "RSI 39.8 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 158.89,
-      "high": 193.42
+      "high": 194.76
     },
     "52w_range": {
       "low": 136.82,

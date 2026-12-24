@@ -1,13 +1,13 @@
 {
   "ticker": "IVZ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 28.0,
   "fair_value_range": {
-    "low": 28.53,
+    "low": 28.46,
     "high": 37.36
   },
-  "midpoint": 32.95,
-  "upside_to_midpoint_pct": 17.66,
+  "midpoint": 32.91,
+  "upside_to_midpoint_pct": 17.54,
   "verdict": "undervalued",
   "rsi_note": "RSI 37.8 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 30.1463
     },
     "ma_band": {
-      "low": 27.33,
+      "low": 26.82,
       "high": 29.38
     },
     "52w_range": {

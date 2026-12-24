@@ -1,13 +1,13 @@
 {
   "ticker": "MKC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 47.51,
   "fair_value_range": {
     "low": 42.4,
-    "high": 53.53
+    "high": 53.54
   },
-  "midpoint": 47.96,
-  "upside_to_midpoint_pct": 0.95,
+  "midpoint": 47.97,
+  "upside_to_midpoint_pct": 0.96,
   "verdict": "fair",
   "rsi_note": "RSI 45.3 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 46.24,
-      "high": 52.67
+      "high": 52.72
     },
     "52w_range": {
       "low": 43.68,

@@ -1,13 +1,13 @@
 {
   "ticker": "BBY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 92.47,
   "fair_value_range": {
-    "low": 75.74,
+    "low": 75.78,
     "high": 105.39
   },
-  "midpoint": 90.56,
-  "upside_to_midpoint_pct": -2.06,
+  "midpoint": 90.58,
+  "upside_to_midpoint_pct": -2.04,
   "verdict": "fair",
   "rsi_note": "RSI 27.7 — 단기 과매도권",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 107.3071
     },
     "ma_band": {
-      "low": 78.43,
+      "low": 78.73,
       "high": 101.7
     },
     "52w_range": {

@@ -1,12 +1,12 @@
 {
   "ticker": "DELL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 360.77,
   "fair_value_range": {
     "low": 255.45,
     "high": 464.88
   },
-  "midpoint": 360.17,
+  "midpoint": 360.16,
   "upside_to_midpoint_pct": -0.17,
   "verdict": "fair",
   "rsi_note": "RSI 46.0 — 중립",
@@ -24,7 +24,7 @@
       "high": 384.7307
     },
     "ma_band": {
-      "low": 267.68,
+      "low": 267.63,
       "high": 465.69
     },
     "52w_range": {

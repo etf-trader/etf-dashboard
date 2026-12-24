@@ -1,13 +1,13 @@
 {
   "ticker": "CAT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 586.4,
   "fair_value_range": {
     "low": 362.04,
-    "high": 526.37
+    "high": 524.79
   },
-  "midpoint": 444.21,
-  "upside_to_midpoint_pct": -24.25,
+  "midpoint": 443.41,
+  "upside_to_midpoint_pct": -24.38,
   "verdict": "overvalued",
   "rsi_note": "RSI 47.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 513.24,
-      "high": 816.25
+      "high": 806.42
     },
     "52w_range": {
       "low": 510.45,

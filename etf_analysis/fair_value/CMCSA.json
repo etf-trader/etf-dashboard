@@ -1,13 +1,13 @@
 {
   "ticker": "CMCSA",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 27.1,
   "fair_value_range": {
-    "low": 29.67,
+    "low": 29.69,
     "high": 42.09
   },
-  "midpoint": 35.88,
-  "upside_to_midpoint_pct": 32.39,
+  "midpoint": 35.89,
+  "upside_to_midpoint_pct": 32.42,
   "verdict": "undervalued",
   "rsi_note": "RSI 64.4 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 27.5512
     },
     "ma_band": {
-      "low": 22.84,
+      "low": 22.97,
       "high": 27.04
     },
     "52w_range": {

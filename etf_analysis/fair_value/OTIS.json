@@ -1,13 +1,13 @@
 {
   "ticker": "OTIS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 71.11,
   "fair_value_range": {
     "low": 54.02,
-    "high": 74.11
+    "high": 74.15
   },
-  "midpoint": 64.07,
-  "upside_to_midpoint_pct": -9.9,
+  "midpoint": 64.09,
+  "upside_to_midpoint_pct": -9.88,
   "verdict": "fair",
   "rsi_note": "RSI 25.6 — 단기 과매도권",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 68.48,
-      "high": 79.35
+      "high": 79.61
     },
     "52w_range": {
       "low": 63.68,

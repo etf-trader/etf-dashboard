@@ -1,13 +1,13 @@
 {
   "ticker": "CSGP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 31.36,
   "fair_value_range": {
     "low": 25.18,
-    "high": 40.13
+    "high": 40.25
   },
-  "midpoint": 32.65,
-  "upside_to_midpoint_pct": 4.13,
+  "midpoint": 32.71,
+  "upside_to_midpoint_pct": 4.31,
   "verdict": "fair",
   "rsi_note": "RSI 45.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 29.46,
-      "high": 37.79
+      "high": 38.63
     },
     "52w_range": {
       "low": 26.95,

@@ -1,13 +1,13 @@
 {
   "ticker": "SHW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 344.29,
   "fair_value_range": {
-    "low": 196.4,
+    "low": 196.62,
     "high": 276.99
   },
-  "midpoint": 236.7,
-  "upside_to_midpoint_pct": -31.25,
+  "midpoint": 236.81,
+  "upside_to_midpoint_pct": -31.22,
   "verdict": "overvalued",
   "rsi_note": "RSI 37.4 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 370.7748
     },
     "ma_band": {
-      "low": 321.53,
+      "low": 322.91,
       "high": 358.2
     },
     "52w_range": {

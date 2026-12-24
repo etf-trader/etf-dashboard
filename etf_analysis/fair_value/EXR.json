@@ -1,13 +1,13 @@
 {
   "ticker": "EXR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 157.73,
   "fair_value_range": {
-    "low": 115.18,
+    "low": 115.27,
     "high": 143.99
   },
-  "midpoint": 129.59,
-  "upside_to_midpoint_pct": -17.84,
+  "midpoint": 129.63,
+  "upside_to_midpoint_pct": -17.81,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.8 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 161.3665
     },
     "ma_band": {
-      "low": 132.67,
+      "low": 133.36,
       "high": 162.81
     },
     "52w_range": {

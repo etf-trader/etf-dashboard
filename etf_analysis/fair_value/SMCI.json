@@ -1,13 +1,13 @@
 {
   "ticker": "SMCI",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 27.4,
   "fair_value_range": {
     "low": 50.7,
-    "high": 89.45
+    "high": 89.63
   },
-  "midpoint": 70.07,
-  "upside_to_midpoint_pct": 155.74,
+  "midpoint": 70.16,
+  "upside_to_midpoint_pct": 156.06,
   "verdict": "undervalued",
   "rsi_note": "RSI 54.9 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 20.66,
-      "high": 37.97
+      "high": 38.96
     },
     "52w_range": {
       "low": 20.53,

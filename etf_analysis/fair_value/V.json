@@ -1,13 +1,13 @@
 {
   "ticker": "V",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 440.76,
   "fair_value_range": {
-    "low": 225.82,
+    "low": 225.61,
     "high": 333.52
   },
-  "midpoint": 279.67,
-  "upside_to_midpoint_pct": -36.55,
+  "midpoint": 279.57,
+  "upside_to_midpoint_pct": -36.57,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.4 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 442.7772
     },
     "ma_band": {
-      "low": 355.92,
+      "low": 354.44,
       "high": 438.08
     },
     "52w_range": {

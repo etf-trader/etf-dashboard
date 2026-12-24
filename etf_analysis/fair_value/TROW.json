@@ -1,13 +1,13 @@
 {
   "ticker": "TROW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 93.97,
   "fair_value_range": {
     "low": 97.79,
-    "high": 126.96
+    "high": 126.92
   },
-  "midpoint": 112.37,
-  "upside_to_midpoint_pct": 19.58,
+  "midpoint": 112.35,
+  "upside_to_midpoint_pct": 19.56,
   "verdict": "undervalued",
   "rsi_note": "RSI 20.8 — 단기 과매도권",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 96.01,
-      "high": 106.61
+      "high": 106.31
     },
     "52w_range": {
       "low": 82.94,

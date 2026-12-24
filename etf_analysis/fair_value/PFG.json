@@ -1,13 +1,13 @@
 {
   "ticker": "PFG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 97.92,
   "fair_value_range": {
-    "low": 94.19,
+    "low": 94.08,
     "high": 123.28
   },
-  "midpoint": 108.74,
-  "upside_to_midpoint_pct": 11.05,
+  "midpoint": 108.68,
+  "upside_to_midpoint_pct": 10.99,
   "verdict": "fair",
   "rsi_note": "RSI 33.3 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 116.562
     },
     "ma_band": {
-      "low": 98.13,
+      "low": 97.43,
       "high": 110.96
     },
     "52w_range": {

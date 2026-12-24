@@ -1,13 +1,13 @@
 {
   "ticker": "MAR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 399.05,
   "fair_value_range": {
-    "low": 248.48,
-    "high": 368.9
+    "low": 247.81,
+    "high": 368.89
   },
-  "midpoint": 308.69,
-  "upside_to_midpoint_pct": -22.64,
+  "midpoint": 308.35,
+  "upside_to_midpoint_pct": -22.73,
   "verdict": "overvalued",
   "rsi_note": "RSI 28.3 — 단기 과매도권",
   "methods": {
@@ -24,8 +24,8 @@
       "high": 439.018
     },
     "ma_band": {
-      "low": 350.39,
-      "high": 426.95
+      "low": 346.9,
+      "high": 426.94
     },
     "52w_range": {
       "low": 307.88,

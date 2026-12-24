@@ -1,13 +1,13 @@
 {
   "ticker": "HPE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 49.95,
   "fair_value_range": {
-    "low": 49.59,
+    "low": 49.56,
     "high": 76.87
   },
-  "midpoint": 63.23,
-  "upside_to_midpoint_pct": 26.59,
+  "midpoint": 63.22,
+  "upside_to_midpoint_pct": 26.56,
   "verdict": "fair",
   "rsi_note": "RSI 54.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 50.7954
     },
     "ma_band": {
-      "low": 36.26,
+      "low": 36.02,
       "high": 58.07
     },
     "52w_range": {

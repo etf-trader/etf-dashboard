@@ -1,13 +1,13 @@
 {
   "ticker": "ERIE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 250.84,
   "fair_value_range": {
-    "low": 157.9,
+    "low": 158.48,
     "high": 216.31
   },
-  "midpoint": 187.1,
-  "upside_to_midpoint_pct": -25.41,
+  "midpoint": 187.39,
+  "upside_to_midpoint_pct": -25.29,
   "verdict": "overvalued",
   "rsi_note": "RSI 23.3 — 단기 과매도권",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 289.7651
     },
     "ma_band": {
-      "low": 232.22,
+      "low": 236.36,
       "high": 280.55
     },
     "52w_range": {

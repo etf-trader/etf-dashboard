@@ -1,13 +1,13 @@
 {
   "ticker": "MRK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 137.88,
   "fair_value_range": {
-    "low": 93.59,
+    "low": 93.4,
     "high": 120.19
   },
-  "midpoint": 106.89,
-  "upside_to_midpoint_pct": -22.48,
+  "midpoint": 106.79,
+  "upside_to_midpoint_pct": -22.55,
   "verdict": "overvalued",
   "rsi_note": "RSI 40.1 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 144.5492
     },
     "ma_band": {
-      "low": 127.72,
+      "low": 126.32,
       "high": 144.48
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "DPZ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 372.15,
   "fair_value_range": {
-    "low": 258.1,
+    "low": 258.22,
     "high": 333.76
   },
-  "midpoint": 295.93,
-  "upside_to_midpoint_pct": -20.48,
+  "midpoint": 295.99,
+  "upside_to_midpoint_pct": -20.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 69.1 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 373.9835
     },
     "ma_band": {
-      "low": 316.4,
-      "high": 370.72
+      "low": 317.14,
+      "high": 370.71
     },
     "52w_range": {
       "low": 279.76,

@@ -1,13 +1,13 @@
 {
   "ticker": "ABNB",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 183.6,
   "fair_value_range": {
-    "low": 108.14,
+    "low": 108.03,
     "high": 154.64
   },
-  "midpoint": 131.39,
-  "upside_to_midpoint_pct": -28.44,
+  "midpoint": 131.33,
+  "upside_to_midpoint_pct": -28.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 190.949
     },
     "ma_band": {
-      "low": 152.99,
+      "low": 152.22,
       "high": 187.45
     },
     "52w_range": {

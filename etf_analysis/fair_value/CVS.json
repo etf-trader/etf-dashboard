@@ -1,13 +1,13 @@
 {
   "ticker": "CVS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 79.34,
   "fair_value_range": {
     "low": 92.75,
-    "high": 135.71
+    "high": 135.61
   },
-  "midpoint": 114.23,
-  "upside_to_midpoint_pct": 43.98,
+  "midpoint": 114.18,
+  "upside_to_midpoint_pct": 43.91,
   "verdict": "undervalued",
   "rsi_note": "RSI 28.0 — 단기 과매도권",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 79.31,
-      "high": 91.75
+      "high": 91.09
     },
     "52w_range": {
       "low": 68.55,

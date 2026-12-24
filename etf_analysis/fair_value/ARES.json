@@ -1,13 +1,13 @@
 {
   "ticker": "ARES",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 130.69,
   "fair_value_range": {
-    "low": 84.29,
-    "high": 118.03
+    "low": 84.24,
+    "high": 117.97
   },
-  "midpoint": 101.16,
-  "upside_to_midpoint_pct": -22.6,
+  "midpoint": 101.11,
+  "upside_to_midpoint_pct": -22.64,
   "verdict": "overvalued",
   "rsi_note": "RSI 39.6 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 140.7434
     },
     "ma_band": {
-      "low": 120.11,
-      "high": 136.56
+      "low": 119.86,
+      "high": 136.23
     },
     "52w_range": {
       "low": 92.24,

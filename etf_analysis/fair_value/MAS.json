@@ -1,13 +1,13 @@
 {
   "ticker": "MAS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 77.17,
   "fair_value_range": {
-    "low": 61.84,
+    "low": 61.87,
     "high": 86.69
   },
-  "midpoint": 74.26,
-  "upside_to_midpoint_pct": -3.77,
+  "midpoint": 74.28,
+  "upside_to_midpoint_pct": -3.74,
   "verdict": "fair",
   "rsi_note": "RSI 15.2 — 단기 과매도권",
   "methods": {
@@ -24,7 +24,7 @@
       "high": 91.2471
     },
     "ma_band": {
-      "low": 67.8,
+      "low": 68.0,
       "high": 86.53
     },
     "52w_range": {

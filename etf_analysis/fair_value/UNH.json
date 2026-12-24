@@ -1,13 +1,13 @@
 {
   "ticker": "UNH",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 346.31,
   "fair_value_range": {
     "low": 288.81,
-    "high": 379.32
+    "high": 379.67
   },
-  "midpoint": 334.07,
-  "upside_to_midpoint_pct": -3.54,
+  "midpoint": 334.24,
+  "upside_to_midpoint_pct": -3.49,
   "verdict": "fair",
   "rsi_note": "RSI 35.8 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 337.84,
-      "high": 394.27
+      "high": 396.76
     },
     "52w_range": {
       "low": 254.33,

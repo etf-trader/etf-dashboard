@@ -1,13 +1,13 @@
 {
   "ticker": "EXE",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 85.2,
   "fair_value_range": {
     "low": 86.05,
-    "high": 105.0
+    "high": 104.95
   },
-  "midpoint": 95.53,
-  "upside_to_midpoint_pct": 12.12,
+  "midpoint": 95.5,
+  "upside_to_midpoint_pct": 12.09,
   "verdict": "undervalued",
   "rsi_note": "RSI 47.4 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 82.14,
-      "high": 95.24
+      "high": 94.88
     },
     "52w_range": {
       "low": 80.2,

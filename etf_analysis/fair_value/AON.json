@@ -1,13 +1,13 @@
 {
   "ticker": "AON",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 324.0,
   "fair_value_range": {
     "low": 246.72,
-    "high": 327.92
+    "high": 327.9
   },
-  "midpoint": 287.32,
-  "upside_to_midpoint_pct": -11.32,
+  "midpoint": 287.31,
+  "upside_to_midpoint_pct": -11.33,
   "verdict": "fair",
   "rsi_note": "RSI 36.6 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 298.77,
-      "high": 351.29
+      "high": 351.16
     },
     "52w_range": {
       "low": 268.76,

@@ -1,13 +1,13 @@
 {
   "ticker": "CL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 95.81,
   "fair_value_range": {
-    "low": 55.27,
+    "low": 55.3,
     "high": 75.11
   },
-  "midpoint": 65.19,
-  "upside_to_midpoint_pct": -31.96,
+  "midpoint": 65.21,
+  "upside_to_midpoint_pct": -31.94,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 101.1725
     },
     "ma_band": {
-      "low": 86.34,
+      "low": 86.57,
       "high": 100.07
     },
     "52w_range": {

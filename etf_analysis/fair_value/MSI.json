@@ -1,13 +1,13 @@
 {
   "ticker": "MSI",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 564.58,
   "fair_value_range": {
-    "low": 279.73,
+    "low": 280.28,
     "high": 422.78
   },
-  "midpoint": 351.26,
-  "upside_to_midpoint_pct": -37.78,
+  "midpoint": 351.53,
+  "upside_to_midpoint_pct": -37.74,
   "verdict": "overvalued",
   "rsi_note": "RSI 50.2 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 569.9695
     },
     "ma_band": {
-      "low": 425.67,
+      "low": 429.06,
       "high": 566.23
     },
     "52w_range": {

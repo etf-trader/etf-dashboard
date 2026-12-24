@@ -1,13 +1,13 @@
 {
   "ticker": "XYL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 97.35,
   "fair_value_range": {
     "low": 80.35,
-    "high": 105.52
+    "high": 105.49
   },
-  "midpoint": 92.93,
-  "upside_to_midpoint_pct": -4.54,
+  "midpoint": 92.92,
+  "upside_to_midpoint_pct": -4.55,
   "verdict": "fair",
   "rsi_note": "RSI 41.8 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 93.63,
-      "high": 113.7
+      "high": 113.5
     },
     "52w_range": {
       "low": 87.84,

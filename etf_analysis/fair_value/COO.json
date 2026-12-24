@@ -1,13 +1,13 @@
 {
   "ticker": "COO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 59.14,
   "fair_value_range": {
     "low": 47.52,
-    "high": 65.0
+    "high": 64.93
   },
-  "midpoint": 56.26,
-  "upside_to_midpoint_pct": -4.87,
+  "midpoint": 56.22,
+  "upside_to_midpoint_pct": -4.94,
   "verdict": "fair",
   "rsi_note": "RSI 55.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 57.81,
-      "high": 68.26
+      "high": 67.8
     },
     "52w_range": {
       "low": 53.27,

@@ -1,13 +1,13 @@
 {
   "ticker": "FDX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 309.44,
   "fair_value_range": {
-    "low": 280.6,
+    "low": 280.08,
     "high": 374.58
   },
-  "midpoint": 327.59,
-  "upside_to_midpoint_pct": 5.86,
+  "midpoint": 327.33,
+  "upside_to_midpoint_pct": 5.78,
   "verdict": "fair",
   "rsi_note": "RSI 35.9 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 328.92
     },
     "ma_band": {
-      "low": 289.03,
+      "low": 285.83,
       "high": 319.83
     },
     "52w_range": {

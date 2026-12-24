@@ -1,13 +1,13 @@
 {
   "ticker": "IBM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 280.08,
   "fair_value_range": {
-    "low": 172.54,
+    "low": 172.16,
     "high": 235.02
   },
-  "midpoint": 203.78,
-  "upside_to_midpoint_pct": -27.24,
+  "midpoint": 203.59,
+  "upside_to_midpoint_pct": -27.31,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.3 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 295.788
     },
     "ma_band": {
-      "low": 231.67,
+      "low": 228.94,
       "high": 274.99
     },
     "52w_range": {

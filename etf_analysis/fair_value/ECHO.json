@@ -1,13 +1,13 @@
 {
   "ticker": "ECHO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 103.05,
   "fair_value_range": {
     "low": 100.69,
-    "high": 173.38
+    "high": 172.49
   },
-  "midpoint": 137.04,
-  "upside_to_midpoint_pct": 32.98,
+  "midpoint": 136.59,
+  "upside_to_midpoint_pct": 32.55,
   "verdict": "fair",
   "rsi_note": "RSI 69.7 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 89.78,
-      "high": 104.8
+      "high": 100.6
     },
     "52w_range": {
       "low": 83.89,

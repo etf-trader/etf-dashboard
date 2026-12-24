@@ -1,13 +1,13 @@
 {
   "ticker": "ALGN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 146.45,
   "fair_value_range": {
     "low": 127.05,
-    "high": 177.07
+    "high": 177.13
   },
-  "midpoint": 152.06,
-  "upside_to_midpoint_pct": 3.83,
+  "midpoint": 152.09,
+  "upside_to_midpoint_pct": 3.85,
   "verdict": "fair",
   "rsi_note": "RSI 35.2 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 144.19,
-      "high": 170.17
+      "high": 170.56
     },
     "52w_range": {
       "low": 139.87,

@@ -1,13 +1,13 @@
 {
   "ticker": "SYY",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 78.29,
   "fair_value_range": {
-    "low": 59.0,
+    "low": 59.02,
     "high": 74.41
   },
-  "midpoint": 66.71,
-  "upside_to_midpoint_pct": -14.79,
+  "midpoint": 66.72,
+  "upside_to_midpoint_pct": -14.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 36.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 84.9688
     },
     "ma_band": {
-      "low": 76.28,
+      "low": 76.4,
       "high": 81.77
     },
     "52w_range": {

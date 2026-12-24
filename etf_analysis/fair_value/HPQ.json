@@ -1,13 +1,13 @@
 {
   "ticker": "HPQ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 32.02,
   "fair_value_range": {
-    "low": 25.68,
+    "low": 25.72,
     "high": 39.33
   },
-  "midpoint": 32.5,
-  "upside_to_midpoint_pct": 1.51,
+  "midpoint": 32.52,
+  "upside_to_midpoint_pct": 1.57,
   "verdict": "fair",
   "rsi_note": "RSI 54.4 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 33.1187
     },
     "ma_band": {
-      "low": 25.45,
+      "low": 25.7,
       "high": 31.55
     },
     "52w_range": {

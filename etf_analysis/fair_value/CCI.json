@@ -1,13 +1,13 @@
 {
   "ticker": "CCI",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 90.51,
   "fair_value_range": {
-    "low": 60.68,
+    "low": 60.76,
     "high": 79.37
   },
-  "midpoint": 70.03,
-  "upside_to_midpoint_pct": -22.63,
+  "midpoint": 70.07,
+  "upside_to_midpoint_pct": -22.59,
   "verdict": "overvalued",
   "rsi_note": "RSI 82.1 — 단기 과매수권",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 91.3255
     },
     "ma_band": {
-      "low": 74.03,
+      "low": 74.54,
       "high": 90.64
     },
     "52w_range": {

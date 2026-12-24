@@ -1,13 +1,13 @@
 {
   "ticker": "NOC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 578.61,
   "fair_value_range": {
     "low": 424.39,
-    "high": 530.94
+    "high": 530.47
   },
-  "midpoint": 477.67,
-  "upside_to_midpoint_pct": -17.45,
+  "midpoint": 477.43,
+  "upside_to_midpoint_pct": -17.49,
   "verdict": "overvalued",
   "rsi_note": "RSI 46.2 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 518.87,
-      "high": 588.17
+      "high": 585.22
     },
     "52w_range": {
       "low": 471.38,

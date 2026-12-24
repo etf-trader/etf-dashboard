@@ -1,13 +1,13 @@
 {
   "ticker": "VTR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 91.75,
   "fair_value_range": {
-    "low": 40.61,
+    "low": 40.51,
     "high": 62.51
   },
-  "midpoint": 51.56,
-  "upside_to_midpoint_pct": -43.8,
+  "midpoint": 51.51,
+  "upside_to_midpoint_pct": -43.86,
   "verdict": "overvalued",
   "rsi_note": "RSI 62.3 — 중립",
   "methods": {
@@ -36,7 +36,7 @@
       "high": 91.5524
     },
     "ma_band": {
-      "low": 83.74,
+      "low": 82.92,
       "high": 91.12
     },
     "52w_range": {

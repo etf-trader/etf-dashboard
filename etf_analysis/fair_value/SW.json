@@ -1,13 +1,13 @@
 {
   "ticker": "SW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 38.33,
   "fair_value_range": {
     "low": 33.82,
-    "high": 44.25
+    "high": 44.29
   },
-  "midpoint": 39.04,
-  "upside_to_midpoint_pct": 1.84,
+  "midpoint": 39.06,
+  "upside_to_midpoint_pct": 1.89,
   "verdict": "fair",
   "rsi_note": "RSI 30.8 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 38.91,
-      "high": 43.59
+      "high": 43.87
     },
     "52w_range": {
       "low": 34.93,

@@ -1,13 +1,13 @@
 {
   "ticker": "ORCL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 117.82,
   "fair_value_range": {
     "low": 95.18,
-    "high": 150.27
+    "high": 150.58
   },
-  "midpoint": 122.73,
-  "upside_to_midpoint_pct": 4.17,
+  "midpoint": 122.88,
+  "upside_to_midpoint_pct": 4.29,
   "verdict": "fair",
   "rsi_note": "RSI 60.7 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 103.27,
-      "high": 156.53
+      "high": 158.26
     },
     "52w_range": {
       "low": 94.8,

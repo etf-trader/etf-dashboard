@@ -1,13 +1,13 @@
 {
   "ticker": "BDX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 210.63,
   "fair_value_range": {
-    "low": 165.59,
+    "low": 165.56,
     "high": 218.79
   },
-  "midpoint": 192.19,
-  "upside_to_midpoint_pct": -8.75,
+  "midpoint": 192.18,
+  "upside_to_midpoint_pct": -8.76,
   "verdict": "fair",
   "rsi_note": "RSI 45.4 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 220.9641
     },
     "ma_band": {
-      "low": 168.25,
+      "low": 168.03,
       "high": 218.0
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "STLD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 222.39,
   "fair_value_range": {
-    "low": 155.39,
+    "low": 154.96,
     "high": 225.88
   },
-  "midpoint": 190.63,
-  "upside_to_midpoint_pct": -14.28,
+  "midpoint": 190.42,
+  "upside_to_midpoint_pct": -14.38,
   "verdict": "fair",
   "rsi_note": "RSI 48.0 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 233.7381
     },
     "ma_band": {
-      "low": 211.04,
+      "low": 208.38,
       "high": 237.55
     },
     "52w_range": {

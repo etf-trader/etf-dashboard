@@ -1,13 +1,13 @@
 {
   "ticker": "NEM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 107.8,
   "fair_value_range": {
-    "low": 111.13,
-    "high": 146.87
+    "low": 110.89,
+    "high": 146.75
   },
-  "midpoint": 129.0,
-  "upside_to_midpoint_pct": 19.67,
+  "midpoint": 128.82,
+  "upside_to_midpoint_pct": 19.5,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.6 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 114.8734
     },
     "ma_band": {
-      "low": 103.55,
-      "high": 116.5
+      "low": 101.82,
+      "high": 115.65
     },
     "52w_range": {
       "low": 88.78,

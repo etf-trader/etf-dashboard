@@ -1,13 +1,13 @@
 {
   "ticker": "IBKR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 82.13,
   "fair_value_range": {
     "low": 49.29,
-    "high": 71.7
+    "high": 71.61
   },
-  "midpoint": 60.5,
-  "upside_to_midpoint_pct": -26.34,
+  "midpoint": 60.45,
+  "upside_to_midpoint_pct": -26.4,
   "verdict": "overvalued",
   "rsi_note": "RSI 61.2 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 75.42,
-      "high": 85.9
+      "high": 85.35
     },
     "52w_range": {
       "low": 63.45,

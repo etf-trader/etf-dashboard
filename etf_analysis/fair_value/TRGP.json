@@ -1,13 +1,13 @@
 {
   "ticker": "TRGP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 311.17,
   "fair_value_range": {
-    "low": 130.97,
+    "low": 130.76,
     "high": 208.24
   },
-  "midpoint": 169.61,
-  "upside_to_midpoint_pct": -45.49,
+  "midpoint": 169.5,
+  "upside_to_midpoint_pct": -45.53,
   "verdict": "overvalued",
   "rsi_note": "RSI 55.6 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 322.1343
     },
     "ma_band": {
-      "low": 258.06,
+      "low": 256.72,
       "high": 307.31
     },
     "52w_range": {

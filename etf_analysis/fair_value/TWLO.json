@@ -1,13 +1,13 @@
 {
   "ticker": "TWLO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 174.3,
   "fair_value_range": {
-    "low": 116.44,
-    "high": 182.44
+    "low": 116.18,
+    "high": 182.36
   },
-  "midpoint": 149.44,
-  "upside_to_midpoint_pct": -14.26,
+  "midpoint": 149.27,
+  "upside_to_midpoint_pct": -14.36,
   "verdict": "fair",
   "rsi_note": "RSI 36.9 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 196.7762
     },
     "ma_band": {
-      "low": 157.72,
-      "high": 243.05
+      "low": 156.09,
+      "high": 242.55
     },
     "52w_range": {
       "low": 108.49,

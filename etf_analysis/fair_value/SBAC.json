@@ -1,13 +1,13 @@
 {
   "ticker": "SBAC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 189.05,
   "fair_value_range": {
     "low": 129.93,
-    "high": 183.19
+    "high": 183.35
   },
-  "midpoint": 156.56,
-  "upside_to_midpoint_pct": -17.19,
+  "midpoint": 156.64,
+  "upside_to_midpoint_pct": -17.15,
   "verdict": "overvalued",
   "rsi_note": "RSI 71.3 — 단기 과매수권",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 173.01,
-      "high": 192.02
+      "high": 193.02
     },
     "52w_range": {
       "low": 156.98,

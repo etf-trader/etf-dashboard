@@ -1,13 +1,13 @@
 {
   "ticker": "IQV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 272.32,
   "fair_value_range": {
-    "low": 191.03,
+    "low": 190.66,
     "high": 246.25
   },
-  "midpoint": 218.64,
-  "upside_to_midpoint_pct": -19.71,
+  "midpoint": 218.45,
+  "upside_to_midpoint_pct": -19.78,
   "verdict": "overvalued",
   "rsi_note": "RSI 65.3 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 276.2525
     },
     "ma_band": {
-      "low": 230.46,
+      "low": 228.2,
       "high": 270.3
     },
     "52w_range": {

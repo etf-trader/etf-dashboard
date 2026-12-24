@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "count": 499,
   "skipped_no_fundamentals": [
     "MRNA",
@@ -11,20 +11,20 @@
       "ticker": "AAPL",
       "last_close": 342.43,
       "fair_value_range": {
-        "low": 174.18,
+        "low": 173.77,
         "high": 259.48
       },
-      "upside_to_midpoint_pct": -36.68,
+      "upside_to_midpoint_pct": -36.74,
       "verdict": "overvalued"
     },
     {
       "ticker": "MSFT",
       "last_close": 460.21,
       "fair_value_range": {
-        "low": 269.72,
+        "low": 269.63,
         "high": 351.67
       },
-      "upside_to_midpoint_pct": -32.49,
+      "upside_to_midpoint_pct": -32.5,
       "verdict": "overvalued"
     },
     {
@@ -32,19 +32,19 @@
       "last_close": 140.81,
       "fair_value_range": {
         "low": 135.8,
-        "high": 215.33
+        "high": 215.06
       },
-      "upside_to_midpoint_pct": 24.68,
+      "upside_to_midpoint_pct": 24.59,
       "verdict": "fair"
     },
     {
       "ticker": "AMZN",
       "last_close": 273.24,
       "fair_value_range": {
-        "low": 171.52,
+        "low": 171.34,
         "high": 229.65
       },
-      "upside_to_midpoint_pct": -26.59,
+      "upside_to_midpoint_pct": -26.62,
       "verdict": "overvalued"
     },
     {
@@ -52,9 +52,9 @@
       "last_close": 399.65,
       "fair_value_range": {
         "low": 305.72,
-        "high": 413.32
+        "high": 412.76
       },
-      "upside_to_midpoint_pct": -10.04,
+      "upside_to_midpoint_pct": -10.11,
       "verdict": "fair"
     },
     {
@@ -62,16 +62,16 @@
       "last_close": 289.42,
       "fair_value_range": {
         "low": 206.47,
-        "high": 278.83
+        "high": 277.68
       },
-      "upside_to_midpoint_pct": -16.16,
+      "upside_to_midpoint_pct": -16.36,
       "verdict": "overvalued"
     },
     {
       "ticker": "META",
       "last_close": 730.22,
       "fair_value_range": {
-        "low": 426.56,
+        "low": 426.55,
         "high": 578.96
       },
       "upside_to_midpoint_pct": -31.15,
@@ -82,49 +82,49 @@
       "last_close": 285.5,
       "fair_value_range": {
         "low": 205.19,
-        "high": 276.26
+        "high": 275.1
       },
-      "upside_to_midpoint_pct": -15.68,
+      "upside_to_midpoint_pct": -15.89,
       "verdict": "overvalued"
     },
     {
       "ticker": "TSLA",
       "last_close": 394.02,
       "fair_value_range": {
-        "low": 136.59,
-        "high": 269.95
+        "low": 136.52,
+        "high": 268.61
       },
-      "upside_to_midpoint_pct": -48.41,
+      "upside_to_midpoint_pct": -48.59,
       "verdict": "overvalued"
     },
     {
       "ticker": "BRK-B",
       "last_close": 585.42,
       "fair_value_range": {
-        "low": 441.21,
+        "low": 441.03,
         "high": 648.55
       },
-      "upside_to_midpoint_pct": -6.93,
+      "upside_to_midpoint_pct": -6.94,
       "verdict": "fair"
     },
     {
       "ticker": "LLY",
       "last_close": 1329.23,
       "fair_value_range": {
-        "low": 735.28,
+        "low": 732.79,
         "high": 1028.64
       },
-      "upside_to_midpoint_pct": -33.65,
+      "upside_to_midpoint_pct": -33.74,
       "verdict": "overvalued"
     },
     {
       "ticker": "MU",
       "last_close": 771.03,
       "fair_value_range": {
-        "low": 1238.66,
+        "low": 1237.29,
         "high": 2189.95
       },
-      "upside_to_midpoint_pct": 122.34,
+      "upside_to_midpoint_pct": 122.25,
       "verdict": "undervalued"
     },
     {
@@ -132,116 +132,116 @@
       "last_close": 308.99,
       "fair_value_range": {
         "low": 272.53,
-        "high": 322.34
+        "high": 321.73
       },
-      "upside_to_midpoint_pct": -3.74,
+      "upside_to_midpoint_pct": -3.84,
       "verdict": "fair"
     },
     {
       "ticker": "AMD",
       "last_close": 487.62,
       "fair_value_range": {
-        "low": 215.69,
+        "low": 215.28,
         "high": 359.44
       },
-      "upside_to_midpoint_pct": -41.03,
+      "upside_to_midpoint_pct": -41.07,
       "verdict": "overvalued"
     },
     {
       "ticker": "V",
       "last_close": 440.76,
       "fair_value_range": {
-        "low": 225.82,
+        "low": 225.61,
         "high": 333.52
       },
-      "upside_to_midpoint_pct": -36.55,
+      "upside_to_midpoint_pct": -36.57,
       "verdict": "overvalued"
     },
     {
       "ticker": "XOM",
       "last_close": 159.18,
       "fair_value_range": {
-        "low": 112.31,
+        "low": 112.22,
         "high": 141.3
       },
-      "upside_to_midpoint_pct": -20.34,
+      "upside_to_midpoint_pct": -20.37,
       "verdict": "overvalued"
     },
     {
       "ticker": "JNJ",
       "last_close": 256.17,
       "fair_value_range": {
-        "low": 153.57,
+        "low": 153.23,
         "high": 199.94
       },
-      "upside_to_midpoint_pct": -31.0,
+      "upside_to_midpoint_pct": -31.07,
       "verdict": "overvalued"
     },
     {
       "ticker": "WMT",
       "last_close": 123.35,
       "fair_value_range": {
-        "low": 57.03,
+        "low": 56.87,
         "high": 86.95
       },
-      "upside_to_midpoint_pct": -41.64,
+      "upside_to_midpoint_pct": -41.7,
       "verdict": "overvalued"
     },
     {
       "ticker": "MA",
       "last_close": 673.37,
       "fair_value_range": {
-        "low": 336.75,
+        "low": 336.46,
         "high": 508.42
       },
-      "upside_to_midpoint_pct": -37.24,
+      "upside_to_midpoint_pct": -37.26,
       "verdict": "overvalued"
     },
     {
       "ticker": "CSCO",
       "last_close": 131.09,
       "fair_value_range": {
-        "low": 60.82,
+        "low": 60.7,
         "high": 89.76
       },
-      "upside_to_midpoint_pct": -42.57,
+      "upside_to_midpoint_pct": -42.61,
       "verdict": "overvalued"
     },
     {
       "ticker": "ABBV",
       "last_close": 290.74,
       "fair_value_range": {
-        "low": 195.36,
+        "low": 195.08,
         "high": 245.37
       },
-      "upside_to_midpoint_pct": -24.2,
+      "upside_to_midpoint_pct": -24.25,
       "verdict": "overvalued"
     },
     {
       "ticker": "PLTR",
       "last_close": 207.83,
       "fair_value_range": {
-        "low": 66.41,
+        "low": 65.91,
         "high": 128.48
       },
-      "upside_to_midpoint_pct": -53.11,
+      "upside_to_midpoint_pct": -53.23,
       "verdict": "overvalued"
     },
     {
       "ticker": "COST",
       "last_close": 1046.57,
       "fair_value_range": {
-        "low": 592.28,
-        "high": 909.33
+        "low": 593.02,
+        "high": 909.34
       },
-      "upside_to_midpoint_pct": -28.26,
+      "upside_to_midpoint_pct": -28.22,
       "verdict": "overvalued"
     },
     {
       "ticker": "CVX",
       "last_close": 208.5,
       "fair_value_range": {
-        "low": 161.03,
+        "low": 161.02,
         "high": 201.8
       },
       "upside_to_midpoint_pct": -12.99,
@@ -251,7 +251,7 @@
       "ticker": "PANW",
       "last_close": 496.6,
       "fair_value_range": {
-        "low": 138.02,
+        "low": 138.09,
         "high": 313.06
       },
       "upside_to_midpoint_pct": -54.58,
@@ -261,50 +261,50 @@
       "ticker": "PG",
       "last_close": 175.13,
       "fair_value_range": {
-        "low": 99.89,
+        "low": 99.99,
         "high": 133.92
       },
-      "upside_to_midpoint_pct": -33.25,
+      "upside_to_midpoint_pct": -33.22,
       "verdict": "overvalued"
     },
     {
       "ticker": "KO",
       "last_close": 93.59,
       "fair_value_range": {
-        "low": 45.94,
+        "low": 45.91,
         "high": 64.05
       },
-      "upside_to_midpoint_pct": -41.24,
+      "upside_to_midpoint_pct": -41.25,
       "verdict": "overvalued"
     },
     {
       "ticker": "GE",
       "last_close": 356.07,
       "fair_value_range": {
-        "low": 174.43,
+        "low": 173.84,
         "high": 251.07
       },
-      "upside_to_midpoint_pct": -40.25,
+      "upside_to_midpoint_pct": -40.33,
       "verdict": "overvalued"
     },
     {
       "ticker": "MRK",
       "last_close": 137.88,
       "fair_value_range": {
-        "low": 93.59,
+        "low": 93.4,
         "high": 120.19
       },
-      "upside_to_midpoint_pct": -22.48,
+      "upside_to_midpoint_pct": -22.55,
       "verdict": "overvalued"
     },
     {
       "ticker": "HD",
       "last_close": 331.41,
       "fair_value_range": {
-        "low": 200.35,
+        "low": 200.62,
         "high": 264.28
       },
-      "upside_to_midpoint_pct": -29.9,
+      "upside_to_midpoint_pct": -29.86,
       "verdict": "overvalued"
     },
     {
@@ -312,9 +312,9 @@
       "last_close": 346.31,
       "fair_value_range": {
         "low": 288.81,
-        "high": 379.32
+        "high": 379.67
       },
-      "upside_to_midpoint_pct": -3.54,
+      "upside_to_midpoint_pct": -3.49,
       "verdict": "fair"
     },
     {
@@ -322,19 +322,19 @@
       "last_close": 46.89,
       "fair_value_range": {
         "low": 48.16,
-        "high": 62.57
+        "high": 62.44
       },
-      "upside_to_midpoint_pct": 18.07,
+      "upside_to_midpoint_pct": 17.93,
       "verdict": "undervalued"
     },
     {
       "ticker": "PM",
       "last_close": 183.87,
       "fair_value_range": {
-        "low": 130.78,
+        "low": 130.68,
         "high": 172.17
       },
-      "upside_to_midpoint_pct": -17.62,
+      "upside_to_midpoint_pct": -17.65,
       "verdict": "overvalued"
     },
     {
@@ -342,49 +342,49 @@
       "last_close": 58.0,
       "fair_value_range": {
         "low": 26.88,
-        "high": 55.53
+        "high": 55.45
       },
-      "upside_to_midpoint_pct": -28.95,
+      "upside_to_midpoint_pct": -29.02,
       "verdict": "overvalued"
     },
     {
       "ticker": "RTX",
       "last_close": 209.39,
       "fair_value_range": {
-        "low": 124.63,
+        "low": 124.27,
         "high": 160.29
       },
-      "upside_to_midpoint_pct": -31.96,
+      "upside_to_midpoint_pct": -32.05,
       "verdict": "overvalued"
     },
     {
       "ticker": "TXN",
       "last_close": 293.7,
       "fair_value_range": {
-        "low": 140.82,
+        "low": 140.84,
         "high": 203.83
       },
-      "upside_to_midpoint_pct": -41.33,
+      "upside_to_midpoint_pct": -41.32,
       "verdict": "overvalued"
     },
     {
       "ticker": "TMO",
       "last_close": 719.78,
       "fair_value_range": {
-        "low": 411.33,
+        "low": 410.52,
         "high": 567.68
       },
-      "upside_to_midpoint_pct": -31.99,
+      "upside_to_midpoint_pct": -32.05,
       "verdict": "overvalued"
     },
     {
       "ticker": "IBM",
       "last_close": 280.08,
       "fair_value_range": {
-        "low": 172.54,
+        "low": 172.16,
         "high": 235.02
       },
-      "upside_to_midpoint_pct": -27.24,
+      "upside_to_midpoint_pct": -27.31,
       "verdict": "overvalued"
     },
     {
@@ -392,19 +392,19 @@
       "last_close": 586.4,
       "fair_value_range": {
         "low": 362.04,
-        "high": 526.37
+        "high": 524.79
       },
-      "upside_to_midpoint_pct": -24.25,
+      "upside_to_midpoint_pct": -24.38,
       "verdict": "overvalued"
     },
     {
       "ticker": "CRWD",
       "last_close": 257.07,
       "fair_value_range": {
-        "low": 72.3,
+        "low": 72.26,
         "high": 160.37
       },
-      "upside_to_midpoint_pct": -54.74,
+      "upside_to_midpoint_pct": -54.75,
       "verdict": "overvalued"
     },
     {
@@ -412,19 +412,19 @@
       "last_close": 64.75,
       "fair_value_range": {
         "low": 56.9,
-        "high": 77.24
+        "high": 77.4
       },
-      "upside_to_midpoint_pct": 3.58,
+      "upside_to_midpoint_pct": 3.71,
       "verdict": "fair"
     },
     {
       "ticker": "AMGN",
       "last_close": 473.88,
       "fair_value_range": {
-        "low": 279.52,
+        "low": 279.14,
         "high": 355.92
       },
-      "upside_to_midpoint_pct": -32.95,
+      "upside_to_midpoint_pct": -32.99,
       "verdict": "overvalued"
     },
     {
@@ -432,19 +432,19 @@
       "last_close": 302.12,
       "fair_value_range": {
         "low": 193.94,
-        "high": 316.76
+        "high": 316.02
       },
-      "upside_to_midpoint_pct": -15.48,
+      "upside_to_midpoint_pct": -15.6,
       "verdict": "fair"
     },
     {
       "ticker": "ANET",
       "last_close": 231.83,
       "fair_value_range": {
-        "low": 97.89,
+        "low": 97.79,
         "high": 164.06
       },
-      "upside_to_midpoint_pct": -43.5,
+      "upside_to_midpoint_pct": -43.53,
       "verdict": "overvalued"
     },
     {
@@ -452,9 +452,9 @@
       "last_close": 79.41,
       "fair_value_range": {
         "low": 77.32,
-        "high": 96.14
+        "high": 95.88
       },
-      "upside_to_midpoint_pct": 9.22,
+      "upside_to_midpoint_pct": 9.06,
       "verdict": "fair"
     },
     {
@@ -462,9 +462,9 @@
       "last_close": 815.61,
       "fair_value_range": {
         "low": 757.07,
-        "high": 939.37
+        "high": 936.12
       },
-      "upside_to_midpoint_pct": 4.0,
+      "upside_to_midpoint_pct": 3.8,
       "verdict": "fair"
     },
     {
@@ -472,29 +472,29 @@
       "last_close": 117.82,
       "fair_value_range": {
         "low": 95.18,
-        "high": 150.27
+        "high": 150.58
       },
-      "upside_to_midpoint_pct": 4.17,
+      "upside_to_midpoint_pct": 4.29,
       "verdict": "fair"
     },
     {
       "ticker": "LIN",
       "last_close": 504.7,
       "fair_value_range": {
-        "low": 257.14,
+        "low": 257.35,
         "high": 354.46
       },
-      "upside_to_midpoint_pct": -39.41,
+      "upside_to_midpoint_pct": -39.39,
       "verdict": "overvalued"
     },
     {
       "ticker": "DIS",
       "last_close": 134.94,
       "fair_value_range": {
-        "low": 96.35,
+        "low": 96.28,
         "high": 121.12
       },
-      "upside_to_midpoint_pct": -19.42,
+      "upside_to_midpoint_pct": -19.45,
       "verdict": "overvalued"
     },
     {
@@ -502,9 +502,9 @@
       "last_close": 181.28,
       "fair_value_range": {
         "low": 118.27,
-        "high": 180.0
+        "high": 179.37
       },
-      "upside_to_midpoint_pct": -17.73,
+      "upside_to_midpoint_pct": -17.91,
       "verdict": "overvalued"
     },
     {
@@ -512,39 +512,39 @@
       "last_close": 814.77,
       "fair_value_range": {
         "low": 678.02,
-        "high": 1000.64
+        "high": 998.88
       },
-      "upside_to_midpoint_pct": 3.01,
+      "upside_to_midpoint_pct": 2.91,
       "verdict": "fair"
     },
     {
       "ticker": "VZ",
       "last_close": 50.86,
       "fair_value_range": {
-        "low": 45.98,
+        "low": 45.99,
         "high": 61.99
       },
-      "upside_to_midpoint_pct": 6.15,
+      "upside_to_midpoint_pct": 6.16,
       "verdict": "fair"
     },
     {
       "ticker": "MCD",
       "last_close": 284.84,
       "fair_value_range": {
-        "low": 180.42,
-        "high": 238.96
+        "low": 180.36,
+        "high": 238.87
       },
-      "upside_to_midpoint_pct": -26.38,
+      "upside_to_midpoint_pct": -26.41,
       "verdict": "overvalued"
     },
     {
       "ticker": "GILD",
       "last_close": 161.97,
       "fair_value_range": {
-        "low": 108.01,
+        "low": 107.85,
         "high": 143.09
       },
-      "upside_to_midpoint_pct": -22.49,
+      "upside_to_midpoint_pct": -22.53,
       "verdict": "overvalued"
     },
     {
@@ -552,19 +552,19 @@
       "last_close": 167.72,
       "fair_value_range": {
         "low": 151.38,
-        "high": 181.91
+        "high": 181.33
       },
-      "upside_to_midpoint_pct": -0.64,
+      "upside_to_midpoint_pct": -0.81,
       "verdict": "fair"
     },
     {
       "ticker": "APH",
       "last_close": 78.31,
       "fair_value_range": {
-        "low": 51.81,
+        "low": 51.66,
         "high": 68.84
       },
-      "upside_to_midpoint_pct": -22.96,
+      "upside_to_midpoint_pct": -23.06,
       "verdict": "overvalued"
     },
     {
@@ -581,20 +581,20 @@
       "ticker": "WELL",
       "last_close": 262.81,
       "fair_value_range": {
-        "low": 136.83,
+        "low": 136.63,
         "high": 202.75
       },
-      "upside_to_midpoint_pct": -35.39,
+      "upside_to_midpoint_pct": -35.43,
       "verdict": "overvalued"
     },
     {
       "ticker": "ABT",
       "last_close": 106.77,
       "fair_value_range": {
-        "low": 71.99,
+        "low": 72.01,
         "high": 86.97
       },
-      "upside_to_midpoint_pct": -25.56,
+      "upside_to_midpoint_pct": -25.55,
       "verdict": "overvalued"
     },
     {
@@ -602,9 +602,9 @@
       "last_close": 111.48,
       "fair_value_range": {
         "low": 119.51,
-        "high": 157.06
+        "high": 156.54
       },
-      "upside_to_midpoint_pct": 24.05,
+      "upside_to_midpoint_pct": 23.81,
       "verdict": "undervalued"
     },
     {
@@ -612,9 +612,9 @@
       "last_close": 140.57,
       "fair_value_range": {
         "low": 81.4,
-        "high": 124.95
+        "high": 124.56
       },
-      "upside_to_midpoint_pct": -26.6,
+      "upside_to_midpoint_pct": -26.74,
       "verdict": "overvalued"
     },
     {
@@ -622,9 +622,9 @@
       "last_close": 83.53,
       "fair_value_range": {
         "low": 63.09,
-        "high": 76.05
+        "high": 75.98
       },
-      "upside_to_midpoint_pct": -16.71,
+      "upside_to_midpoint_pct": -16.75,
       "verdict": "overvalued"
     },
     {
@@ -632,29 +632,29 @@
       "last_close": 164.19,
       "fair_value_range": {
         "low": 121.95,
-        "high": 165.29
+        "high": 165.14
       },
-      "upside_to_midpoint_pct": -12.53,
+      "upside_to_midpoint_pct": -12.57,
       "verdict": "fair"
     },
     {
       "ticker": "ADI",
       "last_close": 362.62,
       "fair_value_range": {
-        "low": 213.22,
+        "low": 212.76,
         "high": 278.36
       },
-      "upside_to_midpoint_pct": -32.22,
+      "upside_to_midpoint_pct": -32.28,
       "verdict": "overvalued"
     },
     {
       "ticker": "UNP",
       "last_close": 288.9,
       "fair_value_range": {
-        "low": 179.26,
+        "low": 179.16,
         "high": 218.94
       },
-      "upside_to_midpoint_pct": -31.08,
+      "upside_to_midpoint_pct": -31.1,
       "verdict": "overvalued"
     },
     {
@@ -662,19 +662,19 @@
       "last_close": 24.18,
       "fair_value_range": {
         "low": 22.25,
-        "high": 30.06
+        "high": 30.07
       },
-      "upside_to_midpoint_pct": 8.15,
+      "upside_to_midpoint_pct": 8.18,
       "verdict": "fair"
     },
     {
       "ticker": "BLK",
       "last_close": 1129.72,
       "fair_value_range": {
-        "low": 757.51,
+        "low": 757.1,
         "high": 988.09
       },
-      "upside_to_midpoint_pct": -22.74,
+      "upside_to_midpoint_pct": -22.76,
       "verdict": "overvalued"
     },
     {
@@ -691,10 +691,10 @@
       "ticker": "DE",
       "last_close": 638.08,
       "fair_value_range": {
-        "low": 371.08,
+        "low": 371.13,
         "high": 480.53
       },
-      "upside_to_midpoint_pct": -33.27,
+      "upside_to_midpoint_pct": -33.26,
       "verdict": "overvalued"
     },
     {
@@ -702,9 +702,9 @@
       "last_close": 302.54,
       "fair_value_range": {
         "low": 232.52,
-        "high": 290.7
+        "high": 289.87
       },
-      "upside_to_midpoint_pct": -13.53,
+      "upside_to_midpoint_pct": -13.67,
       "verdict": "overvalued"
     },
     {
@@ -712,9 +712,9 @@
       "last_close": 95.33,
       "fair_value_range": {
         "low": 88.0,
-        "high": 103.66
+        "high": 103.49
       },
-      "upside_to_midpoint_pct": 0.53,
+      "upside_to_midpoint_pct": 0.44,
       "verdict": "fair"
     },
     {
@@ -722,9 +722,9 @@
       "last_close": 138.94,
       "fair_value_range": {
         "low": 85.7,
-        "high": 115.41
+        "high": 115.13
       },
-      "upside_to_midpoint_pct": -27.63,
+      "upside_to_midpoint_pct": -27.73,
       "verdict": "overvalued"
     },
     {
@@ -732,9 +732,9 @@
       "last_close": 436.0,
       "fair_value_range": {
         "low": 236.07,
-        "high": 344.26
+        "high": 343.54
       },
-      "upside_to_midpoint_pct": -33.45,
+      "upside_to_midpoint_pct": -33.53,
       "verdict": "overvalued"
     },
     {
@@ -744,17 +744,17 @@
         "low": 25.22,
         "high": 36.62
       },
-      "upside_to_midpoint_pct": 16.91,
+      "upside_to_midpoint_pct": 16.9,
       "verdict": "fair"
     },
     {
       "ticker": "DHR",
       "last_close": 236.64,
       "fair_value_range": {
-        "low": 146.01,
+        "low": 145.77,
         "high": 194.39
       },
-      "upside_to_midpoint_pct": -28.08,
+      "upside_to_midpoint_pct": -28.13,
       "verdict": "overvalued"
     },
     {
@@ -762,19 +762,19 @@
       "last_close": 164.58,
       "fair_value_range": {
         "low": 86.67,
-        "high": 141.5
+        "high": 141.44
       },
-      "upside_to_midpoint_pct": -30.68,
+      "upside_to_midpoint_pct": -30.7,
       "verdict": "overvalued"
     },
     {
       "ticker": "SPGI",
       "last_close": 468.76,
       "fair_value_range": {
-        "low": 298.21,
+        "low": 297.95,
         "high": 424.7
       },
-      "upside_to_midpoint_pct": -22.89,
+      "upside_to_midpoint_pct": -22.92,
       "verdict": "overvalued"
     },
     {
@@ -782,39 +782,39 @@
       "last_close": 606.11,
       "fair_value_range": {
         "low": 442.66,
-        "high": 732.33
+        "high": 731.27
       },
-      "upside_to_midpoint_pct": -3.07,
+      "upside_to_midpoint_pct": -3.16,
       "verdict": "fair"
     },
     {
       "ticker": "APP",
       "last_close": 496.49,
       "fair_value_range": {
-        "low": 278.59,
-        "high": 443.81
+        "low": 278.58,
+        "high": 441.13
       },
-      "upside_to_midpoint_pct": -27.25,
+      "upside_to_midpoint_pct": -27.52,
       "verdict": "overvalued"
     },
     {
       "ticker": "ACN",
       "last_close": 223.89,
       "fair_value_range": {
-        "low": 173.88,
+        "low": 173.94,
         "high": 234.76
       },
-      "upside_to_midpoint_pct": -8.74,
+      "upside_to_midpoint_pct": -8.73,
       "verdict": "fair"
     },
     {
       "ticker": "PGR",
       "last_close": 227.47,
       "fair_value_range": {
-        "low": 209.99,
+        "low": 210.12,
         "high": 264.71
       },
-      "upside_to_midpoint_pct": 4.34,
+      "upside_to_midpoint_pct": 4.37,
       "verdict": "fair"
     },
     {
@@ -822,19 +822,19 @@
       "last_close": 362.62,
       "fair_value_range": {
         "low": 317.5,
-        "high": 506.75
+        "high": 505.9
       },
-      "upside_to_midpoint_pct": 13.65,
+      "upside_to_midpoint_pct": 13.53,
       "verdict": "fair"
     },
     {
       "ticker": "VRTX",
       "last_close": 522.31,
       "fair_value_range": {
-        "low": 291.48,
+        "low": 291.16,
         "high": 386.96
       },
-      "upside_to_midpoint_pct": -35.05,
+      "upside_to_midpoint_pct": -35.08,
       "verdict": "overvalued"
     },
     {
@@ -842,9 +842,9 @@
       "last_close": 335.89,
       "fair_value_range": {
         "low": 205.21,
-        "high": 264.62
+        "high": 264.84
       },
-      "upside_to_midpoint_pct": -30.06,
+      "upside_to_midpoint_pct": -30.03,
       "verdict": "overvalued"
     },
     {
@@ -852,9 +852,9 @@
       "last_close": 161.19,
       "fair_value_range": {
         "low": 85.62,
-        "high": 147.07
+        "high": 146.88
       },
-      "upside_to_midpoint_pct": -27.82,
+      "upside_to_midpoint_pct": -27.88,
       "verdict": "overvalued"
     },
     {
@@ -862,9 +862,9 @@
       "last_close": 153.8,
       "fair_value_range": {
         "low": 187.74,
-        "high": 280.8
+        "high": 280.71
       },
-      "upside_to_midpoint_pct": 52.32,
+      "upside_to_midpoint_pct": 52.29,
       "verdict": "undervalued"
     },
     {
@@ -881,30 +881,30 @@
       "ticker": "LMT",
       "last_close": 620.56,
       "fair_value_range": {
-        "low": 396.91,
+        "low": 396.69,
         "high": 506.55
       },
-      "upside_to_midpoint_pct": -27.21,
+      "upside_to_midpoint_pct": -27.22,
       "verdict": "overvalued"
     },
     {
       "ticker": "CB",
       "last_close": 360.47,
       "fair_value_range": {
-        "low": 338.84,
+        "low": 338.46,
         "high": 412.82
       },
-      "upside_to_midpoint_pct": 4.26,
+      "upside_to_midpoint_pct": 4.21,
       "verdict": "fair"
     },
     {
       "ticker": "MCK",
       "last_close": 1086.48,
       "fair_value_range": {
-        "low": 878.49,
+        "low": 877.08,
         "high": 1177.66
       },
-      "upside_to_midpoint_pct": -5.38,
+      "upside_to_midpoint_pct": -5.44,
       "verdict": "fair"
     },
     {
@@ -912,9 +912,9 @@
       "last_close": 61.22,
       "fair_value_range": {
         "low": 52.78,
-        "high": 69.55
+        "high": 69.63
       },
-      "upside_to_midpoint_pct": -0.09,
+      "upside_to_midpoint_pct": -0.02,
       "verdict": "fair"
     },
     {
@@ -922,69 +922,69 @@
       "last_close": 131.7,
       "fair_value_range": {
         "low": 89.29,
-        "high": 108.27
+        "high": 108.13
       },
-      "upside_to_midpoint_pct": -25.0,
+      "upside_to_midpoint_pct": -25.05,
       "verdict": "overvalued"
     },
     {
       "ticker": "ADP",
       "last_close": 312.5,
       "fair_value_range": {
-        "low": 188.33,
+        "low": 188.58,
         "high": 263.09
       },
-      "upside_to_midpoint_pct": -27.77,
+      "upside_to_midpoint_pct": -27.73,
       "verdict": "overvalued"
     },
     {
       "ticker": "LOW",
       "last_close": 218.14,
       "fair_value_range": {
-        "low": 156.4,
+        "low": 156.36,
         "high": 203.84
       },
-      "upside_to_midpoint_pct": -17.43,
+      "upside_to_midpoint_pct": -17.44,
       "verdict": "overvalued"
     },
     {
       "ticker": "FTNT",
       "last_close": 199.41,
       "fair_value_range": {
-        "low": 67.1,
+        "low": 67.17,
         "high": 133.59
       },
-      "upside_to_midpoint_pct": -49.68,
+      "upside_to_midpoint_pct": -49.66,
       "verdict": "overvalued"
     },
     {
       "ticker": "SBUX",
       "last_close": 105.4,
       "fair_value_range": {
-        "low": 59.87,
+        "low": 59.9,
         "high": 85.52
       },
-      "upside_to_midpoint_pct": -31.03,
+      "upside_to_midpoint_pct": -31.01,
       "verdict": "overvalued"
     },
     {
       "ticker": "PH",
       "last_close": 954.22,
       "fair_value_range": {
-        "low": 615.16,
-        "high": 762.83
+        "low": 613.39,
+        "high": 762.7
       },
-      "upside_to_midpoint_pct": -27.79,
+      "upside_to_midpoint_pct": -27.89,
       "verdict": "overvalued"
     },
     {
       "ticker": "BMY",
       "last_close": 56.1,
       "fair_value_range": {
-        "low": 45.86,
+        "low": 45.78,
         "high": 71.04
       },
-      "upside_to_midpoint_pct": 4.19,
+      "upside_to_midpoint_pct": 4.12,
       "verdict": "fair"
     },
     {
@@ -992,59 +992,59 @@
       "last_close": 151.22,
       "fair_value_range": {
         "low": 136.21,
-        "high": 190.3
+        "high": 190.11
       },
-      "upside_to_midpoint_pct": 7.96,
+      "upside_to_midpoint_pct": 7.89,
       "verdict": "fair"
     },
     {
       "ticker": "CME",
       "last_close": 319.65,
       "fair_value_range": {
-        "low": 169.15,
+        "low": 169.0,
         "high": 241.93
       },
-      "upside_to_midpoint_pct": -35.7,
+      "upside_to_midpoint_pct": -35.72,
       "verdict": "overvalued"
     },
     {
       "ticker": "MDT",
       "last_close": 93.34,
       "fair_value_range": {
-        "low": 73.65,
+        "low": 73.59,
         "high": 94.4
       },
-      "upside_to_midpoint_pct": -9.98,
+      "upside_to_midpoint_pct": -10.01,
       "verdict": "fair"
     },
     {
       "ticker": "NEM",
       "last_close": 107.8,
       "fair_value_range": {
-        "low": 111.13,
-        "high": 146.87
+        "low": 110.89,
+        "high": 146.75
       },
-      "upside_to_midpoint_pct": 19.67,
+      "upside_to_midpoint_pct": 19.5,
       "verdict": "undervalued"
     },
     {
       "ticker": "SO",
       "last_close": 93.43,
       "fair_value_range": {
-        "low": 71.72,
+        "low": 71.75,
         "high": 84.84
       },
-      "upside_to_midpoint_pct": -16.21,
+      "upside_to_midpoint_pct": -16.2,
       "verdict": "overvalued"
     },
     {
       "ticker": "EQIX",
       "last_close": 1061.93,
       "fair_value_range": {
-        "low": 579.89,
+        "low": 580.32,
         "high": 791.41
       },
-      "upside_to_midpoint_pct": -35.43,
+      "upside_to_midpoint_pct": -35.41,
       "verdict": "overvalued"
     },
     {
@@ -1062,29 +1062,29 @@
       "last_close": 170.83,
       "fair_value_range": {
         "low": 189.45,
-        "high": 268.05
+        "high": 267.36
       },
-      "upside_to_midpoint_pct": 33.9,
+      "upside_to_midpoint_pct": 33.7,
       "verdict": "undervalued"
     },
     {
       "ticker": "VLO",
       "last_close": 367.29,
       "fair_value_range": {
-        "low": 339.87,
+        "low": 339.71,
         "high": 517.61
       },
-      "upside_to_midpoint_pct": 16.73,
+      "upside_to_midpoint_pct": 16.71,
       "verdict": "fair"
     },
     {
       "ticker": "REGN",
       "last_close": 1043.34,
       "fair_value_range": {
-        "low": 694.09,
+        "low": 692.41,
         "high": 962.45
       },
-      "upside_to_midpoint_pct": -20.61,
+      "upside_to_midpoint_pct": -20.69,
       "verdict": "overvalued"
     },
     {
@@ -1092,9 +1092,9 @@
       "last_close": 79.34,
       "fair_value_range": {
         "low": 92.75,
-        "high": 135.71
+        "high": 135.61
       },
-      "upside_to_midpoint_pct": 43.98,
+      "upside_to_midpoint_pct": 43.91,
       "verdict": "undervalued"
     },
     {
@@ -1102,26 +1102,26 @@
       "last_close": 295.44,
       "fair_value_range": {
         "low": 218.25,
-        "high": 272.16
+        "high": 272.37
       },
-      "upside_to_midpoint_pct": -17.0,
+      "upside_to_midpoint_pct": -16.97,
       "verdict": "overvalued"
     },
     {
       "ticker": "MPC",
       "last_close": 364.73,
       "fair_value_range": {
-        "low": 376.72,
+        "low": 376.82,
         "high": 573.61
       },
-      "upside_to_midpoint_pct": 30.28,
+      "upside_to_midpoint_pct": 30.29,
       "verdict": "undervalued"
     },
     {
       "ticker": "ICE",
       "last_close": 180.26,
       "fair_value_range": {
-        "low": 94.97,
+        "low": 94.98,
         "high": 132.19
       },
       "upside_to_midpoint_pct": -36.99,
@@ -1131,27 +1131,27 @@
       "ticker": "MRSH",
       "last_close": 211.73,
       "fair_value_range": {
-        "low": 128.13,
+        "low": 128.27,
         "high": 175.47
       },
-      "upside_to_midpoint_pct": -28.31,
+      "upside_to_midpoint_pct": -28.27,
       "verdict": "overvalued"
     },
     {
       "ticker": "PWR",
       "last_close": 664.85,
       "fair_value_range": {
-        "low": 391.87,
+        "low": 391.35,
         "high": 559.8
       },
-      "upside_to_midpoint_pct": -28.43,
+      "upside_to_midpoint_pct": -28.47,
       "verdict": "overvalued"
     },
     {
       "ticker": "DUK",
       "last_close": 127.59,
       "fair_value_range": {
-        "low": 103.32,
+        "low": 103.33,
         "high": 120.47
       },
       "upside_to_midpoint_pct": -12.3,
@@ -1162,16 +1162,16 @@
       "last_close": 87.31,
       "fair_value_range": {
         "low": 201.5,
-        "high": 390.94
+        "high": 390.75
       },
-      "upside_to_midpoint_pct": 239.27,
+      "upside_to_midpoint_pct": 239.16,
       "verdict": "undervalued"
     },
     {
       "ticker": "PSX",
       "last_close": 251.76,
       "fair_value_range": {
-        "low": 223.77,
+        "low": 223.76,
         "high": 312.89
       },
       "upside_to_midpoint_pct": 6.58,
@@ -1182,79 +1182,79 @@
       "last_close": 247.61,
       "fair_value_range": {
         "low": 115.58,
-        "high": 171.21
+        "high": 170.78
       },
-      "upside_to_midpoint_pct": -42.09,
+      "upside_to_midpoint_pct": -42.17,
       "verdict": "overvalued"
     },
     {
       "ticker": "GD",
       "last_close": 379.17,
       "fair_value_range": {
-        "low": 277.33,
+        "low": 276.97,
         "high": 335.47
       },
-      "upside_to_midpoint_pct": -19.19,
+      "upside_to_midpoint_pct": -19.24,
       "verdict": "overvalued"
     },
     {
       "ticker": "MMM",
       "last_close": 185.48,
       "fair_value_range": {
-        "low": 125.88,
+        "low": 125.79,
         "high": 161.28
       },
-      "upside_to_midpoint_pct": -22.59,
+      "upside_to_midpoint_pct": -22.61,
       "verdict": "overvalued"
     },
     {
       "ticker": "CMCSA",
       "last_close": 27.1,
       "fair_value_range": {
-        "low": 29.67,
+        "low": 29.69,
         "high": 42.09
       },
-      "upside_to_midpoint_pct": 32.39,
+      "upside_to_midpoint_pct": 32.42,
       "verdict": "undervalued"
     },
     {
       "ticker": "BNY",
       "last_close": 141.28,
       "fair_value_range": {
-        "low": 120.54,
+        "low": 120.22,
         "high": 146.58
       },
-      "upside_to_midpoint_pct": -5.46,
+      "upside_to_midpoint_pct": -5.58,
       "verdict": "fair"
     },
     {
       "ticker": "MSI",
       "last_close": 564.58,
       "fair_value_range": {
-        "low": 279.73,
+        "low": 280.28,
         "high": 422.78
       },
-      "upside_to_midpoint_pct": -37.78,
+      "upside_to_midpoint_pct": -37.74,
       "verdict": "overvalued"
     },
     {
       "ticker": "AMT",
       "last_close": 201.18,
       "fair_value_range": {
-        "low": 124.82,
+        "low": 125.03,
         "high": 162.92
       },
-      "upside_to_midpoint_pct": -28.49,
+      "upside_to_midpoint_pct": -28.43,
       "verdict": "overvalued"
     },
     {
       "ticker": "WMB",
       "last_close": 73.83,
       "fair_value_range": {
-        "low": 41.86,
+        "low": 41.84,
         "high": 61.71
       },
-      "upside_to_midpoint_pct": -29.86,
+      "upside_to_midpoint_pct": -29.87,
       "verdict": "overvalued"
     },
     {
@@ -1262,39 +1262,39 @@
       "last_close": 281.66,
       "fair_value_range": {
         "low": 206.82,
-        "high": 278.74
+        "high": 277.98
       },
-      "upside_to_midpoint_pct": -13.8,
+      "upside_to_midpoint_pct": -13.94,
       "verdict": "overvalued"
     },
     {
       "ticker": "CSX",
       "last_close": 49.09,
       "fair_value_range": {
-        "low": 32.11,
+        "low": 32.08,
         "high": 40.32
       },
-      "upside_to_midpoint_pct": -26.23,
+      "upside_to_midpoint_pct": -26.26,
       "verdict": "overvalued"
     },
     {
       "ticker": "EMR",
       "last_close": 164.4,
       "fair_value_range": {
-        "low": 108.92,
+        "low": 108.83,
         "high": 134.27
       },
-      "upside_to_midpoint_pct": -26.04,
+      "upside_to_midpoint_pct": -26.06,
       "verdict": "overvalued"
     },
     {
       "ticker": "WM",
       "last_close": 238.9,
       "fair_value_range": {
-        "low": 134.01,
+        "low": 133.97,
         "high": 174.74
       },
-      "upside_to_midpoint_pct": -35.38,
+      "upside_to_midpoint_pct": -35.39,
       "verdict": "overvalued"
     },
     {
@@ -1302,9 +1302,9 @@
       "last_close": 397.47,
       "fair_value_range": {
         "low": 270.0,
-        "high": 345.43
+        "high": 345.56
       },
-      "upside_to_midpoint_pct": -22.58,
+      "upside_to_midpoint_pct": -22.56,
       "verdict": "overvalued"
     },
     {
@@ -1312,19 +1312,19 @@
       "last_close": 113.54,
       "fair_value_range": {
         "low": 81.94,
-        "high": 107.62
+        "high": 107.6
       },
-      "upside_to_midpoint_pct": -16.52,
+      "upside_to_midpoint_pct": -16.53,
       "verdict": "overvalued"
     },
     {
       "ticker": "UPS",
       "last_close": 113.98,
       "fair_value_range": {
-        "low": 91.84,
+        "low": 91.79,
         "high": 125.35
       },
-      "upside_to_midpoint_pct": -4.72,
+      "upside_to_midpoint_pct": -4.75,
       "verdict": "fair"
     },
     {
@@ -1332,39 +1332,39 @@
       "last_close": 109.1,
       "fair_value_range": {
         "low": 52.21,
-        "high": 87.76
+        "high": 87.53
       },
-      "upside_to_midpoint_pct": -35.85,
+      "upside_to_midpoint_pct": -35.95,
       "verdict": "overvalued"
     },
     {
       "ticker": "MAR",
       "last_close": 399.05,
       "fair_value_range": {
-        "low": 248.48,
-        "high": 368.9
+        "low": 247.81,
+        "high": 368.89
       },
-      "upside_to_midpoint_pct": -22.64,
+      "upside_to_midpoint_pct": -22.73,
       "verdict": "overvalued"
     },
     {
       "ticker": "JCI",
       "last_close": 142.66,
       "fair_value_range": {
-        "low": 99.61,
+        "low": 99.38,
         "high": 123.76
       },
-      "upside_to_midpoint_pct": -21.71,
+      "upside_to_midpoint_pct": -21.79,
       "verdict": "overvalued"
     },
     {
       "ticker": "ELV",
       "last_close": 383.4,
       "fair_value_range": {
-        "low": 377.79,
+        "low": 377.89,
         "high": 512.19
       },
-      "upside_to_midpoint_pct": 16.06,
+      "upside_to_midpoint_pct": 16.08,
       "verdict": "fair"
     },
     {
@@ -1372,9 +1372,9 @@
       "last_close": 52.99,
       "fair_value_range": {
         "low": 49.59,
-        "high": 63.85
+        "high": 63.74
       },
-      "upside_to_midpoint_pct": 7.04,
+      "upside_to_midpoint_pct": 6.94,
       "verdict": "fair"
     },
     {
@@ -1382,9 +1382,9 @@
       "last_close": 78.08,
       "fair_value_range": {
         "low": 74.18,
-        "high": 106.65
+        "high": 106.96
       },
-      "upside_to_midpoint_pct": 15.8,
+      "upside_to_midpoint_pct": 16.0,
       "verdict": "fair"
     },
     {
@@ -1392,9 +1392,9 @@
       "last_close": 422.41,
       "fair_value_range": {
         "low": 339.34,
-        "high": 431.69
+        "high": 431.82
       },
-      "upside_to_midpoint_pct": -8.73,
+      "upside_to_midpoint_pct": -8.72,
       "verdict": "fair"
     },
     {
@@ -1402,9 +1402,9 @@
       "last_close": 169.48,
       "fair_value_range": {
         "low": 161.37,
-        "high": 213.21
+        "high": 213.53
       },
-      "upside_to_midpoint_pct": 10.51,
+      "upside_to_midpoint_pct": 10.6,
       "verdict": "fair"
     },
     {
@@ -1412,9 +1412,9 @@
       "last_close": 205.06,
       "fair_value_range": {
         "low": 200.04,
-        "high": 337.93
+        "high": 338.21
       },
-      "upside_to_midpoint_pct": 31.18,
+      "upside_to_midpoint_pct": 31.24,
       "verdict": "fair"
     },
     {
@@ -1422,59 +1422,59 @@
       "last_close": 201.47,
       "fair_value_range": {
         "low": 201.14,
-        "high": 258.42
+        "high": 257.98
       },
-      "upside_to_midpoint_pct": 14.05,
+      "upside_to_midpoint_pct": 13.94,
       "verdict": "fair"
     },
     {
       "ticker": "MDLZ",
       "last_close": 63.27,
       "fair_value_range": {
-        "low": 43.04,
+        "low": 43.11,
         "high": 54.07
       },
-      "upside_to_midpoint_pct": -23.26,
+      "upside_to_midpoint_pct": -23.2,
       "verdict": "overvalued"
     },
     {
       "ticker": "TRV",
       "last_close": 383.15,
       "fair_value_range": {
-        "low": 484.05,
+        "low": 483.71,
         "high": 618.43
       },
-      "upside_to_midpoint_pct": 43.87,
+      "upside_to_midpoint_pct": 43.83,
       "verdict": "undervalued"
     },
     {
       "ticker": "ABNB",
       "last_close": 183.6,
       "fair_value_range": {
-        "low": 108.14,
+        "low": 108.03,
         "high": 154.64
       },
-      "upside_to_midpoint_pct": -28.44,
+      "upside_to_midpoint_pct": -28.47,
       "verdict": "overvalued"
     },
     {
       "ticker": "HLT",
       "last_close": 351.93,
       "fair_value_range": {
-        "low": 204.25,
+        "low": 203.76,
         "high": 308.38
       },
-      "upside_to_midpoint_pct": -27.17,
+      "upside_to_midpoint_pct": -27.24,
       "verdict": "overvalued"
     },
     {
       "ticker": "SHW",
       "last_close": 344.29,
       "fair_value_range": {
-        "low": 196.4,
+        "low": 196.62,
         "high": 276.99
       },
-      "upside_to_midpoint_pct": -31.25,
+      "upside_to_midpoint_pct": -31.22,
       "verdict": "overvalued"
     },
     {
@@ -1482,39 +1482,39 @@
       "last_close": 578.61,
       "fair_value_range": {
         "low": 424.39,
-        "high": 530.94
+        "high": 530.47
       },
-      "upside_to_midpoint_pct": -17.45,
+      "upside_to_midpoint_pct": -17.49,
       "verdict": "overvalued"
     },
     {
       "ticker": "RCL",
       "last_close": 309.61,
       "fair_value_range": {
-        "low": 241.92,
+        "low": 241.63,
         "high": 307.51
       },
-      "upside_to_midpoint_pct": -11.27,
+      "upside_to_midpoint_pct": -11.32,
       "verdict": "overvalued"
     },
     {
       "ticker": "CTAS",
       "last_close": 225.12,
       "fair_value_range": {
-        "low": 115.35,
+        "low": 115.44,
         "high": 167.57
       },
-      "upside_to_midpoint_pct": -37.16,
+      "upside_to_midpoint_pct": -37.14,
       "verdict": "overvalued"
     },
     {
       "ticker": "ECL",
       "last_close": 304.65,
       "fair_value_range": {
-        "low": 156.69,
+        "low": 156.63,
         "high": 229.79
       },
-      "upside_to_midpoint_pct": -36.57,
+      "upside_to_midpoint_pct": -36.58,
       "verdict": "overvalued"
     },
     {
@@ -1522,39 +1522,39 @@
       "last_close": 278.68,
       "fair_value_range": {
         "low": 163.59,
-        "high": 233.65
+        "high": 233.68
       },
-      "upside_to_midpoint_pct": -28.73,
+      "upside_to_midpoint_pct": -28.72,
       "verdict": "overvalued"
     },
     {
       "ticker": "EOG",
       "last_close": 146.37,
       "fair_value_range": {
-        "low": 181.6,
+        "low": 181.7,
         "high": 238.47
       },
-      "upside_to_midpoint_pct": 43.5,
+      "upside_to_midpoint_pct": 43.53,
       "verdict": "undervalued"
     },
     {
       "ticker": "CL",
       "last_close": 95.81,
       "fair_value_range": {
-        "low": 55.27,
+        "low": 55.3,
         "high": 75.11
       },
-      "upside_to_midpoint_pct": -31.96,
+      "upside_to_midpoint_pct": -31.94,
       "verdict": "overvalued"
     },
     {
       "ticker": "GM",
       "last_close": 90.61,
       "fair_value_range": {
-        "low": 181.63,
+        "low": 181.33,
         "high": 271.82
       },
-      "upside_to_midpoint_pct": 150.22,
+      "upside_to_midpoint_pct": 150.06,
       "verdict": "undervalued"
     },
     {
@@ -1562,19 +1562,19 @@
       "last_close": 279.0,
       "fair_value_range": {
         "low": 284.24,
-        "high": 415.57
+        "high": 415.52
       },
-      "upside_to_midpoint_pct": 25.41,
+      "upside_to_midpoint_pct": 25.4,
       "verdict": "undervalued"
     },
     {
       "ticker": "TGT",
       "last_close": 160.39,
       "fair_value_range": {
-        "low": 104.64,
+        "low": 104.66,
         "high": 133.42
       },
-      "upside_to_midpoint_pct": -25.79,
+      "upside_to_midpoint_pct": -25.78,
       "verdict": "overvalued"
     },
     {
@@ -1582,26 +1582,26 @@
       "last_close": 51.53,
       "fair_value_range": {
         "low": 37.64,
-        "high": 51.52
+        "high": 51.39
       },
-      "upside_to_midpoint_pct": -13.49,
+      "upside_to_midpoint_pct": -13.62,
       "verdict": "overvalued"
     },
     {
       "ticker": "NSC",
       "last_close": 329.78,
       "fair_value_range": {
-        "low": 194.92,
+        "low": 194.68,
         "high": 240.06
       },
-      "upside_to_midpoint_pct": -34.05,
+      "upside_to_midpoint_pct": -34.09,
       "verdict": "overvalued"
     },
     {
       "ticker": "HON",
       "last_close": 231.82,
       "fair_value_range": {
-        "low": 206.2,
+        "low": 206.23,
         "high": 262.19
       },
       "upside_to_midpoint_pct": 1.03,
@@ -1611,47 +1611,47 @@
       "ticker": "AJG",
       "last_close": 282.68,
       "fair_value_range": {
-        "low": 180.82,
+        "low": 181.06,
         "high": 245.12
       },
-      "upside_to_midpoint_pct": -24.66,
+      "upside_to_midpoint_pct": -24.62,
       "verdict": "overvalued"
     },
     {
       "ticker": "HCA",
       "last_close": 509.41,
       "fair_value_range": {
-        "low": 377.31,
+        "low": 376.33,
         "high": 494.91
       },
-      "upside_to_midpoint_pct": -14.39,
+      "upside_to_midpoint_pct": -14.49,
       "verdict": "overvalued"
     },
     {
       "ticker": "SPG",
       "last_close": 222.38,
       "fair_value_range": {
-        "low": 150.9,
+        "low": 150.71,
         "high": 190.78
       },
-      "upside_to_midpoint_pct": -23.18,
+      "upside_to_midpoint_pct": -23.22,
       "verdict": "overvalued"
     },
     {
       "ticker": "MCO",
       "last_close": 481.99,
       "fair_value_range": {
-        "low": 266.27,
+        "low": 265.83,
         "high": 385.97
       },
-      "upside_to_midpoint_pct": -32.34,
+      "upside_to_midpoint_pct": -32.38,
       "verdict": "overvalued"
     },
     {
       "ticker": "ITW",
       "last_close": 278.79,
       "fair_value_range": {
-        "low": 165.86,
+        "low": 165.85,
         "high": 206.55
       },
       "upside_to_midpoint_pct": -33.21,
@@ -1662,9 +1662,9 @@
       "last_close": 88.65,
       "fair_value_range": {
         "low": 59.21,
-        "high": 80.1
+        "high": 80.14
       },
-      "upside_to_midpoint_pct": -21.43,
+      "upside_to_midpoint_pct": -21.4,
       "verdict": "overvalued"
     },
     {
@@ -1672,9 +1672,9 @@
       "last_close": 186.97,
       "fair_value_range": {
         "low": 148.51,
-        "high": 208.42
+        "high": 208.14
       },
-      "upside_to_midpoint_pct": -4.55,
+      "upside_to_midpoint_pct": -4.62,
       "verdict": "fair"
     },
     {
@@ -1682,7 +1682,7 @@
       "last_close": 1292.21,
       "fair_value_range": {
         "low": 872.32,
-        "high": 1120.57
+        "high": 1120.47
       },
       "upside_to_midpoint_pct": -22.89,
       "verdict": "overvalued"
@@ -1691,10 +1691,10 @@
       "ticker": "MPWR",
       "last_close": 1449.62,
       "fair_value_range": {
-        "low": 577.32,
+        "low": 576.19,
         "high": 897.36
       },
-      "upside_to_midpoint_pct": -49.14,
+      "upside_to_midpoint_pct": -49.17,
       "verdict": "overvalued"
     },
     {
@@ -1702,19 +1702,19 @@
       "last_close": 262.76,
       "fair_value_range": {
         "low": 306.56,
-        "high": 463.88
+        "high": 464.1
       },
-      "upside_to_midpoint_pct": 46.61,
+      "upside_to_midpoint_pct": 46.65,
       "verdict": "undervalued"
     },
     {
       "ticker": "COR",
       "last_close": 360.89,
       "fair_value_range": {
-        "low": 227.89,
+        "low": 227.45,
         "high": 287.44
       },
-      "upside_to_midpoint_pct": -28.6,
+      "upside_to_midpoint_pct": -28.66,
       "verdict": "overvalued"
     },
     {
@@ -1722,16 +1722,16 @@
       "last_close": 324.0,
       "fair_value_range": {
         "low": 246.72,
-        "high": 327.92
+        "high": 327.9
       },
-      "upside_to_midpoint_pct": -11.32,
+      "upside_to_midpoint_pct": -11.33,
       "verdict": "fair"
     },
     {
       "ticker": "URI",
       "last_close": 1131.42,
       "fair_value_range": {
-        "low": 747.2,
+        "low": 747.15,
         "high": 967.14
       },
       "upside_to_midpoint_pct": -24.24,
@@ -1742,49 +1742,49 @@
       "last_close": 46.38,
       "fair_value_range": {
         "low": 32.92,
-        "high": 43.21
+        "high": 43.19
       },
-      "upside_to_midpoint_pct": -17.93,
+      "upside_to_midpoint_pct": -17.95,
       "verdict": "overvalued"
     },
     {
       "ticker": "AEP",
       "last_close": 125.46,
       "fair_value_range": {
-        "low": 99.35,
+        "low": 99.27,
         "high": 115.92
       },
-      "upside_to_midpoint_pct": -14.21,
+      "upside_to_midpoint_pct": -14.24,
       "verdict": "overvalued"
     },
     {
       "ticker": "TRGP",
       "last_close": 311.17,
       "fair_value_range": {
-        "low": 130.97,
+        "low": 130.76,
         "high": 208.24
       },
-      "upside_to_midpoint_pct": -45.49,
+      "upside_to_midpoint_pct": -45.53,
       "verdict": "overvalued"
     },
     {
       "ticker": "NXPI",
       "last_close": 269.74,
       "fair_value_range": {
-        "low": 205.13,
+        "low": 205.0,
         "high": 267.64
       },
-      "upside_to_midpoint_pct": -12.36,
+      "upside_to_midpoint_pct": -12.39,
       "verdict": "overvalued"
     },
     {
       "ticker": "FDX",
       "last_close": 309.44,
       "fair_value_range": {
-        "low": 280.6,
+        "low": 280.08,
         "high": 374.58
       },
-      "upside_to_midpoint_pct": 5.86,
+      "upside_to_midpoint_pct": 5.78,
       "verdict": "fair"
     },
     {
@@ -1792,9 +1792,9 @@
       "last_close": 46.53,
       "fair_value_range": {
         "low": 35.97,
-        "high": 49.98
+        "high": 50.01
       },
-      "upside_to_midpoint_pct": -7.64,
+      "upside_to_midpoint_pct": -7.61,
       "verdict": "fair"
     },
     {
@@ -1802,9 +1802,9 @@
       "last_close": 174.54,
       "fair_value_range": {
         "low": 168.15,
-        "high": 225.79
+        "high": 225.68
       },
-      "upside_to_midpoint_pct": 12.85,
+      "upside_to_midpoint_pct": 12.82,
       "verdict": "fair"
     },
     {
@@ -1812,69 +1812,69 @@
       "last_close": 195.2,
       "fair_value_range": {
         "low": 80.38,
-        "high": 154.34
+        "high": 154.39
       },
-      "upside_to_midpoint_pct": -39.88,
+      "upside_to_midpoint_pct": -39.87,
       "verdict": "overvalued"
     },
     {
       "ticker": "KMI",
       "last_close": 33.58,
       "fair_value_range": {
-        "low": 19.41,
+        "low": 19.4,
         "high": 26.42
       },
-      "upside_to_midpoint_pct": -31.77,
+      "upside_to_midpoint_pct": -31.78,
       "verdict": "overvalued"
     },
     {
       "ticker": "APD",
       "last_close": 293.48,
       "fair_value_range": {
-        "low": 198.66,
+        "low": 199.0,
         "high": 257.87
       },
-      "upside_to_midpoint_pct": -22.22,
+      "upside_to_midpoint_pct": -22.16,
       "verdict": "overvalued"
     },
     {
       "ticker": "HPE",
       "last_close": 49.95,
       "fair_value_range": {
-        "low": 49.59,
+        "low": 49.56,
         "high": 76.87
       },
-      "upside_to_midpoint_pct": 26.59,
+      "upside_to_midpoint_pct": 26.56,
       "verdict": "fair"
     },
     {
       "ticker": "ALL",
       "last_close": 260.9,
       "fair_value_range": {
-        "low": 289.79,
+        "low": 289.66,
         "high": 386.99
       },
-      "upside_to_midpoint_pct": 29.7,
+      "upside_to_midpoint_pct": 29.68,
       "verdict": "undervalued"
     },
     {
       "ticker": "MNST",
       "last_close": 44.4,
       "fair_value_range": {
-        "low": 23.44,
+        "low": 23.35,
         "high": 34.05
       },
-      "upside_to_midpoint_pct": -35.27,
+      "upside_to_midpoint_pct": -35.36,
       "verdict": "overvalued"
     },
     {
       "ticker": "CAH",
       "last_close": 278.11,
       "fair_value_range": {
-        "low": 247.42,
+        "low": 246.73,
         "high": 327.65
       },
-      "upside_to_midpoint_pct": 3.39,
+      "upside_to_midpoint_pct": 3.26,
       "verdict": "fair"
     },
     {
@@ -1882,19 +1882,19 @@
       "last_close": 93.0,
       "fair_value_range": {
         "low": 79.56,
-        "high": 98.88
+        "high": 98.85
       },
-      "upside_to_midpoint_pct": -4.06,
+      "upside_to_midpoint_pct": -4.08,
       "verdict": "fair"
     },
     {
       "ticker": "LNG",
       "last_close": 309.48,
       "fair_value_range": {
-        "low": 252.17,
+        "low": 252.47,
         "high": 325.46
       },
-      "upside_to_midpoint_pct": -6.68,
+      "upside_to_midpoint_pct": -6.63,
       "verdict": "fair"
     },
     {
@@ -1902,29 +1902,29 @@
       "last_close": 196.16,
       "fair_value_range": {
         "low": 127.17,
-        "high": 171.95
+        "high": 171.57
       },
-      "upside_to_midpoint_pct": -23.76,
+      "upside_to_midpoint_pct": -23.85,
       "verdict": "overvalued"
     },
     {
       "ticker": "TEL",
       "last_close": 218.13,
       "fair_value_range": {
-        "low": 164.43,
-        "high": 202.66
+        "low": 164.1,
+        "high": 202.57
       },
-      "upside_to_midpoint_pct": -15.86,
+      "upside_to_midpoint_pct": -15.95,
       "verdict": "overvalued"
     },
     {
       "ticker": "KMB",
       "last_close": 101.52,
       "fair_value_range": {
-        "low": 68.84,
+        "low": 69.03,
         "high": 86.09
       },
-      "upside_to_midpoint_pct": -23.69,
+      "upside_to_midpoint_pct": -23.6,
       "verdict": "overvalued"
     },
     {
@@ -1932,9 +1932,9 @@
       "last_close": 173.76,
       "fair_value_range": {
         "low": 119.09,
-        "high": 161.65
+        "high": 161.73
       },
-      "upside_to_midpoint_pct": -19.22,
+      "upside_to_midpoint_pct": -19.19,
       "verdict": "overvalued"
     },
     {
@@ -1942,9 +1942,9 @@
       "last_close": 217.51,
       "fair_value_range": {
         "low": 100.99,
-        "high": 190.81
+        "high": 190.44
       },
-      "upside_to_midpoint_pct": -32.92,
+      "upside_to_midpoint_pct": -33.01,
       "verdict": "overvalued"
     },
     {
@@ -1952,39 +1952,39 @@
       "last_close": 452.29,
       "fair_value_range": {
         "low": 343.2,
-        "high": 505.93
+        "high": 504.45
       },
-      "upside_to_midpoint_pct": -6.13,
+      "upside_to_midpoint_pct": -6.29,
       "verdict": "fair"
     },
     {
       "ticker": "EW",
       "last_close": 105.77,
       "fair_value_range": {
-        "low": 53.99,
+        "low": 53.9,
         "high": 76.94
       },
-      "upside_to_midpoint_pct": -38.11,
+      "upside_to_midpoint_pct": -38.15,
       "verdict": "overvalued"
     },
     {
       "ticker": "GWW",
       "last_close": 1426.35,
       "fair_value_range": {
-        "low": 800.43,
+        "low": 799.93,
         "high": 1091.28
       },
-      "upside_to_midpoint_pct": -33.69,
+      "upside_to_midpoint_pct": -33.7,
       "verdict": "overvalued"
     },
     {
       "ticker": "NUE",
       "last_close": 274.08,
       "fair_value_range": {
-        "low": 188.81,
+        "low": 188.5,
         "high": 253.88
       },
-      "upside_to_midpoint_pct": -19.24,
+      "upside_to_midpoint_pct": -19.3,
       "verdict": "overvalued"
     },
     {
@@ -1992,16 +1992,16 @@
       "last_close": 75.76,
       "fair_value_range": {
         "low": 44.18,
-        "high": 73.8
+        "high": 73.52
       },
-      "upside_to_midpoint_pct": -22.14,
+      "upside_to_midpoint_pct": -22.32,
       "verdict": "overvalued"
     },
     {
       "ticker": "FAST",
       "last_close": 52.06,
       "fair_value_range": {
-        "low": 25.16,
+        "low": 25.17,
         "high": 35.71
       },
       "upside_to_midpoint_pct": -41.53,
@@ -2011,40 +2011,40 @@
       "ticker": "CVNA",
       "last_close": 81.49,
       "fair_value_range": {
-        "low": 35.03,
+        "low": 34.77,
         "high": 55.69
       },
-      "upside_to_midpoint_pct": -44.34,
+      "upside_to_midpoint_pct": -44.49,
       "verdict": "overvalued"
     },
     {
       "ticker": "OKE",
       "last_close": 93.24,
       "fair_value_range": {
-        "low": 62.96,
+        "low": 62.99,
         "high": 79.2
       },
-      "upside_to_midpoint_pct": -23.77,
+      "upside_to_midpoint_pct": -23.75,
       "verdict": "overvalued"
     },
     {
       "ticker": "D",
       "last_close": 66.64,
       "fair_value_range": {
-        "low": 54.17,
+        "low": 54.15,
         "high": 63.76
       },
-      "upside_to_midpoint_pct": -11.51,
+      "upside_to_midpoint_pct": -11.53,
       "verdict": "overvalued"
     },
     {
       "ticker": "LITE",
       "last_close": 643.99,
       "fair_value_range": {
-        "low": 381.67,
-        "high": 579.89
+        "low": 381.66,
+        "high": 577.34
       },
-      "upside_to_midpoint_pct": -25.34,
+      "upside_to_midpoint_pct": -25.54,
       "verdict": "overvalued"
     },
     {
@@ -2052,29 +2052,29 @@
       "last_close": 87.7,
       "fair_value_range": {
         "low": 69.13,
-        "high": 88.31
+        "high": 88.05
       },
-      "upside_to_midpoint_pct": -10.24,
+      "upside_to_midpoint_pct": -10.39,
       "verdict": "fair"
     },
     {
       "ticker": "IDXX",
       "last_close": 724.43,
       "fair_value_range": {
-        "low": 331.4,
+        "low": 330.3,
         "high": 536.24
       },
-      "upside_to_midpoint_pct": -40.12,
+      "upside_to_midpoint_pct": -40.19,
       "verdict": "overvalued"
     },
     {
       "ticker": "BDX",
       "last_close": 210.63,
       "fair_value_range": {
-        "low": 165.59,
+        "low": 165.56,
         "high": 218.79
       },
-      "upside_to_midpoint_pct": -8.75,
+      "upside_to_midpoint_pct": -8.76,
       "verdict": "fair"
     },
     {
@@ -2082,7 +2082,7 @@
       "last_close": 59.1,
       "fair_value_range": {
         "low": 40.26,
-        "high": 48.73
+        "high": 48.72
       },
       "upside_to_midpoint_pct": -24.72,
       "verdict": "overvalued"
@@ -2092,19 +2092,19 @@
       "last_close": 106.28,
       "fair_value_range": {
         "low": 89.28,
-        "high": 115.07
+        "high": 114.93
       },
-      "upside_to_midpoint_pct": -3.86,
+      "upside_to_midpoint_pct": -3.93,
       "verdict": "fair"
     },
     {
       "ticker": "AME",
       "last_close": 241.06,
       "fair_value_range": {
-        "low": 157.75,
+        "low": 157.46,
         "high": 200.4
       },
-      "upside_to_midpoint_pct": -25.71,
+      "upside_to_midpoint_pct": -25.77,
       "verdict": "overvalued"
     },
     {
@@ -2112,19 +2112,19 @@
       "last_close": 115.67,
       "fair_value_range": {
         "low": 86.97,
-        "high": 109.8
+        "high": 109.62
       },
-      "upside_to_midpoint_pct": -14.94,
+      "upside_to_midpoint_pct": -15.02,
       "verdict": "overvalued"
     },
     {
       "ticker": "PSA",
       "last_close": 325.7,
       "fair_value_range": {
-        "low": 225.52,
+        "low": 225.74,
         "high": 284.19
       },
-      "upside_to_midpoint_pct": -21.75,
+      "upside_to_midpoint_pct": -21.72,
       "verdict": "overvalued"
     },
     {
@@ -2141,20 +2141,20 @@
       "ticker": "KEYS",
       "last_close": 312.86,
       "fair_value_range": {
-        "low": 195.74,
+        "low": 195.31,
         "high": 265.74
       },
-      "upside_to_midpoint_pct": -26.25,
+      "upside_to_midpoint_pct": -26.32,
       "verdict": "overvalued"
     },
     {
       "ticker": "A",
       "last_close": 183.83,
       "fair_value_range": {
-        "low": 104.29,
+        "low": 104.21,
         "high": 142.89
       },
-      "upside_to_midpoint_pct": -32.77,
+      "upside_to_midpoint_pct": -32.79,
       "verdict": "overvalued"
     },
     {
@@ -2162,9 +2162,9 @@
       "last_close": 78.77,
       "fair_value_range": {
         "low": 67.5,
-        "high": 83.28
+        "high": 83.2
       },
-      "upside_to_midpoint_pct": -4.29,
+      "upside_to_midpoint_pct": -4.34,
       "verdict": "fair"
     },
     {
@@ -2172,26 +2172,26 @@
       "last_close": 274.41,
       "fair_value_range": {
         "low": 215.46,
-        "high": 269.32
+        "high": 268.95
       },
-      "upside_to_midpoint_pct": -11.67,
+      "upside_to_midpoint_pct": -11.74,
       "verdict": "overvalued"
     },
     {
       "ticker": "HUM",
       "last_close": 434.76,
       "fair_value_range": {
-        "low": 322.47,
+        "low": 322.53,
         "high": 431.95
       },
-      "upside_to_midpoint_pct": -13.24,
+      "upside_to_midpoint_pct": -13.23,
       "verdict": "overvalued"
     },
     {
       "ticker": "XEL",
       "last_close": 79.4,
       "fair_value_range": {
-        "low": 63.51,
+        "low": 63.5,
         "high": 73.71
       },
       "upside_to_midpoint_pct": -13.59,
@@ -2201,10 +2201,10 @@
       "ticker": "AFL",
       "last_close": 115.27,
       "fair_value_range": {
-        "low": 94.25,
+        "low": 94.19,
         "high": 119.03
       },
-      "upside_to_midpoint_pct": -7.49,
+      "upside_to_midpoint_pct": -7.51,
       "verdict": "fair"
     },
     {
@@ -2212,29 +2212,29 @@
       "last_close": 42.44,
       "fair_value_range": {
         "low": 43.24,
-        "high": 56.05
+        "high": 55.95
       },
-      "upside_to_midpoint_pct": 16.98,
+      "upside_to_midpoint_pct": 16.87,
       "verdict": "undervalued"
     },
     {
       "ticker": "NDAQ",
       "last_close": 114.24,
       "fair_value_range": {
-        "low": 65.88,
+        "low": 65.72,
         "high": 97.23
       },
-      "upside_to_midpoint_pct": -28.61,
+      "upside_to_midpoint_pct": -28.68,
       "verdict": "overvalued"
     },
     {
       "ticker": "ETR",
       "last_close": 105.42,
       "fair_value_range": {
-        "low": 76.7,
+        "low": 76.62,
         "high": 94.04
       },
-      "upside_to_midpoint_pct": -19.02,
+      "upside_to_midpoint_pct": -19.05,
       "verdict": "overvalued"
     },
     {
@@ -2242,19 +2242,19 @@
       "last_close": 12.59,
       "fair_value_range": {
         "low": 12.23,
-        "high": 19.76
+        "high": 19.73
       },
-      "upside_to_midpoint_pct": 27.06,
+      "upside_to_midpoint_pct": 26.96,
       "verdict": "fair"
     },
     {
       "ticker": "DAL",
       "last_close": 83.6,
       "fair_value_range": {
-        "low": 68.81,
+        "low": 68.63,
         "high": 101.42
       },
-      "upside_to_midpoint_pct": 1.81,
+      "upside_to_midpoint_pct": 1.71,
       "verdict": "fair"
     },
     {
@@ -2262,9 +2262,9 @@
       "last_close": 261.73,
       "fair_value_range": {
         "low": 186.83,
-        "high": 263.58
+        "high": 262.51
       },
-      "upside_to_midpoint_pct": -13.96,
+      "upside_to_midpoint_pct": -14.16,
       "verdict": "fair"
     },
     {
@@ -2272,49 +2272,49 @@
       "last_close": 42.86,
       "fair_value_range": {
         "low": 36.13,
-        "high": 47.65
+        "high": 47.63
       },
-      "upside_to_midpoint_pct": -2.26,
+      "upside_to_midpoint_pct": -2.29,
       "verdict": "fair"
     },
     {
       "ticker": "VMRK",
       "last_close": 67.56,
       "fair_value_range": {
-        "low": 35.69,
+        "low": 35.7,
         "high": 54.13
       },
-      "upside_to_midpoint_pct": -33.53,
+      "upside_to_midpoint_pct": -33.52,
       "verdict": "overvalued"
     },
     {
       "ticker": "VTR",
       "last_close": 91.75,
       "fair_value_range": {
-        "low": 40.61,
+        "low": 40.51,
         "high": 62.51
       },
-      "upside_to_midpoint_pct": -43.8,
+      "upside_to_midpoint_pct": -43.86,
       "verdict": "overvalued"
     },
     {
       "ticker": "RSG",
       "last_close": 246.42,
       "fair_value_range": {
-        "low": 146.08,
+        "low": 146.21,
         "high": 200.03
       },
-      "upside_to_midpoint_pct": -29.77,
+      "upside_to_midpoint_pct": -29.75,
       "verdict": "overvalued"
     },
     {
       "ticker": "WAB",
       "last_close": 289.51,
       "fair_value_range": {
-        "low": 191.69,
+        "low": 191.4,
         "high": 241.85
       },
-      "upside_to_midpoint_pct": -25.13,
+      "upside_to_midpoint_pct": -25.18,
       "verdict": "overvalued"
     },
     {
@@ -2322,19 +2322,19 @@
       "last_close": 2978.76,
       "fair_value_range": {
         "low": 2254.4,
-        "high": 2886.95
+        "high": 2891.57
       },
-      "upside_to_midpoint_pct": -13.7,
+      "upside_to_midpoint_pct": -13.62,
       "verdict": "overvalued"
     },
     {
       "ticker": "MET",
       "last_close": 91.29,
       "fair_value_range": {
-        "low": 82.72,
+        "low": 82.67,
         "high": 116.43
       },
-      "upside_to_midpoint_pct": 9.08,
+      "upside_to_midpoint_pct": 9.05,
       "verdict": "fair"
     },
     {
@@ -2342,19 +2342,19 @@
       "last_close": 48.28,
       "fair_value_range": {
         "low": 47.41,
-        "high": 64.78
+        "high": 64.76
       },
-      "upside_to_midpoint_pct": 16.19,
+      "upside_to_midpoint_pct": 16.17,
       "verdict": "fair"
     },
     {
       "ticker": "WAT",
       "last_close": 481.98,
       "fair_value_range": {
-        "low": 313.52,
+        "low": 312.87,
         "high": 448.06
       },
-      "upside_to_midpoint_pct": -20.99,
+      "upside_to_midpoint_pct": -21.06,
       "verdict": "overvalued"
     },
     {
@@ -2362,49 +2362,49 @@
       "last_close": 147.92,
       "fair_value_range": {
         "low": 90.28,
-        "high": 123.68
+        "high": 123.82
       },
-      "upside_to_midpoint_pct": -27.68,
+      "upside_to_midpoint_pct": -27.63,
       "verdict": "overvalued"
     },
     {
       "ticker": "KDP",
       "last_close": 33.16,
       "fair_value_range": {
-        "low": 30.5,
+        "low": 30.52,
         "high": 39.9
       },
-      "upside_to_midpoint_pct": 6.16,
+      "upside_to_midpoint_pct": 6.19,
       "verdict": "fair"
     },
     {
       "ticker": "CMG",
       "last_close": 37.04,
       "fair_value_range": {
-        "low": 20.37,
+        "low": 20.44,
         "high": 29.98
       },
-      "upside_to_midpoint_pct": -32.04,
+      "upside_to_midpoint_pct": -31.95,
       "verdict": "overvalued"
     },
     {
       "ticker": "PYPL",
       "last_close": 56.42,
       "fair_value_range": {
-        "low": 55.46,
+        "low": 55.56,
         "high": 72.98
       },
-      "upside_to_midpoint_pct": 13.82,
+      "upside_to_midpoint_pct": 13.91,
       "verdict": "fair"
     },
     {
       "ticker": "GRMN",
       "last_close": 281.4,
       "fair_value_range": {
-        "low": 155.28,
+        "low": 155.37,
         "high": 210.87
       },
-      "upside_to_midpoint_pct": -34.94,
+      "upside_to_midpoint_pct": -34.93,
       "verdict": "overvalued"
     },
     {
@@ -2412,7 +2412,7 @@
       "last_close": 215.8,
       "fair_value_range": {
         "low": 187.19,
-        "high": 242.21
+        "high": 242.19
       },
       "upside_to_midpoint_pct": -0.51,
       "verdict": "fair"
@@ -2421,30 +2421,30 @@
       "ticker": "FERG",
       "last_close": 241.35,
       "fair_value_range": {
-        "low": 190.73,
+        "low": 190.59,
         "high": 233.21
       },
-      "upside_to_midpoint_pct": -12.17,
+      "upside_to_midpoint_pct": -12.2,
       "verdict": "overvalued"
     },
     {
       "ticker": "MSCI",
       "last_close": 643.56,
       "fair_value_range": {
-        "low": 325.1,
+        "low": 324.85,
         "high": 485.97
       },
-      "upside_to_midpoint_pct": -36.99,
+      "upside_to_midpoint_pct": -37.0,
       "verdict": "overvalued"
     },
     {
       "ticker": "P",
       "last_close": 139.19,
       "fair_value_range": {
-        "low": 45.65,
+        "low": 45.7,
         "high": 90.74
       },
-      "upside_to_midpoint_pct": -51.01,
+      "upside_to_midpoint_pct": -50.99,
       "verdict": "overvalued"
     },
     {
@@ -2454,47 +2454,47 @@
         "low": 37.93,
         "high": 46.45
       },
-      "upside_to_midpoint_pct": -3.42,
+      "upside_to_midpoint_pct": -3.43,
       "verdict": "fair"
     },
     {
       "ticker": "IQV",
       "last_close": 272.32,
       "fair_value_range": {
-        "low": 191.03,
+        "low": 190.66,
         "high": 246.25
       },
-      "upside_to_midpoint_pct": -19.71,
+      "upside_to_midpoint_pct": -19.78,
       "verdict": "overvalued"
     },
     {
       "ticker": "ROP",
       "last_close": 446.64,
       "fair_value_range": {
-        "low": 354.12,
+        "low": 354.84,
         "high": 467.18
       },
-      "upside_to_midpoint_pct": -8.06,
+      "upside_to_midpoint_pct": -7.98,
       "verdict": "fair"
     },
     {
       "ticker": "BIIB",
       "last_close": 300.63,
       "fair_value_range": {
-        "low": 185.94,
+        "low": 185.63,
         "high": 246.75
       },
-      "upside_to_midpoint_pct": -28.04,
+      "upside_to_midpoint_pct": -28.09,
       "verdict": "overvalued"
     },
     {
       "ticker": "YUM",
       "last_close": 165.73,
       "fair_value_range": {
-        "low": 109.46,
-        "high": 151.36
+        "low": 109.31,
+        "high": 151.35
       },
-      "upside_to_midpoint_pct": -21.31,
+      "upside_to_midpoint_pct": -21.36,
       "verdict": "overvalued"
     },
     {
@@ -2502,16 +2502,16 @@
       "last_close": 402.88,
       "fair_value_range": {
         "low": 231.93,
-        "high": 301.79
+        "high": 301.14
       },
-      "upside_to_midpoint_pct": -33.76,
+      "upside_to_midpoint_pct": -33.84,
       "verdict": "overvalued"
     },
     {
       "ticker": "ED",
       "last_close": 116.59,
       "fair_value_range": {
-        "low": 92.76,
+        "low": 92.75,
         "high": 109.6
       },
       "upside_to_midpoint_pct": -13.22,
@@ -2521,10 +2521,10 @@
       "ticker": "STT",
       "last_close": 157.51,
       "fair_value_range": {
-        "low": 148.31,
+        "low": 147.91,
         "high": 186.65
       },
-      "upside_to_midpoint_pct": 6.33,
+      "upside_to_midpoint_pct": 6.2,
       "verdict": "fair"
     },
     {
@@ -2532,9 +2532,9 @@
       "last_close": 46.88,
       "fair_value_range": {
         "low": 53.42,
-        "high": 67.36
+        "high": 67.29
       },
-      "upside_to_midpoint_pct": 28.82,
+      "upside_to_midpoint_pct": 28.75,
       "verdict": "undervalued"
     },
     {
@@ -2542,9 +2542,9 @@
       "last_close": 478.6,
       "fair_value_range": {
         "low": 429.09,
-        "high": 569.11
+        "high": 568.93
       },
-      "upside_to_midpoint_pct": 4.28,
+      "upside_to_midpoint_pct": 4.27,
       "verdict": "fair"
     },
     {
@@ -2552,19 +2552,19 @@
       "last_close": 1207.88,
       "fair_value_range": {
         "low": 1036.16,
-        "high": 1451.95
+        "high": 1449.21
       },
-      "upside_to_midpoint_pct": 2.99,
+      "upside_to_midpoint_pct": 2.88,
       "verdict": "fair"
     },
     {
       "ticker": "VEEV",
       "last_close": 272.27,
       "fair_value_range": {
-        "low": 159.28,
+        "low": 159.69,
         "high": 225.92
       },
-      "upside_to_midpoint_pct": -29.26,
+      "upside_to_midpoint_pct": -29.19,
       "verdict": "overvalued"
     },
     {
@@ -2572,46 +2572,46 @@
       "last_close": 50.56,
       "fair_value_range": {
         "low": 37.41,
-        "high": 49.95
+        "high": 50.04
       },
-      "upside_to_midpoint_pct": -13.61,
+      "upside_to_midpoint_pct": -13.52,
       "verdict": "overvalued"
     },
     {
       "ticker": "XYZ",
       "last_close": 73.88,
       "fair_value_range": {
-        "low": 55.27,
+        "low": 55.32,
         "high": 70.9
       },
-      "upside_to_midpoint_pct": -14.61,
+      "upside_to_midpoint_pct": -14.58,
       "verdict": "overvalued"
     },
     {
       "ticker": "EBAY",
       "last_close": 98.3,
       "fair_value_range": {
-        "low": 72.62,
+        "low": 72.57,
         "high": 96.3
       },
-      "upside_to_midpoint_pct": -14.08,
+      "upside_to_midpoint_pct": -14.11,
       "verdict": "overvalued"
     },
     {
       "ticker": "AIG",
       "last_close": 76.48,
       "fair_value_range": {
-        "low": 102.99,
+        "low": 102.9,
         "high": 134.36
       },
-      "upside_to_midpoint_pct": 55.17,
+      "upside_to_midpoint_pct": 55.11,
       "verdict": "undervalued"
     },
     {
       "ticker": "NTAP",
       "last_close": 202.83,
       "fair_value_range": {
-        "low": 119.32,
+        "low": 119.33,
         "high": 167.38
       },
       "upside_to_midpoint_pct": -29.32,
@@ -2622,9 +2622,9 @@
       "last_close": 33.01,
       "fair_value_range": {
         "low": 24.29,
-        "high": 35.13
+        "high": 35.24
       },
-      "upside_to_midpoint_pct": -9.99,
+      "upside_to_midpoint_pct": -9.82,
       "verdict": "fair"
     },
     {
@@ -2632,19 +2632,19 @@
       "last_close": 137.75,
       "fair_value_range": {
         "low": 102.64,
-        "high": 168.95
+        "high": 168.72
       },
-      "upside_to_midpoint_pct": -1.42,
+      "upside_to_midpoint_pct": -1.5,
       "verdict": "fair"
     },
     {
       "ticker": "CBOE",
       "last_close": 373.1,
       "fair_value_range": {
-        "low": 193.5,
+        "low": 193.24,
         "high": 297.45
       },
-      "upside_to_midpoint_pct": -34.21,
+      "upside_to_midpoint_pct": -34.24,
       "verdict": "overvalued"
     },
     {
@@ -2652,46 +2652,46 @@
       "last_close": 274.38,
       "fair_value_range": {
         "low": 172.57,
-        "high": 260.71
+        "high": 259.52
       },
-      "upside_to_midpoint_pct": -21.04,
+      "upside_to_midpoint_pct": -21.26,
       "verdict": "overvalued"
     },
     {
       "ticker": "CCI",
       "last_close": 90.51,
       "fair_value_range": {
-        "low": 60.68,
+        "low": 60.76,
         "high": 79.37
       },
-      "upside_to_midpoint_pct": -22.63,
+      "upside_to_midpoint_pct": -22.59,
       "verdict": "overvalued"
     },
     {
       "ticker": "CCL",
       "last_close": 30.4,
       "fair_value_range": {
-        "low": 25.8,
+        "low": 25.72,
         "high": 38.18
       },
-      "upside_to_midpoint_pct": 5.24,
+      "upside_to_midpoint_pct": 5.11,
       "verdict": "fair"
     },
     {
       "ticker": "OXY",
       "last_close": 51.93,
       "fair_value_range": {
-        "low": 50.04,
-        "high": 65.0
+        "low": 50.07,
+        "high": 65.02
       },
-      "upside_to_midpoint_pct": 10.77,
+      "upside_to_midpoint_pct": 10.82,
       "verdict": "fair"
     },
     {
       "ticker": "WEC",
       "last_close": 116.63,
       "fair_value_range": {
-        "low": 88.66,
+        "low": 88.67,
         "high": 106.62
       },
       "upside_to_midpoint_pct": -16.28,
@@ -2701,40 +2701,40 @@
       "ticker": "SYY",
       "last_close": 78.29,
       "fair_value_range": {
-        "low": 59.0,
+        "low": 59.02,
         "high": 74.41
       },
-      "upside_to_midpoint_pct": -14.79,
+      "upside_to_midpoint_pct": -14.78,
       "verdict": "overvalued"
     },
     {
       "ticker": "OKTA",
       "last_close": 231.07,
       "fair_value_range": {
-        "low": 91.79,
+        "low": 91.83,
         "high": 167.91
       },
-      "upside_to_midpoint_pct": -43.81,
+      "upside_to_midpoint_pct": -43.8,
       "verdict": "overvalued"
     },
     {
       "ticker": "PRU",
       "last_close": 110.05,
       "fair_value_range": {
-        "low": 130.27,
+        "low": 130.17,
         "high": 175.3
       },
-      "upside_to_midpoint_pct": 38.84,
+      "upside_to_midpoint_pct": 38.79,
       "verdict": "undervalued"
     },
     {
       "ticker": "KR",
       "last_close": 68.28,
       "fair_value_range": {
-        "low": 53.52,
+        "low": 53.55,
         "high": 71.54
       },
-      "upside_to_midpoint_pct": -8.42,
+      "upside_to_midpoint_pct": -8.4,
       "verdict": "fair"
     },
     {
@@ -2742,9 +2742,9 @@
       "last_close": 211.3,
       "fair_value_range": {
         "low": 123.7,
-        "high": 168.75
+        "high": 168.49
       },
-      "upside_to_midpoint_pct": -30.8,
+      "upside_to_midpoint_pct": -30.86,
       "verdict": "overvalued"
     },
     {
@@ -2752,9 +2752,9 @@
       "last_close": 82.13,
       "fair_value_range": {
         "low": 49.29,
-        "high": 71.7
+        "high": 71.61
       },
-      "upside_to_midpoint_pct": -26.34,
+      "upside_to_midpoint_pct": -26.4,
       "verdict": "overvalued"
     },
     {
@@ -2772,29 +2772,29 @@
       "last_close": 66.85,
       "fair_value_range": {
         "low": 43.79,
-        "high": 59.09
+        "high": 59.06
       },
-      "upside_to_midpoint_pct": -23.05,
+      "upside_to_midpoint_pct": -23.08,
       "verdict": "overvalued"
     },
     {
       "ticker": "VMC",
       "last_close": 283.45,
       "fair_value_range": {
-        "low": 157.76,
+        "low": 157.58,
         "high": 223.58
       },
-      "upside_to_midpoint_pct": -32.73,
+      "upside_to_midpoint_pct": -32.76,
       "verdict": "overvalued"
     },
     {
       "ticker": "GEHC",
       "last_close": 79.06,
       "fair_value_range": {
-        "low": 62.85,
+        "low": 62.77,
         "high": 84.14
       },
-      "upside_to_midpoint_pct": -7.04,
+      "upside_to_midpoint_pct": -7.09,
       "verdict": "fair"
     },
     {
@@ -2811,30 +2811,30 @@
       "ticker": "ILMN",
       "last_close": 231.91,
       "fair_value_range": {
-        "low": 106.67,
+        "low": 106.32,
         "high": 185.15
       },
-      "upside_to_midpoint_pct": -37.08,
+      "upside_to_midpoint_pct": -37.16,
       "verdict": "overvalued"
     },
     {
       "ticker": "AXON",
       "last_close": 423.93,
       "fair_value_range": {
-        "low": 179.78,
-        "high": 308.99
+        "low": 179.79,
+        "high": 309.59
       },
-      "upside_to_midpoint_pct": -42.35,
+      "upside_to_midpoint_pct": -42.28,
       "verdict": "overvalued"
     },
     {
       "ticker": "PAYX",
       "last_close": 110.8,
       "fair_value_range": {
-        "low": 78.84,
+        "low": 78.99,
         "high": 100.47
       },
-      "upside_to_midpoint_pct": -19.09,
+      "upside_to_midpoint_pct": -19.02,
       "verdict": "overvalued"
     },
     {
@@ -2842,9 +2842,9 @@
       "last_close": 226.39,
       "fair_value_range": {
         "low": 134.65,
-        "high": 218.25
+        "high": 217.42
       },
-      "upside_to_midpoint_pct": -22.06,
+      "upside_to_midpoint_pct": -22.24,
       "verdict": "overvalued"
     },
     {
@@ -2852,9 +2852,9 @@
       "last_close": 127.76,
       "fair_value_range": {
         "low": 185.21,
-        "high": 241.96
+        "high": 241.78
       },
-      "upside_to_midpoint_pct": 67.18,
+      "upside_to_midpoint_pct": 67.11,
       "verdict": "undervalued"
     },
     {
@@ -2862,9 +2862,9 @@
       "last_close": 107.3,
       "fair_value_range": {
         "low": 101.19,
-        "high": 169.22
+        "high": 168.84
       },
-      "upside_to_midpoint_pct": 26.01,
+      "upside_to_midpoint_pct": 25.83,
       "verdict": "fair"
     },
     {
@@ -2872,9 +2872,9 @@
       "last_close": 115.06,
       "fair_value_range": {
         "low": 73.1,
-        "high": 97.06
+        "high": 97.22
       },
-      "upside_to_midpoint_pct": -26.06,
+      "upside_to_midpoint_pct": -25.99,
       "verdict": "overvalued"
     },
     {
@@ -2882,29 +2882,29 @@
       "last_close": 82.91,
       "fair_value_range": {
         "low": 64.17,
-        "high": 91.17
+        "high": 91.43
       },
-      "upside_to_midpoint_pct": -6.31,
+      "upside_to_midpoint_pct": -6.16,
       "verdict": "fair"
     },
     {
       "ticker": "RMD",
       "last_close": 241.81,
       "fair_value_range": {
-        "low": 175.48,
+        "low": 175.59,
         "high": 214.88
       },
-      "upside_to_midpoint_pct": -19.28,
+      "upside_to_midpoint_pct": -19.26,
       "verdict": "overvalued"
     },
     {
       "ticker": "MTD",
       "last_close": 1670.86,
       "fair_value_range": {
-        "low": 809.92,
+        "low": 808.51,
         "high": 1216.19
       },
-      "upside_to_midpoint_pct": -39.37,
+      "upside_to_midpoint_pct": -39.41,
       "verdict": "overvalued"
     },
     {
@@ -2912,29 +2912,29 @@
       "last_close": 563.74,
       "fair_value_range": {
         "low": 356.3,
-        "high": 513.34
+        "high": 512.63
       },
-      "upside_to_midpoint_pct": -22.87,
+      "upside_to_midpoint_pct": -22.93,
       "verdict": "overvalued"
     },
     {
       "ticker": "ACGL",
       "last_close": 102.37,
       "fair_value_range": {
-        "low": 105.56,
+        "low": 105.49,
         "high": 133.86
       },
-      "upside_to_midpoint_pct": 16.94,
+      "upside_to_midpoint_pct": 16.9,
       "verdict": "undervalued"
     },
     {
       "ticker": "EXR",
       "last_close": 157.73,
       "fair_value_range": {
-        "low": 115.18,
+        "low": 115.27,
         "high": 143.99
       },
-      "upside_to_midpoint_pct": -17.84,
+      "upside_to_midpoint_pct": -17.81,
       "verdict": "overvalued"
     },
     {
@@ -2951,20 +2951,20 @@
       "ticker": "WDAY",
       "last_close": 162.77,
       "fair_value_range": {
-        "low": 158.66,
+        "low": 158.87,
         "high": 215.4
       },
-      "upside_to_midpoint_pct": 14.91,
+      "upside_to_midpoint_pct": 14.97,
       "verdict": "fair"
     },
     {
       "ticker": "WTW",
       "last_close": 350.1,
       "fair_value_range": {
-        "low": 249.55,
+        "low": 249.36,
         "high": 326.27
       },
-      "upside_to_midpoint_pct": -17.76,
+      "upside_to_midpoint_pct": -17.79,
       "verdict": "overvalued"
     },
     {
@@ -2972,19 +2972,19 @@
       "last_close": 131.24,
       "fair_value_range": {
         "low": 121.72,
-        "high": 161.01
+        "high": 161.04
       },
-      "upside_to_midpoint_pct": 7.71,
+      "upside_to_midpoint_pct": 7.73,
       "verdict": "fair"
     },
     {
       "ticker": "CNC",
       "last_close": 63.93,
       "fair_value_range": {
-        "low": 62.93,
+        "low": 62.97,
         "high": 89.73
       },
-      "upside_to_midpoint_pct": 19.4,
+      "upside_to_midpoint_pct": 19.43,
       "verdict": "fair"
     },
     {
@@ -2992,9 +2992,9 @@
       "last_close": 172.02,
       "fair_value_range": {
         "low": 108.97,
-        "high": 146.33
+        "high": 146.26
       },
-      "upside_to_midpoint_pct": -25.79,
+      "upside_to_midpoint_pct": -25.81,
       "verdict": "overvalued"
     },
     {
@@ -3002,16 +3002,16 @@
       "last_close": 85.27,
       "fair_value_range": {
         "low": 53.9,
-        "high": 90.75
+        "high": 90.61
       },
-      "upside_to_midpoint_pct": -15.18,
+      "upside_to_midpoint_pct": -15.26,
       "verdict": "fair"
     },
     {
       "ticker": "TDY",
       "last_close": 669.94,
       "fair_value_range": {
-        "low": 432.26,
+        "low": 432.2,
         "high": 575.38
       },
       "upside_to_midpoint_pct": -24.8,
@@ -3021,30 +3021,30 @@
       "ticker": "DG",
       "last_close": 140.65,
       "fair_value_range": {
-        "low": 106.9,
+        "low": 106.51,
         "high": 131.99
       },
-      "upside_to_midpoint_pct": -15.08,
+      "upside_to_midpoint_pct": -15.21,
       "verdict": "overvalued"
     },
     {
       "ticker": "LYV",
       "last_close": 195.89,
       "fair_value_range": {
-        "low": 78.76,
+        "low": 78.73,
         "high": 135.66
       },
-      "upside_to_midpoint_pct": -45.27,
+      "upside_to_midpoint_pct": -45.28,
       "verdict": "overvalued"
     },
     {
       "ticker": "LH",
       "last_close": 379.71,
       "fair_value_range": {
-        "low": 260.76,
+        "low": 260.79,
         "high": 334.86
       },
-      "upside_to_midpoint_pct": -21.57,
+      "upside_to_midpoint_pct": -21.56,
       "verdict": "overvalued"
     },
     {
@@ -3052,19 +3052,19 @@
       "last_close": 302.65,
       "fair_value_range": {
         "low": 200.97,
-        "high": 311.84
+        "high": 311.33
       },
-      "upside_to_midpoint_pct": -15.28,
+      "upside_to_midpoint_pct": -15.36,
       "verdict": "fair"
     },
     {
       "ticker": "AWK",
       "last_close": 152.28,
       "fair_value_range": {
-        "low": 102.38,
+        "low": 102.44,
         "high": 132.8
       },
-      "upside_to_midpoint_pct": -22.78,
+      "upside_to_midpoint_pct": -22.76,
       "verdict": "overvalued"
     },
     {
@@ -3072,36 +3072,36 @@
       "last_close": 48.24,
       "fair_value_range": {
         "low": 43.03,
-        "high": 55.7
+        "high": 55.68
       },
-      "upside_to_midpoint_pct": 2.32,
+      "upside_to_midpoint_pct": 2.31,
       "verdict": "fair"
     },
     {
       "ticker": "DXCM",
       "last_close": 80.56,
       "fair_value_range": {
-        "low": 45.82,
+        "low": 45.88,
         "high": 63.05
       },
-      "upside_to_midpoint_pct": -32.43,
+      "upside_to_midpoint_pct": -32.39,
       "verdict": "overvalued"
     },
     {
       "ticker": "AEE",
       "last_close": 108.6,
       "fair_value_range": {
-        "low": 83.8,
+        "low": 83.77,
         "high": 99.55
       },
-      "upside_to_midpoint_pct": -15.59,
+      "upside_to_midpoint_pct": -15.6,
       "verdict": "overvalued"
     },
     {
       "ticker": "CPAY",
       "last_close": 465.88,
       "fair_value_range": {
-        "low": 372.41,
+        "low": 372.39,
         "high": 489.85
       },
       "upside_to_midpoint_pct": -7.46,
@@ -3112,16 +3112,16 @@
       "last_close": 691.94,
       "fair_value_range": {
         "low": 534.03,
-        "high": 707.2
+        "high": 706.6
       },
-      "upside_to_midpoint_pct": -10.31,
+      "upside_to_midpoint_pct": -10.35,
       "verdict": "fair"
     },
     {
       "ticker": "DGX",
       "last_close": 270.49,
       "fair_value_range": {
-        "low": 170.54,
+        "low": 170.53,
         "high": 226.6
       },
       "upside_to_midpoint_pct": -26.59,
@@ -3132,29 +3132,29 @@
       "last_close": 61.35,
       "fair_value_range": {
         "low": 55.87,
-        "high": 77.64
+        "high": 77.62
       },
-      "upside_to_midpoint_pct": 8.81,
+      "upside_to_midpoint_pct": 8.79,
       "verdict": "fair"
     },
     {
       "ticker": "STLD",
       "last_close": 222.39,
       "fair_value_range": {
-        "low": 155.39,
+        "low": 154.96,
         "high": 225.88
       },
-      "upside_to_midpoint_pct": -14.28,
+      "upside_to_midpoint_pct": -14.38,
       "verdict": "fair"
     },
     {
       "ticker": "ARES",
       "last_close": 130.69,
       "fair_value_range": {
-        "low": 84.29,
-        "high": 118.03
+        "low": 84.24,
+        "high": 117.97
       },
-      "upside_to_midpoint_pct": -22.6,
+      "upside_to_midpoint_pct": -22.64,
       "verdict": "overvalued"
     },
     {
@@ -3171,20 +3171,20 @@
       "ticker": "HPQ",
       "last_close": 32.02,
       "fair_value_range": {
-        "low": 25.68,
+        "low": 25.72,
         "high": 39.33
       },
-      "upside_to_midpoint_pct": 1.51,
+      "upside_to_midpoint_pct": 1.57,
       "verdict": "fair"
     },
     {
       "ticker": "CASY",
       "last_close": 792.37,
       "fair_value_range": {
-        "low": 391.73,
+        "low": 390.92,
         "high": 591.82
       },
-      "upside_to_midpoint_pct": -37.94,
+      "upside_to_midpoint_pct": -37.99,
       "verdict": "overvalued"
     },
     {
@@ -3192,16 +3192,16 @@
       "last_close": 33.83,
       "fair_value_range": {
         "low": 23.04,
-        "high": 29.41
+        "high": 29.51
       },
-      "upside_to_midpoint_pct": -22.48,
+      "upside_to_midpoint_pct": -22.33,
       "verdict": "overvalued"
     },
     {
       "ticker": "VLTO",
       "last_close": 116.32,
       "fair_value_range": {
-        "low": 71.01,
+        "low": 71.0,
         "high": 94.45
       },
       "upside_to_midpoint_pct": -28.88,
@@ -3212,19 +3212,19 @@
       "last_close": 136.13,
       "fair_value_range": {
         "low": 109.75,
-        "high": 127.63
+        "high": 127.67
       },
-      "upside_to_midpoint_pct": -12.81,
+      "upside_to_midpoint_pct": -12.8,
       "verdict": "overvalued"
     },
     {
       "ticker": "NTRS",
       "last_close": 155.74,
       "fair_value_range": {
-        "low": 141.88,
-        "high": 169.34
+        "low": 141.64,
+        "high": 169.24
       },
-      "upside_to_midpoint_pct": -0.08,
+      "upside_to_midpoint_pct": -0.19,
       "verdict": "fair"
     },
     {
@@ -3232,16 +3232,16 @@
       "last_close": 165.46,
       "fair_value_range": {
         "low": 133.81,
-        "high": 156.19
+        "high": 156.09
       },
-      "upside_to_midpoint_pct": -12.37,
+      "upside_to_midpoint_pct": -12.4,
       "verdict": "overvalued"
     },
     {
       "ticker": "DRI",
       "last_close": 243.34,
       "fair_value_range": {
-        "low": 153.84,
+        "low": 153.83,
         "high": 200.86
       },
       "upside_to_midpoint_pct": -27.12,
@@ -3251,30 +3251,30 @@
       "ticker": "DLTR",
       "last_close": 148.06,
       "fair_value_range": {
-        "low": 99.52,
+        "low": 99.24,
         "high": 132.6
       },
-      "upside_to_midpoint_pct": -21.61,
+      "upside_to_midpoint_pct": -21.71,
       "verdict": "overvalued"
     },
     {
       "ticker": "VRSN",
       "last_close": 338.05,
       "fair_value_range": {
-        "low": 195.16,
+        "low": 195.28,
         "high": 297.9
       },
-      "upside_to_midpoint_pct": -27.07,
+      "upside_to_midpoint_pct": -27.05,
       "verdict": "overvalued"
     },
     {
       "ticker": "CINF",
       "last_close": 178.65,
       "fair_value_range": {
-        "low": 144.67,
+        "low": 144.49,
         "high": 193.73
       },
-      "upside_to_midpoint_pct": -5.29,
+      "upside_to_midpoint_pct": -5.34,
       "verdict": "fair"
     },
     {
@@ -3282,19 +3282,19 @@
       "last_close": 190.53,
       "fair_value_range": {
         "low": 200.37,
-        "high": 260.13
+        "high": 259.78
       },
-      "upside_to_midpoint_pct": 20.85,
+      "upside_to_midpoint_pct": 20.76,
       "verdict": "undervalued"
     },
     {
       "ticker": "TWLO",
       "last_close": 174.3,
       "fair_value_range": {
-        "low": 116.44,
-        "high": 182.44
+        "low": 116.18,
+        "high": 182.36
       },
-      "upside_to_midpoint_pct": -14.26,
+      "upside_to_midpoint_pct": -14.36,
       "verdict": "fair"
     },
     {
@@ -3302,19 +3302,19 @@
       "last_close": 233.08,
       "fair_value_range": {
         "low": 215.23,
-        "high": 328.09
+        "high": 327.12
       },
-      "upside_to_midpoint_pct": 16.55,
+      "upside_to_midpoint_pct": 16.34,
       "verdict": "fair"
     },
     {
       "ticker": "VRSK",
       "last_close": 212.48,
       "fair_value_range": {
-        "low": 148.49,
+        "low": 149.05,
         "high": 199.07
       },
-      "upside_to_midpoint_pct": -18.21,
+      "upside_to_midpoint_pct": -18.08,
       "verdict": "overvalued"
     },
     {
@@ -3322,19 +3322,19 @@
       "last_close": 71.11,
       "fair_value_range": {
         "low": 54.02,
-        "high": 74.11
+        "high": 74.15
       },
-      "upside_to_midpoint_pct": -9.9,
+      "upside_to_midpoint_pct": -9.88,
       "verdict": "fair"
     },
     {
       "ticker": "CTSH",
       "last_close": 59.72,
       "fair_value_range": {
-        "low": 57.28,
+        "low": 57.14,
         "high": 83.1
       },
-      "upside_to_midpoint_pct": 17.54,
+      "upside_to_midpoint_pct": 17.42,
       "verdict": "fair"
     },
     {
@@ -3342,29 +3342,29 @@
       "last_close": 13.39,
       "fair_value_range": {
         "low": 17.54,
-        "high": 23.11
+        "high": 23.09
       },
-      "upside_to_midpoint_pct": 51.78,
+      "upside_to_midpoint_pct": 51.71,
       "verdict": "undervalued"
     },
     {
       "ticker": "CNP",
       "last_close": 40.42,
       "fair_value_range": {
-        "low": 30.51,
+        "low": 30.49,
         "high": 36.21
       },
-      "upside_to_midpoint_pct": -17.46,
+      "upside_to_midpoint_pct": -17.49,
       "verdict": "overvalued"
     },
     {
       "ticker": "WST",
       "last_close": 378.84,
       "fair_value_range": {
-        "low": 182.47,
+        "low": 182.27,
         "high": 279.31
       },
-      "upside_to_midpoint_pct": -39.05,
+      "upside_to_midpoint_pct": -39.08,
       "verdict": "overvalued"
     },
     {
@@ -3372,9 +3372,9 @@
       "last_close": 69.32,
       "fair_value_range": {
         "low": 53.28,
-        "high": 74.2
+        "high": 74.17
       },
-      "upside_to_midpoint_pct": -8.05,
+      "upside_to_midpoint_pct": -8.07,
       "verdict": "fair"
     },
     {
@@ -3382,9 +3382,9 @@
       "last_close": 153.73,
       "fair_value_range": {
         "low": 147.29,
-        "high": 186.06
+        "high": 185.93
       },
-      "upside_to_midpoint_pct": 8.42,
+      "upside_to_midpoint_pct": 8.38,
       "verdict": "fair"
     },
     {
@@ -3392,19 +3392,19 @@
       "last_close": 23.77,
       "fair_value_range": {
         "low": 21.68,
-        "high": 42.97
+        "high": 42.99
       },
-      "upside_to_midpoint_pct": 36.0,
+      "upside_to_midpoint_pct": 36.04,
       "verdict": "fair"
     },
     {
       "ticker": "ULTA",
       "last_close": 612.99,
       "fair_value_range": {
-        "low": 416.62,
+        "low": 415.17,
         "high": 546.43
       },
-      "upside_to_midpoint_pct": -21.45,
+      "upside_to_midpoint_pct": -21.56,
       "verdict": "overvalued"
     },
     {
@@ -3412,79 +3412,79 @@
       "last_close": 195.38,
       "fair_value_range": {
         "low": 147.73,
-        "high": 187.64
+        "high": 187.39
       },
-      "upside_to_midpoint_pct": -14.17,
+      "upside_to_midpoint_pct": -14.24,
       "verdict": "overvalued"
     },
     {
       "ticker": "CHD",
       "last_close": 110.19,
       "fair_value_range": {
-        "low": 64.84,
+        "low": 64.92,
         "high": 90.78
       },
-      "upside_to_midpoint_pct": -29.38,
+      "upside_to_midpoint_pct": -29.35,
       "verdict": "overvalued"
     },
     {
       "ticker": "EXPD",
       "last_close": 201.35,
       "fair_value_range": {
-        "low": 126.45,
+        "low": 126.11,
         "high": 157.92
       },
-      "upside_to_midpoint_pct": -29.38,
+      "upside_to_midpoint_pct": -29.47,
       "verdict": "overvalued"
     },
     {
       "ticker": "ES",
       "last_close": 69.27,
       "fair_value_range": {
-        "low": 60.88,
+        "low": 60.85,
         "high": 74.75
       },
-      "upside_to_midpoint_pct": -2.1,
+      "upside_to_midpoint_pct": -2.12,
       "verdict": "fair"
     },
     {
       "ticker": "EL",
       "last_close": 104.96,
       "fair_value_range": {
-        "low": 68.36,
+        "low": 68.15,
         "high": 97.33
       },
-      "upside_to_midpoint_pct": -21.07,
+      "upside_to_midpoint_pct": -21.17,
       "verdict": "overvalued"
     },
     {
       "ticker": "PPG",
       "last_close": 116.04,
       "fair_value_range": {
-        "low": 83.97,
+        "low": 84.0,
         "high": 105.24
       },
-      "upside_to_midpoint_pct": -18.48,
+      "upside_to_midpoint_pct": -18.46,
       "verdict": "overvalued"
     },
     {
       "ticker": "FOXA",
       "last_close": 72.78,
       "fair_value_range": {
-        "low": 57.47,
+        "low": 57.27,
         "high": 71.91
       },
-      "upside_to_midpoint_pct": -11.11,
+      "upside_to_midpoint_pct": -11.25,
       "verdict": "overvalued"
     },
     {
       "ticker": "FFIV",
       "last_close": 448.04,
       "fair_value_range": {
-        "low": 233.77,
+        "low": 233.96,
         "high": 364.57
       },
-      "upside_to_midpoint_pct": -33.23,
+      "upside_to_midpoint_pct": -33.21,
       "verdict": "overvalued"
     },
     {
@@ -3492,9 +3492,9 @@
       "last_close": 30.51,
       "fair_value_range": {
         "low": 27.32,
-        "high": 35.65
+        "high": 35.61
       },
-      "upside_to_midpoint_pct": 3.2,
+      "upside_to_midpoint_pct": 3.13,
       "verdict": "fair"
     },
     {
@@ -3502,9 +3502,9 @@
       "last_close": 33.23,
       "fair_value_range": {
         "low": 28.25,
-        "high": 33.85
+        "high": 33.84
       },
-      "upside_to_midpoint_pct": -6.56,
+      "upside_to_midpoint_pct": -6.57,
       "verdict": "fair"
     },
     {
@@ -3512,9 +3512,9 @@
       "last_close": 172.0,
       "fair_value_range": {
         "low": 130.95,
-        "high": 166.73
+        "high": 166.65
       },
-      "upside_to_midpoint_pct": -13.47,
+      "upside_to_midpoint_pct": -13.49,
       "verdict": "overvalued"
     },
     {
@@ -3522,29 +3522,29 @@
       "last_close": 64.36,
       "fair_value_range": {
         "low": 61.89,
-        "high": 89.64
+        "high": 89.59
       },
-      "upside_to_midpoint_pct": 17.72,
+      "upside_to_midpoint_pct": 17.68,
       "verdict": "fair"
     },
     {
       "ticker": "OMC",
       "last_close": 89.52,
       "fair_value_range": {
-        "low": 109.25,
+        "low": 109.21,
         "high": 155.1
       },
-      "upside_to_midpoint_pct": 47.65,
+      "upside_to_midpoint_pct": 47.63,
       "verdict": "undervalued"
     },
     {
       "ticker": "STE",
       "last_close": 250.5,
       "fair_value_range": {
-        "low": 178.57,
+        "low": 178.39,
         "high": 225.45
       },
-      "upside_to_midpoint_pct": -19.36,
+      "upside_to_midpoint_pct": -19.39,
       "verdict": "overvalued"
     },
     {
@@ -3552,19 +3552,19 @@
       "last_close": 122.76,
       "fair_value_range": {
         "low": 93.32,
-        "high": 126.96
+        "high": 126.54
       },
-      "upside_to_midpoint_pct": -10.28,
+      "upside_to_midpoint_pct": -10.45,
       "verdict": "fair"
     },
     {
       "ticker": "FE",
       "last_close": 45.43,
       "fair_value_range": {
-        "low": 38.56,
+        "low": 38.53,
         "high": 46.18
       },
-      "upside_to_midpoint_pct": -6.74,
+      "upside_to_midpoint_pct": -6.77,
       "verdict": "fair"
     },
     {
@@ -3572,9 +3572,9 @@
       "last_close": 109.25,
       "fair_value_range": {
         "low": 76.9,
-        "high": 102.89
+        "high": 103.0
       },
-      "upside_to_midpoint_pct": -17.72,
+      "upside_to_midpoint_pct": -17.67,
       "verdict": "overvalued"
     },
     {
@@ -3582,9 +3582,9 @@
       "last_close": 55.31,
       "fair_value_range": {
         "low": 60.97,
-        "high": 79.75
+        "high": 79.6
       },
-      "upside_to_midpoint_pct": 27.22,
+      "upside_to_midpoint_pct": 27.07,
       "verdict": "undervalued"
     },
     {
@@ -3592,19 +3592,19 @@
       "last_close": 443.03,
       "fair_value_range": {
         "low": 306.11,
-        "high": 377.22
+        "high": 376.74
       },
-      "upside_to_midpoint_pct": -22.88,
+      "upside_to_midpoint_pct": -22.93,
       "verdict": "overvalued"
     },
     {
       "ticker": "CDW",
       "last_close": 184.87,
       "fair_value_range": {
-        "low": 119.21,
+        "low": 119.52,
         "high": 159.59
       },
-      "upside_to_midpoint_pct": -24.6,
+      "upside_to_midpoint_pct": -24.51,
       "verdict": "overvalued"
     },
     {
@@ -3612,29 +3612,29 @@
       "last_close": 108.79,
       "fair_value_range": {
         "low": 85.74,
-        "high": 130.14
+        "high": 129.96
       },
-      "upside_to_midpoint_pct": -0.78,
+      "upside_to_midpoint_pct": -0.86,
       "verdict": "fair"
     },
     {
       "ticker": "VTRS",
       "last_close": 19.52,
       "fair_value_range": {
-        "low": 19.91,
+        "low": 19.89,
         "high": 32.23
       },
-      "upside_to_midpoint_pct": 33.55,
+      "upside_to_midpoint_pct": 33.49,
       "verdict": "undervalued"
     },
     {
       "ticker": "BR",
       "last_close": 196.99,
       "fair_value_range": {
-        "low": 137.2,
+        "low": 137.25,
         "high": 176.31
       },
-      "upside_to_midpoint_pct": -20.42,
+      "upside_to_midpoint_pct": -20.41,
       "verdict": "overvalued"
     },
     {
@@ -3642,9 +3642,9 @@
       "last_close": 97.35,
       "fair_value_range": {
         "low": 80.35,
-        "high": 105.52
+        "high": 105.49
       },
-      "upside_to_midpoint_pct": -4.54,
+      "upside_to_midpoint_pct": -4.55,
       "verdict": "fair"
     },
     {
@@ -3652,9 +3652,9 @@
       "last_close": 70.17,
       "fair_value_range": {
         "low": 56.32,
-        "high": 65.78
+        "high": 65.79
       },
-      "upside_to_midpoint_pct": -13.0,
+      "upside_to_midpoint_pct": -12.99,
       "verdict": "overvalued"
     },
     {
@@ -3662,19 +3662,19 @@
       "last_close": 98.23,
       "fair_value_range": {
         "low": 87.79,
-        "high": 156.43
+        "high": 157.07
       },
-      "upside_to_midpoint_pct": 24.31,
+      "upside_to_midpoint_pct": 24.64,
       "verdict": "fair"
     },
     {
       "ticker": "PTC",
       "last_close": 196.43,
       "fair_value_range": {
-        "low": 122.97,
+        "low": 123.09,
         "high": 163.68
       },
-      "upside_to_midpoint_pct": -27.03,
+      "upside_to_midpoint_pct": -27.0,
       "verdict": "overvalued"
     },
     {
@@ -3682,7 +3682,7 @@
       "last_close": 113.06,
       "fair_value_range": {
         "low": 94.2,
-        "high": 125.1
+        "high": 125.09
       },
       "upside_to_midpoint_pct": -3.02,
       "verdict": "fair"
@@ -3692,29 +3692,29 @@
       "last_close": 177.42,
       "fair_value_range": {
         "low": 132.69,
-        "high": 176.98
+        "high": 176.87
       },
-      "upside_to_midpoint_pct": -12.73,
+      "upside_to_midpoint_pct": -12.76,
       "verdict": "overvalued"
     },
     {
       "ticker": "BRO",
       "last_close": 73.06,
       "fair_value_range": {
-        "low": 58.57,
+        "low": 58.74,
         "high": 75.73
       },
-      "upside_to_midpoint_pct": -8.09,
+      "upside_to_midpoint_pct": -7.97,
       "verdict": "fair"
     },
     {
       "ticker": "NI",
       "last_close": 43.18,
       "fair_value_range": {
-        "low": 33.17,
+        "low": 33.15,
         "high": 39.65
       },
-      "upside_to_midpoint_pct": -15.67,
+      "upside_to_midpoint_pct": -15.7,
       "verdict": "overvalued"
     },
     {
@@ -3722,39 +3722,39 @@
       "last_close": 24.34,
       "fair_value_range": {
         "low": 23.83,
-        "high": 31.42
+        "high": 31.37
       },
-      "upside_to_midpoint_pct": 13.5,
+      "upside_to_midpoint_pct": 13.4,
       "verdict": "fair"
     },
     {
       "ticker": "KHC",
       "last_close": 23.9,
       "fair_value_range": {
-        "low": 26.26,
+        "low": 26.28,
         "high": 34.02
       },
-      "upside_to_midpoint_pct": 26.1,
+      "upside_to_midpoint_pct": 26.15,
       "verdict": "undervalued"
     },
     {
       "ticker": "LUV",
       "last_close": 43.01,
       "fair_value_range": {
-        "low": 38.08,
+        "low": 37.93,
         "high": 60.69
       },
-      "upside_to_midpoint_pct": 14.81,
+      "upside_to_midpoint_pct": 14.64,
       "verdict": "fair"
     },
     {
       "ticker": "PKG",
       "last_close": 230.23,
       "fair_value_range": {
-        "low": 156.53,
+        "low": 156.46,
         "high": 190.17
       },
-      "upside_to_midpoint_pct": -24.71,
+      "upside_to_midpoint_pct": -24.72,
       "verdict": "overvalued"
     },
     {
@@ -3762,9 +3762,9 @@
       "last_close": 179.18,
       "fair_value_range": {
         "low": 219.24,
-        "high": 419.08
+        "high": 420.06
       },
-      "upside_to_midpoint_pct": 78.12,
+      "upside_to_midpoint_pct": 78.4,
       "verdict": "undervalued"
     },
     {
@@ -3772,9 +3772,9 @@
       "last_close": 38.33,
       "fair_value_range": {
         "low": 33.82,
-        "high": 44.25
+        "high": 44.29
       },
-      "upside_to_midpoint_pct": 1.84,
+      "upside_to_midpoint_pct": 1.89,
       "verdict": "fair"
     },
     {
@@ -3782,9 +3782,9 @@
       "last_close": 170.62,
       "fair_value_range": {
         "low": 132.43,
-        "high": 173.1
+        "high": 173.32
       },
-      "upside_to_midpoint_pct": -10.46,
+      "upside_to_midpoint_pct": -10.4,
       "verdict": "fair"
     },
     {
@@ -3792,39 +3792,39 @@
       "last_close": 93.97,
       "fair_value_range": {
         "low": 97.79,
-        "high": 126.96
+        "high": 126.92
       },
-      "upside_to_midpoint_pct": 19.58,
+      "upside_to_midpoint_pct": 19.56,
       "verdict": "undervalued"
     },
     {
       "ticker": "DD",
       "last_close": 151.11,
       "fair_value_range": {
-        "low": 164.27,
+        "low": 164.03,
         "high": 215.16
       },
-      "upside_to_midpoint_pct": 25.55,
+      "upside_to_midpoint_pct": 25.47,
       "verdict": "undervalued"
     },
     {
       "ticker": "STZ",
       "last_close": 134.63,
       "fair_value_range": {
-        "low": 110.95,
-        "high": 152.48
+        "low": 111.17,
+        "high": 152.49
       },
-      "upside_to_midpoint_pct": -2.16,
+      "upside_to_midpoint_pct": -2.08,
       "verdict": "fair"
     },
     {
       "ticker": "GPN",
       "last_close": 89.46,
       "fair_value_range": {
-        "low": 134.23,
+        "low": 134.28,
         "high": 224.13
       },
-      "upside_to_midpoint_pct": 100.29,
+      "upside_to_midpoint_pct": 100.31,
       "verdict": "undervalued"
     },
     {
@@ -3832,9 +3832,9 @@
       "last_close": 85.2,
       "fair_value_range": {
         "low": 86.05,
-        "high": 105.0
+        "high": 104.95
       },
-      "upside_to_midpoint_pct": 12.12,
+      "upside_to_midpoint_pct": 12.09,
       "verdict": "undervalued"
     },
     {
@@ -3842,39 +3842,39 @@
       "last_close": 189.05,
       "fair_value_range": {
         "low": 129.93,
-        "high": 183.19
+        "high": 183.35
       },
-      "upside_to_midpoint_pct": -17.19,
+      "upside_to_midpoint_pct": -17.15,
       "verdict": "overvalued"
     },
     {
       "ticker": "ZBH",
       "last_close": 106.03,
       "fair_value_range": {
-        "low": 97.75,
+        "low": 97.85,
         "high": 134.45
       },
-      "upside_to_midpoint_pct": 9.5,
+      "upside_to_midpoint_pct": 9.55,
       "verdict": "fair"
     },
     {
       "ticker": "IFF",
       "last_close": 78.51,
       "fair_value_range": {
-        "low": 56.69,
+        "low": 56.73,
         "high": 73.72
       },
-      "upside_to_midpoint_pct": -16.94,
+      "upside_to_midpoint_pct": -16.92,
       "verdict": "overvalued"
     },
     {
       "ticker": "SN",
       "last_close": 244.66,
       "fair_value_range": {
-        "low": 110.06,
+        "low": 109.92,
         "high": 179.03
       },
-      "upside_to_midpoint_pct": -40.92,
+      "upside_to_midpoint_pct": -40.95,
       "verdict": "overvalued"
     },
     {
@@ -3882,49 +3882,49 @@
       "last_close": 63.49,
       "fair_value_range": {
         "low": 68.46,
-        "high": 103.99
+        "high": 103.71
       },
-      "upside_to_midpoint_pct": 35.81,
+      "upside_to_midpoint_pct": 35.58,
       "verdict": "undervalued"
     },
     {
       "ticker": "EVRG",
       "last_close": 83.8,
       "fair_value_range": {
-        "low": 67.0,
+        "low": 66.96,
         "high": 79.52
       },
-      "upside_to_midpoint_pct": -12.58,
+      "upside_to_midpoint_pct": -12.6,
       "verdict": "overvalued"
     },
     {
       "ticker": "INCY",
       "last_close": 114.28,
       "fair_value_range": {
-        "low": 99.8,
+        "low": 99.61,
         "high": 131.54
       },
-      "upside_to_midpoint_pct": 1.22,
+      "upside_to_midpoint_pct": 1.13,
       "verdict": "fair"
     },
     {
       "ticker": "FTV",
       "last_close": 64.68,
       "fair_value_range": {
-        "low": 45.91,
+        "low": 45.86,
         "high": 59.16
       },
-      "upside_to_midpoint_pct": -18.78,
+      "upside_to_midpoint_pct": -18.81,
       "verdict": "overvalued"
     },
     {
       "ticker": "PFG",
       "last_close": 97.92,
       "fair_value_range": {
-        "low": 94.19,
+        "low": 94.08,
         "high": 123.28
       },
-      "upside_to_midpoint_pct": 11.05,
+      "upside_to_midpoint_pct": 10.99,
       "verdict": "fair"
     },
     {
@@ -3932,39 +3932,39 @@
       "last_close": 25.73,
       "fair_value_range": {
         "low": 21.7,
-        "high": 27.63
+        "high": 27.67
       },
-      "upside_to_midpoint_pct": -4.15,
+      "upside_to_midpoint_pct": -4.07,
       "verdict": "fair"
     },
     {
       "ticker": "AMCR",
       "last_close": 41.01,
       "fair_value_range": {
-        "low": 36.94,
+        "low": 36.96,
         "high": 51.21
       },
-      "upside_to_midpoint_pct": 7.48,
+      "upside_to_midpoint_pct": 7.5,
       "verdict": "fair"
     },
     {
       "ticker": "BBY",
       "last_close": 92.47,
       "fair_value_range": {
-        "low": 75.74,
+        "low": 75.78,
         "high": 105.39
       },
-      "upside_to_midpoint_pct": -2.06,
+      "upside_to_midpoint_pct": -2.04,
       "verdict": "fair"
     },
     {
       "ticker": "LNT",
       "last_close": 70.4,
       "fair_value_range": {
-        "low": 54.08,
+        "low": 54.06,
         "high": 64.68
       },
-      "upside_to_midpoint_pct": -15.65,
+      "upside_to_midpoint_pct": -15.67,
       "verdict": "overvalued"
     },
     {
@@ -3972,19 +3972,19 @@
       "last_close": 349.95,
       "fair_value_range": {
         "low": 274.79,
-        "high": 345.39
+        "high": 345.11
       },
-      "upside_to_midpoint_pct": -11.39,
+      "upside_to_midpoint_pct": -11.43,
       "verdict": "overvalued"
     },
     {
       "ticker": "SWKS",
       "last_close": 78.12,
       "fair_value_range": {
-        "low": 56.48,
+        "low": 56.58,
         "high": 80.82
       },
-      "upside_to_midpoint_pct": -12.12,
+      "upside_to_midpoint_pct": -12.06,
       "verdict": "fair"
     },
     {
@@ -3992,36 +3992,36 @@
       "last_close": 35.36,
       "fair_value_range": {
         "low": 20.5,
-        "high": 26.59
+        "high": 26.62
       },
-      "upside_to_midpoint_pct": -33.42,
+      "upside_to_midpoint_pct": -33.37,
       "verdict": "overvalued"
     },
     {
       "ticker": "ESS",
       "last_close": 278.26,
       "fair_value_range": {
-        "low": 200.54,
+        "low": 200.59,
         "high": 254.56
       },
-      "upside_to_midpoint_pct": -18.22,
+      "upside_to_midpoint_pct": -18.21,
       "verdict": "overvalued"
     },
     {
       "ticker": "TSN",
       "last_close": 63.1,
       "fair_value_range": {
-        "low": 56.68,
+        "low": 56.64,
         "high": 71.55
       },
-      "upside_to_midpoint_pct": 1.61,
+      "upside_to_midpoint_pct": 1.58,
       "verdict": "fair"
     },
     {
       "ticker": "RVTY",
       "last_close": 157.83,
       "fair_value_range": {
-        "low": 96.45,
+        "low": 96.46,
         "high": 135.59
       },
       "upside_to_midpoint_pct": -26.49,
@@ -4031,7 +4031,7 @@
       "ticker": "GEN",
       "last_close": 32.23,
       "fair_value_range": {
-        "low": 30.92,
+        "low": 30.91,
         "high": 44.91
       },
       "upside_to_midpoint_pct": 17.63,
@@ -4041,10 +4041,10 @@
       "ticker": "NDSN",
       "last_close": 324.53,
       "fair_value_range": {
-        "low": 222.37,
+        "low": 222.13,
         "high": 278.61
       },
-      "upside_to_midpoint_pct": -22.81,
+      "upside_to_midpoint_pct": -22.85,
       "verdict": "overvalued"
     },
     {
@@ -4052,9 +4052,9 @@
       "last_close": 105.45,
       "fair_value_range": {
         "low": 87.91,
-        "high": 123.78
+        "high": 123.63
       },
-      "upside_to_midpoint_pct": 0.38,
+      "upside_to_midpoint_pct": 0.3,
       "verdict": "fair"
     },
     {
@@ -4062,9 +4062,9 @@
       "last_close": 117.48,
       "fair_value_range": {
         "low": 70.21,
-        "high": 95.37
+        "high": 95.29
       },
-      "upside_to_midpoint_pct": -29.53,
+      "upside_to_midpoint_pct": -29.56,
       "verdict": "overvalued"
     },
     {
@@ -4072,29 +4072,29 @@
       "last_close": 139.44,
       "fair_value_range": {
         "low": 116.68,
-        "high": 161.28
+        "high": 161.1
       },
-      "upside_to_midpoint_pct": -0.33,
+      "upside_to_midpoint_pct": -0.39,
       "verdict": "fair"
     },
     {
       "ticker": "IEX",
       "last_close": 230.11,
       "fair_value_range": {
-        "low": 141.94,
+        "low": 141.89,
         "high": 178.31
       },
-      "upside_to_midpoint_pct": -30.41,
+      "upside_to_midpoint_pct": -30.43,
       "verdict": "overvalued"
     },
     {
       "ticker": "J",
       "last_close": 146.11,
       "fair_value_range": {
-        "low": 102.46,
+        "low": 102.49,
         "high": 135.3
       },
-      "upside_to_midpoint_pct": -18.64,
+      "upside_to_midpoint_pct": -18.63,
       "verdict": "overvalued"
     },
     {
@@ -4102,29 +4102,29 @@
       "last_close": 147.37,
       "fair_value_range": {
         "low": 85.95,
-        "high": 108.55
+        "high": 108.11
       },
-      "upside_to_midpoint_pct": -34.01,
+      "upside_to_midpoint_pct": -34.16,
       "verdict": "overvalued"
     },
     {
       "ticker": "WRB",
       "last_close": 73.98,
       "fair_value_range": {
-        "low": 65.03,
+        "low": 65.01,
         "high": 83.32
       },
-      "upside_to_midpoint_pct": 0.26,
+      "upside_to_midpoint_pct": 0.25,
       "verdict": "fair"
     },
     {
       "ticker": "CRL",
       "last_close": 352.73,
       "fair_value_range": {
-        "low": 186.59,
+        "low": 186.15,
         "high": 282.52
       },
-      "upside_to_midpoint_pct": -33.5,
+      "upside_to_midpoint_pct": -33.57,
       "verdict": "overvalued"
     },
     {
@@ -4132,16 +4132,16 @@
       "last_close": 115.46,
       "fair_value_range": {
         "low": 106.17,
-        "high": 157.73
+        "high": 157.25
       },
-      "upside_to_midpoint_pct": 14.28,
+      "upside_to_midpoint_pct": 14.08,
       "verdict": "fair"
     },
     {
       "ticker": "BALL",
       "last_close": 63.98,
       "fair_value_range": {
-        "low": 39.77,
+        "low": 39.76,
         "high": 49.82
       },
       "upside_to_midpoint_pct": -29.99,
@@ -4151,10 +4151,10 @@
       "ticker": "HST",
       "last_close": 24.04,
       "fair_value_range": {
-        "low": 19.85,
+        "low": 19.83,
         "high": 28.63
       },
-      "upside_to_midpoint_pct": 0.83,
+      "upside_to_midpoint_pct": 0.79,
       "verdict": "fair"
     },
     {
@@ -4162,9 +4162,9 @@
       "last_close": 150.71,
       "fair_value_range": {
         "low": 134.31,
-        "high": 235.59
+        "high": 234.81
       },
-      "upside_to_midpoint_pct": 22.72,
+      "upside_to_midpoint_pct": 22.46,
       "verdict": "fair"
     },
     {
@@ -4172,9 +4172,9 @@
       "last_close": 224.59,
       "fair_value_range": {
         "low": 155.04,
-        "high": 198.75
+        "high": 198.24
       },
-      "upside_to_midpoint_pct": -21.24,
+      "upside_to_midpoint_pct": -21.35,
       "verdict": "overvalued"
     },
     {
@@ -4192,9 +4192,9 @@
       "last_close": 30.25,
       "fair_value_range": {
         "low": 27.53,
-        "high": 38.63
+        "high": 38.67
       },
-      "upside_to_midpoint_pct": 9.37,
+      "upside_to_midpoint_pct": 9.43,
       "verdict": "fair"
     },
     {
@@ -4202,29 +4202,29 @@
       "last_close": 275.78,
       "fair_value_range": {
         "low": 184.75,
-        "high": 408.5
+        "high": 408.95
       },
-      "upside_to_midpoint_pct": 7.56,
+      "upside_to_midpoint_pct": 7.64,
       "verdict": "fair"
     },
     {
       "ticker": "CF",
       "last_close": 109.59,
       "fair_value_range": {
-        "low": 102.05,
+        "low": 102.13,
         "high": 145.57
       },
-      "upside_to_midpoint_pct": 12.97,
+      "upside_to_midpoint_pct": 13.01,
       "verdict": "fair"
     },
     {
       "ticker": "GPC",
       "last_close": 118.44,
       "fair_value_range": {
-        "low": 92.73,
+        "low": 92.75,
         "high": 117.78
       },
-      "upside_to_midpoint_pct": -11.13,
+      "upside_to_midpoint_pct": -11.12,
       "verdict": "overvalued"
     },
     {
@@ -4232,9 +4232,9 @@
       "last_close": 18.05,
       "fair_value_range": {
         "low": 18.39,
-        "high": 24.12
+        "high": 24.07
       },
-      "upside_to_midpoint_pct": 17.74,
+      "upside_to_midpoint_pct": 17.62,
       "verdict": "undervalued"
     },
     {
@@ -4242,9 +4242,9 @@
       "last_close": 15.36,
       "fair_value_range": {
         "low": 10.88,
-        "high": 16.13
+        "high": 16.09
       },
-      "upside_to_midpoint_pct": -12.08,
+      "upside_to_midpoint_pct": -12.21,
       "verdict": "fair"
     },
     {
@@ -4252,69 +4252,69 @@
       "last_close": 29.55,
       "fair_value_range": {
         "low": 34.35,
-        "high": 46.32
+        "high": 46.37
       },
-      "upside_to_midpoint_pct": 36.5,
+      "upside_to_midpoint_pct": 36.59,
       "verdict": "undervalued"
     },
     {
       "ticker": "ALLE",
       "last_close": 180.92,
       "fair_value_range": {
-        "low": 127.76,
+        "low": 127.71,
         "high": 168.33
       },
-      "upside_to_midpoint_pct": -18.17,
+      "upside_to_midpoint_pct": -18.19,
       "verdict": "overvalued"
     },
     {
       "ticker": "HAS",
       "last_close": 107.45,
       "fair_value_range": {
-        "low": 69.52,
+        "low": 69.42,
         "high": 92.69
       },
-      "upside_to_midpoint_pct": -24.52,
+      "upside_to_midpoint_pct": -24.57,
       "verdict": "overvalued"
     },
     {
       "ticker": "ZBRA",
       "last_close": 324.69,
       "fair_value_range": {
-        "low": 237.27,
+        "low": 237.89,
         "high": 313.88
       },
-      "upside_to_midpoint_pct": -15.13,
+      "upside_to_midpoint_pct": -15.03,
       "verdict": "overvalued"
     },
     {
       "ticker": "TYL",
       "last_close": 405.11,
       "fair_value_range": {
-        "low": 260.11,
+        "low": 260.94,
         "high": 372.87
       },
-      "upside_to_midpoint_pct": -21.88,
+      "upside_to_midpoint_pct": -21.77,
       "verdict": "overvalued"
     },
     {
       "ticker": "SWK",
       "last_close": 101.32,
       "fair_value_range": {
-        "low": 95.38,
+        "low": 95.35,
         "high": 130.11
       },
-      "upside_to_midpoint_pct": 11.28,
+      "upside_to_midpoint_pct": 11.26,
       "verdict": "fair"
     },
     {
       "ticker": "MAS",
       "last_close": 77.17,
       "fair_value_range": {
-        "low": 61.84,
+        "low": 61.87,
         "high": 86.69
       },
-      "upside_to_midpoint_pct": -3.77,
+      "upside_to_midpoint_pct": -3.74,
       "verdict": "fair"
     },
     {
@@ -4322,19 +4322,19 @@
       "last_close": 27.4,
       "fair_value_range": {
         "low": 50.7,
-        "high": 89.45
+        "high": 89.63
       },
-      "upside_to_midpoint_pct": 155.74,
+      "upside_to_midpoint_pct": 156.06,
       "verdict": "undervalued"
     },
     {
       "ticker": "AIZ",
       "last_close": 303.78,
       "fair_value_range": {
-        "low": 379.3,
+        "low": 378.88,
         "high": 487.68
       },
-      "upside_to_midpoint_pct": 42.7,
+      "upside_to_midpoint_pct": 42.63,
       "verdict": "undervalued"
     },
     {
@@ -4352,29 +4352,29 @@
       "last_close": 27.75,
       "fair_value_range": {
         "low": 22.28,
-        "high": 27.71
+        "high": 27.73
       },
-      "upside_to_midpoint_pct": -9.93,
+      "upside_to_midpoint_pct": -9.89,
       "verdict": "overvalued"
     },
     {
       "ticker": "DOC",
       "last_close": 20.67,
       "fair_value_range": {
-        "low": 15.34,
+        "low": 15.35,
         "high": 22.47
       },
-      "upside_to_midpoint_pct": -8.54,
+      "upside_to_midpoint_pct": -8.5,
       "verdict": "fair"
     },
     {
       "ticker": "RL",
       "last_close": 379.07,
       "fair_value_range": {
-        "low": 328.52,
+        "low": 327.7,
         "high": 413.04
       },
-      "upside_to_midpoint_pct": -2.19,
+      "upside_to_midpoint_pct": -2.29,
       "verdict": "fair"
     },
     {
@@ -4382,9 +4382,9 @@
       "last_close": 121.38,
       "fair_value_range": {
         "low": 97.24,
-        "high": 119.19
+        "high": 119.21
       },
-      "upside_to_midpoint_pct": -10.85,
+      "upside_to_midpoint_pct": -10.84,
       "verdict": "overvalued"
     },
     {
@@ -4392,19 +4392,19 @@
       "last_close": 103.05,
       "fair_value_range": {
         "low": 100.69,
-        "high": 173.38
+        "high": 172.49
       },
-      "upside_to_midpoint_pct": 32.98,
+      "upside_to_midpoint_pct": 32.55,
       "verdict": "fair"
     },
     {
       "ticker": "APA",
       "last_close": 41.57,
       "fair_value_range": {
-        "low": 45.75,
+        "low": 45.72,
         "high": 66.98
       },
-      "upside_to_midpoint_pct": 35.59,
+      "upside_to_midpoint_pct": 35.56,
       "verdict": "undervalued"
     },
     {
@@ -4412,9 +4412,9 @@
       "last_close": 87.41,
       "fair_value_range": {
         "low": 85.25,
-        "high": 128.06
+        "high": 128.02
       },
-      "upside_to_midpoint_pct": 22.02,
+      "upside_to_midpoint_pct": 21.99,
       "verdict": "fair"
     },
     {
@@ -4422,29 +4422,29 @@
       "last_close": 82.39,
       "fair_value_range": {
         "low": 72.69,
-        "high": 101.95
+        "high": 101.82
       },
-      "upside_to_midpoint_pct": 5.99,
+      "upside_to_midpoint_pct": 5.91,
       "verdict": "fair"
     },
     {
       "ticker": "BAX",
       "last_close": 26.4,
       "fair_value_range": {
-        "low": 21.52,
+        "low": 21.58,
         "high": 29.35
       },
-      "upside_to_midpoint_pct": -3.66,
+      "upside_to_midpoint_pct": -3.55,
       "verdict": "fair"
     },
     {
       "ticker": "EG",
       "last_close": 397.74,
       "fair_value_range": {
-        "low": 434.61,
+        "low": 434.63,
         "high": 619.28
       },
-      "upside_to_midpoint_pct": 32.48,
+      "upside_to_midpoint_pct": 32.49,
       "verdict": "undervalued"
     },
     {
@@ -4452,9 +4452,9 @@
       "last_close": 19.21,
       "fair_value_range": {
         "low": 13.04,
-        "high": 17.34
+        "high": 17.35
       },
-      "upside_to_midpoint_pct": -20.94,
+      "upside_to_midpoint_pct": -20.91,
       "verdict": "overvalued"
     },
     {
@@ -4462,29 +4462,29 @@
       "last_close": 625.23,
       "fair_value_range": {
         "low": 654.6,
-        "high": 1001.0
+        "high": 1000.61
       },
-      "upside_to_midpoint_pct": 32.4,
+      "upside_to_midpoint_pct": 32.37,
       "verdict": "undervalued"
     },
     {
       "ticker": "SJM",
       "last_close": 127.74,
       "fair_value_range": {
-        "low": 111.3,
+        "low": 111.36,
         "high": 150.37
       },
-      "upside_to_midpoint_pct": 2.42,
+      "upside_to_midpoint_pct": 2.45,
       "verdict": "fair"
     },
     {
       "ticker": "TKO",
       "last_close": 223.87,
       "fair_value_range": {
-        "low": 122.05,
+        "low": 121.64,
         "high": 185.71
       },
-      "upside_to_midpoint_pct": -31.26,
+      "upside_to_midpoint_pct": -31.35,
       "verdict": "overvalued"
     },
     {
@@ -4492,29 +4492,29 @@
       "last_close": 56.42,
       "fair_value_range": {
         "low": 46.43,
-        "high": 60.43
+        "high": 60.39
       },
-      "upside_to_midpoint_pct": -5.3,
+      "upside_to_midpoint_pct": -5.34,
       "verdict": "fair"
     },
     {
       "ticker": "GNRC",
       "last_close": 225.12,
       "fair_value_range": {
-        "low": 147.69,
+        "low": 147.92,
         "high": 205.62
       },
-      "upside_to_midpoint_pct": -21.53,
+      "upside_to_midpoint_pct": -21.48,
       "verdict": "overvalued"
     },
     {
       "ticker": "AVY",
       "last_close": 173.58,
       "fair_value_range": {
-        "low": 134.74,
+        "low": 134.67,
         "high": 168.04
       },
-      "upside_to_midpoint_pct": -12.78,
+      "upside_to_midpoint_pct": -12.81,
       "verdict": "overvalued"
     },
     {
@@ -4522,39 +4522,39 @@
       "last_close": 31.36,
       "fair_value_range": {
         "low": 25.18,
-        "high": 40.13
+        "high": 40.25
       },
-      "upside_to_midpoint_pct": 4.13,
+      "upside_to_midpoint_pct": 4.31,
       "verdict": "fair"
     },
     {
       "ticker": "SOLV",
       "last_close": 88.77,
       "fair_value_range": {
-        "low": 59.9,
+        "low": 59.82,
         "high": 83.13
       },
-      "upside_to_midpoint_pct": -19.43,
+      "upside_to_midpoint_pct": -19.48,
       "verdict": "overvalued"
     },
     {
       "ticker": "CLX",
       "last_close": 103.7,
       "fair_value_range": {
-        "low": 68.56,
+        "low": 68.84,
         "high": 89.45
       },
-      "upside_to_midpoint_pct": -23.81,
+      "upside_to_midpoint_pct": -23.68,
       "verdict": "overvalued"
     },
     {
       "ticker": "GDDY",
       "last_close": 102.85,
       "fair_value_range": {
-        "low": 107.73,
+        "low": 108.07,
         "high": 164.73
       },
-      "upside_to_midpoint_pct": 32.45,
+      "upside_to_midpoint_pct": 32.62,
       "verdict": "undervalued"
     },
     {
@@ -4562,9 +4562,9 @@
       "last_close": 24.6,
       "fair_value_range": {
         "low": 37.74,
-        "high": 67.84
+        "high": 67.88
       },
-      "upside_to_midpoint_pct": 114.59,
+      "upside_to_midpoint_pct": 114.66,
       "verdict": "undervalued"
     },
     {
@@ -4572,9 +4572,9 @@
       "last_close": 317.3,
       "fair_value_range": {
         "low": 221.63,
-        "high": 298.28
+        "high": 297.19
       },
-      "upside_to_midpoint_pct": -18.07,
+      "upside_to_midpoint_pct": -18.24,
       "verdict": "overvalued"
     },
     {
@@ -4582,19 +4582,19 @@
       "last_close": 46.8,
       "fair_value_range": {
         "low": 49.31,
-        "high": 74.11
+        "high": 74.22
       },
-      "upside_to_midpoint_pct": 31.86,
+      "upside_to_midpoint_pct": 31.98,
       "verdict": "undervalued"
     },
     {
       "ticker": "IVZ",
       "last_close": 28.0,
       "fair_value_range": {
-        "low": 28.53,
+        "low": 28.46,
         "high": 37.36
       },
-      "upside_to_midpoint_pct": 17.66,
+      "upside_to_midpoint_pct": 17.54,
       "verdict": "undervalued"
     },
     {
@@ -4611,10 +4611,10 @@
       "ticker": "DPZ",
       "last_close": 372.15,
       "fair_value_range": {
-        "low": 258.1,
+        "low": 258.22,
         "high": 333.76
       },
-      "upside_to_midpoint_pct": -20.48,
+      "upside_to_midpoint_pct": -20.47,
       "verdict": "overvalued"
     },
     {
@@ -4622,9 +4622,9 @@
       "last_close": 63.32,
       "fair_value_range": {
         "low": 69.34,
-        "high": 96.96
+        "high": 97.28
       },
-      "upside_to_midpoint_pct": 31.32,
+      "upside_to_midpoint_pct": 31.56,
       "verdict": "undervalued"
     },
     {
@@ -4634,7 +4634,7 @@
         "low": 59.67,
         "high": 74.57
       },
-      "upside_to_midpoint_pct": -7.99,
+      "upside_to_midpoint_pct": -8.0,
       "verdict": "fair"
     },
     {
@@ -4642,9 +4642,9 @@
       "last_close": 4828.59,
       "fair_value_range": {
         "low": 3947.17,
-        "high": 5416.59
+        "high": 5420.24
       },
-      "upside_to_midpoint_pct": -3.04,
+      "upside_to_midpoint_pct": -3.0,
       "verdict": "fair"
     },
     {
@@ -4652,9 +4652,9 @@
       "last_close": 47.51,
       "fair_value_range": {
         "low": 42.4,
-        "high": 53.53
+        "high": 53.54
       },
-      "upside_to_midpoint_pct": 0.95,
+      "upside_to_midpoint_pct": 0.96,
       "verdict": "fair"
     },
     {
@@ -4662,9 +4662,9 @@
       "last_close": 59.14,
       "fair_value_range": {
         "low": 47.52,
-        "high": 65.0
+        "high": 64.93
       },
-      "upside_to_midpoint_pct": -4.87,
+      "upside_to_midpoint_pct": -4.94,
       "verdict": "fair"
     },
     {
@@ -4672,9 +4672,9 @@
       "last_close": 38.3,
       "fair_value_range": {
         "low": 20.28,
-        "high": 31.18
+        "high": 31.13
       },
-      "upside_to_midpoint_pct": -32.82,
+      "upside_to_midpoint_pct": -32.88,
       "verdict": "overvalued"
     },
     {
@@ -4682,29 +4682,29 @@
       "last_close": 352.25,
       "fair_value_range": {
         "low": 251.18,
-        "high": 350.44
+        "high": 350.99
       },
-      "upside_to_midpoint_pct": -14.6,
+      "upside_to_midpoint_pct": -14.52,
       "verdict": "overvalued"
     },
     {
       "ticker": "FDS",
       "last_close": 303.12,
       "fair_value_range": {
-        "low": 238.76,
+        "low": 239.55,
         "high": 317.23
       },
-      "upside_to_midpoint_pct": -8.29,
+      "upside_to_midpoint_pct": -8.16,
       "verdict": "fair"
     },
     {
       "ticker": "UDR",
       "last_close": 37.97,
       "fair_value_range": {
-        "low": 25.59,
+        "low": 25.61,
         "high": 35.15
       },
-      "upside_to_midpoint_pct": -20.01,
+      "upside_to_midpoint_pct": -19.99,
       "verdict": "overvalued"
     },
     {
@@ -4712,19 +4712,19 @@
       "last_close": 171.26,
       "fair_value_range": {
         "low": 169.38,
-        "high": 256.43
+        "high": 257.41
       },
-      "upside_to_midpoint_pct": 24.32,
+      "upside_to_midpoint_pct": 24.6,
       "verdict": "fair"
     },
     {
       "ticker": "JKHY",
       "last_close": 155.95,
       "fair_value_range": {
-        "low": 107.87,
+        "low": 107.65,
         "high": 145.5
       },
-      "upside_to_midpoint_pct": -18.77,
+      "upside_to_midpoint_pct": -18.84,
       "verdict": "overvalued"
     },
     {
@@ -4732,9 +4732,9 @@
       "last_close": 141.79,
       "fair_value_range": {
         "low": 174.37,
-        "high": 232.91
+        "high": 232.73
       },
-      "upside_to_midpoint_pct": 43.62,
+      "upside_to_midpoint_pct": 43.56,
       "verdict": "undervalued"
     },
     {
@@ -4742,9 +4742,9 @@
       "last_close": 65.78,
       "fair_value_range": {
         "low": 52.14,
-        "high": 79.1
+        "high": 79.06
       },
-      "upside_to_midpoint_pct": -0.24,
+      "upside_to_midpoint_pct": -0.27,
       "verdict": "fair"
     },
     {
@@ -4752,9 +4752,9 @@
       "last_close": 75.37,
       "fair_value_range": {
         "low": 70.81,
-        "high": 107.3
+        "high": 107.42
       },
-      "upside_to_midpoint_pct": 18.15,
+      "upside_to_midpoint_pct": 18.23,
       "verdict": "fair"
     },
     {
@@ -4762,7 +4762,7 @@
       "last_close": 63.24,
       "fair_value_range": {
         "low": 59.94,
-        "high": 74.94
+        "high": 74.95
       },
       "upside_to_midpoint_pct": 6.65,
       "verdict": "fair"
@@ -4772,9 +4772,9 @@
       "last_close": 100.18,
       "fair_value_range": {
         "low": 48.27,
-        "high": 77.35
+        "high": 77.32
       },
-      "upside_to_midpoint_pct": -37.31,
+      "upside_to_midpoint_pct": -37.32,
       "verdict": "overvalued"
     },
     {
@@ -4782,19 +4782,19 @@
       "last_close": 82.54,
       "fair_value_range": {
         "low": 88.51,
-        "high": 127.21
+        "high": 126.49
       },
-      "upside_to_midpoint_pct": 30.67,
+      "upside_to_midpoint_pct": 30.24,
       "verdict": "undervalued"
     },
     {
       "ticker": "UHS",
       "last_close": 195.48,
       "fair_value_range": {
-        "low": 191.24,
+        "low": 190.89,
         "high": 290.9
       },
-      "upside_to_midpoint_pct": 23.32,
+      "upside_to_midpoint_pct": 23.23,
       "verdict": "fair"
     },
     {
@@ -4802,9 +4802,9 @@
       "last_close": 141.85,
       "fair_value_range": {
         "low": 99.48,
-        "high": 131.89
+        "high": 132.03
       },
-      "upside_to_midpoint_pct": -18.44,
+      "upside_to_midpoint_pct": -18.4,
       "verdict": "overvalued"
     },
     {
@@ -4812,9 +4812,9 @@
       "last_close": 146.45,
       "fair_value_range": {
         "low": 127.05,
-        "high": 177.07
+        "high": 177.13
       },
-      "upside_to_midpoint_pct": 3.83,
+      "upside_to_midpoint_pct": 3.85,
       "verdict": "fair"
     },
     {
@@ -4822,9 +4822,9 @@
       "last_close": 26.66,
       "fair_value_range": {
         "low": 24.06,
-        "high": 30.63
+        "high": 30.64
       },
-      "upside_to_midpoint_pct": 2.57,
+      "upside_to_midpoint_pct": 2.6,
       "verdict": "fair"
     },
     {
@@ -4832,29 +4832,29 @@
       "last_close": 95.47,
       "fair_value_range": {
         "low": 92.72,
-        "high": 134.42
+        "high": 134.59
       },
-      "upside_to_midpoint_pct": 18.96,
+      "upside_to_midpoint_pct": 19.05,
       "verdict": "fair"
     },
     {
       "ticker": "BEN",
       "last_close": 31.24,
       "fair_value_range": {
-        "low": 28.58,
+        "low": 28.55,
         "high": 38.08
       },
-      "upside_to_midpoint_pct": 6.68,
+      "upside_to_midpoint_pct": 6.64,
       "verdict": "fair"
     },
     {
       "ticker": "FOX",
       "last_close": 65.04,
       "fair_value_range": {
-        "low": 59.8,
+        "low": 59.65,
         "high": 75.53
       },
-      "upside_to_midpoint_pct": 4.04,
+      "upside_to_midpoint_pct": 3.92,
       "verdict": "fair"
     },
     {
@@ -4862,19 +4862,19 @@
       "last_close": 35.21,
       "fair_value_range": {
         "low": 32.51,
-        "high": 47.88
+        "high": 47.72
       },
-      "upside_to_midpoint_pct": 14.16,
+      "upside_to_midpoint_pct": 13.93,
       "verdict": "fair"
     },
     {
       "ticker": "FRT",
       "last_close": 109.49,
       "fair_value_range": {
-        "low": 82.65,
+        "low": 82.6,
         "high": 99.37
       },
-      "upside_to_midpoint_pct": -16.88,
+      "upside_to_midpoint_pct": -16.9,
       "verdict": "overvalued"
     },
     {
@@ -4882,19 +4882,19 @@
       "last_close": 18.48,
       "fair_value_range": {
         "low": 15.65,
-        "high": 21.22
+        "high": 21.19
       },
-      "upside_to_midpoint_pct": -0.24,
+      "upside_to_midpoint_pct": -0.31,
       "verdict": "fair"
     },
     {
       "ticker": "HSIC",
       "last_close": 85.94,
       "fair_value_range": {
-        "low": 69.14,
+        "low": 69.06,
         "high": 88.13
       },
-      "upside_to_midpoint_pct": -8.5,
+      "upside_to_midpoint_pct": -8.54,
       "verdict": "fair"
     },
     {
@@ -4902,29 +4902,29 @@
       "last_close": 37.31,
       "fair_value_range": {
         "low": 57.24,
-        "high": 92.81
+        "high": 92.79
       },
-      "upside_to_midpoint_pct": 101.1,
+      "upside_to_midpoint_pct": 101.06,
       "verdict": "undervalued"
     },
     {
       "ticker": "AOS",
       "last_close": 61.24,
       "fair_value_range": {
-        "low": 46.79,
+        "low": 46.8,
         "high": 61.38
       },
-      "upside_to_midpoint_pct": -11.68,
+      "upside_to_midpoint_pct": -11.67,
       "verdict": "fair"
     },
     {
       "ticker": "ERIE",
       "last_close": 250.84,
       "fair_value_range": {
-        "low": 157.9,
+        "low": 158.48,
         "high": 216.31
       },
-      "upside_to_midpoint_pct": -25.41,
+      "upside_to_midpoint_pct": -25.29,
       "verdict": "overvalued"
     },
     {
@@ -4932,9 +4932,9 @@
       "last_close": 32.87,
       "fair_value_range": {
         "low": 29.29,
-        "high": 40.43
+        "high": 40.4
       },
-      "upside_to_midpoint_pct": 6.04,
+      "upside_to_midpoint_pct": 6.0,
       "verdict": "fair"
     },
     {
@@ -4942,9 +4942,9 @@
       "last_close": 78.89,
       "fair_value_range": {
         "low": 60.46,
-        "high": 83.29
+        "high": 83.07
       },
-      "upside_to_midpoint_pct": -8.9,
+      "upside_to_midpoint_pct": -9.03,
       "verdict": "fair"
     },
     {
@@ -4952,9 +4952,9 @@
       "last_close": 163.18,
       "fair_value_range": {
         "low": 159.12,
-        "high": 255.58
+        "high": 255.87
       },
-      "upside_to_midpoint_pct": 27.07,
+      "upside_to_midpoint_pct": 27.15,
       "verdict": "fair"
     },
     {
@@ -4962,19 +4962,19 @@
       "last_close": 18.5,
       "fair_value_range": {
         "low": 17.15,
-        "high": 23.07
+        "high": 23.09
       },
-      "upside_to_midpoint_pct": 8.71,
+      "upside_to_midpoint_pct": 8.76,
       "verdict": "fair"
     },
     {
       "ticker": "BF-B",
       "last_close": 27.35,
       "fair_value_range": {
-        "low": 23.94,
+        "low": 23.98,
         "high": 29.72
       },
-      "upside_to_midpoint_pct": -1.9,
+      "upside_to_midpoint_pct": -1.83,
       "verdict": "fair"
     },
     {
@@ -4982,9 +4982,9 @@
       "last_close": 8.48,
       "fair_value_range": {
         "low": 11.74,
-        "high": 18.06
+        "high": 18.07
       },
-      "upside_to_midpoint_pct": 75.71,
+      "upside_to_midpoint_pct": 75.73,
       "verdict": "undervalued"
     },
     {
@@ -4992,9 +4992,9 @@
       "last_close": 30.14,
       "fair_value_range": {
         "low": 32.22,
-        "high": 42.36
+        "high": 42.37
       },
-      "upside_to_midpoint_pct": 23.73,
+      "upside_to_midpoint_pct": 23.75,
       "verdict": "undervalued"
     }
   ]

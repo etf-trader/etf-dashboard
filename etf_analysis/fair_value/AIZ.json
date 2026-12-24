@@ -1,13 +1,13 @@
 {
   "ticker": "AIZ",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 303.78,
   "fair_value_range": {
-    "low": 379.3,
+    "low": 378.88,
     "high": 487.68
   },
-  "midpoint": 433.49,
-  "upside_to_midpoint_pct": 42.7,
+  "midpoint": 433.28,
+  "upside_to_midpoint_pct": 42.63,
   "verdict": "undervalued",
   "rsi_note": "RSI 38.7 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 328.9139
     },
     "ma_band": {
-      "low": 257.14,
+      "low": 254.56,
       "high": 321.45
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "INTC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 58.0,
   "fair_value_range": {
     "low": 26.88,
-    "high": 55.53
+    "high": 55.45
   },
-  "midpoint": 41.21,
-  "upside_to_midpoint_pct": -28.95,
+  "midpoint": 41.17,
+  "upside_to_midpoint_pct": -29.02,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.6 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 44.45,
-      "high": 100.65
+      "high": 100.16
     },
     "52w_range": {
       "low": 36.16,

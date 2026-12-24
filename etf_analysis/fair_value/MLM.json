@@ -1,13 +1,13 @@
 {
   "ticker": "MLM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 563.74,
   "fair_value_range": {
     "low": 356.3,
-    "high": 513.34
+    "high": 512.63
   },
-  "midpoint": 434.82,
-  "upside_to_midpoint_pct": -22.87,
+  "midpoint": 434.46,
+  "upside_to_midpoint_pct": -22.93,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.0 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 506.04,
-      "high": 578.36
+      "high": 573.9
     },
     "52w_range": {
       "low": 470.37,

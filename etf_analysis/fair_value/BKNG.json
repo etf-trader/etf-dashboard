@@ -1,13 +1,13 @@
 {
   "ticker": "BKNG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 151.22,
   "fair_value_range": {
     "low": 136.21,
-    "high": 190.3
+    "high": 190.11
   },
-  "midpoint": 163.25,
-  "upside_to_midpoint_pct": 7.96,
+  "midpoint": 163.16,
+  "upside_to_midpoint_pct": 7.89,
   "verdict": "fair",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 149.14,
-      "high": 177.64
+      "high": 176.63
     },
     "52w_range": {
       "low": 144.51,

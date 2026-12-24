@@ -1,13 +1,13 @@
 {
   "ticker": "ALB",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 82.54,
   "fair_value_range": {
     "low": 88.51,
-    "high": 127.21
+    "high": 126.49
   },
-  "midpoint": 107.86,
-  "upside_to_midpoint_pct": 30.67,
+  "midpoint": 107.5,
+  "upside_to_midpoint_pct": 30.24,
   "verdict": "undervalued",
   "rsi_note": "RSI 44.3 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 80.62,
-      "high": 127.89
+      "high": 123.45
     },
     "52w_range": {
       "low": 76.39,

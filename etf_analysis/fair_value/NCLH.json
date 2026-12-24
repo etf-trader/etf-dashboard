@@ -1,13 +1,13 @@
 {
   "ticker": "NCLH",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 18.48,
   "fair_value_range": {
     "low": 15.65,
-    "high": 21.22
+    "high": 21.19
   },
-  "midpoint": 18.44,
-  "upside_to_midpoint_pct": -0.24,
+  "midpoint": 18.42,
+  "upside_to_midpoint_pct": -0.31,
   "verdict": "fair",
   "rsi_note": "RSI 45.2 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 16.24,
-      "high": 19.78
+      "high": 19.66
     },
     "52w_range": {
       "low": 14.12,

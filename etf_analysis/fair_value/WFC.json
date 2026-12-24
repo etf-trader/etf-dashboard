@@ -1,13 +1,13 @@
 {
   "ticker": "WFC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 79.41,
   "fair_value_range": {
     "low": 77.32,
-    "high": 96.14
+    "high": 95.88
   },
-  "midpoint": 86.73,
-  "upside_to_midpoint_pct": 9.22,
+  "midpoint": 86.6,
+  "upside_to_midpoint_pct": 9.06,
   "verdict": "fair",
   "rsi_note": "RSI 44.2 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 77.57,
-      "high": 86.18
+      "high": 84.95
     },
     "52w_range": {
       "low": 72.57,

@@ -1,13 +1,13 @@
 {
   "ticker": "DOW",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 25.73,
   "fair_value_range": {
     "low": 21.7,
-    "high": 27.63
+    "high": 27.67
   },
-  "midpoint": 24.66,
-  "upside_to_midpoint_pct": -4.15,
+  "midpoint": 24.68,
+  "upside_to_midpoint_pct": -4.07,
   "verdict": "fair",
   "rsi_note": "RSI 21.0 — 단기 과매도권",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 26.14,
-      "high": 31.99
+      "high": 32.27
     },
     "52w_range": {
       "low": 22.04,

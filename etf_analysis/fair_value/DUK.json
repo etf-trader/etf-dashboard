@@ -1,9 +1,9 @@
 {
   "ticker": "DUK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 127.59,
   "fair_value_range": {
-    "low": 103.32,
+    "low": 103.33,
     "high": 120.47
   },
   "midpoint": 111.9,
@@ -28,7 +28,7 @@
       "high": 134.3491
     },
     "ma_band": {
-      "low": 116.91,
+      "low": 116.95,
       "high": 132.14
     },
     "52w_range": {

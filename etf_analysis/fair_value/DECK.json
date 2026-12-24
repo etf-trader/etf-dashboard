@@ -1,13 +1,13 @@
 {
   "ticker": "DECK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 75.37,
   "fair_value_range": {
     "low": 70.81,
-    "high": 107.3
+    "high": 107.42
   },
-  "midpoint": 89.05,
-  "upside_to_midpoint_pct": 18.15,
+  "midpoint": 89.11,
+  "upside_to_midpoint_pct": 18.23,
   "verdict": "fair",
   "rsi_note": "RSI 35.6 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 76.17,
-      "high": 94.92
+      "high": 95.68
     },
     "52w_range": {
       "low": 73.0,

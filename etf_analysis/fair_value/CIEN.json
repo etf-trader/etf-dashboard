@@ -1,13 +1,13 @@
 {
   "ticker": "CIEN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 274.38,
   "fair_value_range": {
     "low": 172.57,
-    "high": 260.71
+    "high": 259.52
   },
-  "midpoint": 216.64,
-  "upside_to_midpoint_pct": -21.04,
+  "midpoint": 216.05,
+  "upside_to_midpoint_pct": -21.26,
   "verdict": "overvalued",
   "rsi_note": "RSI 44.1 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 311.3282
     },
     "ma_band": {
-      "low": 234.68,
-      "high": 403.32
+      "low": 234.67,
+      "high": 394.73
     },
     "52w_range": {
       "low": 225.21,

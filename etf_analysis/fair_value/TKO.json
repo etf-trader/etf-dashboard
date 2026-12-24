@@ -1,13 +1,13 @@
 {
   "ticker": "TKO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 223.87,
   "fair_value_range": {
-    "low": 122.05,
+    "low": 121.64,
     "high": 185.71
   },
-  "midpoint": 153.88,
-  "upside_to_midpoint_pct": -31.26,
+  "midpoint": 153.68,
+  "upside_to_midpoint_pct": -31.35,
   "verdict": "overvalued",
   "rsi_note": "RSI 69.7 — 중립",
   "methods": {
@@ -36,7 +36,7 @@
       "high": 229.8202
     },
     "ma_band": {
-      "low": 178.29,
+      "low": 174.97,
       "high": 215.85
     },
     "52w_range": {

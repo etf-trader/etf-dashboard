@@ -1,13 +1,13 @@
 {
   "ticker": "UDR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 37.97,
   "fair_value_range": {
-    "low": 25.59,
+    "low": 25.61,
     "high": 35.15
   },
-  "midpoint": 30.37,
-  "upside_to_midpoint_pct": -20.01,
+  "midpoint": 30.38,
+  "upside_to_midpoint_pct": -19.99,
   "verdict": "overvalued",
   "rsi_note": "RSI 65.3 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 37.7849
     },
     "ma_band": {
-      "low": 34.54,
+      "low": 34.64,
       "high": 37.6
     },
     "52w_range": {

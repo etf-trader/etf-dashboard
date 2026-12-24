@@ -1,13 +1,13 @@
 {
   "ticker": "EMR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 164.4,
   "fair_value_range": {
-    "low": 108.92,
+    "low": 108.83,
     "high": 134.27
   },
-  "midpoint": 121.6,
-  "upside_to_midpoint_pct": -26.04,
+  "midpoint": 121.55,
+  "upside_to_midpoint_pct": -26.06,
   "verdict": "overvalued",
   "rsi_note": "RSI 43.3 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 172.0706
     },
     "ma_band": {
-      "low": 147.49,
+      "low": 146.82,
       "high": 164.86
     },
     "52w_range": {

@@ -1,9 +1,9 @@
 {
   "ticker": "VLTO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 116.32,
   "fair_value_range": {
-    "low": 71.01,
+    "low": 71.0,
     "high": 94.45
   },
   "midpoint": 82.73,
@@ -28,7 +28,7 @@
       "high": 121.683
     },
     "ma_band": {
-      "low": 93.26,
+      "low": 93.19,
       "high": 121.91
     },
     "52w_range": {

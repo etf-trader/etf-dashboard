@@ -1,13 +1,13 @@
 {
   "ticker": "EXC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 43.69,
   "fair_value_range": {
     "low": 37.93,
     "high": 46.45
   },
   "midpoint": 42.19,
-  "upside_to_midpoint_pct": -3.42,
+  "upside_to_midpoint_pct": -3.43,
   "verdict": "fair",
   "rsi_note": "RSI 24.9 — 단기 과매도권",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 47.0575
     },
     "ma_band": {
-      "low": 42.29,
+      "low": 42.28,
       "high": 46.07
     },
     "52w_range": {

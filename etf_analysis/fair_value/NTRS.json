@@ -1,13 +1,13 @@
 {
   "ticker": "NTRS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 155.74,
   "fair_value_range": {
-    "low": 141.88,
-    "high": 169.34
+    "low": 141.64,
+    "high": 169.24
   },
-  "midpoint": 155.61,
-  "upside_to_midpoint_pct": -0.08,
+  "midpoint": 155.44,
+  "upside_to_midpoint_pct": -0.19,
   "verdict": "fair",
   "rsi_note": "RSI 30.1 — 중립",
   "methods": {
@@ -24,8 +24,8 @@
       "high": 176.1096
     },
     "ma_band": {
-      "low": 157.96,
-      "high": 172.2
+      "low": 156.81,
+      "high": 171.75
     },
     "52w_range": {
       "low": 132.93,

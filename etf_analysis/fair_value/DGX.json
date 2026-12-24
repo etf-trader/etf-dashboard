@@ -1,12 +1,12 @@
 {
   "ticker": "DGX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 270.49,
   "fair_value_range": {
-    "low": 170.54,
+    "low": 170.53,
     "high": 226.6
   },
-  "midpoint": 198.57,
+  "midpoint": 198.56,
   "upside_to_midpoint_pct": -26.59,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.5 — 중립",
@@ -28,7 +28,7 @@
       "high": 274.1212
     },
     "ma_band": {
-      "low": 215.38,
+      "low": 215.34,
       "high": 272.78
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "SNPS",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 422.41,
   "fair_value_range": {
     "low": 339.34,
-    "high": 431.69
+    "high": 431.82
   },
-  "midpoint": 385.52,
-  "upside_to_midpoint_pct": -8.73,
+  "midpoint": 385.58,
+  "upside_to_midpoint_pct": -8.72,
   "verdict": "fair",
   "rsi_note": "RSI 49.2 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 413.41,
-      "high": 472.17
+      "high": 473.06
     },
     "52w_range": {
       "low": 367.7,

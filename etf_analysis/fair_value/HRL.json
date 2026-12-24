@@ -1,13 +1,13 @@
 {
   "ticker": "HRL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 18.5,
   "fair_value_range": {
     "low": 17.15,
-    "high": 23.07
+    "high": 23.09
   },
-  "midpoint": 20.11,
-  "upside_to_midpoint_pct": 8.71,
+  "midpoint": 20.12,
+  "upside_to_midpoint_pct": 8.76,
   "verdict": "fair",
   "rsi_note": "RSI 38.1 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 18.91,
-      "high": 23.27
+      "high": 23.4
     },
     "52w_range": {
       "low": 18.2,

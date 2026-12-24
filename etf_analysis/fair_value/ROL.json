@@ -1,13 +1,13 @@
 {
   "ticker": "ROL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 38.3,
   "fair_value_range": {
     "low": 20.28,
-    "high": 31.18
+    "high": 31.13
   },
-  "midpoint": 25.73,
-  "upside_to_midpoint_pct": -32.82,
+  "midpoint": 25.71,
+  "upside_to_midpoint_pct": -32.88,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.5 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 34.01,
-      "high": 44.5
+      "high": 44.14
     },
     "52w_range": {
       "low": 29.54,

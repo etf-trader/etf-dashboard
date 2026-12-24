@@ -1,12 +1,12 @@
 {
   "ticker": "CVX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 208.5,
   "fair_value_range": {
-    "low": 161.03,
+    "low": 161.02,
     "high": 201.8
   },
-  "midpoint": 181.42,
+  "midpoint": 181.41,
   "upside_to_midpoint_pct": -12.99,
   "verdict": "overvalued",
   "rsi_note": "RSI 45.1 — 중립",
@@ -32,7 +32,7 @@
       "high": 222.0267
     },
     "ma_band": {
-      "low": 186.42,
+      "low": 186.31,
       "high": 217.91
     },
     "52w_range": {

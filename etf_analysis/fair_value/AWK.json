@@ -1,13 +1,13 @@
 {
   "ticker": "AWK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 152.28,
   "fair_value_range": {
-    "low": 102.38,
+    "low": 102.44,
     "high": 132.8
   },
-  "midpoint": 117.59,
-  "upside_to_midpoint_pct": -22.78,
+  "midpoint": 117.62,
+  "upside_to_midpoint_pct": -22.76,
   "verdict": "overvalued",
   "rsi_note": "RSI 41.8 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 159.8563
     },
     "ma_band": {
-      "low": 127.67,
+      "low": 127.99,
       "high": 159.01
     },
     "52w_range": {

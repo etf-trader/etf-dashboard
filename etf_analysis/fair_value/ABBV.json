@@ -1,13 +1,13 @@
 {
   "ticker": "ABBV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 290.74,
   "fair_value_range": {
-    "low": 195.36,
+    "low": 195.08,
     "high": 245.37
   },
-  "midpoint": 220.37,
-  "upside_to_midpoint_pct": -24.2,
+  "midpoint": 220.23,
+  "upside_to_midpoint_pct": -24.25,
   "verdict": "overvalued",
   "rsi_note": "RSI 58.4 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 295.4276
     },
     "ma_band": {
-      "low": 248.9,
+      "low": 247.16,
       "high": 293.97
     },
     "52w_range": {

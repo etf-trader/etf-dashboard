@@ -1,13 +1,13 @@
 {
   "ticker": "ISRG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 436.0,
   "fair_value_range": {
     "low": 236.07,
-    "high": 344.26
+    "high": 343.54
   },
-  "midpoint": 290.16,
-  "upside_to_midpoint_pct": -33.45,
+  "midpoint": 289.8,
+  "upside_to_midpoint_pct": -33.53,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.1 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 402.68,
-      "high": 452.51
+      "high": 447.34
     },
     "52w_range": {
       "low": 332.02,

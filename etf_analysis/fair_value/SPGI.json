@@ -1,13 +1,13 @@
 {
   "ticker": "SPGI",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 468.76,
   "fair_value_range": {
-    "low": 298.21,
+    "low": 297.95,
     "high": 424.7
   },
-  "midpoint": 361.46,
-  "upside_to_midpoint_pct": -22.89,
+  "midpoint": 361.32,
+  "upside_to_midpoint_pct": -22.92,
   "verdict": "overvalued",
   "rsi_note": "RSI 54.5 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 481.5927
     },
     "ma_band": {
-      "low": 410.93,
+      "low": 409.29,
       "high": 479.26
     },
     "52w_range": {

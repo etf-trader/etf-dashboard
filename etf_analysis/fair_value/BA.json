@@ -1,13 +1,13 @@
 {
   "ticker": "BA",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 161.19,
   "fair_value_range": {
     "low": 85.62,
-    "high": 147.07
+    "high": 146.88
   },
-  "midpoint": 116.35,
-  "upside_to_midpoint_pct": -27.82,
+  "midpoint": 116.25,
+  "upside_to_midpoint_pct": -27.88,
   "verdict": "overvalued",
   "rsi_note": "RSI 33.9 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 157.54,
-      "high": 209.51
+      "high": 208.29
     },
     "52w_range": {
       "low": 150.17,

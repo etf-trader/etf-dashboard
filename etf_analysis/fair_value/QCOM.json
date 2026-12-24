@@ -1,13 +1,13 @@
 {
   "ticker": "QCOM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 164.19,
   "fair_value_range": {
     "low": 121.95,
-    "high": 165.29
+    "high": 165.14
   },
-  "midpoint": 143.62,
-  "upside_to_midpoint_pct": -12.53,
+  "midpoint": 143.54,
+  "upside_to_midpoint_pct": -12.57,
   "verdict": "fair",
   "rsi_note": "RSI 46.7 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 156.59,
-      "high": 179.38
+      "high": 178.41
     },
     "52w_range": {
       "low": 122.27,

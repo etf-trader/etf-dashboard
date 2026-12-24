@@ -1,13 +1,13 @@
 {
   "ticker": "WM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 238.9,
   "fair_value_range": {
-    "low": 134.01,
+    "low": 133.97,
     "high": 174.74
   },
-  "midpoint": 154.38,
-  "upside_to_midpoint_pct": -35.38,
+  "midpoint": 154.35,
+  "upside_to_midpoint_pct": -35.39,
   "verdict": "overvalued",
   "rsi_note": "RSI 44.6 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 248.3806
     },
     "ma_band": {
-      "low": 213.87,
+      "low": 213.53,
       "high": 248.36
     },
     "52w_range": {

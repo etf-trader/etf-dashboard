@@ -1,13 +1,13 @@
 {
   "ticker": "LUV",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 43.01,
   "fair_value_range": {
-    "low": 38.08,
+    "low": 37.93,
     "high": 60.69
   },
-  "midpoint": 49.38,
-  "upside_to_midpoint_pct": 14.81,
+  "midpoint": 49.31,
+  "upside_to_midpoint_pct": 14.64,
   "verdict": "fair",
   "rsi_note": "RSI 37.3 — 중립",
   "methods": {
@@ -24,7 +24,7 @@
       "high": 48.307
     },
     "ma_band": {
-      "low": 40.63,
+      "low": 39.94,
       "high": 45.69
     },
     "52w_range": {

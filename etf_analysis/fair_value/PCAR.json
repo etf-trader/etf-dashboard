@@ -1,13 +1,13 @@
 {
   "ticker": "PCAR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 106.28,
   "fair_value_range": {
     "low": 89.28,
-    "high": 115.07
+    "high": 114.93
   },
-  "midpoint": 102.18,
-  "upside_to_midpoint_pct": -3.86,
+  "midpoint": 102.11,
+  "upside_to_midpoint_pct": -3.93,
   "verdict": "fair",
   "rsi_note": "RSI 36.2 — 중립",
   "methods": {
@@ -32,8 +32,8 @@
       "high": 112.2761
     },
     "ma_band": {
-      "low": 103.3,
-      "high": 114.76
+      "low": 103.29,
+      "high": 113.75
     },
     "52w_range": {
       "low": 99.8,

@@ -1,13 +1,13 @@
 {
   "ticker": "ALL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 260.9,
   "fair_value_range": {
-    "low": 289.79,
+    "low": 289.66,
     "high": 386.99
   },
-  "midpoint": 338.39,
-  "upside_to_midpoint_pct": 29.7,
+  "midpoint": 338.33,
+  "upside_to_midpoint_pct": 29.68,
   "verdict": "undervalued",
   "rsi_note": "RSI 47.8 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 276.0051
     },
     "ma_band": {
-      "low": 226.23,
+      "low": 225.43,
       "high": 271.39
     },
     "52w_range": {

@@ -1,13 +1,13 @@
 {
   "ticker": "AMAT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 302.12,
   "fair_value_range": {
     "low": 193.94,
-    "high": 316.76
+    "high": 316.02
   },
-  "midpoint": 255.35,
-  "upside_to_midpoint_pct": -15.48,
+  "midpoint": 254.98,
+  "upside_to_midpoint_pct": -15.6,
   "verdict": "fair",
   "rsi_note": "RSI 38.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 284.2,
-      "high": 476.21
+      "high": 471.6
     },
     "52w_range": {
       "low": 255.69,

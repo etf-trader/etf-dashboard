@@ -1,13 +1,13 @@
 {
   "ticker": "TEL",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 218.13,
   "fair_value_range": {
-    "low": 164.43,
-    "high": 202.66
+    "low": 164.1,
+    "high": 202.57
   },
-  "midpoint": 183.54,
-  "upside_to_midpoint_pct": -15.86,
+  "midpoint": 183.34,
+  "upside_to_midpoint_pct": -15.95,
   "verdict": "overvalued",
   "rsi_note": "RSI 51.7 — 중립",
   "methods": {
@@ -28,8 +28,8 @@
       "high": 224.1734
     },
     "ma_band": {
-      "low": 206.33,
-      "high": 217.75
+      "low": 204.3,
+      "high": 217.21
     },
     "52w_range": {
       "low": 193.61,

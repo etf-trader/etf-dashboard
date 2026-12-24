@@ -1,13 +1,13 @@
 {
   "ticker": "LEN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 63.32,
   "fair_value_range": {
     "low": 69.34,
-    "high": 96.96
+    "high": 97.28
   },
-  "midpoint": 83.15,
-  "upside_to_midpoint_pct": 31.32,
+  "midpoint": 83.31,
+  "upside_to_midpoint_pct": 31.56,
   "verdict": "undervalued",
   "rsi_note": "RSI 17.7 — 단기 과매도권",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 70.63,
-      "high": 92.2
+      "high": 93.67
     },
     "52w_range": {
       "low": 62.76,

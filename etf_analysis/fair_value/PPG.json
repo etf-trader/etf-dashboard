@@ -1,13 +1,13 @@
 {
   "ticker": "PPG",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 116.04,
   "fair_value_range": {
-    "low": 83.97,
+    "low": 84.0,
     "high": 105.24
   },
-  "midpoint": 94.6,
-  "upside_to_midpoint_pct": -18.48,
+  "midpoint": 94.62,
+  "upside_to_midpoint_pct": -18.46,
   "verdict": "overvalued",
   "rsi_note": "RSI 31.7 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 128.9769
     },
     "ma_band": {
-      "low": 105.21,
+      "low": 105.44,
       "high": 125.16
     },
     "52w_range": {

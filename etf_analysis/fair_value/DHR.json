@@ -1,13 +1,13 @@
 {
   "ticker": "DHR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 236.64,
   "fair_value_range": {
-    "low": 146.01,
+    "low": 145.77,
     "high": 194.39
   },
-  "midpoint": 170.2,
-  "upside_to_midpoint_pct": -28.08,
+  "midpoint": 170.08,
+  "upside_to_midpoint_pct": -28.13,
   "verdict": "overvalued",
   "rsi_note": "RSI 59.9 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 240.1226
     },
     "ma_band": {
-      "low": 208.55,
+      "low": 207.04,
       "high": 233.53
     },
     "52w_range": {

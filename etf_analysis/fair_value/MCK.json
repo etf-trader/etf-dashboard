@@ -1,13 +1,13 @@
 {
   "ticker": "MCK",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 1086.48,
   "fair_value_range": {
-    "low": 878.49,
+    "low": 877.08,
     "high": 1177.66
   },
-  "midpoint": 1028.08,
-  "upside_to_midpoint_pct": -5.38,
+  "midpoint": 1027.37,
+  "upside_to_midpoint_pct": -5.44,
   "verdict": "fair",
   "rsi_note": "RSI 60.2 — 중립",
   "methods": {
@@ -24,7 +24,7 @@
       "high": 1098.2939
     },
     "ma_band": {
-      "low": 867.99,
+      "low": 860.63,
       "high": 1094.93
     },
     "52w_range": {

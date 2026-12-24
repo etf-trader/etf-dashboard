@@ -1,12 +1,12 @@
 {
   "ticker": "NTAP",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 202.83,
   "fair_value_range": {
-    "low": 119.32,
+    "low": 119.33,
     "high": 167.38
   },
-  "midpoint": 143.35,
+  "midpoint": 143.36,
   "upside_to_midpoint_pct": -29.32,
   "verdict": "overvalued",
   "rsi_note": "RSI 70.8 — 단기 과매수권",
@@ -28,7 +28,7 @@
       "high": 203.7333
     },
     "ma_band": {
-      "low": 144.67,
+      "low": 144.73,
       "high": 208.97
     },
     "52w_range": {

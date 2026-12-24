@@ -1,13 +1,13 @@
 {
   "ticker": "ATO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 165.46,
   "fair_value_range": {
     "low": 133.81,
-    "high": 156.19
+    "high": 156.09
   },
-  "midpoint": 145.0,
-  "upside_to_midpoint_pct": -12.37,
+  "midpoint": 144.95,
+  "upside_to_midpoint_pct": -12.4,
   "verdict": "overvalued",
   "rsi_note": "RSI 30.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 162.18,
-      "high": 174.42
+      "high": 173.83
     },
     "52w_range": {
       "low": 155.23,

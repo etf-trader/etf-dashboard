@@ -1,13 +1,13 @@
 {
   "ticker": "CB",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 360.47,
   "fair_value_range": {
-    "low": 338.84,
+    "low": 338.46,
     "high": 412.82
   },
-  "midpoint": 375.83,
-  "upside_to_midpoint_pct": 4.26,
+  "midpoint": 375.64,
+  "upside_to_midpoint_pct": 4.21,
   "verdict": "fair",
   "rsi_note": "RSI 36.7 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 388.1449
     },
     "ma_band": {
-      "low": 329.78,
+      "low": 327.43,
       "high": 375.22
     },
     "52w_range": {

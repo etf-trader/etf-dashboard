@@ -1,13 +1,13 @@
 {
   "ticker": "PNC",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 201.47,
   "fair_value_range": {
     "low": 201.14,
-    "high": 258.42
+    "high": 257.98
   },
-  "midpoint": 229.78,
-  "upside_to_midpoint_pct": 14.05,
+  "midpoint": 229.56,
+  "upside_to_midpoint_pct": 13.94,
   "verdict": "fair",
   "rsi_note": "RSI 31.7 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 203.25,
-      "high": 233.34
+      "high": 231.3
     },
     "52w_range": {
       "low": 190.41,

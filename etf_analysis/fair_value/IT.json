@@ -1,13 +1,13 @@
 {
   "ticker": "IT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 171.26,
   "fair_value_range": {
     "low": 169.38,
-    "high": 256.43
+    "high": 257.41
   },
-  "midpoint": 212.91,
-  "upside_to_midpoint_pct": 24.32,
+  "midpoint": 213.4,
+  "upside_to_midpoint_pct": 24.6,
   "verdict": "fair",
   "rsi_note": "RSI 36.9 — 중립",
   "methods": {
@@ -25,7 +25,7 @@
     },
     "ma_band": {
       "low": 167.19,
-      "high": 203.09
+      "high": 208.2
     },
     "52w_range": {
       "low": 125.73,

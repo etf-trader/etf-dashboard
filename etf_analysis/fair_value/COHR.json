@@ -1,13 +1,13 @@
 {
   "ticker": "COHR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 261.73,
   "fair_value_range": {
     "low": 186.83,
-    "high": 263.58
+    "high": 262.51
   },
-  "midpoint": 225.21,
-  "upside_to_midpoint_pct": -13.96,
+  "midpoint": 224.67,
+  "upside_to_midpoint_pct": -14.16,
   "verdict": "fair",
   "rsi_note": "RSI 47.6 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 209.24,
-      "high": 308.64
+      "high": 302.52
     },
     "52w_range": {
       "low": 169.76,

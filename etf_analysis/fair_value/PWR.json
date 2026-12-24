@@ -1,13 +1,13 @@
 {
   "ticker": "PWR",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 664.85,
   "fair_value_range": {
-    "low": 391.87,
+    "low": 391.35,
     "high": 559.8
   },
-  "midpoint": 475.84,
-  "upside_to_midpoint_pct": -28.43,
+  "midpoint": 475.58,
+  "upside_to_midpoint_pct": -28.47,
   "verdict": "overvalued",
   "rsi_note": "RSI 46.7 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 700.6874
     },
     "ma_band": {
-      "low": 567.13,
+      "low": 563.38,
       "high": 668.28
     },
     "52w_range": {

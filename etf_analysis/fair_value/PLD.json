@@ -1,13 +1,13 @@
 {
   "ticker": "PLD",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 131.7,
   "fair_value_range": {
     "low": 89.29,
-    "high": 108.27
+    "high": 108.13
   },
-  "midpoint": 98.78,
-  "upside_to_midpoint_pct": -25.0,
+  "midpoint": 98.71,
+  "upside_to_midpoint_pct": -25.05,
   "verdict": "overvalued",
   "rsi_note": "RSI 66.1 — 중립",
   "methods": {
@@ -37,7 +37,7 @@
     },
     "ma_band": {
       "low": 125.6,
-      "high": 133.49
+      "high": 132.41
     },
     "52w_range": {
       "low": 121.47,

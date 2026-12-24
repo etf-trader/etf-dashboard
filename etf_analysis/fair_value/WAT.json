@@ -1,13 +1,13 @@
 {
   "ticker": "WAT",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 481.98,
   "fair_value_range": {
-    "low": 313.52,
+    "low": 312.87,
     "high": 448.06
   },
-  "midpoint": 380.79,
-  "upside_to_midpoint_pct": -20.99,
+  "midpoint": 380.47,
+  "upside_to_midpoint_pct": -21.06,
   "verdict": "overvalued",
   "rsi_note": "RSI 48.5 — 중립",
   "methods": {
@@ -24,7 +24,7 @@
       "high": 496.3148
     },
     "ma_band": {
-      "low": 397.48,
+      "low": 394.45,
       "high": 479.33
     },
     "52w_range": {

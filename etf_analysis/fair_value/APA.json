@@ -1,13 +1,13 @@
 {
   "ticker": "APA",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 41.57,
   "fair_value_range": {
-    "low": 45.75,
+    "low": 45.72,
     "high": 66.98
   },
-  "midpoint": 56.37,
-  "upside_to_midpoint_pct": 35.59,
+  "midpoint": 56.35,
+  "upside_to_midpoint_pct": 35.56,
   "verdict": "undervalued",
   "rsi_note": "RSI 34.9 — 중립",
   "methods": {
@@ -28,7 +28,7 @@
       "high": 49.4818
     },
     "ma_band": {
-      "low": 36.45,
+      "low": 36.29,
       "high": 47.38
     },
     "52w_range": {

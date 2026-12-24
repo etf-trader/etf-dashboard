@@ -1,13 +1,13 @@
 {
   "ticker": "WSM",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 177.42,
   "fair_value_range": {
     "low": 132.69,
-    "high": 176.98
+    "high": 176.87
   },
-  "midpoint": 154.83,
-  "upside_to_midpoint_pct": -12.73,
+  "midpoint": 154.78,
+  "upside_to_midpoint_pct": -12.76,
   "verdict": "overvalued",
   "rsi_note": "RSI 30.1 — 중립",
   "methods": {
@@ -29,7 +29,7 @@
     },
     "ma_band": {
       "low": 181.37,
-      "high": 246.72
+      "high": 246.01
     },
     "52w_range": {
       "low": 167.57,

@@ -1,13 +1,13 @@
 {
   "ticker": "AVGO",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 399.65,
   "fair_value_range": {
     "low": 305.72,
-    "high": 413.32
+    "high": 412.76
   },
-  "midpoint": 359.52,
-  "upside_to_midpoint_pct": -10.04,
+  "midpoint": 359.24,
+  "upside_to_midpoint_pct": -10.11,
   "verdict": "fair",
   "rsi_note": "RSI 68.6 — 중립",
   "methods": {
@@ -33,7 +33,7 @@
     },
     "ma_band": {
       "low": 321.76,
-      "high": 381.42
+      "high": 377.36
     },
     "52w_range": {
       "low": 290.99,

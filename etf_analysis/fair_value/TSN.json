@@ -1,13 +1,13 @@
 {
   "ticker": "TSN",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 63.1,
   "fair_value_range": {
-    "low": 56.68,
+    "low": 56.64,
     "high": 71.55
   },
-  "midpoint": 64.12,
-  "upside_to_midpoint_pct": 1.61,
+  "midpoint": 64.1,
+  "upside_to_midpoint_pct": 1.58,
   "verdict": "fair",
   "rsi_note": "RSI 52.9 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 64.0705
     },
     "ma_band": {
-      "low": 53.75,
+      "low": 53.5,
       "high": 64.93
     },
     "52w_range": {

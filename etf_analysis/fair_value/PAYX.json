@@ -1,13 +1,13 @@
 {
   "ticker": "PAYX",
-  "generated": "2026-12-24 06:11",
+  "generated": "2026-12-24 06:31",
   "last_close": 110.8,
   "fair_value_range": {
-    "low": 78.84,
+    "low": 78.99,
     "high": 100.47
   },
-  "midpoint": 89.65,
-  "upside_to_midpoint_pct": -19.09,
+  "midpoint": 89.73,
+  "upside_to_midpoint_pct": -19.02,
   "verdict": "overvalued",
   "rsi_note": "RSI 38.8 — 중립",
   "methods": {
@@ -32,7 +32,7 @@
       "high": 120.4439
     },
     "ma_band": {
-      "low": 102.77,
+      "low": 103.86,
       "high": 117.82
     },
     "52w_range": {
