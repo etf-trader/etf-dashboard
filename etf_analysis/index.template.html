@@ -843,6 +843,7 @@ document.addEventListener('keydown', e => {
 //  Stock 탭 로직 (트레이더 핵심 최적화 완료)
 // ══════════════════════════════════════════════════════
 let stockManifest  = null;
+let stockAsOf      = null;
 let currentStock   = null;
 let acIndex        = -1;
 let acItems        = [];
@@ -854,7 +855,8 @@ async function loadManifest() {
     const json = await res.json();
     stockManifest = json.stocks;
     document.getElementById('stockManifestInfo').textContent =
-      `${json.count} stocks · as of ${json.generated}`;
+      `${json.count} stocks · as of ${json.as_of || json.generated}`;
+    stockAsOf = json.as_of || null;
   } catch(e) {
     document.getElementById('stockManifestInfo').textContent = '⚠ 데이터 없음 (build_stock.py 실행 필요)';
   }
@@ -937,13 +939,15 @@ function updateInfoBar(s, payload) {
   }
   const ret1d = payload.ret_1d;
   const ret1w = payload.ret_1w;
+  const stale = stockAsOf && payload.last_date && payload.last_date < stockAsOf;
   bar.innerHTML = `
     <span class="si-ticker">${payload.ticker}</span>
     <span class="si-name">${payload.name}</span>
     ${payload.sector ? `<span class="si-sector">${payload.sector}</span>` : ''}
     <span class="si-price">$${payload.last_close.toFixed(2)}</span>
     <span class="si-ret ${ret1d>=0?'pos':'neg'}">1D ${ret1d>=0?'+':''}${ret1d}%</span>
-    <span class="si-ret ${ret1w>=0?'pos':'neg'}">1W ${ret1w>=0?'+':''}${ret1w}%</span>`;
+    <span class="si-ret ${ret1w>=0?'pos':'neg'}">1W ${ret1w>=0?'+':''}${ret1w}%</span>
+    ${stale ? `<span style="font-size:0.78rem;color:#f5a623">⚠ ${payload.last_date} close</span>` : ''}`;
 }
 
  // ── 펀더멘털 헤더 렌더링 ──────────────────────────
