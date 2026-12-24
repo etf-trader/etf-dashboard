@@ -16,6 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Determine NY time context
@@ -70,16 +71,18 @@ jobs:
         if: steps.nytime.outputs.should_run == 'true'
         run: pip install -r requirements.txt
 
+      # 일부 스크립트가 실패해도 성공한 결과는 아래 단계에서 커밋하고, 작업은 실패로 표시한다
       - name: Run build_all
+        id: build
         if: steps.nytime.outputs.should_run == 'true'
         run: python build_all.py
 
       - name: Run build_financials
-        if: steps.nytime.outputs.should_run == 'true' && steps.nytime.outputs.run_financials == 'true'
+        if: ${{ !cancelled() && steps.build.conclusion != 'skipped' && steps.nytime.outputs.run_financials == 'true' }}
         run: python build_financials.py
 
       - name: Commit & Push
-        if: steps.nytime.outputs.should_run == 'true'
+        if: ${{ !cancelled() && steps.build.conclusion != 'skipped' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

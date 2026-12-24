@@ -141,7 +141,8 @@ for ticker in RRG_TICKERS:
            rs.rolling(window=RRG_WINDOW).std(ddof=0)).dropna()
     if len(rsr) < 2: continue
     rsr_roc = 100 * ((rsr / rsr.iloc[0]) - 1)
-    rsm = (101 + ((rsr_roc - rsr_roc.rolling(window=RRG_WINDOW).mean()) /
+    # RSR과 같이 100을 중심으로 계산 (사분면 경계도 100)
+    rsm = (100 + ((rsr_roc - rsr_roc.rolling(window=RRG_WINDOW).mean()) /
                   rsr_roc.rolling(window=RRG_WINDOW).std(ddof=0))).dropna()
     if len(rsm) < 2: continue
     rsr = rsr[rsr.index.isin(rsm.index)].iloc[-RRG_TAIL:]
@@ -340,3 +341,7 @@ with open('etf_analysis/index.html', 'w', encoding='utf-8') as f:
     f.write(html)
 
 print("✓ etf_analysis/index.html 저장 완료")
+
+missing = [t for t in RRG_TICKERS if t not in sector_stocks]
+if missing:
+    raise SystemExit(f"✗ 섹터 종목 Winner/Loser 누락: {missing} (나머지는 저장됨)")

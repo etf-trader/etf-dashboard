@@ -26,7 +26,8 @@ warnings.filterwarnings('ignore')
 # ─────────────────────────────────────────────
 # 트레이더 중심 설정 (중복 지표 삭제 및 MA 다이어트)
 # ─────────────────────────────────────────────
-DAYS_BEFORE = 365 * 1
+HISTORY_DAYS = 365 * 3   # 지표 계산용 (EMA200이 시작 가격의 영향을 벗어나려면 1년으로는 부족)
+DISPLAY_DAYS = 365       # 저장/차트 표시용
 OUT_DIR = 'etf_analysis/stocks'
 BATCH_SIZE = 50
 
@@ -42,8 +43,12 @@ BB_STD = 2         # Bollinger Band: 표준편차 배수
 
 os.makedirs(OUT_DIR, exist_ok=True)
 
-from_date = datetime.datetime.today() - datetime.timedelta(days=DAYS_BEFORE)
+from_date = datetime.datetime.today() - datetime.timedelta(days=HISTORY_DAYS)
 to_date = datetime.datetime.today()
+display_from = pd.Timestamp(to_date).normalize() - pd.Timedelta(days=DISPLAY_DAYS)
+
+MIN_COVERAGE = 0.9       # 정상 종목 비율이 이보다 낮으면 실패로 처리
+problems = []            # 데이터는 저장하되 워크플로에 실패로 알릴 문제
 
 
 # ─────────────────────────────────────────────
@@ -55,20 +60,30 @@ rows = []
 import io
 import requests
 
-while True:
-    try:
-        url = (
-            'https://www.ssga.com/us/en/intermediary/library-content/products/'
-            'fund-data/etfs/us/holdings-daily-us-en-spy.xlsx'
-        )
-        r = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
-        if r.status_code != 200:
-            raise Exception(f"HTTP {r.status_code}")
-        holdings = pd.read_excel(io.BytesIO(r.content), skiprows=4, engine='openpyxl')
-        break
-    except Exception as e:
-        print(f"  holdings 연결 오류: {e}. 5초 후 재시도...")
-        time.sleep(5)
+def download_holdings() -> pd.DataFrame:
+    url = (
+        'https://www.ssga.com/us/en/intermediary/library-content/products/'
+        'fund-data/etfs/us/holdings-daily-us-en-spy.xlsx'
+    )
+    for attempt in range(1, 6):
+        try:
+            r = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
+            if r.status_code != 200:
+                raise Exception(f"HTTP {r.status_code}")
+            return pd.read_excel(io.BytesIO(r.content), skiprows=4, engine='openpyxl')
+        except Exception as e:
+            print(f"  holdings 연결 오류 ({attempt}/5): {type(e).__name__}: {str(e)[:150]}")
+            if attempt < 5:
+                time.sleep(5 * attempt)
+
+    # 구성종목은 거의 바뀌지 않으므로 직전 목록으로 시세만 갱신
+    problems.append('SSGA 구성종목 다운로드 실패 — 직전 목록 사용')
+    with open(os.path.join(OUT_DIR, 'manifest.json'), 'r', encoding='utf-8') as f:
+        prev = json.load(f)['stocks']
+    return pd.DataFrame({'Ticker': [p['ticker'] for p in prev], 'Name': [p['name'] for p in prev],
+                         'Sector': [p['sector'] for p in prev]})
+
+holdings = download_holdings()
 
 if 'Local Currency' in holdings.columns:
     holdings = holdings[holdings['Local Currency'] == 'USD']
@@ -120,15 +135,11 @@ def safe(val):
     except Exception:
         return None
 
-def series_to_list(s):
-    return [safe(v) for v in s.tolist()]
-
 def calc_indicators(ohlcv: pd.DataFrame, spy: pd.Series) -> dict:
     close = ohlcv['Close'].squeeze()
     high = ohlcv['High'].squeeze()
     low = ohlcv['Low'].squeeze()
     volume = ohlcv['Volume'].squeeze()
-    dates = close.index.strftime('%Y-%m-%d').tolist()
 
     # ── Stochastic ──
     low_min = low.rolling(STOCH_N).min()
@@ -186,15 +197,26 @@ def calc_indicators(ohlcv: pd.DataFrame, spy: pd.Series) -> dict:
     park_var = log_hl2.rolling(20).mean() * park_factor
     park_vol20 = np.sqrt(park_var) * np.sqrt(252) * 100
 
-    # [Williams %R 및 UDVR 삭제로 연산 및 리턴 경량화]
+    # ── 표시 구간만 저장 (지표는 전체 기간으로 계산) ──
+    keep = close.index >= display_from
+    first = int(keep.argmax())
+    # RS와 OBV는 시작점 기준 값이므로 표시 구간 시작에 맞춰 다시 맞춤
+    rs_ma50 = rs_ma50 / rs_index.iloc[first]
+    rs_index = rs_index / rs_index.iloc[first]
+    obv_base = obv.iloc[first]
+    obv, obv_ema = obv - obv_base, obv_ema - obv_base
+
+    def series_to_list(s):
+        return [safe(v) for v in s[keep].tolist()]
+
 
     return {
-        'dates': dates,
+        'dates': close.index[keep].strftime('%Y-%m-%d').tolist(),
         'close': series_to_list(close),
         'open': series_to_list(ohlcv['Open'].squeeze()),
         'high': series_to_list(high),
         'low': series_to_list(low),
-        'volume': [int(v) if not math.isnan(float(v)) else 0 for v in volume.tolist()],
+        'volume': [int(v) if not math.isnan(float(v)) else 0 for v in volume[keep].tolist()],
         'vol20': series_to_list(vol20),
         'vol20_ma': series_to_list(vol20_ma),
         'park_vol20': series_to_list(park_vol20),
@@ -434,6 +456,9 @@ if failed_details:
 # ─────────────────────────────────────────────
 # 5. manifest.json + 실패 진단 로그 저장
 # ─────────────────────────────────────────────
+if len(manifest) < len(tickers) * MIN_COVERAGE:
+    raise SystemExit(f"✗ {len(tickers)}개 중 {len(manifest)}개만 성공 — 기존 manifest.json 유지")
+
 manifest_path = os.path.join(OUT_DIR, 'manifest.json')
 as_of = max((s['last_date'] for s in manifest), default=None)
 stale = [s['ticker'] for s in manifest if s['last_date'] != as_of]
@@ -463,3 +488,11 @@ if failed_details:
     print(f"  실패 상세: {failed_path}")
     for t, r in failed_details.items():
         print(f"    - {t}: {r}")
+
+limit = len(manifest) * (1 - MIN_COVERAGE)
+if len(stale) > limit:
+    problems.append(f'기준일보다 오래된 시세 {len(stale)}개')
+if len(no_fnd) > limit:
+    problems.append(f'재무 정보 없는 종목 {len(no_fnd)}개')
+if problems:
+    raise SystemExit('✗ 데이터는 저장했지만 확인 필요: ' + ' / '.join(problems))
