@@ -1,23 +1,23 @@
 {
   "ticker": "ALL",
-  "generated": "2026-12-24 06:31",
+  "generated": "2026-12-24 12:16",
   "last_close": 260.9,
   "fair_value_range": {
-    "low": 289.66,
-    "high": 386.99
+    "low": 289.74,
+    "high": 388.02
   },
-  "midpoint": 338.33,
-  "upside_to_midpoint_pct": 29.68,
+  "midpoint": 338.88,
+  "upside_to_midpoint_pct": 29.89,
   "verdict": "undervalued",
   "rsi_note": "RSI 47.8 — 중립",
   "methods": {
     "graham": {
-      "low": 280.05,
-      "high": 280.05
+      "low": 281.29,
+      "high": 281.29
     },
     "pe_multiple": {
-      "low": 221.5,
-      "high": 387.45
+      "low": 221.01,
+      "high": 390.88
     },
     "dcf": {
       "low": 461.76,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 28.6363,
+    "eps": 28.8896,
     "bvps": 121.727,
     "fcf_per_share": 35.75,
     "dividend_per_share": 4.44,
     "revenue_growth_pct": 0.5,
     "latest_growth_pct": 0.5,
     "revenue_cagr_pct": 9.6,
-    "current_pe": 9.1,
+    "current_pe": 9.0,
     "sector_median_pe": 12.3
   }
 }

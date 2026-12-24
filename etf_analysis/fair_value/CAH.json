@@ -1,19 +1,19 @@
 {
   "ticker": "CAH",
-  "generated": "2026-12-24 06:31",
+  "generated": "2026-12-24 12:16",
   "last_close": 278.11,
   "fair_value_range": {
-    "low": 246.73,
-    "high": 327.65
+    "low": 246.72,
+    "high": 327.63
   },
-  "midpoint": 287.19,
+  "midpoint": 287.18,
   "upside_to_midpoint_pct": 3.26,
   "verdict": "fair",
   "rsi_note": "RSI 69.1 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 220.38,
-      "high": 306.65
+      "low": 220.35,
+      "high": 306.61
     },
     "dcf": {
       "low": 307.56,
@@ -33,7 +33,7 @@
     }
   },
   "inputs_used": {
-    "eps": 14.4442,
+    "eps": 14.4423,
     "bvps": -13.039,
     "fcf_per_share": 21.72,
     "dividend_per_share": 2.22,

@@ -1,13 +1,13 @@
 {
   "ticker": "SNDK",
-  "generated": "2026-12-24 06:31",
-  "last_close": 87.31,
+  "generated": "2026-12-24 12:16",
+  "last_close": 87.32,
   "fair_value_range": {
     "low": 201.5,
     "high": 390.75
   },
   "midpoint": 296.12,
-  "upside_to_midpoint_pct": 239.16,
+  "upside_to_midpoint_pct": 239.13,
   "verdict": "undervalued",
   "rsi_note": "RSI 37.7 — 중립",
   "methods": {

@@ -1,27 +1,27 @@
 {
   "ticker": "APH",
-  "generated": "2026-12-24 06:31",
+  "generated": "2026-12-24 12:16",
   "last_close": 78.31,
   "fair_value_range": {
-    "low": 51.66,
-    "high": 68.84
+    "low": 51.53,
+    "high": 68.75
   },
-  "midpoint": 60.25,
-  "upside_to_midpoint_pct": -23.06,
+  "midpoint": 60.14,
+  "upside_to_midpoint_pct": -23.2,
   "verdict": "overvalued",
   "rsi_note": "RSI 43.5 — 중립",
   "methods": {
     "graham": {
-      "low": 23.97,
-      "high": 23.97
+      "low": 23.9,
+      "high": 23.9
     },
     "pe_multiple": {
-      "low": 50.05,
-      "high": 86.23
+      "low": 49.78,
+      "high": 86.16
     },
     "peg": {
-      "low": 73.9,
-      "high": 90.32
+      "low": 73.49,
+      "high": 89.83
     },
     "dcf": {
       "low": 32.96,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 3.6804,
+    "eps": 3.6603,
     "bvps": 6.937,
     "fcf_per_share": 1.74,
     "dividend_per_share": 0.63,
     "revenue_growth_pct": 22.31,
     "latest_growth_pct": 65.1,
     "revenue_cagr_pct": 22.31,
-    "current_pe": 21.3,
+    "current_pe": 21.4,
     "sector_median_pe": 16.0
   }
 }
