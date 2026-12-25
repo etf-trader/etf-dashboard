@@ -5,6 +5,11 @@ on:
     - cron: '17 21 * * *'   # 5:17PM EDT (summer)
     - cron: '17 22 * * *'   # 5:17PM EST (winter)
   workflow_dispatch:
+    inputs:
+      run_financials:
+        description: 'Also update financial statements'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,8 +55,8 @@ jobs:
 
           echo "should_run=true" >> "$GITHUB_OUTPUT"
 
-          # Saturday (NY time): also run financials
-          if [ "$NY_DOW" == "6" ]; then
+          # Saturday (NY time) or requested manually: also run financials
+          if [ "$NY_DOW" == "6" ] || [ "${{ inputs.run_financials }}" == "true" ]; then
             echo "run_financials=true" >> "$GITHUB_OUTPUT"
           else
             echo "run_financials=false" >> "$GITHUB_OUTPUT"
@@ -71,7 +76,11 @@ jobs:
         if: steps.nytime.outputs.should_run == 'true'
         run: pip install -r requirements.txt
 
-      # 일부 스크립트가 실패해도 성공한 결과는 아래 단계에서 커밋하고, 작업은 실패로 표시한다
+      - name: Restore previous data
+        if: steps.nytime.outputs.should_run == 'true'
+        run: ./data_branch.sh restore
+
+      # 일부 스크립트가 실패해도 성공한 결과는 아래 단계에서 배포하고, 작업은 실패로 표시한다
       - name: Run build_all
         id: build
         if: steps.nytime.outputs.should_run == 'true'
@@ -81,12 +90,9 @@ jobs:
         if: ${{ !cancelled() && steps.build.conclusion != 'skipped' && steps.nytime.outputs.run_financials == 'true' }}
         run: python build_financials.py
 
-      - name: Commit & Push
+      - name: Publish
         if: ${{ !cancelled() && steps.build.conclusion != 'skipped' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add etf_analysis/
-          git diff --cached --quiet || git commit -m "auto: update dashboard $(TZ='Asia/Seoul' date '+%Y-%m-%d %H:%M KST')"
-          git pull --rebase --autostash origin main
-          git push
+          ./data_branch.sh publish

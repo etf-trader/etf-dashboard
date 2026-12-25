@@ -1,12 +1,11 @@
 #!/bin/bash
 set -e
 
+echo "▶ 직전 데이터 가져오기..."
+./data_branch.sh restore
+
 echo "▶ build_all.py 실행..."
 python build_all.py
 
-echo "▶ git push..."
-git add etf_analysis/
-git commit -m "auto: update dashboard $(date '+%Y-%m-%d %H:%M')"
-git push
-
-echo "✓ 배포 완료"
+echo "▶ 배포..."
+./data_branch.sh publish
