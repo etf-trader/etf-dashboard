@@ -1,7 +1,7 @@
 """
 build_stock.py
 ==============
-SPY 구성종목 전체 다운로드 → 트레이더 지표 계산 → JSON 저장
+미국 시가총액 상위 종목 + S&P 500 다운로드 → 트레이더 지표 계산 → JSON 저장
 
 출력:
   etf_analysis/stocks/manifest.json  ← 티커/이름/섹터 목록
@@ -19,6 +19,7 @@ import warnings
 import os
 
 from market_data import clean_daily, get_daily, get_info, calc_returns
+from universe import load_universe
 
 warnings.filterwarnings('ignore')
 
@@ -51,66 +52,14 @@ problems = []            # 데이터는 저장하되 워크플로에 실패로 �
 
 
 # ─────────────────────────────────────────────
-# 1. SPY holdings → df_loop
+# 1. 종목 목록
 # ─────────────────────────────────────────────
-print("SPY holdings 다운로드 중...")
-
-rows = []
-import io
-import requests
-
-def download_holdings() -> pd.DataFrame:
-    url = (
-        'https://www.ssga.com/us/en/intermediary/library-content/products/'
-        'fund-data/etfs/us/holdings-daily-us-en-spy.xlsx'
-    )
-    for attempt in range(1, 6):
-        try:
-            r = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
-            if r.status_code != 200:
-                raise Exception(f"HTTP {r.status_code}")
-            return pd.read_excel(io.BytesIO(r.content), skiprows=4, engine='openpyxl')
-        except Exception as e:
-            print(f"  holdings 연결 오류 ({attempt}/5): {type(e).__name__}: {str(e)[:150]}")
-            if attempt < 5:
-                time.sleep(5 * attempt)
-
-    # 구성종목은 거의 바뀌지 않으므로 직전 목록으로 시세만 갱신
-    problems.append('SSGA 구성종목 다운로드 실패 — 직전 목록 사용')
-    with open(os.path.join(OUT_DIR, 'manifest.json'), 'r', encoding='utf-8') as f:
-        prev = json.load(f)['stocks']
-    return pd.DataFrame({'Ticker': [p['ticker'] for p in prev], 'Name': [p['name'] for p in prev],
-                         'Sector': [p['sector'] for p in prev]})
-
-holdings = download_holdings()
-
-if 'Local Currency' in holdings.columns:
-    holdings = holdings[holdings['Local Currency'] == 'USD']
-if 'SEDOL' in holdings.columns:
-    holdings = holdings[holdings['SEDOL'] != '-']
-
-ticker_col = next((c for c in holdings.columns if 'ticker' in str(c).lower() or 'symbol' in str(c).lower()), None)
-name_col = next((c for c in holdings.columns if 'name' in str(c).lower()), None)
-sector_col = next((c for c in holdings.columns if 'sector' in str(c).lower()), None)
-
-use_cols = [col for col in [ticker_col, name_col, sector_col] if col is not None]
-holdings = holdings[use_cols].dropna(subset=[ticker_col])
-holdings.columns = ['Ticker', 'Name', 'Sector'][:len(use_cols)]
-if 'Sector' not in holdings.columns:
-    holdings['Sector'] = ''
-
-holdings['Ticker'] = (
-    holdings['Ticker']
-    .astype(str).str.strip()
-    .str.replace('.', '-', regex=False)
-    .replace({'BRK-B': 'BRK-B', 'BF-B': 'BF-B'})
-)
-holdings = holdings[holdings['Ticker'] != '']
-
-df_loop = holdings[['Ticker', 'Name', 'Sector']].copy().reset_index(drop=True)
-tickers = df_loop['Ticker'].tolist()
-print(f"  총 {len(tickers)}개 종목 로드")
-
+print("종목 목록 다운로드 중...")
+universe = load_universe(os.path.join(OUT_DIR, 'manifest.json'), problems)
+names = {u['ticker']: u['name'] for u in universe}
+sp500 = {u['ticker'] for u in universe if u['sp500']}
+tickers = list(names)
+print(f"  총 {len(tickers)}개 종목 로드 (S&P 500 {len(sp500)}개 포함)")
 
 
 # ─────────────────────────────────────────────
@@ -283,7 +232,7 @@ def fetch_fundamentals(info: dict) -> dict:
 VALUATION_KEYS = ['trailingEps', 'forwardEps', 'bookValue', 'freeCashflow', 'sharesOutstanding', 'trailingPE']
 MAX_FUNDAMENTALS_AGE = 7   # 조회 실패 시 재사용할 직전 재무 정보의 최대 경과일
 
-def load_fundamentals(ticker: str, info: dict, sector: str) -> dict:
+def load_fundamentals(ticker: str, info: dict) -> dict:
     """재무 정보. 이번 조회가 실패했으면 최근 저장분을 재사용한다."""
     today = datetime.date.today()
     if not info:
@@ -297,8 +246,7 @@ def load_fundamentals(ticker: str, info: dict, sector: str) -> dict:
             pass   # 저장분이 없거나 날짜가 없는 이전 형식
     fundamentals = fetch_fundamentals(info)
     industry = fundamentals.pop('industry')
-    # SSGA 파일은 섹터가 '-'로 비어 있어 야후 섹터로 대체 (fair_value.py의 섹터 PE에 필요)
-    sector = fundamentals.pop('sector') or (sector if sector != '-' else '')
+    sector = fundamentals.pop('sector')   # fair_value.py의 섹터 PE에 필요
     return {
         'sector': sector, 'industry': industry, 'fundamentals': fundamentals,
         'valuation': {k: safe(info.get(k)) for k in VALUATION_KEYS},
@@ -314,7 +262,7 @@ RETRY_BACKOFF = 5    # 초 단위, attempt 배수로 증가
 manifest = []
 failed_details = {}  # {ticker: reason} — 어떤 이유로 실패했는지 추적
 
-def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> dict:
+def process_ticker(ticker: str, ohlcv: pd.DataFrame) -> dict:
     """단일 티커의 OHLCV로 지표 계산 + JSON 저장. 실패 시 예외를 그대로 던짐(호출부에서 사유 기록)."""
     if isinstance(ohlcv.columns, pd.MultiIndex):
         ohlcv.columns = ohlcv.columns.get_level_values(0)
@@ -334,8 +282,8 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
     ret_1d, ret_1w = returns['ret_1d'], returns['ret_1w']
     last_close = ohlcv['Close'].iloc[-1]
 
-    fnd = load_fundamentals(ticker, info, sector)
-    sector = fnd['sector']
+    fnd = load_fundamentals(ticker, info)
+    name, sector = names[ticker], fnd['sector']
     time.sleep(0.1)
 
     payload = {
@@ -361,6 +309,7 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame, name: str, sector: str) -> 
         'ticker': ticker,
         'name': name,
         'sector': sector,
+        'sp500': ticker in sp500,
         'ret_1d': ret_1d,
         'ret_1w': ret_1w,
         'last_close': round(float(last_close), 2),
@@ -390,16 +339,12 @@ for batch_idx in range(total_batches):
     single = (len(batch) == 1)
 
     for ticker in batch:
-        row = df_loop[df_loop['Ticker'] == ticker].iloc[0]
-        name = str(row.get('Name', ticker))
-        sector = str(row.get('Sector', ''))
-
         try:
             if single:
                 ohlcv = raw[['Open', 'High', 'Low', 'Close', 'Volume']].copy()
             else:
                 ohlcv = raw.xs(ticker, axis=1, level=1)[['Open', 'High', 'Low', 'Close', 'Volume']].copy()
-            entry = process_ticker(ticker, ohlcv, name, sector)
+            entry = process_ticker(ticker, ohlcv)
             manifest.append(entry)
             print(f"  ✓ {ticker}", end='\r')
 
@@ -420,9 +365,6 @@ if failed_details:
     still_failed = {}
 
     for ticker in list(failed_details.keys()):
-        row = df_loop[df_loop['Ticker'] == ticker].iloc[0]
-        name = str(row.get('Name', ticker))
-        sector = str(row.get('Sector', ''))
         reason = failed_details[ticker]
         recovered = False
 
@@ -433,7 +375,7 @@ if failed_details:
                     reason = 'empty_response (상장폐지/티커 변경 또는 야후파이낸스 미제공 가능성 — 재시도 무의미)'
                     break  # 빈 응답은 재시도해도 소용없으므로 즉시 중단
                 ohlcv = raw1[['Open', 'High', 'Low', 'Close', 'Volume']].copy()
-                entry = process_ticker(ticker, ohlcv, name, sector)
+                entry = process_ticker(ticker, ohlcv)
                 manifest.append(entry)
                 print(f"  ✓ (재시도 {attempt}회차 성공) {ticker}")
                 recovered = True
@@ -473,6 +415,12 @@ with open(manifest_path, 'w', encoding='utf-8') as f:
         'count': len(manifest),
         'stocks': manifest,
     }, f, ensure_ascii=False)
+
+# 목록에서 빠진 종목의 파일 정리
+keep_files = {f'{t}.json' for t in tickers} | {'manifest.json', 'failed_tickers.json'}
+for fname in os.listdir(OUT_DIR):
+    if fname.endswith('.json') and fname not in keep_files:
+        os.remove(os.path.join(OUT_DIR, fname))
 
 failed_path = os.path.join(OUT_DIR, 'failed_tickers.json')
 with open(failed_path, 'w', encoding='utf-8') as f:

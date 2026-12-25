@@ -1,7 +1,7 @@
 """
 build_financials.py
 ====================
-SPY 구성종목 연간 재무제표(최근 4년) 다운로드 → JSON 저장
+대시보드 전체 종목의 연간 재무제표(최근 4년) 다운로드 → JSON 저장
 ※ 재무데이터는 분기 단위로만 갱신되므로 매일 돌릴 필요 없음 (매주 토요일 1회 실행 권장)
 ※ etf_analysis/stocks/manifest.json (build_stock.py 결과물)을 그대로 재사용하므로
   build_financials.py 실행 전에 build_stock.py가 먼저 실행되어 있어야 함
@@ -206,3 +206,7 @@ if failed:
     print(f"  실패 목록: {failed}")
 print(f"  → {OUT_DIR}/manifest.json")
 print(f"  → {OUT_DIR}/{{TICKER}}.json")
+
+# 실패한 종목은 이전 파일이 그대로 남는다. 많으면 야후 조회 거부로 보고 워크플로에 실패로 알림
+if len(failed) > total * 0.1:
+    raise SystemExit(f"✗ 재무제표 조회 실패 {len(failed)}/{total}개")

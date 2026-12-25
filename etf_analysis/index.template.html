@@ -867,9 +867,12 @@ function onSearchInput() {
   const list = document.getElementById('autocompleteList');
   if (!stockManifest || q.length < 1) { list.classList.remove('open'); return; }
 
+  // 티커 일치 → 티커 시작 → 이름 시작 → 나머지 순 (같으면 시가총액 순)
+  const rank = s => s.ticker === q ? 0 : s.ticker.startsWith(q) ? 1
+    : s.name.toUpperCase().startsWith(q) ? 2 : 3;
   acItems = stockManifest.filter(s =>
     s.ticker.includes(q) || s.name.toUpperCase().includes(q)
-  ).slice(0, 20);
+  ).sort((a, b) => rank(a) - rank(b)).slice(0, 20);
 
   if (!acItems.length) { list.classList.remove('open'); return; }
 
