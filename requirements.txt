@@ -1,3 +1,9 @@
+# yfinance는 야후 변경에 맞춰 자주 수정되므로 항상 최신 버전을 설치
 yfinance
-pandas
-financedatabase
+
+# ~= : 호환되는 업데이트만 허용 (예: pandas 3.x는 허용, 4.0은 제외)
+pandas~=3.1
+numpy~=2.4
+requests~=2.34
+openpyxl~=3.1
+financedatabase~=2.5
