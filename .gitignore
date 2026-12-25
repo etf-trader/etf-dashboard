@@ -1,8 +1,7 @@
 # macOS
 .DS_Store
 
-# IDE
-.idea/
+# VS Code
 .vscode/
 
 # Python
