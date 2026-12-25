@@ -1,35 +1,35 @@
 {
   "ticker": "AON",
-  "generated": "2026-12-24 12:16",
-  "last_close": 324.0,
+  "generated": "2026-12-25 02:38",
+  "last_close": 328.8,
   "fair_value_range": {
-    "low": 246.72,
-    "high": 327.9
+    "low": 247.18,
+    "high": 328.91
   },
-  "midpoint": 287.31,
-  "upside_to_midpoint_pct": -11.33,
+  "midpoint": 288.05,
+  "upside_to_midpoint_pct": -12.39,
   "verdict": "fair",
-  "rsi_note": "RSI 36.6 — 중립",
+  "rsi_note": "RSI 44.8 — 중립",
   "methods": {
     "graham": {
-      "low": 147.17,
-      "high": 147.17
+      "low": 147.0,
+      "high": 147.0
     },
     "pe_multiple": {
-      "low": 211.42,
-      "high": 355.91
+      "low": 212.65,
+      "high": 361.75
     },
     "dcf": {
       "low": 278.32,
       "high": 376.56
     },
     "bollinger": {
-      "low": 306.7193,
-      "high": 351.7226
+      "low": 307.4918,
+      "high": 349.0812
     },
     "ma_band": {
-      "low": 298.77,
-      "high": 351.16
+      "low": 299.45,
+      "high": 350.7
     },
     "52w_range": {
       "low": 268.76,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 20.2222,
+    "eps": 20.1759,
     "bvps": 47.601,
     "fcf_per_share": 20.73,
-    "dividend_per_share": 3.24,
+    "dividend_per_share": 3.29,
     "revenue_growth_pct": 2.6,
     "latest_growth_pct": 2.6,
     "revenue_cagr_pct": 11.25,
-    "current_pe": 16.0,
-    "sector_median_pe": 12.3
+    "current_pe": 16.3,
+    "sector_median_pe": 12.4
   }
 }

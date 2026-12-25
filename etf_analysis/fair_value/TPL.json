@@ -1,15 +1,15 @@
 {
   "ticker": "TPL",
-  "generated": "2026-12-24 12:16",
-  "last_close": 275.78,
+  "generated": "2026-12-25 02:38",
+  "last_close": 279.17,
   "fair_value_range": {
-    "low": 184.75,
+    "low": 184.78,
     "high": 408.95
   },
-  "midpoint": 296.85,
-  "upside_to_midpoint_pct": 7.64,
+  "midpoint": 296.87,
+  "upside_to_midpoint_pct": 6.34,
   "verdict": "fair",
-  "rsi_note": "RSI 51.2 — 중립",
+  "rsi_note": "RSI 49.7 — 중립",
   "methods": {
     "graham": {
       "low": 207.33,
@@ -24,12 +24,12 @@
       "high": 22.76
     },
     "bollinger": {
-      "low": 254.918,
-      "high": 284.0063
+      "low": 255.8227,
+      "high": 284.9402
     },
     "ma_band": {
-      "low": 254.77,
-      "high": 379.01
+      "low": 254.34,
+      "high": 378.36
     },
     "52w_range": {
       "low": 250.84,
@@ -40,7 +40,7 @@
     "eps": 73.12,
     "bvps": 26.127,
     "fcf_per_share": 1.17,
-    "dividend_per_share": 2.48,
+    "dividend_per_share": 2.51,
     "revenue_growth_pct": 6.15,
     "latest_growth_pct": 34.6,
     "revenue_cagr_pct": 6.15,

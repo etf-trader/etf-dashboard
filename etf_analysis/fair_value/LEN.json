@@ -1,31 +1,31 @@
 {
   "ticker": "LEN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 63.32,
+  "generated": "2026-12-25 02:38",
+  "last_close": 63.16,
   "fair_value_range": {
-    "low": 69.34,
-    "high": 97.28
+    "low": 72.96,
+    "high": 113.1
   },
-  "midpoint": 83.31,
-  "upside_to_midpoint_pct": 31.56,
+  "midpoint": 93.03,
+  "upside_to_midpoint_pct": 47.29,
   "verdict": "undervalued",
-  "rsi_note": "RSI 17.7 — 단기 과매도권",
+  "rsi_note": "RSI 15.0 — 단기 과매도권",
   "methods": {
     "graham": {
-      "low": 101.61,
-      "high": 101.61
+      "low": 120.45,
+      "high": 120.45
     },
     "pe_multiple": {
-      "low": 53.8,
-      "high": 92.45
+      "low": 53.58,
+      "high": 130.11
     },
     "bollinger": {
-      "low": 59.3688,
-      "high": 89.9032
+      "low": 58.4933,
+      "high": 88.4157
     },
     "ma_band": {
-      "low": 70.63,
-      "high": 93.67
+      "low": 69.76,
+      "high": 93.74
     },
     "52w_range": {
       "low": 62.76,
@@ -33,14 +33,14 @@
     }
   },
   "inputs_used": {
-    "eps": 5.0631,
-    "bvps": 90.622,
+    "eps": 7.0827,
+    "bvps": 91.034,
     "fcf_per_share": null,
-    "dividend_per_share": 1.9,
+    "dividend_per_share": 1.89,
     "revenue_growth_pct": -18.4,
     "latest_growth_pct": -18.4,
     "revenue_cagr_pct": 0.51,
-    "current_pe": 12.5,
-    "sector_median_pe": 16.6
+    "current_pe": 8.9,
+    "sector_median_pe": 16.7
   }
 }

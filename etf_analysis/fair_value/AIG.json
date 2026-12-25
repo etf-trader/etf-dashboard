@@ -1,50 +1,50 @@
 {
   "ticker": "AIG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 76.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 77.43,
   "fair_value_range": {
-    "low": 102.9,
-    "high": 134.36
+    "low": 103.11,
+    "high": 134.53
   },
-  "midpoint": 118.63,
-  "upside_to_midpoint_pct": 55.11,
+  "midpoint": 118.82,
+  "upside_to_midpoint_pct": 53.46,
   "verdict": "undervalued",
-  "rsi_note": "RSI 40.0 — 중립",
+  "rsi_note": "RSI 41.2 — 중립",
   "methods": {
     "graham": {
-      "low": 121.55,
-      "high": 121.55
+      "low": 121.58,
+      "high": 121.58
     },
     "pe_multiple": {
-      "low": 64.78,
-      "high": 118.51
+      "low": 65.55,
+      "high": 119.54
     },
     "dcf": {
       "low": 173.69,
       "high": 234.99
     },
     "bollinger": {
-      "low": 70.8853,
-      "high": 83.5645
+      "low": 71.0249,
+      "high": 83.0014
     },
     "ma_band": {
-      "low": 74.05,
-      "high": 80.56
+      "low": 74.11,
+      "high": 80.49
     },
     "52w_range": {
       "low": 70.05,
-      "high": 84.3
+      "high": 84.26
     }
   },
   "inputs_used": {
-    "eps": 8.7594,
+    "eps": 8.764,
     "bvps": 74.96,
     "fcf_per_share": 14.56,
-    "dividend_per_share": 2.06,
+    "dividend_per_share": 2.09,
     "revenue_growth_pct": -3.72,
     "latest_growth_pct": 16.4,
     "revenue_cagr_pct": -3.72,
-    "current_pe": 8.7,
-    "sector_median_pe": 12.3
+    "current_pe": 8.8,
+    "sector_median_pe": 12.4
   }
 }

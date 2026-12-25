@@ -1,35 +1,35 @@
 {
   "ticker": "FFIV",
-  "generated": "2026-12-24 12:16",
-  "last_close": 448.04,
+  "generated": "2026-12-25 02:38",
+  "last_close": 450.1,
   "fair_value_range": {
-    "low": 233.96,
-    "high": 364.57
+    "low": 234.55,
+    "high": 365.7
   },
-  "midpoint": 299.26,
-  "upside_to_midpoint_pct": -33.21,
+  "midpoint": 300.13,
+  "upside_to_midpoint_pct": -33.32,
   "verdict": "overvalued",
-  "rsi_note": "RSI 70.9 — 단기 과매수권",
+  "rsi_note": "RSI 70.5 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 175.06,
       "high": 175.06
     },
     "pe_multiple": {
-      "low": 262.75,
-      "high": 493.04
+      "low": 259.46,
+      "high": 495.16
     },
     "dcf": {
       "low": 153.71,
       "high": 207.95
     },
     "bollinger": {
-      "low": 302.9248,
-      "high": 487.2122
+      "low": 314.1982,
+      "high": 489.2438
     },
     "ma_band": {
-      "low": 311.11,
-      "high": 452.84
+      "low": 311.8,
+      "high": 455.26
     },
     "52w_range": {
       "low": 255.26,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 6.69,
     "latest_growth_pct": 13.3,
     "revenue_cagr_pct": 6.69,
-    "current_pe": 23.2,
-    "sector_median_pe": 16.0
+    "current_pe": 23.3,
+    "sector_median_pe": 15.8
   }
 }

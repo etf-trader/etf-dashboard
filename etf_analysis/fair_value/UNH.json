@@ -1,39 +1,39 @@
 {
   "ticker": "UNH",
-  "generated": "2026-12-24 12:16",
-  "last_close": 346.31,
+  "generated": "2026-12-25 02:38",
+  "last_close": 350.35,
   "fair_value_range": {
-    "low": 288.81,
-    "high": 379.67
+    "low": 289.4,
+    "high": 381.29
   },
-  "midpoint": 334.24,
-  "upside_to_midpoint_pct": -3.49,
+  "midpoint": 335.34,
+  "upside_to_midpoint_pct": -4.28,
   "verdict": "fair",
-  "rsi_note": "RSI 35.8 — 중립",
+  "rsi_note": "RSI 41.2 — 중립",
   "methods": {
     "graham": {
       "low": 241.29,
       "high": 241.29
     },
     "pe_multiple": {
-      "low": 295.31,
-      "high": 466.66
+      "low": 297.32,
+      "high": 473.16
     },
     "ddm": {
-      "low": 132.7,
-      "high": 162.19
+      "low": 134.25,
+      "high": 164.09
     },
     "dcf": {
       "low": 375.7,
       "high": 508.3
     },
     "bollinger": {
-      "low": 334.1841,
-      "high": 364.9553
+      "low": 334.7287,
+      "high": 365.0484
     },
     "ma_band": {
-      "low": 337.84,
-      "high": 396.76
+      "low": 337.11,
+      "high": 396.72
     },
     "52w_range": {
       "low": 254.33,
@@ -44,11 +44,11 @@
     "eps": 23.6342,
     "bvps": 109.482,
     "fcf_per_share": 29.58,
-    "dividend_per_share": 9.35,
+    "dividend_per_share": 9.46,
     "revenue_growth_pct": -0.4,
     "latest_growth_pct": -0.4,
     "revenue_cagr_pct": 11.35,
-    "current_pe": 14.7,
-    "sector_median_pe": 17.95
+    "current_pe": 14.8,
+    "sector_median_pe": 18.2
   }
 }

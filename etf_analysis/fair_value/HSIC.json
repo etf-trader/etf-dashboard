@@ -1,35 +1,35 @@
 {
   "ticker": "HSIC",
-  "generated": "2026-12-24 12:16",
-  "last_close": 85.94,
+  "generated": "2026-12-25 02:38",
+  "last_close": 86.53,
   "fair_value_range": {
-    "low": 69.06,
-    "high": 88.13
+    "low": 69.28,
+    "high": 88.4
   },
-  "midpoint": 78.6,
-  "upside_to_midpoint_pct": -8.54,
+  "midpoint": 78.84,
+  "upside_to_midpoint_pct": -8.89,
   "verdict": "fair",
-  "rsi_note": "RSI 58.7 — 중립",
+  "rsi_note": "RSI 57.9 — 중립",
   "methods": {
     "graham": {
-      "low": 62.11,
-      "high": 62.11
+      "low": 62.03,
+      "high": 62.03
     },
     "pe_multiple": {
-      "low": 72.92,
-      "high": 118.45
+      "low": 73.75,
+      "high": 119.79
     },
     "dcf": {
       "low": 55.3,
       "high": 74.82
     },
     "bollinger": {
-      "low": 82.5446,
-      "high": 88.4924
+      "low": 82.7936,
+      "high": 88.0234
     },
     "ma_band": {
-      "low": 81.47,
-      "high": 87.04
+      "low": 81.51,
+      "high": 87.07
     },
     "52w_range": {
       "low": 68.99,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 5.9989,
+    "eps": 5.9836,
     "bvps": 28.578,
     "fcf_per_share": 4.21,
     "dividend_per_share": null,
     "revenue_growth_pct": 1.4,
     "latest_growth_pct": 4.0,
     "revenue_cagr_pct": 1.4,
-    "current_pe": 14.3,
-    "sector_median_pe": 17.95
+    "current_pe": 14.5,
+    "sector_median_pe": 18.2
   }
 }

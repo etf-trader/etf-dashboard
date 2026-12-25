@@ -1,35 +1,35 @@
 {
   "ticker": "JKHY",
-  "generated": "2026-12-24 12:16",
-  "last_close": 155.95,
+  "generated": "2026-12-25 02:38",
+  "last_close": 158.8,
   "fair_value_range": {
-    "low": 107.65,
-    "high": 145.5
+    "low": 107.4,
+    "high": 145.99
   },
-  "midpoint": 126.57,
-  "upside_to_midpoint_pct": -18.84,
+  "midpoint": 126.69,
+  "upside_to_midpoint_pct": -20.22,
   "verdict": "overvalued",
-  "rsi_note": "RSI 31.9 — 중립",
+  "rsi_note": "RSI 33.4 — 중립",
   "methods": {
     "graham": {
       "low": 73.57,
       "high": 73.57
     },
     "pe_multiple": {
-      "low": 108.62,
-      "high": 171.32
+      "low": 107.26,
+      "high": 174.83
     },
     "dcf": {
       "low": 84.38,
       "high": 114.16
     },
     "bollinger": {
-      "low": 138.4868,
-      "high": 187.873
+      "low": 138.8433,
+      "high": 185.2569
     },
     "ma_band": {
-      "low": 146.14,
-      "high": 173.95
+      "low": 146.41,
+      "high": 173.57
     },
     "52w_range": {
       "low": 122.51,
@@ -40,11 +40,11 @@
     "eps": 7.9869,
     "bvps": 30.116,
     "fcf_per_share": 5.8,
-    "dividend_per_share": 2.5,
+    "dividend_per_share": 2.54,
     "revenue_growth_pct": 6.99,
     "latest_growth_pct": 8.8,
     "revenue_cagr_pct": 6.99,
-    "current_pe": 19.5,
-    "sector_median_pe": 16.0
+    "current_pe": 19.9,
+    "sector_median_pe": 15.8
   }
 }

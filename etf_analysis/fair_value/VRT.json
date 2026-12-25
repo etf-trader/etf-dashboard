@@ -1,39 +1,39 @@
 {
   "ticker": "VRT",
-  "generated": "2026-12-24 12:16",
-  "last_close": 186.97,
+  "generated": "2026-12-25 02:38",
+  "last_close": 185.55,
   "fair_value_range": {
-    "low": 148.51,
-    "high": 208.14
+    "low": 148.6,
+    "high": 208.59
   },
-  "midpoint": 178.32,
-  "upside_to_midpoint_pct": -4.62,
+  "midpoint": 178.6,
+  "upside_to_midpoint_pct": -3.75,
   "verdict": "fair",
-  "rsi_note": "RSI 41.3 — 중립",
+  "rsi_note": "RSI 46.8 — 중립",
   "methods": {
     "graham": {
-      "low": 56.34,
-      "high": 56.34
+      "low": 56.5,
+      "high": 56.5
     },
     "pe_multiple": {
-      "low": 158.62,
-      "high": 217.23
+      "low": 157.81,
+      "high": 218.97
     },
     "peg": {
-      "low": 191.86,
-      "high": 234.5
+      "low": 192.92,
+      "high": 235.8
     },
     "dcf": {
       "low": 143.99,
       "high": 194.81
     },
     "bollinger": {
-      "low": 161.6048,
-      "high": 207.3702
+      "low": 162.8193,
+      "high": 207.3737
     },
     "ma_band": {
-      "low": 173.74,
-      "high": 256.59
+      "low": 173.56,
+      "high": 255.78
     },
     "52w_range": {
       "low": 160.58,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 9.8739,
+    "eps": 9.9285,
     "bvps": 14.29,
     "fcf_per_share": 7.69,
     "dividend_per_share": 0.19,
     "revenue_growth_pct": 21.59,
     "latest_growth_pct": 61.2,
     "revenue_cagr_pct": 21.59,
-    "current_pe": 18.9,
-    "sector_median_pe": 20.0
+    "current_pe": 18.7,
+    "sector_median_pe": 20.05
   }
 }

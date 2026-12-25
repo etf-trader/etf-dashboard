@@ -1,35 +1,35 @@
 {
   "ticker": "VST",
-  "generated": "2026-12-24 12:16",
-  "last_close": 147.92,
+  "generated": "2026-12-25 02:38",
+  "last_close": 148.74,
   "fair_value_range": {
-    "low": 90.28,
-    "high": 123.82
+    "low": 90.65,
+    "high": 124.57
   },
-  "midpoint": 107.05,
-  "upside_to_midpoint_pct": -27.63,
+  "midpoint": 107.61,
+  "upside_to_midpoint_pct": -27.65,
   "verdict": "overvalued",
-  "rsi_note": "RSI 64.9 — 중립",
+  "rsi_note": "RSI 72.3 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 50.31,
       "high": 50.31
     },
     "pe_multiple": {
-      "low": 125.39,
-      "high": 189.31
+      "low": 126.22,
+      "high": 191.48
     },
     "dcf": {
       "low": 40.09,
       "high": 54.25
     },
     "bollinger": {
-      "low": 116.8588,
-      "high": 148.8563
+      "low": 117.7426,
+      "high": 150.7333
     },
     "ma_band": {
-      "low": 123.04,
-      "high": 158.28
+      "low": 123.48,
+      "high": 158.39
     },
     "52w_range": {
       "low": 112.71,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 8.92,
     "latest_growth_pct": 27.7,
     "revenue_cagr_pct": 8.92,
-    "current_pe": 15.0,
-    "sector_median_pe": 17.5
+    "current_pe": 15.1,
+    "sector_median_pe": 17.7
   }
 }

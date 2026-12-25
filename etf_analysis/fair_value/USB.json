@@ -1,35 +1,35 @@
 {
   "ticker": "USB",
-  "generated": "2026-12-24 12:16",
-  "last_close": 52.99,
+  "generated": "2026-12-25 02:38",
+  "last_close": 53.56,
   "fair_value_range": {
-    "low": 49.59,
-    "high": 63.74
+    "low": 49.75,
+    "high": 63.92
   },
-  "midpoint": 56.67,
-  "upside_to_midpoint_pct": 6.94,
+  "midpoint": 56.84,
+  "upside_to_midpoint_pct": 6.12,
   "verdict": "fair",
-  "rsi_note": "RSI 27.9 — 단기 과매도권",
+  "rsi_note": "RSI 33.0 — 중립",
   "methods": {
     "graham": {
       "low": 71.09,
       "high": 71.09
     },
     "pe_multiple": {
-      "low": 44.91,
-      "high": 79.44
+      "low": 45.41,
+      "high": 80.08
     },
     "ddm": {
-      "low": 31.59,
-      "high": 38.61
+      "low": 31.92,
+      "high": 39.02
     },
     "bollinger": {
-      "low": 48.8433,
-      "high": 60.7037
+      "low": 48.8484,
+      "high": 60.1996
     },
     "ma_band": {
-      "low": 53.7,
-      "high": 59.57
+      "low": 53.54,
+      "high": 59.58
     },
     "52w_range": {
       "low": 49.44,
@@ -40,11 +40,11 @@
     "eps": 5.8712,
     "bvps": 38.261,
     "fcf_per_share": null,
-    "dividend_per_share": 2.23,
+    "dividend_per_share": 2.25,
     "revenue_growth_pct": 8.4,
     "latest_growth_pct": 8.4,
     "revenue_cagr_pct": null,
-    "current_pe": 9.0,
-    "sector_median_pe": 12.3
+    "current_pe": 9.1,
+    "sector_median_pe": 12.4
   }
 }

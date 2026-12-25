@@ -1,22 +1,22 @@
 {
   "ticker": "ODFL",
-  "generated": "2026-12-24 12:16",
-  "last_close": 172.02,
+  "generated": "2026-12-25 02:38",
+  "last_close": 172.2,
   "fair_value_range": {
-    "low": 108.97,
-    "high": 146.26
+    "low": 109.01,
+    "high": 146.23
   },
   "midpoint": 127.62,
-  "upside_to_midpoint_pct": -25.81,
+  "upside_to_midpoint_pct": -25.89,
   "verdict": "overvalued",
-  "rsi_note": "RSI 32.7 — 중립",
+  "rsi_note": "RSI 36.2 — 중립",
   "methods": {
     "graham": {
       "low": 58.72,
       "high": 58.72
     },
     "pe_multiple": {
-      "low": 115.21,
+      "low": 115.5,
       "high": 189.35
     },
     "dcf": {
@@ -24,12 +24,12 @@
       "high": 77.35
     },
     "bollinger": {
-      "low": 159.8731,
-      "high": 186.6554
+      "low": 159.7668,
+      "high": 186.5434
     },
     "ma_band": {
-      "low": 168.48,
-      "high": 193.43
+      "low": 168.35,
+      "high": 193.3
     },
     "52w_range": {
       "low": 155.89,
@@ -40,11 +40,11 @@
     "eps": 6.7771,
     "bvps": 22.609,
     "fcf_per_share": 4.84,
-    "dividend_per_share": 1.2,
+    "dividend_per_share": 1.21,
     "revenue_growth_pct": -4.24,
     "latest_growth_pct": 13.1,
     "revenue_cagr_pct": -4.24,
     "current_pe": 25.4,
-    "sector_median_pe": 20.0
+    "sector_median_pe": 20.05
   }
 }

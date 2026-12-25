@@ -1,22 +1,22 @@
 {
   "ticker": "WSM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 177.42,
+  "generated": "2026-12-25 02:38",
+  "last_close": 177.08,
   "fair_value_range": {
-    "low": 132.69,
-    "high": 176.87
+    "low": 132.64,
+    "high": 176.45
   },
-  "midpoint": 154.78,
-  "upside_to_midpoint_pct": -12.76,
+  "midpoint": 154.55,
+  "upside_to_midpoint_pct": -12.73,
   "verdict": "overvalued",
-  "rsi_note": "RSI 30.1 — 중립",
+  "rsi_note": "RSI 29.2 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 66.38,
       "high": 66.38
     },
     "pe_multiple": {
-      "low": 146.91,
+      "low": 147.8,
       "high": 194.7
     },
     "dcf": {
@@ -24,12 +24,12 @@
       "high": 139.33
     },
     "bollinger": {
-      "low": 166.108,
-      "high": 211.577
+      "low": 166.6778,
+      "high": 207.4762
     },
     "ma_band": {
-      "low": 181.37,
-      "high": 246.01
+      "low": 179.35,
+      "high": 246.3
     },
     "52w_range": {
       "low": 167.57,
@@ -40,11 +40,11 @@
     "eps": 10.412,
     "bvps": 18.811,
     "fcf_per_share": 8.59,
-    "dividend_per_share": 3.02,
+    "dividend_per_share": 3.01,
     "revenue_growth_pct": -3.45,
     "latest_growth_pct": 5.8,
     "revenue_cagr_pct": -3.45,
     "current_pe": 17.0,
-    "sector_median_pe": 16.6
+    "sector_median_pe": 16.7
   }
 }

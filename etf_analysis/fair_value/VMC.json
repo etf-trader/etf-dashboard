@@ -1,35 +1,35 @@
 {
   "ticker": "VMC",
-  "generated": "2026-12-24 12:16",
-  "last_close": 283.45,
+  "generated": "2026-12-25 02:38",
+  "last_close": 286.24,
   "fair_value_range": {
-    "low": 157.58,
-    "high": 223.58
+    "low": 158.5,
+    "high": 224.32
   },
-  "midpoint": 190.58,
-  "upside_to_midpoint_pct": -32.76,
+  "midpoint": 191.41,
+  "upside_to_midpoint_pct": -33.13,
   "verdict": "overvalued",
-  "rsi_note": "RSI 45.2 — 중립",
+  "rsi_note": "RSI 45.8 — 중립",
   "methods": {
     "graham": {
       "low": 121.95,
       "high": 121.95
     },
     "pe_multiple": {
-      "low": 125.08,
-      "high": 311.54
+      "low": 128.51,
+      "high": 314.87
     },
     "dcf": {
       "low": 64.86,
       "high": 87.76
     },
     "bollinger": {
-      "low": 272.1286,
-      "high": 296.3124
+      "low": 272.2695,
+      "high": 295.6975
     },
     "ma_band": {
-      "low": 259.48,
-      "high": 293.94
+      "low": 259.9,
+      "high": 293.96
     },
     "52w_range": {
       "low": 240.39,
@@ -40,11 +40,11 @@
     "eps": 10.0791,
     "bvps": 65.574,
     "fcf_per_share": 5.54,
-    "dividend_per_share": 2.27,
+    "dividend_per_share": 2.29,
     "revenue_growth_pct": -4.7,
     "latest_growth_pct": -4.7,
     "revenue_cagr_pct": 2.77,
-    "current_pe": 28.1,
-    "sector_median_pe": 14.6
+    "current_pe": 28.4,
+    "sector_median_pe": 15.0
   }
 }

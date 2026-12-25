@@ -1,35 +1,35 @@
 {
   "ticker": "NKE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 33.01,
+  "generated": "2026-12-25 02:38",
+  "last_close": 33.29,
   "fair_value_range": {
-    "low": 24.29,
-    "high": 35.24
+    "low": 24.12,
+    "high": 35.26
   },
-  "midpoint": 29.77,
-  "upside_to_midpoint_pct": -9.82,
+  "midpoint": 29.69,
+  "upside_to_midpoint_pct": -10.82,
   "verdict": "fair",
-  "rsi_note": "RSI 33.7 — 중립",
+  "rsi_note": "RSI 41.3 — 중립",
   "methods": {
     "graham": {
-      "low": 17.37,
-      "high": 17.37
+      "low": 17.07,
+      "high": 17.07
     },
     "pe_multiple": {
-      "low": 18.09,
-      "high": 36.38
+      "low": 17.58,
+      "high": 36.64
     },
     "ddm": {
-      "low": 22.49,
-      "high": 27.49
+      "low": 22.68,
+      "high": 27.72
     },
     "bollinger": {
-      "low": 31.7057,
-      "high": 37.1337
+      "low": 31.6565,
+      "high": 36.8873
     },
     "ma_band": {
-      "low": 33.41,
-      "high": 43.54
+      "low": 33.31,
+      "high": 43.48
     },
     "52w_range": {
       "low": 31.75,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 1.2819,
+    "eps": 1.2384,
     "bvps": 10.463,
     "fcf_per_share": null,
-    "dividend_per_share": 1.58,
+    "dividend_per_share": 1.6,
     "revenue_growth_pct": -11.3,
     "latest_growth_pct": -11.3,
     "revenue_cagr_pct": -3.24,
-    "current_pe": 25.8,
-    "sector_median_pe": 16.6
+    "current_pe": 26.9,
+    "sector_median_pe": 16.7
   }
 }

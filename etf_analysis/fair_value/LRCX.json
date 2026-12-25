@@ -1,39 +1,39 @@
 {
   "ticker": "LRCX",
-  "generated": "2026-12-24 12:16",
-  "last_close": 181.28,
+  "generated": "2026-12-25 02:38",
+  "last_close": 179.05,
   "fair_value_range": {
-    "low": 118.27,
-    "high": 179.37
+    "low": 117.8,
+    "high": 178.69
   },
-  "midpoint": 148.82,
-  "upside_to_midpoint_pct": -17.91,
+  "midpoint": 148.24,
+  "upside_to_midpoint_pct": -17.21,
   "verdict": "overvalued",
-  "rsi_note": "RSI 35.6 — 중립",
+  "rsi_note": "RSI 40.4 — 중립",
   "methods": {
     "graham": {
-      "low": 55.4,
-      "high": 55.4
+      "low": 55.45,
+      "high": 55.45
     },
     "pe_multiple": {
-      "low": 154.12,
-      "high": 215.62
+      "low": 152.3,
+      "high": 213.29
     },
     "peg": {
-      "low": 110.92,
-      "high": 135.58
+      "low": 111.11,
+      "high": 135.81
     },
     "dcf": {
       "low": 55.93,
       "high": 75.67
     },
     "bollinger": {
-      "low": 168.9829,
-      "high": 210.9474
+      "low": 168.253,
+      "high": 211.1108
     },
     "ma_band": {
-      "low": 166.65,
-      "high": 299.76
+      "low": 166.25,
+      "high": 297.98
     },
     "52w_range": {
       "low": 170.4,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 12.2511,
+    "eps": 12.2724,
     "bvps": 11.134,
     "fcf_per_share": 3.64,
-    "dividend_per_share": 1.27,
+    "dividend_per_share": 1.25,
     "revenue_growth_pct": 10.06,
     "latest_growth_pct": 54.4,
     "revenue_cagr_pct": 10.06,
-    "current_pe": 14.8,
-    "sector_median_pe": 16.0
+    "current_pe": 14.6,
+    "sector_median_pe": 15.8
   }
 }

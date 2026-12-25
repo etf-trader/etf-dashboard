@@ -1,31 +1,31 @@
 {
   "ticker": "MCK",
-  "generated": "2026-12-24 12:16",
-  "last_close": 1086.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 1092.86,
   "fair_value_range": {
-    "low": 877.08,
-    "high": 1177.66
+    "low": 881.19,
+    "high": 1179.42
   },
-  "midpoint": 1027.37,
-  "upside_to_midpoint_pct": -5.44,
+  "midpoint": 1030.31,
+  "upside_to_midpoint_pct": -5.72,
   "verdict": "fair",
-  "rsi_note": "RSI 60.2 — 중립",
+  "rsi_note": "RSI 56.7 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 801.85,
-      "high": 1196.67
+      "low": 813.02,
+      "high": 1202.45
     },
     "dcf": {
       "low": 942.66,
       "high": 1275.36
     },
     "bollinger": {
-      "low": 1031.3321,
-      "high": 1098.2939
+      "low": 1030.2033,
+      "high": 1101.0709
     },
     "ma_band": {
-      "low": 860.63,
-      "high": 1094.93
+      "low": 866.06,
+      "high": 1093.49
     },
     "52w_range": {
       "low": 722.97,
@@ -36,11 +36,11 @@
     "eps": 52.5547,
     "bvps": -34.383,
     "fcf_per_share": 64.12,
-    "dividend_per_share": 4.35,
+    "dividend_per_share": 4.37,
     "revenue_growth_pct": 7.6,
     "latest_growth_pct": 7.6,
     "revenue_cagr_pct": 13.39,
-    "current_pe": 20.7,
-    "sector_median_pe": 17.95
+    "current_pe": 20.8,
+    "sector_median_pe": 18.2
   }
 }

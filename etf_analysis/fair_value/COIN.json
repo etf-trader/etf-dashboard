@@ -1,35 +1,35 @@
 {
   "ticker": "COIN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 98.23,
+  "generated": "2026-12-25 02:38",
+  "last_close": 101.72,
   "fair_value_range": {
     "low": 87.79,
-    "high": 157.07
+    "high": 157.81
   },
-  "midpoint": 122.43,
-  "upside_to_midpoint_pct": 24.64,
+  "midpoint": 122.8,
+  "upside_to_midpoint_pct": 20.72,
   "verdict": "fair",
-  "rsi_note": "RSI 50.8 — 중립",
+  "rsi_note": "RSI 60.0 — 중립",
   "methods": {
     "graham": {
       "low": 54.32,
       "high": 54.32
     },
     "pe_multiple": {
-      "low": 26.04,
-      "high": 107.94
+      "low": 26.25,
+      "high": 111.78
     },
     "dcf": {
       "low": 173.85,
       "high": 235.21
     },
     "bollinger": {
-      "low": 86.0113,
-      "high": 111.3917
+      "low": 86.047,
+      "high": 111.156
     },
     "ma_band": {
-      "low": 86.64,
-      "high": 198.91
+      "low": 86.3,
+      "high": 197.87
     },
     "52w_range": {
       "low": 86.57,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": -34.2,
     "latest_growth_pct": -34.2,
     "revenue_cagr_pct": 31.0,
-    "current_pe": 39.4,
-    "sector_median_pe": 12.3
+    "current_pe": 40.8,
+    "sector_median_pe": 12.4
   }
 }

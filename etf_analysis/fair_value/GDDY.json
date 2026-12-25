@@ -1,39 +1,39 @@
 {
   "ticker": "GDDY",
-  "generated": "2026-12-24 12:16",
-  "last_close": 102.85,
+  "generated": "2026-12-25 02:38",
+  "last_close": 105.16,
   "fair_value_range": {
-    "low": 108.07,
-    "high": 164.73
+    "low": 108.75,
+    "high": 165.48
   },
-  "midpoint": 136.4,
-  "upside_to_midpoint_pct": 32.62,
+  "midpoint": 137.12,
+  "upside_to_midpoint_pct": 30.39,
   "verdict": "undervalued",
-  "rsi_note": "RSI 58.9 — 중립",
+  "rsi_note": "RSI 58.6 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 87.13,
-      "high": 200.46
+      "low": 89.41,
+      "high": 203.14
     },
     "dcf": {
       "low": 152.31,
       "high": 206.07
     },
     "bollinger": {
-      "low": 98.0319,
-      "high": 105.4061
+      "low": 98.029,
+      "high": 105.411
     },
     "ma_band": {
-      "low": 96.67,
-      "high": 109.42
+      "low": 96.83,
+      "high": 109.34
     },
     "52w_range": {
       "low": 74.99,
-      "high": 127.15
+      "high": 127.07
     }
   },
   "inputs_used": {
-    "eps": 11.39,
+    "eps": 11.688,
     "bvps": -1.135,
     "fcf_per_share": 10.66,
     "dividend_per_share": null,
@@ -41,6 +41,6 @@
     "latest_growth_pct": 6.0,
     "revenue_cagr_pct": 6.56,
     "current_pe": 9.0,
-    "sector_median_pe": 16.0
+    "sector_median_pe": 15.8
   }
 }

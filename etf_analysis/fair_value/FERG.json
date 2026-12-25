@@ -1,31 +1,31 @@
 {
   "ticker": "FERG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 241.35,
+  "generated": "2026-12-25 02:38",
+  "last_close": 241.89,
   "fair_value_range": {
-    "low": 190.59,
-    "high": 233.21
+    "low": 190.89,
+    "high": 233.25
   },
-  "midpoint": 211.9,
-  "upside_to_midpoint_pct": -12.2,
+  "midpoint": 212.07,
+  "upside_to_midpoint_pct": -12.33,
   "verdict": "overvalued",
-  "rsi_note": "RSI 32.5 — 중립",
+  "rsi_note": "RSI 34.3 — 중립",
   "methods": {
     "graham": {
       "low": 99.16,
       "high": 99.16
     },
     "pe_multiple": {
-      "low": 205.04,
-      "high": 279.31
+      "low": 206.11,
+      "high": 280.0
     },
     "bollinger": {
-      "low": 229.7549,
-      "high": 268.9751
+      "low": 229.0734,
+      "high": 268.1466
     },
     "ma_band": {
-      "low": 221.48,
-      "high": 257.29
+      "low": 221.74,
+      "high": 257.05
     },
     "52w_range": {
       "low": 213.49,
@@ -36,11 +36,11 @@
     "eps": 12.6957,
     "bvps": 34.422,
     "fcf_per_share": null,
-    "dividend_per_share": 3.62,
+    "dividend_per_share": 3.63,
     "revenue_growth_pct": 2.5,
     "latest_growth_pct": 9.5,
     "revenue_cagr_pct": 2.5,
-    "current_pe": 19.0,
-    "sector_median_pe": 20.0
+    "current_pe": 19.1,
+    "sector_median_pe": 20.05
   }
 }

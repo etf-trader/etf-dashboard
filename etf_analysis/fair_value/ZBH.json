@@ -1,35 +1,35 @@
 {
   "ticker": "ZBH",
-  "generated": "2026-12-24 12:16",
-  "last_close": 106.03,
+  "generated": "2026-12-25 02:38",
+  "last_close": 106.63,
   "fair_value_range": {
-    "low": 97.85,
-    "high": 134.45
+    "low": 98.11,
+    "high": 135.02
   },
-  "midpoint": 116.15,
-  "upside_to_midpoint_pct": 9.55,
+  "midpoint": 116.57,
+  "upside_to_midpoint_pct": 9.32,
   "verdict": "fair",
-  "rsi_note": "RSI 49.8 — 중립",
+  "rsi_note": "RSI 41.1 — 중립",
   "methods": {
     "graham": {
-      "low": 116.14,
-      "high": 116.14
+      "low": 116.17,
+      "high": 116.17
     },
     "pe_multiple": {
-      "low": 89.89,
-      "high": 176.96
+      "low": 90.71,
+      "high": 179.53
     },
     "dcf": {
       "low": 103.27,
       "high": 139.71
     },
     "bollinger": {
-      "low": 101.7886,
-      "high": 110.8124
+      "low": 101.9719,
+      "high": 110.2861
     },
     "ma_band": {
-      "low": 89.98,
-      "high": 109.66
+      "low": 90.21,
+      "high": 109.67
     },
     "52w_range": {
       "low": 79.16,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 8.9625,
+    "eps": 8.9676,
     "bvps": 66.889,
     "fcf_per_share": 7.62,
-    "dividend_per_share": 0.95,
+    "dividend_per_share": 0.96,
     "revenue_growth_pct": 3.1,
     "latest_growth_pct": 3.1,
     "revenue_cagr_pct": 5.85,
-    "current_pe": 11.8,
-    "sector_median_pe": 17.95
+    "current_pe": 11.9,
+    "sector_median_pe": 18.2
   }
 }

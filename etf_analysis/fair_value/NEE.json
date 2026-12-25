@@ -1,35 +1,35 @@
 {
   "ticker": "NEE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 83.53,
+  "generated": "2026-12-25 02:38",
+  "last_close": 83.95,
   "fair_value_range": {
-    "low": 63.09,
-    "high": 75.98
+    "low": 63.35,
+    "high": 76.13
   },
-  "midpoint": 69.54,
-  "upside_to_midpoint_pct": -16.75,
+  "midpoint": 69.74,
+  "upside_to_midpoint_pct": -16.92,
   "verdict": "overvalued",
-  "rsi_note": "RSI 35.0 — 중립",
+  "rsi_note": "RSI 37.1 — 중립",
   "methods": {
     "graham": {
-      "low": 53.69,
-      "high": 53.69
+      "low": 53.7,
+      "high": 53.7
     },
     "pe_multiple": {
-      "low": 65.0,
-      "high": 91.81
+      "low": 65.76,
+      "high": 92.31
     },
     "ddm": {
-      "low": 36.75,
-      "high": 44.91
+      "low": 36.94,
+      "high": 45.14
     },
     "bollinger": {
-      "low": 78.3672,
-      "high": 89.0885
+      "low": 78.3472,
+      "high": 89.0248
     },
     "ma_band": {
-      "low": 79.36,
-      "high": 86.56
+      "low": 79.51,
+      "high": 86.46
     },
     "52w_range": {
       "low": 74.94,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 4.3696,
+    "eps": 4.3709,
     "bvps": 29.322,
     "fcf_per_share": -10.11,
-    "dividend_per_share": 2.59,
+    "dividend_per_share": 2.6,
     "revenue_growth_pct": 1.6,
     "latest_growth_pct": 1.6,
     "revenue_cagr_pct": 9.36,
-    "current_pe": 19.1,
-    "sector_median_pe": 17.5
+    "current_pe": 19.2,
+    "sector_median_pe": 17.7
   }
 }

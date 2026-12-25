@@ -1,23 +1,23 @@
 {
   "ticker": "LYV",
-  "generated": "2026-12-24 12:16",
-  "last_close": 195.89,
+  "generated": "2026-12-25 02:38",
+  "last_close": 197.5,
   "fair_value_range": {
-    "low": 78.73,
-    "high": 135.66
+    "low": 79.03,
+    "high": 136.26
   },
-  "midpoint": 107.19,
-  "upside_to_midpoint_pct": -45.28,
+  "midpoint": 107.65,
+  "upside_to_midpoint_pct": -45.5,
   "verdict": "overvalued",
-  "rsi_note": "RSI 64.1 — 중립",
+  "rsi_note": "RSI 63.1 — 중립",
   "methods": {
     "graham": {
       "low": 9.18,
       "high": 9.18
     },
     "pe_multiple": {
-      "low": 23.69,
-      "high": 215.4
+      "low": 24.41,
+      "high": 217.27
     },
     "peg": {
       "low": 25.15,
@@ -28,16 +28,16 @@
       "high": 122.3
     },
     "bollinger": {
-      "low": 182.5881,
-      "high": 198.8469
+      "low": 184.0128,
+      "high": 198.9992
     },
     "ma_band": {
-      "low": 164.52,
-      "high": 193.1
+      "low": 164.6,
+      "high": 193.77
     },
     "52w_range": {
       "low": 138.14,
-      "high": 195.93
+      "high": 197.5
     }
   },
   "inputs_used": {
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 14.74,
     "latest_growth_pct": 18.9,
     "revenue_cagr_pct": 14.74,
-    "current_pe": 103.3,
-    "sector_median_pe": 14.7
+    "current_pe": 104.2,
+    "sector_median_pe": 15.15
   }
 }

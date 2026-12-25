@@ -1,35 +1,35 @@
 {
   "ticker": "CMG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 37.04,
+  "generated": "2026-12-25 02:38",
+  "last_close": 37.17,
   "fair_value_range": {
-    "low": 20.44,
-    "high": 29.98
+    "low": 20.48,
+    "high": 30.02
   },
-  "midpoint": 25.21,
-  "upside_to_midpoint_pct": -31.95,
+  "midpoint": 25.25,
+  "upside_to_midpoint_pct": -32.07,
   "verdict": "overvalued",
-  "rsi_note": "RSI 44.0 — 중립",
+  "rsi_note": "RSI 44.4 — 중립",
   "methods": {
     "graham": {
-      "low": 7.6,
-      "high": 7.6
+      "low": 7.61,
+      "high": 7.61
     },
     "pe_multiple": {
-      "low": 18.66,
-      "high": 40.74
+      "low": 18.84,
+      "high": 40.87
     },
     "dcf": {
       "low": 14.26,
       "high": 19.3
     },
     "bollinger": {
-      "low": 34.5989,
-      "high": 40.6871
+      "low": 34.5818,
+      "high": 40.6812
     },
     "ma_band": {
-      "low": 31.74,
-      "high": 39.29
+      "low": 31.75,
+      "high": 39.35
     },
     "52w_range": {
       "low": 27.52,
@@ -37,7 +37,7 @@
     }
   },
   "inputs_used": {
-    "eps": 1.3228,
+    "eps": 1.3269,
     "bvps": 1.941,
     "fcf_per_share": 0.94,
     "dividend_per_share": null,
@@ -45,6 +45,6 @@
     "latest_growth_pct": 9.6,
     "revenue_cagr_pct": 11.36,
     "current_pe": 28.0,
-    "sector_median_pe": 16.6
+    "sector_median_pe": 16.7
   }
 }

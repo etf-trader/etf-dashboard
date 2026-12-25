@@ -1,39 +1,39 @@
 {
   "ticker": "CIEN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 274.38,
+  "generated": "2026-12-25 02:38",
+  "last_close": 267.35,
   "fair_value_range": {
-    "low": 172.57,
-    "high": 259.52
+    "low": 171.82,
+    "high": 259.38
   },
-  "midpoint": 216.05,
-  "upside_to_midpoint_pct": -21.26,
+  "midpoint": 215.6,
+  "upside_to_midpoint_pct": -19.36,
   "verdict": "overvalued",
-  "rsi_note": "RSI 44.1 — 중립",
+  "rsi_note": "RSI 46.5 — 중립",
   "methods": {
     "graham": {
-      "low": 95.62,
-      "high": 95.62
+      "low": 96.0,
+      "high": 96.0
     },
     "pe_multiple": {
-      "low": 232.75,
-      "high": 323.45
+      "low": 226.73,
+      "high": 321.95
     },
     "peg": {
-      "low": 228.42,
-      "high": 279.18
+      "low": 230.24,
+      "high": 281.4
     },
     "dcf": {
       "low": 40.6,
       "high": 54.94
     },
     "bollinger": {
-      "low": 230.2628,
-      "high": 311.3282
+      "low": 233.6317,
+      "high": 310.4153
     },
     "ma_band": {
-      "low": 234.67,
-      "high": 394.73
+      "low": 233.74,
+      "high": 393.99
     },
     "52w_range": {
       "low": 225.21,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 18.3778,
+    "eps": 18.5239,
     "bvps": 22.113,
     "fcf_per_share": 2.48,
     "dividend_per_share": null,
     "revenue_growth_pct": 13.81,
     "latest_growth_pct": 33.0,
     "revenue_cagr_pct": 13.81,
-    "current_pe": 14.9,
-    "sector_median_pe": 16.0
+    "current_pe": 14.4,
+    "sector_median_pe": 15.8
   }
 }

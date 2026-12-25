@@ -1,39 +1,39 @@
 {
   "ticker": "DRI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 243.34,
+  "generated": "2026-12-25 02:38",
+  "last_close": 244.86,
   "fair_value_range": {
-    "low": 153.83,
-    "high": 200.86
+    "low": 154.14,
+    "high": 201.4
   },
-  "midpoint": 177.34,
-  "upside_to_midpoint_pct": -27.12,
+  "midpoint": 177.77,
+  "upside_to_midpoint_pct": -27.4,
   "verdict": "overvalued",
-  "rsi_note": "RSI 49.3 — 중립",
+  "rsi_note": "RSI 51.9 — 중립",
   "methods": {
     "graham": {
-      "low": 70.55,
-      "high": 70.55
+      "low": 71.47,
+      "high": 71.47
     },
     "pe_multiple": {
-      "low": 176.48,
-      "high": 268.29
+      "low": 176.5,
+      "high": 269.44
     },
     "ddm": {
-      "low": 96.7,
-      "high": 118.18
+      "low": 97.31,
+      "high": 118.93
     },
     "dcf": {
       "low": 153.62,
       "high": 207.84
     },
     "bollinger": {
-      "low": 226.5697,
-      "high": 250.8303
+      "low": 226.4868,
+      "high": 251.2832
     },
     "ma_band": {
-      "low": 197.4,
-      "high": 244.98
+      "low": 198.12,
+      "high": 245.16
     },
     "52w_range": {
       "low": 178.35,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 12.5075,
-    "bvps": 17.686,
+    "eps": 12.4339,
+    "bvps": 18.256,
     "fcf_per_share": 10.75,
-    "dividend_per_share": 6.81,
+    "dividend_per_share": 6.86,
     "revenue_growth_pct": 6.0,
     "latest_growth_pct": 6.0,
     "revenue_cagr_pct": 8.0,
-    "current_pe": 19.5,
-    "sector_median_pe": 16.6
+    "current_pe": 19.7,
+    "sector_median_pe": 16.7
   }
 }

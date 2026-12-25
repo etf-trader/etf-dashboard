@@ -1,35 +1,35 @@
 {
   "ticker": "DUK",
-  "generated": "2026-12-24 12:16",
-  "last_close": 127.59,
+  "generated": "2026-12-25 02:38",
+  "last_close": 129.14,
   "fair_value_range": {
-    "low": 103.33,
-    "high": 120.47
+    "low": 103.84,
+    "high": 121.0
   },
-  "midpoint": 111.9,
-  "upside_to_midpoint_pct": -12.3,
+  "midpoint": 112.42,
+  "upside_to_midpoint_pct": -12.95,
   "verdict": "overvalued",
-  "rsi_note": "RSI 35.2 — 중립",
+  "rsi_note": "RSI 38.8 — 중립",
   "methods": {
     "graham": {
       "low": 106.13,
       "high": 106.13
     },
     "pe_multiple": {
-      "low": 106.77,
-      "high": 140.54
+      "low": 107.99,
+      "high": 142.11
     },
     "ddm": {
-      "low": 63.38,
-      "high": 77.46
+      "low": 64.15,
+      "high": 78.41
     },
     "bollinger": {
-      "low": 123.1789,
-      "high": 134.3491
+      "low": 123.2341,
+      "high": 134.0179
     },
     "ma_band": {
-      "low": 116.95,
-      "high": 132.14
+      "low": 117.2,
+      "high": 132.07
     },
     "52w_range": {
       "low": 112.27,
@@ -40,11 +40,11 @@
     "eps": 7.1775,
     "bvps": 69.749,
     "fcf_per_share": -7.73,
-    "dividend_per_share": 4.47,
+    "dividend_per_share": 4.52,
     "revenue_growth_pct": 3.87,
     "latest_growth_pct": 6.6,
     "revenue_cagr_pct": 3.87,
-    "current_pe": 17.8,
-    "sector_median_pe": 17.5
+    "current_pe": 18.0,
+    "sector_median_pe": 17.7
   }
 }

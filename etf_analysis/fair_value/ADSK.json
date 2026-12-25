@@ -1,23 +1,23 @@
 {
   "ticker": "ADSK",
-  "generated": "2026-12-24 12:16",
-  "last_close": 215.8,
+  "generated": "2026-12-25 02:38",
+  "last_close": 218.67,
   "fair_value_range": {
-    "low": 187.19,
-    "high": 242.19
+    "low": 187.53,
+    "high": 241.3
   },
-  "midpoint": 214.69,
-  "upside_to_midpoint_pct": -0.51,
+  "midpoint": 214.42,
+  "upside_to_midpoint_pct": -1.95,
   "verdict": "fair",
-  "rsi_note": "RSI 30.8 — 중립",
+  "rsi_note": "RSI 28.4 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 76.77,
       "high": 76.77
     },
     "pe_multiple": {
-      "low": 183.1,
-      "high": 251.07
+      "low": 185.52,
+      "high": 247.93
     },
     "peg": {
       "low": 165.88,
@@ -28,12 +28,12 @@
       "high": 333.84
     },
     "bollinger": {
-      "low": 207.5852,
-      "high": 256.6288
+      "low": 206.5014,
+      "high": 254.9006
     },
     "ma_band": {
-      "low": 221.19,
-      "high": 256.67
+      "low": 220.76,
+      "high": 256.16
     },
     "52w_range": {
       "low": 187.72,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 12.92,
     "latest_growth_pct": 16.6,
     "revenue_cagr_pct": 12.92,
-    "current_pe": 15.1,
-    "sector_median_pe": 16.0
+    "current_pe": 15.3,
+    "sector_median_pe": 15.8
   }
 }

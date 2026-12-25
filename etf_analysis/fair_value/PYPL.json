@@ -1,35 +1,35 @@
 {
   "ticker": "PYPL",
-  "generated": "2026-12-24 12:16",
-  "last_close": 56.42,
+  "generated": "2026-12-25 02:38",
+  "last_close": 57.17,
   "fair_value_range": {
-    "low": 55.56,
-    "high": 72.98
+    "low": 55.7,
+    "high": 73.12
   },
-  "midpoint": 64.27,
-  "upside_to_midpoint_pct": 13.91,
+  "midpoint": 64.41,
+  "upside_to_midpoint_pct": 12.67,
   "verdict": "fair",
-  "rsi_note": "RSI 43.1 — 중립",
+  "rsi_note": "RSI 48.5 — 중립",
   "methods": {
     "graham": {
       "low": 55.6,
       "high": 55.6
     },
     "pe_multiple": {
-      "low": 48.17,
-      "high": 79.88
+      "low": 48.68,
+      "high": 80.53
     },
     "dcf": {
       "low": 71.75,
       "high": 97.07
     },
     "bollinger": {
-      "low": 52.6013,
-      "high": 60.3401
+      "low": 52.6026,
+      "high": 60.2888
     },
     "ma_band": {
-      "low": 52.87,
-      "high": 58.2
+      "low": 52.97,
+      "high": 58.16
     },
     "52w_range": {
       "low": 38.64,
@@ -40,11 +40,11 @@
     "eps": 5.9036,
     "bvps": 23.277,
     "fcf_per_share": 5.4,
-    "dividend_per_share": 0.56,
+    "dividend_per_share": 0.57,
     "revenue_growth_pct": 2.0,
     "latest_growth_pct": 2.0,
     "revenue_cagr_pct": 6.43,
-    "current_pe": 9.6,
-    "sector_median_pe": 12.3
+    "current_pe": 9.7,
+    "sector_median_pe": 12.4
   }
 }

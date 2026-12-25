@@ -1,35 +1,35 @@
 {
   "ticker": "EVRG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 83.8,
+  "generated": "2026-12-25 02:38",
+  "last_close": 84.62,
   "fair_value_range": {
-    "low": 66.96,
-    "high": 79.52
+    "low": 67.26,
+    "high": 79.81
   },
-  "midpoint": 73.24,
-  "upside_to_midpoint_pct": -12.6,
+  "midpoint": 73.54,
+  "upside_to_midpoint_pct": -13.09,
   "verdict": "overvalued",
-  "rsi_note": "RSI 31.2 — 중립",
+  "rsi_note": "RSI 36.0 — 중립",
   "methods": {
     "graham": {
       "low": 69.53,
       "high": 69.53
     },
     "pe_multiple": {
-      "low": 68.09,
-      "high": 92.14
+      "low": 68.86,
+      "high": 93.15
     },
     "ddm": {
-      "low": 41.62,
-      "high": 50.88
+      "low": 42.03,
+      "high": 51.37
     },
     "bollinger": {
-      "low": 78.9022,
-      "high": 90.4768
+      "low": 78.9292,
+      "high": 90.1348
     },
     "ma_band": {
-      "low": 78.2,
-      "high": 87.19
+      "low": 78.34,
+      "high": 87.09
     },
     "52w_range": {
       "low": 69.93,
@@ -40,11 +40,11 @@
     "eps": 4.5772,
     "bvps": 46.948,
     "fcf_per_share": -6.25,
-    "dividend_per_share": 2.93,
+    "dividend_per_share": 2.96,
     "revenue_growth_pct": 0.58,
     "latest_growth_pct": 15.8,
     "revenue_cagr_pct": 0.58,
-    "current_pe": 18.3,
-    "sector_median_pe": 17.5
+    "current_pe": 18.5,
+    "sector_median_pe": 17.7
   }
 }

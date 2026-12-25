@@ -1,35 +1,35 @@
 {
   "ticker": "CRM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 153.8,
+  "generated": "2026-12-25 02:38",
+  "last_close": 156.67,
   "fair_value_range": {
-    "low": 187.74,
-    "high": 280.71
+    "low": 187.68,
+    "high": 279.53
   },
-  "midpoint": 234.23,
-  "upside_to_midpoint_pct": 52.29,
+  "midpoint": 233.61,
+  "upside_to_midpoint_pct": 49.11,
   "verdict": "undervalued",
-  "rsi_note": "RSI 14.9 — 단기 과매도권",
+  "rsi_note": "RSI 21.8 — 단기 과매도권",
   "methods": {
     "graham": {
-      "low": 136.53,
-      "high": 136.53
+      "low": 136.55,
+      "high": 136.55
     },
     "pe_multiple": {
-      "low": 131.37,
-      "high": 283.35
+      "low": 132.77,
+      "high": 279.88
     },
     "dcf": {
       "low": 329.67,
       "high": 446.03
     },
     "bollinger": {
-      "low": 141.944,
-      "high": 204.739
+      "low": 141.1255,
+      "high": 201.5589
     },
     "ma_band": {
-      "low": 161.84,
-      "high": 234.66
+      "low": 159.92,
+      "high": 234.73
     },
     "52w_range": {
       "low": 149.44,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 16.0997,
+    "eps": 16.1033,
     "bvps": 51.461,
     "fcf_per_share": 21.56,
-    "dividend_per_share": 1.69,
+    "dividend_per_share": 1.72,
     "revenue_growth_pct": 9.82,
     "latest_growth_pct": 13.4,
     "revenue_cagr_pct": 9.82,
-    "current_pe": 9.6,
-    "sector_median_pe": 16.0
+    "current_pe": 9.7,
+    "sector_median_pe": 15.8
   }
 }

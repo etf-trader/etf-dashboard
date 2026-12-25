@@ -1,27 +1,27 @@
 {
   "ticker": "HONA",
-  "generated": "2026-12-24 12:16",
-  "last_close": 173.29,
+  "generated": "2026-12-25 02:38",
+  "last_close": 174.0,
   "fair_value_range": {
-    "low": 152.31,
-    "high": 196.65
+    "low": 152.78,
+    "high": 197.1
   },
-  "midpoint": 174.48,
-  "upside_to_midpoint_pct": 0.69,
+  "midpoint": 174.94,
+  "upside_to_midpoint_pct": 0.54,
   "verdict": "fair",
-  "rsi_note": "RSI 51.3 — 중립",
+  "rsi_note": "RSI 63.1 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 146.35,
-      "high": 190.34
+      "low": 146.72,
+      "high": 191.29
     },
     "bollinger": {
-      "low": 158.4238,
-      "high": 175.2562
+      "low": 159.7852,
+      "high": 175.5108
     },
     "ma_band": {
-      "low": 158.5,
-      "high": 184.77
+      "low": 158.75,
+      "high": 184.84
     },
     "52w_range": {
       "low": 149.23,
@@ -32,11 +32,11 @@
     "eps": 8.6089,
     "bvps": -8.113,
     "fcf_per_share": null,
-    "dividend_per_share": 1.56,
+    "dividend_per_share": 1.57,
     "revenue_growth_pct": 2.4,
     "latest_growth_pct": 2.4,
     "revenue_cagr_pct": 12.34,
-    "current_pe": 20.1,
-    "sector_median_pe": 20.0
+    "current_pe": 20.2,
+    "sector_median_pe": 20.05
   }
 }

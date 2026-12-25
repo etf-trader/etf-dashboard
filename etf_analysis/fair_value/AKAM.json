@@ -1,35 +1,35 @@
 {
   "ticker": "AKAM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 117.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 118.59,
   "fair_value_range": {
-    "low": 70.21,
-    "high": 95.29
+    "low": 70.32,
+    "high": 95.73
   },
-  "midpoint": 82.75,
-  "upside_to_midpoint_pct": -29.56,
+  "midpoint": 83.02,
+  "upside_to_midpoint_pct": -29.99,
   "verdict": "overvalued",
-  "rsi_note": "RSI 72.3 — 단기 과매수권",
+  "rsi_note": "RSI 66.5 — 중립",
   "methods": {
     "graham": {
       "low": 74.51,
       "high": 74.51
     },
     "pe_multiple": {
-      "low": 93.9,
-      "high": 129.11
+      "low": 92.73,
+      "high": 130.63
     },
     "dcf": {
       "low": 18.55,
       "high": 25.09
     },
     "bollinger": {
-      "low": 87.9167,
-      "high": 126.2843
+      "low": 90.8547,
+      "high": 126.3393
     },
     "ma_band": {
-      "low": 91.68,
-      "high": 116.02
+      "low": 92.04,
+      "high": 116.42
     },
     "52w_range": {
       "low": 77.84,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 5.18,
     "latest_growth_pct": 6.4,
     "revenue_cagr_pct": 5.18,
-    "current_pe": 17.0,
-    "sector_median_pe": 16.0
+    "current_pe": 17.2,
+    "sector_median_pe": 15.8
   }
 }

@@ -1,35 +1,35 @@
 {
   "ticker": "HUBB",
-  "generated": "2026-12-24 12:16",
-  "last_close": 443.03,
+  "generated": "2026-12-25 02:38",
+  "last_close": 444.82,
   "fair_value_range": {
-    "low": 306.11,
-    "high": 376.74
+    "low": 306.71,
+    "high": 377.13
   },
-  "midpoint": 341.42,
-  "upside_to_midpoint_pct": -22.93,
+  "midpoint": 341.92,
+  "upside_to_midpoint_pct": -23.13,
   "verdict": "overvalued",
-  "rsi_note": "RSI 45.4 — 중립",
+  "rsi_note": "RSI 50.8 — 중립",
   "methods": {
     "graham": {
       "low": 200.8,
       "high": 200.8
     },
     "pe_multiple": {
-      "low": 376.37,
-      "high": 507.37
+      "low": 378.33,
+      "high": 508.63
     },
     "dcf": {
       "low": 148.7,
       "high": 201.18
     },
     "bollinger": {
-      "low": 412.4139,
-      "high": 456.5659
+      "low": 413.1094,
+      "high": 457.6286
     },
     "ma_band": {
-      "low": 419.67,
-      "high": 476.28
+      "low": 419.95,
+      "high": 476.12
     },
     "52w_range": {
       "low": 402.25,
@@ -40,11 +40,11 @@
     "eps": 23.0621,
     "bvps": 77.706,
     "fcf_per_share": 10.46,
-    "dividend_per_share": 6.2,
+    "dividend_per_share": 6.23,
     "revenue_growth_pct": 5.71,
     "latest_growth_pct": 24.6,
     "revenue_cagr_pct": 5.71,
-    "current_pe": 19.2,
-    "sector_median_pe": 20.0
+    "current_pe": 19.3,
+    "sector_median_pe": 20.05
   }
 }

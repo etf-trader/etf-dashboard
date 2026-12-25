@@ -1,39 +1,39 @@
 {
   "ticker": "MSCI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 643.56,
+  "generated": "2026-12-25 02:38",
+  "last_close": 654.05,
   "fair_value_range": {
-    "low": 324.85,
-    "high": 485.97
+    "low": 325.95,
+    "high": 489.02
   },
-  "midpoint": 405.41,
-  "upside_to_midpoint_pct": -37.0,
+  "midpoint": 407.49,
+  "upside_to_midpoint_pct": -37.7,
   "verdict": "overvalued",
-  "rsi_note": "RSI 40.7 — 중립",
+  "rsi_note": "RSI 45.5 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 234.33,
-      "high": 707.59
+      "low": 236.37,
+      "high": 720.32
     },
     "peg": {
-      "low": 236.21,
-      "high": 288.71
+      "low": 236.35,
+      "high": 288.87
     },
     "ddm": {
-      "low": 118.74,
-      "high": 145.12
+      "low": 120.67,
+      "high": 147.49
     },
     "dcf": {
       "low": 262.28,
       "high": 354.84
     },
     "bollinger": {
-      "low": 619.3123,
-      "high": 670.2537
+      "low": 620.6771,
+      "high": 670.9939
     },
     "ma_band": {
-      "low": 553.25,
-      "high": 666.27
+      "low": 555.09,
+      "high": 666.09
     },
     "52w_range": {
       "low": 504.59,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 22.4134,
+    "eps": 22.4258,
     "bvps": -42.07,
     "fcf_per_share": 16.59,
-    "dividend_per_share": 8.37,
+    "dividend_per_share": 8.5,
     "revenue_growth_pct": 11.71,
     "latest_growth_pct": 12.4,
     "revenue_cagr_pct": 11.71,
-    "current_pe": 28.7,
-    "sector_median_pe": 12.3
+    "current_pe": 29.2,
+    "sector_median_pe": 12.4
   }
 }

@@ -1,39 +1,31 @@
 {
   "ticker": "VMRK",
-  "generated": "2026-12-24 12:16",
-  "last_close": 67.56,
+  "generated": "2026-12-25 02:38",
+  "last_close": 68.72,
   "fair_value_range": {
-    "low": 35.7,
-    "high": 54.13
+    "low": 46.68,
+    "high": 55.16
   },
-  "midpoint": 44.91,
-  "upside_to_midpoint_pct": -33.52,
+  "midpoint": 50.92,
+  "upside_to_midpoint_pct": -25.9,
   "verdict": "overvalued",
-  "rsi_note": "RSI 68.8 — 중립",
+  "rsi_note": "RSI 69.9 — 중립",
   "methods": {
-    "graham": {
-      "low": 20.48,
-      "high": 20.48
-    },
-    "pe_multiple": {
-      "low": 11.77,
-      "high": 74.32
-    },
     "ddm": {
-      "low": 40.27,
-      "high": 49.23
+      "low": 40.96,
+      "high": 50.06
     },
     "dcf": {
       "low": 29.45,
       "high": 39.85
     },
     "bollinger": {
-      "low": 64.4682,
-      "high": 67.2568
+      "low": 64.1659,
+      "high": 67.8981
     },
     "ma_band": {
       "low": 61.33,
-      "high": 67.0
+      "high": 67.21
     },
     "52w_range": {
       "low": 56.03,
@@ -41,14 +33,14 @@
     }
   },
   "inputs_used": {
-    "eps": 0.4024,
+    "eps": -0.1913,
     "bvps": 46.342,
     "fcf_per_share": 2.08,
-    "dividend_per_share": 2.84,
+    "dividend_per_share": 2.89,
     "revenue_growth_pct": 5.45,
     "latest_growth_pct": 55.1,
     "revenue_cagr_pct": 5.45,
-    "current_pe": 167.9,
-    "sector_median_pe": 34.4
+    "current_pe": -359.3,
+    "sector_median_pe": 34.7
   }
 }

@@ -1,35 +1,35 @@
 {
   "ticker": "AMZN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 273.24,
+  "generated": "2026-12-25 02:38",
+  "last_close": 274.21,
   "fair_value_range": {
-    "low": 171.34,
-    "high": 229.65
+    "low": 171.75,
+    "high": 230.32
   },
-  "midpoint": 200.49,
-  "upside_to_midpoint_pct": -26.62,
+  "midpoint": 201.04,
+  "upside_to_midpoint_pct": -26.69,
   "verdict": "overvalued",
-  "rsi_note": "RSI 65.0 — 중립",
+  "rsi_note": "RSI 72.0 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 118.15,
       "high": 118.15
     },
     "pe_multiple": {
-      "low": 154.24,
-      "high": 300.61
+      "low": 155.17,
+      "high": 301.82
     },
     "peg": {
       "low": 115.41,
       "high": 141.05
     },
     "bollinger": {
-      "low": 242.8361,
-      "high": 273.5639
+      "low": 244.1726,
+      "high": 275.2054
     },
     "ma_band": {
-      "low": 242.36,
-      "high": 265.36
+      "low": 242.35,
+      "high": 266.25
     },
     "52w_range": {
       "low": 198.79,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 11.73,
     "latest_growth_pct": 12.1,
     "revenue_cagr_pct": 11.73,
-    "current_pe": 25.0,
-    "sector_median_pe": 16.6
+    "current_pe": 25.1,
+    "sector_median_pe": 16.7
   }
 }

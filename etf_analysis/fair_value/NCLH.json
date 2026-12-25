@@ -1,31 +1,31 @@
 {
   "ticker": "NCLH",
-  "generated": "2026-12-24 12:16",
-  "last_close": 18.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 18.45,
   "fair_value_range": {
-    "low": 15.65,
-    "high": 21.19
+    "low": 15.66,
+    "high": 21.22
   },
-  "midpoint": 18.42,
-  "upside_to_midpoint_pct": -0.31,
+  "midpoint": 18.44,
+  "upside_to_midpoint_pct": -0.04,
   "verdict": "fair",
-  "rsi_note": "RSI 45.2 — 중립",
+  "rsi_note": "RSI 48.5 — 중립",
   "methods": {
     "graham": {
       "low": 14.77,
       "high": 14.77
     },
     "pe_multiple": {
-      "low": 15.75,
-      "high": 25.83
+      "low": 15.63,
+      "high": 25.99
     },
     "bollinger": {
-      "low": 16.9562,
-      "high": 19.8878
+      "low": 17.1903,
+      "high": 19.7987
     },
     "ma_band": {
-      "low": 16.24,
-      "high": 19.66
+      "low": 16.29,
+      "high": 19.63
     },
     "52w_range": {
       "low": 14.12,
@@ -40,7 +40,7 @@
     "revenue_growth_pct": 0.3,
     "latest_growth_pct": 0.3,
     "revenue_cagr_pct": 26.6,
-    "current_pe": 13.1,
-    "sector_median_pe": 16.6
+    "current_pe": 13.0,
+    "sector_median_pe": 16.7
   }
 }

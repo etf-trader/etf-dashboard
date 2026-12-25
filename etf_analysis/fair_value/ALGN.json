@@ -1,15 +1,15 @@
 {
   "ticker": "ALGN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 146.45,
+  "generated": "2026-12-25 02:38",
+  "last_close": 147.23,
   "fair_value_range": {
-    "low": 127.05,
-    "high": 177.13
+    "low": 127.06,
+    "high": 177.67
   },
-  "midpoint": 152.09,
-  "upside_to_midpoint_pct": 3.85,
+  "midpoint": 152.36,
+  "upside_to_midpoint_pct": 3.49,
   "verdict": "fair",
-  "rsi_note": "RSI 35.2 — 중립",
+  "rsi_note": "RSI 37.0 — 중립",
   "methods": {
     "graham": {
       "low": 129.59,
@@ -17,19 +17,19 @@
     },
     "pe_multiple": {
       "low": 125.0,
-      "high": 241.97
+      "high": 245.34
     },
     "dcf": {
       "low": 107.9,
       "high": 145.98
     },
     "bollinger": {
-      "low": 135.2019,
-      "high": 167.7231
+      "low": 135.5938,
+      "high": 165.5142
     },
     "ma_band": {
-      "low": 144.19,
-      "high": 170.56
+      "low": 143.96,
+      "high": 170.39
     },
     "52w_range": {
       "low": 139.87,
@@ -45,6 +45,6 @@
     "latest_growth_pct": 1.9,
     "revenue_cagr_pct": 2.61,
     "current_pe": 12.0,
-    "sector_median_pe": 17.95
+    "sector_median_pe": 18.2
   }
 }

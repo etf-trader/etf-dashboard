@@ -1,23 +1,23 @@
 {
   "ticker": "VRTX",
-  "generated": "2026-12-24 12:16",
-  "last_close": 522.31,
+  "generated": "2026-12-25 02:38",
+  "last_close": 525.41,
   "fair_value_range": {
-    "low": 291.16,
-    "high": 386.96
+    "low": 292.43,
+    "high": 387.13
   },
-  "midpoint": 339.06,
-  "upside_to_midpoint_pct": -35.08,
+  "midpoint": 339.78,
+  "upside_to_midpoint_pct": -35.33,
   "verdict": "overvalued",
-  "rsi_note": "RSI 44.2 — 중립",
+  "rsi_note": "RSI 36.1 — 중립",
   "methods": {
     "graham": {
       "low": 192.24,
       "high": 192.24
     },
     "pe_multiple": {
-      "low": 303.89,
-      "high": 574.01
+      "low": 308.12,
+      "high": 578.4
     },
     "peg": {
       "low": 185.53,
@@ -28,12 +28,12 @@
       "high": 192.59
     },
     "bollinger": {
-      "low": 505.6047,
-      "high": 555.6633
+      "low": 509.1953,
+      "high": 548.2017
     },
     "ma_band": {
-      "low": 483.69,
-      "high": 546.17
+      "low": 483.94,
+      "high": 546.04
     },
     "52w_range": {
       "low": 423.24,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 10.35,
     "latest_growth_pct": 11.8,
     "revenue_cagr_pct": 10.35,
-    "current_pe": 26.2,
-    "sector_median_pe": 17.95
+    "current_pe": 26.4,
+    "sector_median_pe": 18.2
   }
 }

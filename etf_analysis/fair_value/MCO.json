@@ -1,35 +1,35 @@
 {
   "ticker": "MCO",
-  "generated": "2026-12-24 12:16",
-  "last_close": 481.99,
+  "generated": "2026-12-25 02:38",
+  "last_close": 485.5,
   "fair_value_range": {
-    "low": 265.83,
-    "high": 385.97
+    "low": 266.22,
+    "high": 386.78
   },
-  "midpoint": 325.9,
-  "upside_to_midpoint_pct": -32.38,
+  "midpoint": 326.5,
+  "upside_to_midpoint_pct": -32.75,
   "verdict": "overvalued",
-  "rsi_note": "RSI 48.8 — 중립",
+  "rsi_note": "RSI 46.6 — 중립",
   "methods": {
     "graham": {
-      "low": 89.04,
-      "high": 89.04
+      "low": 88.99,
+      "high": 88.99
     },
     "pe_multiple": {
-      "low": 194.38,
-      "high": 529.69
+      "low": 195.75,
+      "high": 533.22
     },
     "dcf": {
       "low": 190.94,
       "high": 258.34
     },
     "bollinger": {
-      "low": 456.4939,
-      "high": 505.2221
+      "low": 456.4922,
+      "high": 505.2048
     },
     "ma_band": {
-      "low": 457.28,
-      "high": 500.84
+      "low": 457.72,
+      "high": 500.63
     },
     "52w_range": {
       "low": 408.6,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 18.5922,
+    "eps": 18.5725,
     "bvps": 18.953,
     "fcf_per_share": 14.7,
-    "dividend_per_share": 4.34,
+    "dividend_per_share": 4.37,
     "revenue_growth_pct": 0.8,
     "latest_growth_pct": 0.8,
     "revenue_cagr_pct": 12.17,
-    "current_pe": 25.9,
-    "sector_median_pe": 12.3
+    "current_pe": 26.1,
+    "sector_median_pe": 12.4
   }
 }

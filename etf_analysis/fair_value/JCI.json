@@ -1,35 +1,35 @@
 {
   "ticker": "JCI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 142.66,
+  "generated": "2026-12-25 02:38",
+  "last_close": 142.37,
   "fair_value_range": {
-    "low": 99.38,
-    "high": 123.76
+    "low": 99.36,
+    "high": 124.02
   },
-  "midpoint": 111.57,
-  "upside_to_midpoint_pct": -21.79,
+  "midpoint": 111.69,
+  "upside_to_midpoint_pct": -21.55,
   "verdict": "overvalued",
-  "rsi_note": "RSI 43.3 — 중립",
+  "rsi_note": "RSI 47.6 — 중립",
   "methods": {
     "graham": {
-      "low": 61.5,
-      "high": 61.5
+      "low": 61.58,
+      "high": 61.58
     },
     "pe_multiple": {
-      "low": 121.21,
-      "high": 163.4
+      "low": 120.9,
+      "high": 164.23
     },
     "dcf": {
       "low": 63.96,
       "high": 86.54
     },
     "bollinger": {
-      "low": 130.5946,
-      "high": 147.2265
+      "low": 130.8794,
+      "high": 147.567
     },
     "ma_band": {
-      "low": 130.69,
-      "high": 148.68
+      "low": 130.75,
+      "high": 148.72
     },
     "52w_range": {
       "low": 109.59,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 7.4271,
+    "eps": 7.4466,
     "bvps": 22.636,
     "fcf_per_share": 4.58,
     "dividend_per_share": 1.57,
     "revenue_growth_pct": 4.75,
     "latest_growth_pct": 10.4,
     "revenue_cagr_pct": 4.75,
-    "current_pe": 19.2,
-    "sector_median_pe": 20.0
+    "current_pe": 19.1,
+    "sector_median_pe": 20.05
   }
 }

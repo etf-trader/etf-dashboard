@@ -1,35 +1,35 @@
 {
   "ticker": "NUE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 274.08,
+  "generated": "2026-12-25 02:38",
+  "last_close": 275.76,
   "fair_value_range": {
-    "low": 189.46,
-    "high": 258.44
+    "low": 189.18,
+    "high": 256.77
   },
-  "midpoint": 223.95,
-  "upside_to_midpoint_pct": -18.29,
+  "midpoint": 222.97,
+  "upside_to_midpoint_pct": -19.14,
   "verdict": "overvalued",
-  "rsi_note": "RSI 56.6 — 중립",
+  "rsi_note": "RSI 51.1 — 중립",
   "methods": {
     "graham": {
-      "low": 239.64,
-      "high": 239.64
+      "low": 234.94,
+      "high": 234.94
     },
     "pe_multiple": {
-      "low": 233.19,
-      "high": 404.22
+      "low": 234.41,
+      "high": 399.16
     },
     "dcf": {
       "low": 75.96,
       "high": 102.78
     },
     "bollinger": {
-      "low": 239.3523,
-      "high": 279.4957
+      "low": 240.1728,
+      "high": 281.4172
     },
     "ma_band": {
-      "low": 225.11,
-      "high": 267.72
+      "low": 225.66,
+      "high": 268.3
     },
     "52w_range": {
       "low": 157.28,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 25.1693,
+    "eps": 24.1914,
     "bvps": 101.407,
     "fcf_per_share": 6.89,
-    "dividend_per_share": 2.47,
+    "dividend_per_share": 2.48,
     "revenue_growth_pct": -7.84,
     "latest_growth_pct": 32.0,
     "revenue_cagr_pct": -7.84,
-    "current_pe": 10.9,
-    "sector_median_pe": 14.6
+    "current_pe": 11.4,
+    "sector_median_pe": 15.0
   }
 }

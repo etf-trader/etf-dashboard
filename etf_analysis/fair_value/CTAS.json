@@ -1,35 +1,35 @@
 {
   "ticker": "CTAS",
-  "generated": "2026-12-24 12:16",
-  "last_close": 225.12,
+  "generated": "2026-12-25 02:38",
+  "last_close": 228.32,
   "fair_value_range": {
-    "low": 115.44,
-    "high": 167.57
+    "low": 115.94,
+    "high": 168.45
   },
-  "midpoint": 141.51,
-  "upside_to_midpoint_pct": -37.14,
+  "midpoint": 142.19,
+  "upside_to_midpoint_pct": -37.72,
   "verdict": "overvalued",
-  "rsi_note": "RSI 59.2 — 중립",
+  "rsi_note": "RSI 58.3 — 중립",
   "methods": {
     "graham": {
-      "low": 42.5,
-      "high": 42.5
+      "low": 42.25,
+      "high": 42.25
     },
     "pe_multiple": {
-      "low": 104.74,
-      "high": 247.36
+      "low": 106.58,
+      "high": 251.1
     },
     "dcf": {
       "low": 59.99,
       "high": 81.17
     },
     "bollinger": {
-      "low": 216.4761,
-      "high": 229.2179
+      "low": 216.3972,
+      "high": 229.3638
     },
     "ma_band": {
-      "low": 193.47,
-      "high": 228.9
+      "low": 194.1,
+      "high": 228.88
     },
     "52w_range": {
       "low": 162.31,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 6.161,
-    "bvps": 13.027,
+    "eps": 6.254,
+    "bvps": 12.684,
     "fcf_per_share": 4.02,
-    "dividend_per_share": 2.03,
+    "dividend_per_share": 2.05,
     "revenue_growth_pct": 8.51,
     "latest_growth_pct": 9.5,
     "revenue_cagr_pct": 8.51,
     "current_pe": 36.5,
-    "sector_median_pe": 20.0
+    "sector_median_pe": 20.05
   }
 }

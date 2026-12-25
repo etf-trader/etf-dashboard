@@ -1,23 +1,23 @@
 {
   "ticker": "CRWD",
-  "generated": "2026-12-24 12:16",
-  "last_close": 257.07,
+  "generated": "2026-12-25 02:38",
+  "last_close": 259.64,
   "fair_value_range": {
-    "low": 72.26,
-    "high": 160.37
+    "low": 72.84,
+    "high": 160.98
   },
-  "midpoint": 116.32,
-  "upside_to_midpoint_pct": -54.75,
+  "midpoint": 116.91,
+  "upside_to_midpoint_pct": -54.97,
   "verdict": "overvalued",
-  "rsi_note": "RSI 42.9 — 중립",
+  "rsi_note": "RSI 46.2 — 중립",
   "methods": {
     "graham": {
       "low": 14.64,
       "high": 14.64
     },
     "pe_multiple": {
-      "low": 22.57,
-      "high": 282.8
+      "low": 22.29,
+      "high": 285.53
     },
     "peg": {
       "low": 37.34,
@@ -28,12 +28,12 @@
       "high": 54.13
     },
     "bollinger": {
-      "low": 210.249,
-      "high": 274.255
+      "low": 215.9147,
+      "high": 273.6233
     },
     "ma_band": {
-      "low": 183.46,
-      "high": 257.6
+      "low": 184.12,
+      "high": 258.31
     },
     "52w_range": {
       "low": 87.56,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 28.3,
     "latest_growth_pct": 28.3,
     "revenue_cagr_pct": 29.01,
-    "current_pe": 154.9,
-    "sector_median_pe": 16.0
+    "current_pe": 156.4,
+    "sector_median_pe": 15.8
   }
 }

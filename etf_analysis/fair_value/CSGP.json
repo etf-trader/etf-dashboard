@@ -1,23 +1,23 @@
 {
   "ticker": "CSGP",
-  "generated": "2026-12-24 12:16",
-  "last_close": 31.36,
+  "generated": "2026-12-25 02:38",
+  "last_close": 32.16,
   "fair_value_range": {
-    "low": 25.18,
-    "high": 40.25
+    "low": 25.32,
+    "high": 40.33
   },
-  "midpoint": 32.71,
-  "upside_to_midpoint_pct": 4.31,
+  "midpoint": 32.83,
+  "upside_to_midpoint_pct": 2.07,
   "verdict": "fair",
-  "rsi_note": "RSI 45.4 — 중립",
+  "rsi_note": "RSI 45.1 — 중립",
   "methods": {
     "graham": {
       "low": 28.08,
       "high": 28.08
     },
     "pe_multiple": {
-      "low": 26.72,
-      "high": 66.82
+      "low": 27.32,
+      "high": 67.4
     },
     "peg": {
       "low": 22.41,
@@ -28,12 +28,12 @@
       "high": 24.52
     },
     "bollinger": {
-      "low": 29.447,
-      "high": 35.331
+      "low": 29.4552,
+      "high": 35.1368
     },
     "ma_band": {
-      "low": 29.46,
-      "high": 38.63
+      "low": 29.55,
+      "high": 38.53
     },
     "52w_range": {
       "low": 26.95,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 14.1,
     "latest_growth_pct": 14.1,
     "revenue_cagr_pct": 14.16,
-    "current_pe": 17.8,
-    "sector_median_pe": 34.4
+    "current_pe": 18.2,
+    "sector_median_pe": 34.7
   }
 }

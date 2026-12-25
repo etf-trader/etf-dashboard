@@ -1,39 +1,39 @@
 {
   "ticker": "SYY",
-  "generated": "2026-12-24 12:16",
-  "last_close": 78.29,
+  "generated": "2026-12-25 02:38",
+  "last_close": 78.58,
   "fair_value_range": {
-    "low": 59.02,
-    "high": 74.41
+    "low": 59.13,
+    "high": 74.65
   },
-  "midpoint": 66.72,
-  "upside_to_midpoint_pct": -14.78,
+  "midpoint": 66.89,
+  "upside_to_midpoint_pct": -14.88,
   "verdict": "overvalued",
-  "rsi_note": "RSI 36.9 — 중립",
+  "rsi_note": "RSI 32.6 — 중립",
   "methods": {
     "graham": {
       "low": 31.59,
       "high": 31.59
     },
     "pe_multiple": {
-      "low": 66.52,
-      "high": 96.77
+      "low": 66.98,
+      "high": 97.96
     },
     "ddm": {
-      "low": 32.22,
-      "high": 39.38
+      "low": 32.35,
+      "high": 39.53
     },
     "dcf": {
       "low": 65.92,
       "high": 89.18
     },
     "bollinger": {
-      "low": 74.4922,
-      "high": 84.9688
+      "low": 74.4003,
+      "high": 84.7417
     },
     "ma_band": {
-      "low": 76.4,
-      "high": 81.77
+      "low": 76.41,
+      "high": 81.74
     },
     "52w_range": {
       "low": 67.85,
@@ -44,11 +44,11 @@
     "eps": 5.3973,
     "bvps": 8.217,
     "fcf_per_share": 4.89,
-    "dividend_per_share": 2.27,
+    "dividend_per_share": 2.28,
     "revenue_growth_pct": 2.8,
     "latest_growth_pct": 2.8,
     "revenue_cagr_pct": 3.47,
-    "current_pe": 14.5,
-    "sector_median_pe": 16.3
+    "current_pe": 14.6,
+    "sector_median_pe": 16.5
   }
 }

@@ -1,31 +1,31 @@
 {
   "ticker": "PCG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 14.79,
+  "generated": "2026-12-25 02:38",
+  "last_close": 15.01,
   "fair_value_range": {
-    "low": 15.43,
-    "high": 23.93
+    "low": 15.48,
+    "high": 24.07
   },
-  "midpoint": 19.68,
-  "upside_to_midpoint_pct": 33.03,
+  "midpoint": 19.77,
+  "upside_to_midpoint_pct": 31.73,
   "verdict": "undervalued",
-  "rsi_note": "RSI 52.4 — 중립",
+  "rsi_note": "RSI 56.8 — 중립",
   "methods": {
     "graham": {
       "low": 24.65,
       "high": 24.65
     },
     "pe_multiple": {
-      "low": 12.56,
-      "high": 34.69
+      "low": 12.71,
+      "high": 35.09
     },
     "bollinger": {
-      "low": 13.8708,
-      "high": 15.0472
+      "low": 13.8675,
+      "high": 15.1255
     },
     "ma_band": {
-      "low": 13.35,
-      "high": 15.77
+      "low": 13.38,
+      "high": 15.78
     },
     "52w_range": {
       "low": 11.9,
@@ -40,7 +40,7 @@
     "revenue_growth_pct": -1.0,
     "latest_growth_pct": -1.0,
     "revenue_cagr_pct": 4.77,
-    "current_pe": 8.2,
-    "sector_median_pe": 17.5
+    "current_pe": 8.3,
+    "sector_median_pe": 17.7
   }
 }

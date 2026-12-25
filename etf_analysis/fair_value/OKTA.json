@@ -1,39 +1,39 @@
 {
   "ticker": "OKTA",
-  "generated": "2026-12-24 12:16",
-  "last_close": 231.07,
+  "generated": "2026-12-25 02:38",
+  "last_close": 230.47,
   "fair_value_range": {
-    "low": 91.83,
-    "high": 167.91
+    "low": 91.37,
+    "high": 167.86
   },
-  "midpoint": 129.87,
-  "upside_to_midpoint_pct": -43.8,
+  "midpoint": 129.61,
+  "upside_to_midpoint_pct": -43.76,
   "verdict": "overvalued",
-  "rsi_note": "RSI 49.5 — 중립",
+  "rsi_note": "RSI 51.0 — 중립",
   "methods": {
     "graham": {
-      "low": 63.59,
-      "high": 63.59
+      "low": 62.71,
+      "high": 62.71
     },
     "pe_multiple": {
-      "low": 60.58,
-      "high": 254.31
+      "low": 58.84,
+      "high": 253.5
     },
     "peg": {
-      "low": 49.72,
-      "high": 60.76
+      "low": 48.9,
+      "high": 59.76
     },
     "dcf": {
       "low": 99.01,
       "high": 133.95
     },
     "bollinger": {
-      "low": 189.7602,
-      "high": 236.7888
+      "low": 190.6546,
+      "high": 238.7644
     },
     "ma_band": {
-      "low": 144.15,
-      "high": 220.37
+      "low": 144.55,
+      "high": 221.72
     },
     "52w_range": {
       "low": 62.93,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 4.4545,
-    "bvps": 40.349,
+    "eps": 4.3813,
+    "bvps": 39.887,
     "fcf_per_share": 6.19,
     "dividend_per_share": null,
     "revenue_growth_pct": 12.4,
     "latest_growth_pct": 12.4,
     "revenue_cagr_pct": 16.25,
-    "current_pe": 51.9,
-    "sector_median_pe": 16.0
+    "current_pe": 52.6,
+    "sector_median_pe": 15.8
   }
 }

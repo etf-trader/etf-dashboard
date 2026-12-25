@@ -1,54 +1,54 @@
 {
   "ticker": "SKYD",
-  "generated": "2026-12-24 12:16",
-  "last_close": 8.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 8.77,
   "fair_value_range": {
-    "low": 11.74,
-    "high": 18.07
+    "low": 11.75,
+    "high": 18.14
   },
-  "midpoint": 14.9,
-  "upside_to_midpoint_pct": 75.73,
+  "midpoint": 14.95,
+  "upside_to_midpoint_pct": 70.43,
   "verdict": "undervalued",
-  "rsi_note": "RSI 85.0 — 단기 과매수권",
+  "rsi_note": "RSI 86.2 — 단기 과매수권",
   "methods": {
     "graham": {
-      "low": 3.76,
-      "high": 3.76
+      "low": 3.68,
+      "high": 3.68
     },
     "pe_multiple": {
-      "low": 0.74,
-      "high": 9.33
+      "low": 0.73,
+      "high": 9.65
     },
     "ddm": {
-      "low": 2.89,
-      "high": 3.53
+      "low": 2.99,
+      "high": 3.65
     },
     "dcf": {
       "low": 42.08,
       "high": 56.94
     },
     "bollinger": {
-      "low": 5.4944,
-      "high": 8.9436
+      "low": 5.5067,
+      "high": 9.1553
     },
     "ma_band": {
-      "low": 6.69,
-      "high": 10.35
+      "low": 6.78,
+      "high": 10.3
     },
     "52w_range": {
       "low": 6.2,
-      "high": 13.54
+      "high": 13.39
     }
   },
   "inputs_used": {
-    "eps": 0.0591,
+    "eps": 0.0565,
     "bvps": 10.645,
     "fcf_per_share": 3.24,
-    "dividend_per_share": 0.2,
+    "dividend_per_share": 0.21,
     "revenue_growth_pct": 0.73,
     "latest_growth_pct": 4.8,
     "revenue_cagr_pct": 0.73,
-    "current_pe": 143.5,
-    "sector_median_pe": 14.7
+    "current_pe": 155.3,
+    "sector_median_pe": 15.15
   }
 }

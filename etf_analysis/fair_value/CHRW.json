@@ -1,15 +1,15 @@
 {
   "ticker": "CHRW",
-  "generated": "2026-12-24 12:16",
-  "last_close": 147.37,
+  "generated": "2026-12-25 02:38",
+  "last_close": 147.33,
   "fair_value_range": {
-    "low": 85.97,
-    "high": 108.13
+    "low": 86.0,
+    "high": 108.24
   },
-  "midpoint": 97.05,
-  "upside_to_midpoint_pct": -34.14,
+  "midpoint": 97.12,
+  "upside_to_midpoint_pct": -34.08,
   "verdict": "overvalued",
-  "rsi_note": "RSI 50.4 — 중립",
+  "rsi_note": "RSI 50.3 — 중립",
   "methods": {
     "graham": {
       "low": 47.99,
@@ -17,23 +17,23 @@
     },
     "pe_multiple": {
       "low": 125.16,
-      "high": 165.28
+      "high": 165.69
     },
     "ddm": {
-      "low": 37.65,
-      "high": 46.01
+      "low": 37.64,
+      "high": 46.0
     },
     "dcf": {
       "low": 34.57,
       "high": 46.77
     },
     "bollinger": {
-      "low": 138.0552,
-      "high": 150.0387
+      "low": 138.0343,
+      "high": 150.3733
     },
     "ma_band": {
-      "low": 135.09,
-      "high": 157.64
+      "low": 135.31,
+      "high": 157.61
     },
     "52w_range": {
       "low": 124.07,
@@ -49,6 +49,6 @@
     "latest_growth_pct": 29.5,
     "revenue_cagr_pct": -13.05,
     "current_pe": 19.6,
-    "sector_median_pe": 20.0
+    "sector_median_pe": 20.05
   }
 }

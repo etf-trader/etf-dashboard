@@ -1,35 +1,35 @@
 {
   "ticker": "ATO",
-  "generated": "2026-12-24 12:16",
-  "last_close": 165.46,
+  "generated": "2026-12-25 02:38",
+  "last_close": 166.95,
   "fair_value_range": {
-    "low": 133.81,
-    "high": 156.09
+    "low": 134.37,
+    "high": 156.63
   },
-  "midpoint": 144.95,
-  "upside_to_midpoint_pct": -12.4,
+  "midpoint": 145.5,
+  "upside_to_midpoint_pct": -12.85,
   "verdict": "overvalued",
-  "rsi_note": "RSI 30.1 — 중립",
+  "rsi_note": "RSI 36.0 — 중립",
   "methods": {
     "graham": {
-      "low": 141.79,
-      "high": 141.79
+      "low": 141.78,
+      "high": 141.78
     },
     "pe_multiple": {
-      "low": 140.55,
-      "high": 189.47
+      "low": 142.2,
+      "high": 191.6
     },
     "ddm": {
-      "low": 58.71,
-      "high": 71.75
+      "low": 59.24,
+      "high": 72.4
     },
     "bollinger": {
-      "low": 159.4112,
-      "high": 176.7218
+      "low": 159.4396,
+      "high": 176.0624
     },
     "ma_band": {
-      "low": 162.18,
-      "high": 173.83
+      "low": 162.38,
+      "high": 173.58
     },
     "52w_range": {
       "low": 155.23,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 9.8424,
+    "eps": 9.8406,
     "bvps": 90.784,
     "fcf_per_share": -13.2,
-    "dividend_per_share": 4.14,
+    "dividend_per_share": 4.17,
     "revenue_growth_pct": 5.22,
     "latest_growth_pct": 8.0,
     "revenue_cagr_pct": 5.22,
-    "current_pe": 16.8,
-    "sector_median_pe": 17.5
+    "current_pe": 17.0,
+    "sector_median_pe": 17.7
   }
 }

@@ -1,23 +1,23 @@
 {
   "ticker": "HPE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 49.95,
+  "generated": "2026-12-25 02:38",
+  "last_close": 50.92,
   "fair_value_range": {
-    "low": 49.56,
-    "high": 76.87
+    "low": 49.74,
+    "high": 76.65
   },
-  "midpoint": 63.22,
-  "upside_to_midpoint_pct": 26.56,
+  "midpoint": 63.19,
+  "upside_to_midpoint_pct": 24.1,
   "verdict": "fair",
-  "rsi_note": "RSI 54.9 — 중립",
+  "rsi_note": "RSI 61.7 — 중립",
   "methods": {
     "graham": {
       "low": 53.06,
       "high": 53.06
     },
     "pe_multiple": {
-      "low": 42.67,
-      "high": 105.19
+      "low": 43.18,
+      "high": 103.88
     },
     "peg": {
       "low": 91.76,
@@ -28,12 +28,12 @@
       "high": 66.83
     },
     "bollinger": {
-      "low": 40.0901,
-      "high": 50.7954
+      "low": 40.5633,
+      "high": 51.3469
     },
     "ma_band": {
-      "low": 36.02,
-      "high": 58.07
+      "low": 36.19,
+      "high": 58.03
     },
     "52w_range": {
       "low": 19.69,
@@ -44,11 +44,11 @@
     "eps": 5.9767,
     "bvps": 20.939,
     "fcf_per_share": 2.85,
-    "dividend_per_share": 0.7,
+    "dividend_per_share": 0.71,
     "revenue_growth_pct": 17.06,
     "latest_growth_pct": 50.3,
     "revenue_cagr_pct": 17.06,
-    "current_pe": 8.4,
-    "sector_median_pe": 16.0
+    "current_pe": 8.5,
+    "sector_median_pe": 15.8
   }
 }

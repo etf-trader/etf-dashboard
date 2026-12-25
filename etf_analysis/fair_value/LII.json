@@ -1,35 +1,35 @@
 {
   "ticker": "LII",
-  "generated": "2026-12-24 12:16",
-  "last_close": 352.25,
+  "generated": "2026-12-25 02:38",
+  "last_close": 356.58,
   "fair_value_range": {
-    "low": 251.18,
-    "high": 350.99
+    "low": 252.21,
+    "high": 350.55
   },
-  "midpoint": 301.09,
-  "upside_to_midpoint_pct": -14.52,
+  "midpoint": 301.38,
+  "upside_to_midpoint_pct": -15.48,
   "verdict": "overvalued",
-  "rsi_note": "RSI 41.3 — 중립",
+  "rsi_note": "RSI 40.7 — 중립",
   "methods": {
     "graham": {
-      "low": 141.63,
-      "high": 141.63
+      "low": 141.27,
+      "high": 141.27
     },
     "pe_multiple": {
-      "low": 299.2,
-      "high": 509.47
+      "low": 303.55,
+      "high": 508.15
     },
     "dcf": {
       "low": 145.72,
       "high": 197.16
     },
     "bollinger": {
-      "low": 336.519,
-      "high": 370.584
+      "low": 336.8856,
+      "high": 370.8784
     },
     "ma_band": {
-      "low": 346.66,
-      "high": 429.77
+      "low": 346.64,
+      "high": 429.15
     },
     "52w_range": {
       "low": 332.18,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 23.1577,
+    "eps": 23.04,
     "bvps": 38.497,
     "fcf_per_share": 10.72,
-    "dividend_per_share": 5.64,
+    "dividend_per_share": 5.71,
     "revenue_growth_pct": 3.26,
     "latest_growth_pct": 10.2,
     "revenue_cagr_pct": 3.26,
-    "current_pe": 15.2,
-    "sector_median_pe": 20.0
+    "current_pe": 15.5,
+    "sector_median_pe": 20.05
   }
 }

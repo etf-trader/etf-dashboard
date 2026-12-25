@@ -1,35 +1,35 @@
 {
   "ticker": "P",
-  "generated": "2026-12-24 12:16",
-  "last_close": 139.19,
+  "generated": "2026-12-25 02:38",
+  "last_close": 140.69,
   "fair_value_range": {
-    "low": 45.7,
-    "high": 90.74
+    "low": 45.79,
+    "high": 91.67
   },
-  "midpoint": 68.22,
-  "upside_to_midpoint_pct": -50.99,
+  "midpoint": 68.73,
+  "upside_to_midpoint_pct": -51.15,
   "verdict": "overvalued",
-  "rsi_note": "RSI 66.7 — 중립",
+  "rsi_note": "RSI 76.2 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 22.1,
       "high": 22.1
     },
     "pe_multiple": {
-      "low": 58.35,
-      "high": 152.91
+      "low": 57.62,
+      "high": 154.79
     },
     "dcf": {
       "low": 0.25,
       "high": 0.33
     },
     "bollinger": {
-      "low": 90.3367,
-      "high": 141.2273
+      "low": 92.3499,
+      "high": 143.8141
     },
     "ma_band": {
-      "low": 81.59,
-      "high": 133.3
+      "low": 81.86,
+      "high": 134.42
     },
     "52w_range": {
       "low": 56.99,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 9.98,
     "latest_growth_pct": 51.4,
     "revenue_cagr_pct": 9.98,
-    "current_pe": 32.4,
-    "sector_median_pe": 16.0
+    "current_pe": 32.8,
+    "sector_median_pe": 15.8
   }
 }

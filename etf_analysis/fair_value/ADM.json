@@ -1,35 +1,35 @@
 {
   "ticker": "ADM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 61.35,
+  "generated": "2026-12-25 02:38",
+  "last_close": 61.89,
   "fair_value_range": {
-    "low": 55.87,
-    "high": 77.62
+    "low": 55.97,
+    "high": 77.96
   },
-  "midpoint": 66.75,
-  "upside_to_midpoint_pct": 8.79,
+  "midpoint": 66.97,
+  "upside_to_midpoint_pct": 8.2,
   "verdict": "fair",
-  "rsi_note": "RSI 15.6 — 단기 과매도권",
+  "rsi_note": "RSI 23.8 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 80.28,
       "high": 80.28
     },
     "pe_multiple": {
-      "low": 52.21,
-      "high": 102.93
+      "low": 52.7,
+      "high": 104.2
     },
     "ddm": {
-      "low": 29.6,
-      "high": 36.18
+      "low": 29.86,
+      "high": 36.5
     },
     "bollinger": {
-      "low": 58.6043,
-      "high": 69.2377
+      "low": 58.4559,
+      "high": 68.9091
     },
     "ma_band": {
-      "low": 61.27,
-      "high": 79.42
+      "low": 60.97,
+      "high": 79.36
     },
     "52w_range": {
       "low": 55.91,
@@ -40,11 +40,11 @@
     "eps": 5.7409,
     "bvps": 49.897,
     "fcf_per_share": -2.37,
-    "dividend_per_share": 2.09,
+    "dividend_per_share": 2.1,
     "revenue_growth_pct": -7.54,
     "latest_growth_pct": 9.6,
     "revenue_cagr_pct": -7.54,
-    "current_pe": 10.7,
-    "sector_median_pe": 16.3
+    "current_pe": 10.8,
+    "sector_median_pe": 16.5
   }
 }

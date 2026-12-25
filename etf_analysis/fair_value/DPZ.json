@@ -1,35 +1,35 @@
 {
   "ticker": "DPZ",
-  "generated": "2026-12-24 12:16",
-  "last_close": 372.15,
+  "generated": "2026-12-25 02:38",
+  "last_close": 378.61,
   "fair_value_range": {
-    "low": 258.22,
-    "high": 333.76
+    "low": 258.85,
+    "high": 336.41
   },
-  "midpoint": 295.99,
-  "upside_to_midpoint_pct": -20.47,
+  "midpoint": 297.63,
+  "upside_to_midpoint_pct": -21.39,
   "verdict": "overvalued",
-  "rsi_note": "RSI 69.1 — 중립",
+  "rsi_note": "RSI 72.2 — 단기 과매수권",
   "methods": {
     "pe_multiple": {
-      "low": 290.79,
-      "high": 410.32
+      "low": 292.54,
+      "high": 417.12
     },
     "ddm": {
-      "low": 116.2,
-      "high": 142.02
+      "low": 118.22,
+      "high": 144.49
     },
     "dcf": {
       "low": 232.25,
       "high": 314.21
     },
     "bollinger": {
-      "low": 347.3753,
-      "high": 373.9835
+      "low": 346.1203,
+      "high": 377.1431
     },
     "ma_band": {
-      "low": 317.14,
-      "high": 370.71
+      "low": 317.27,
+      "high": 372.25
     },
     "52w_range": {
       "low": 279.76,
@@ -40,11 +40,11 @@
     "eps": 20.6085,
     "bvps": -120.235,
     "fcf_per_share": 17.21,
-    "dividend_per_share": 8.19,
+    "dividend_per_share": 8.33,
     "revenue_growth_pct": 2.88,
     "latest_growth_pct": 3.4,
     "revenue_cagr_pct": 2.88,
-    "current_pe": 18.1,
-    "sector_median_pe": 16.6
+    "current_pe": 18.4,
+    "sector_median_pe": 16.7
   }
 }

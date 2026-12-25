@@ -1,39 +1,39 @@
 {
   "ticker": "ISRG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 436.0,
+  "generated": "2026-12-25 02:38",
+  "last_close": 438.28,
   "fair_value_range": {
-    "low": 236.07,
-    "high": 343.54
+    "low": 236.6,
+    "high": 344.49
   },
-  "midpoint": 289.8,
-  "upside_to_midpoint_pct": -33.53,
+  "midpoint": 290.54,
+  "upside_to_midpoint_pct": -33.71,
   "verdict": "overvalued",
-  "rsi_note": "RSI 59.1 — 중립",
+  "rsi_note": "RSI 58.9 — 중립",
   "methods": {
     "graham": {
-      "low": 113.79,
-      "high": 113.79
+      "low": 113.75,
+      "high": 113.75
     },
     "pe_multiple": {
-      "low": 190.35,
-      "high": 478.96
+      "low": 192.88,
+      "high": 482.76
     },
     "peg": {
-      "low": 195.26,
-      "high": 238.66
+      "low": 195.14,
+      "high": 238.5
     },
     "dcf": {
       "low": 172.81,
       "high": 233.79
     },
     "bollinger": {
-      "low": 396.0037,
-      "high": 440.1843
+      "low": 395.0887,
+      "high": 442.2093
     },
     "ma_band": {
-      "low": 402.68,
-      "high": 447.34
+      "low": 403.5,
+      "high": 447.28
     },
     "52w_range": {
       "low": 332.02,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 12.4761,
+    "eps": 12.4681,
     "bvps": 46.123,
     "fcf_per_share": 9.91,
     "dividend_per_share": null,
     "revenue_growth_pct": 17.39,
     "latest_growth_pct": 21.7,
     "revenue_cagr_pct": 17.39,
-    "current_pe": 34.9,
-    "sector_median_pe": 17.95
+    "current_pe": 35.2,
+    "sector_median_pe": 18.2
   }
 }

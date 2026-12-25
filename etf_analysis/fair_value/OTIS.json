@@ -1,35 +1,35 @@
 {
   "ticker": "OTIS",
-  "generated": "2026-12-24 12:16",
-  "last_close": 71.11,
+  "generated": "2026-12-25 02:38",
+  "last_close": 71.34,
   "fair_value_range": {
-    "low": 54.02,
-    "high": 74.15
+    "low": 54.12,
+    "high": 74.12
   },
-  "midpoint": 64.09,
-  "upside_to_midpoint_pct": -9.88,
+  "midpoint": 64.12,
+  "upside_to_midpoint_pct": -10.11,
   "verdict": "fair",
-  "rsi_note": "RSI 25.6 — 단기 과매도권",
+  "rsi_note": "RSI 22.6 — 단기 과매도권",
   "methods": {
     "pe_multiple": {
-      "low": 60.43,
-      "high": 97.75
+      "low": 60.8,
+      "high": 97.99
     },
     "ddm": {
-      "low": 26.24,
-      "high": 32.08
+      "low": 26.32,
+      "high": 32.18
     },
     "dcf": {
       "low": 48.14,
       "high": 65.12
     },
     "bollinger": {
-      "low": 65.0266,
-      "high": 82.5344
+      "low": 64.9311,
+      "high": 81.8739
     },
     "ma_band": {
-      "low": 68.48,
-      "high": 79.61
+      "low": 68.55,
+      "high": 79.43
     },
     "52w_range": {
       "low": 63.68,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 1.79,
     "latest_growth_pct": 6.1,
     "revenue_cagr_pct": 1.79,
-    "current_pe": 16.0,
-    "sector_median_pe": 20.0
+    "current_pe": 16.1,
+    "sector_median_pe": 20.05
   }
 }

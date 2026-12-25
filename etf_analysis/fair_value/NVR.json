@@ -1,35 +1,35 @@
 {
   "ticker": "NVR",
-  "generated": "2026-12-24 12:16",
-  "last_close": 4828.59,
+  "generated": "2026-12-25 02:38",
+  "last_close": 4857.21,
   "fair_value_range": {
-    "low": 3947.17,
-    "high": 5420.24
+    "low": 3944.49,
+    "high": 5419.34
   },
-  "midpoint": 4683.71,
-  "upside_to_midpoint_pct": -3.0,
+  "midpoint": 4681.92,
+  "upside_to_midpoint_pct": -3.61,
   "verdict": "fair",
-  "rsi_note": "RSI 19.1 — 단기 과매도권",
+  "rsi_note": "RSI 19.6 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 3181.78,
       "high": 3181.78
     },
     "pe_multiple": {
-      "low": 4092.34,
-      "high": 6324.69
+      "low": 4121.79,
+      "high": 6362.79
     },
     "dcf": {
       "low": 2922.34,
       "high": 3953.76
     },
     "bollinger": {
-      "low": 4532.9211,
-      "high": 6201.5509
+      "low": 4504.3804,
+      "high": 6114.1155
     },
     "ma_band": {
-      "low": 5193.19,
-      "high": 6616.32
+      "low": 5152.38,
+      "high": 6614.82
     },
     "52w_range": {
       "low": 4804.88,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": -8.2,
     "latest_growth_pct": -8.2,
     "revenue_cagr_pct": null,
-    "current_pe": 13.9,
-    "sector_median_pe": 16.6
+    "current_pe": 14.0,
+    "sector_median_pe": 16.7
   }
 }

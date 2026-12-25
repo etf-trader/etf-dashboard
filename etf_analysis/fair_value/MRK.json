@@ -1,39 +1,39 @@
 {
   "ticker": "MRK",
-  "generated": "2026-12-24 12:16",
-  "last_close": 137.88,
+  "generated": "2026-12-25 02:38",
+  "last_close": 138.86,
   "fair_value_range": {
-    "low": 93.4,
-    "high": 120.19
+    "low": 93.6,
+    "high": 120.5
   },
-  "midpoint": 106.79,
-  "upside_to_midpoint_pct": -22.55,
+  "midpoint": 107.05,
+  "upside_to_midpoint_pct": -22.91,
   "verdict": "overvalued",
-  "rsi_note": "RSI 40.1 — 중립",
+  "rsi_note": "RSI 37.6 — 중립",
   "methods": {
     "graham": {
-      "low": 60.59,
-      "high": 60.59
+      "low": 60.41,
+      "high": 60.41
     },
     "pe_multiple": {
-      "low": 117.35,
-      "high": 177.01
+      "low": 118.16,
+      "high": 178.4
     },
     "ddm": {
-      "low": 48.92,
-      "high": 59.8
+      "low": 49.27,
+      "high": 60.21
     },
     "dcf": {
       "low": 77.12,
       "high": 104.34
     },
     "bollinger": {
-      "low": 133.847,
-      "high": 144.5492
+      "low": 133.8187,
+      "high": 144.5233
     },
     "ma_band": {
-      "low": 126.32,
-      "high": 144.48
+      "low": 126.39,
+      "high": 144.43
     },
     "52w_range": {
       "low": 102.48,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 8.965,
+    "eps": 8.911,
     "bvps": 18.199,
     "fcf_per_share": 5.69,
-    "dividend_per_share": 3.45,
+    "dividend_per_share": 3.47,
     "revenue_growth_pct": 3.12,
     "latest_growth_pct": 4.7,
     "revenue_cagr_pct": 3.12,
-    "current_pe": 15.4,
-    "sector_median_pe": 17.95
+    "current_pe": 15.6,
+    "sector_median_pe": 18.2
   }
 }

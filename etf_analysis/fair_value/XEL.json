@@ -1,35 +1,35 @@
 {
   "ticker": "XEL",
-  "generated": "2026-12-24 12:16",
-  "last_close": 79.4,
+  "generated": "2026-12-25 02:38",
+  "last_close": 80.22,
   "fair_value_range": {
-    "low": 63.5,
-    "high": 73.71
+    "low": 63.79,
+    "high": 74.0
   },
-  "midpoint": 68.61,
-  "upside_to_midpoint_pct": -13.59,
+  "midpoint": 68.89,
+  "upside_to_midpoint_pct": -14.12,
   "verdict": "overvalued",
-  "rsi_note": "RSI 37.1 — 중립",
+  "rsi_note": "RSI 43.5 — 중립",
   "methods": {
     "graham": {
-      "low": 64.26,
-      "high": 64.26
+      "low": 64.23,
+      "high": 64.23
     },
     "pe_multiple": {
-      "low": 67.59,
-      "high": 87.97
+      "low": 68.31,
+      "high": 88.9
     },
     "ddm": {
-      "low": 34.93,
-      "high": 42.69
+      "low": 35.3,
+      "high": 43.14
     },
     "bollinger": {
-      "low": 75.2766,
-      "high": 83.4174
+      "low": 75.2942,
+      "high": 83.3108
     },
     "ma_band": {
-      "low": 74.01,
-      "high": 81.64
+      "low": 74.18,
+      "high": 81.56
     },
     "52w_range": {
       "low": 69.39,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 4.5701,
+    "eps": 4.566,
     "bvps": 40.152,
     "fcf_per_share": -13.01,
-    "dividend_per_share": 2.46,
+    "dividend_per_share": 2.49,
     "revenue_growth_pct": -1.42,
     "latest_growth_pct": 6.6,
     "revenue_cagr_pct": -1.42,
-    "current_pe": 17.4,
-    "sector_median_pe": 17.5
+    "current_pe": 17.6,
+    "sector_median_pe": 17.7
   }
 }

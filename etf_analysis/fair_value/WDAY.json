@@ -1,23 +1,23 @@
 {
   "ticker": "WDAY",
-  "generated": "2026-12-24 12:16",
-  "last_close": 162.77,
+  "generated": "2026-12-25 02:38",
+  "last_close": 167.04,
   "fair_value_range": {
-    "low": 158.87,
-    "high": 215.4
+    "low": 159.56,
+    "high": 214.6
   },
-  "midpoint": 187.13,
-  "upside_to_midpoint_pct": 14.97,
+  "midpoint": 187.08,
+  "upside_to_midpoint_pct": 12.0,
   "verdict": "fair",
-  "rsi_note": "RSI 38.7 — 중립",
+  "rsi_note": "RSI 40.9 — 중립",
   "methods": {
     "graham": {
       "low": 88.16,
       "high": 88.16
     },
     "pe_multiple": {
-      "low": 138.67,
-      "high": 231.55
+      "low": 142.02,
+      "high": 228.66
     },
     "peg": {
       "low": 132.62,
@@ -28,12 +28,12 @@
       "high": 349.21
     },
     "bollinger": {
-      "low": 155.9144,
-      "high": 182.9086
+      "low": 156.2571,
+      "high": 181.2259
     },
     "ma_band": {
-      "low": 162.49,
-      "high": 191.1
+      "low": 162.24,
+      "high": 190.86
     },
     "52w_range": {
       "low": 112.5,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 11.2,
     "latest_growth_pct": 11.2,
     "revenue_cagr_pct": 15.4,
-    "current_pe": 12.4,
-    "sector_median_pe": 16.0
+    "current_pe": 12.7,
+    "sector_median_pe": 15.8
   }
 }

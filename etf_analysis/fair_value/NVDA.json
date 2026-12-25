@@ -1,39 +1,39 @@
 {
   "ticker": "NVDA",
-  "generated": "2026-12-24 12:16",
-  "last_close": 140.81,
+  "generated": "2026-12-25 02:38",
+  "last_close": 141.83,
   "fair_value_range": {
-    "low": 135.8,
-    "high": 215.06
+    "low": 135.83,
+    "high": 214.25
   },
-  "midpoint": 175.43,
-  "upside_to_midpoint_pct": 24.59,
+  "midpoint": 175.04,
+  "upside_to_midpoint_pct": 23.42,
   "verdict": "fair",
-  "rsi_note": "RSI 43.6 — 중립",
+  "rsi_note": "RSI 52.3 — 중립",
   "methods": {
     "graham": {
-      "low": 64.38,
-      "high": 64.38
+      "low": 64.41,
+      "high": 64.41
     },
     "pe_multiple": {
-      "low": 120.1,
-      "high": 292.55
+      "low": 120.23,
+      "high": 289.21
     },
     "peg": {
-      "low": 374.0,
-      "high": 457.12
+      "low": 374.41,
+      "high": 457.61
     },
     "dcf": {
       "low": 63.81,
       "high": 86.33
     },
     "bollinger": {
-      "low": 115.4873,
-      "high": 160.3205
+      "low": 115.6565,
+      "high": 159.4281
     },
     "ma_band": {
-      "low": 123.07,
-      "high": 226.95
+      "low": 122.53,
+      "high": 226.25
     },
     "52w_range": {
       "low": 119.22,
@@ -41,7 +41,7 @@
     }
   },
   "inputs_used": {
-    "eps": 16.6224,
+    "eps": 16.6406,
     "bvps": 11.082,
     "fcf_per_share": 3.22,
     "dividend_per_share": 0.99,
@@ -49,6 +49,6 @@
     "latest_growth_pct": 103.2,
     "revenue_cagr_pct": 100.05,
     "current_pe": 8.5,
-    "sector_median_pe": 16.0
+    "sector_median_pe": 15.8
   }
 }

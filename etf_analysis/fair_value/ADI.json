@@ -1,39 +1,39 @@
 {
   "ticker": "ADI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 362.62,
+  "generated": "2026-12-25 02:38",
+  "last_close": 359.32,
   "fair_value_range": {
-    "low": 212.76,
-    "high": 278.36
+    "low": 212.15,
+    "high": 277.86
   },
-  "midpoint": 245.56,
-  "upside_to_midpoint_pct": -32.28,
+  "midpoint": 245.01,
+  "upside_to_midpoint_pct": -31.81,
   "verdict": "overvalued",
-  "rsi_note": "RSI 49.2 — 중립",
+  "rsi_note": "RSI 54.0 — 중립",
   "methods": {
     "graham": {
       "low": 176.89,
       "high": 176.89
     },
     "pe_multiple": {
-      "low": 269.21,
-      "high": 398.47
+      "low": 265.84,
+      "high": 396.29
     },
     "ddm": {
-      "low": 61.76,
-      "high": 75.48
+      "low": 61.19,
+      "high": 74.79
     },
     "dcf": {
       "low": 134.08,
       "high": 181.4
     },
     "bollinger": {
-      "low": 318.5648,
-      "high": 376.9691
+      "low": 320.4744,
+      "high": 377.7851
     },
     "ma_band": {
-      "low": 331.32,
-      "high": 396.8
+      "low": 331.24,
+      "high": 396.59
     },
     "52w_range": {
       "low": 267.95,
@@ -44,11 +44,11 @@
     "eps": 19.7948,
     "bvps": 70.251,
     "fcf_per_share": 9.18,
-    "dividend_per_share": 4.35,
+    "dividend_per_share": 4.31,
     "revenue_growth_pct": 7.25,
     "latest_growth_pct": 42.2,
     "revenue_cagr_pct": 7.25,
-    "current_pe": 18.3,
-    "sector_median_pe": 16.0
+    "current_pe": 18.2,
+    "sector_median_pe": 15.8
   }
 }

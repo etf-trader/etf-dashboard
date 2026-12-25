@@ -1,35 +1,35 @@
 {
   "ticker": "AMP",
-  "generated": "2026-12-24 12:16",
-  "last_close": 478.6,
+  "generated": "2026-12-25 02:38",
+  "last_close": 484.98,
   "fair_value_range": {
-    "low": 429.09,
-    "high": 568.93
+    "low": 430.07,
+    "high": 569.89
   },
-  "midpoint": 499.01,
-  "upside_to_midpoint_pct": 4.27,
+  "midpoint": 499.98,
+  "upside_to_midpoint_pct": 3.09,
   "verdict": "fair",
-  "rsi_note": "RSI 35.6 — 중립",
+  "rsi_note": "RSI 41.7 — 중립",
   "methods": {
     "graham": {
-      "low": 260.73,
-      "high": 260.73
+      "low": 260.65,
+      "high": 260.65
     },
     "pe_multiple": {
-      "low": 406.55,
-      "high": 695.84
+      "low": 410.66,
+      "high": 701.05
     },
     "dcf": {
       "low": 524.08,
       "high": 709.06
     },
     "bollinger": {
-      "low": 448.2469,
-      "high": 519.1361
+      "low": 448.6761,
+      "high": 516.7069
     },
     "ma_band": {
-      "low": 476.91,
-      "high": 511.54
+      "low": 476.6,
+      "high": 511.46
     },
     "52w_range": {
       "low": 426.05,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 51.4292,
+    "eps": 51.3969,
     "bvps": 58.747,
     "fcf_per_share": 36.62,
-    "dividend_per_share": 7.18,
+    "dividend_per_share": 7.27,
     "revenue_growth_pct": 6.1,
     "latest_growth_pct": 6.1,
     "revenue_cagr_pct": 9.68,
-    "current_pe": 9.3,
-    "sector_median_pe": 12.3
+    "current_pe": 9.4,
+    "sector_median_pe": 12.4
   }
 }

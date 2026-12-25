@@ -1,35 +1,35 @@
 {
   "ticker": "TMUS",
-  "generated": "2026-12-24 12:16",
-  "last_close": 169.48,
+  "generated": "2026-12-25 02:38",
+  "last_close": 172.89,
   "fair_value_range": {
-    "low": 161.37,
-    "high": 213.53
+    "low": 162.08,
+    "high": 214.65
   },
-  "midpoint": 187.45,
-  "upside_to_midpoint_pct": 10.6,
+  "midpoint": 188.36,
+  "upside_to_midpoint_pct": 8.95,
   "verdict": "fair",
-  "rsi_note": "RSI 51.2 — 중립",
+  "rsi_note": "RSI 56.9 — 중립",
   "methods": {
     "graham": {
-      "low": 130.89,
-      "high": 130.89
+      "low": 130.21,
+      "high": 130.21
     },
     "pe_multiple": {
-      "low": 144.17,
-      "high": 232.42
+      "low": 147.5,
+      "high": 237.03
     },
     "dcf": {
       "low": 210.98,
       "high": 285.44
     },
     "bollinger": {
-      "low": 153.4949,
-      "high": 176.4611
+      "low": 153.3001,
+      "high": 177.3199
     },
     "ma_band": {
-      "low": 156.67,
-      "high": 183.87
+      "low": 156.87,
+      "high": 183.98
     },
     "52w_range": {
       "low": 145.52,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 14.3735,
+    "eps": 14.2235,
     "bvps": 52.978,
     "fcf_per_share": 15.45,
-    "dividend_per_share": 5.08,
+    "dividend_per_share": 5.19,
     "revenue_growth_pct": 3.53,
     "latest_growth_pct": 7.4,
     "revenue_cagr_pct": 3.53,
-    "current_pe": 11.8,
-    "sector_median_pe": 14.7
+    "current_pe": 12.2,
+    "sector_median_pe": 15.15
   }
 }

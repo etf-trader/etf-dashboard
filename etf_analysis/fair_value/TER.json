@@ -1,35 +1,35 @@
 {
   "ticker": "TER",
-  "generated": "2026-12-24 12:16",
-  "last_close": 226.39,
+  "generated": "2026-12-25 02:38",
+  "last_close": 220.35,
   "fair_value_range": {
-    "low": 134.65,
-    "high": 217.42
+    "low": 133.79,
+    "high": 215.39
   },
-  "midpoint": 176.04,
-  "upside_to_midpoint_pct": -22.24,
+  "midpoint": 174.59,
+  "upside_to_midpoint_pct": -20.77,
   "verdict": "overvalued",
-  "rsi_note": "RSI 40.6 — 중립",
+  "rsi_note": "RSI 44.5 — 중립",
   "methods": {
     "graham": {
-      "low": 80.39,
-      "high": 80.39
+      "low": 79.98,
+      "high": 79.98
     },
     "pe_multiple": {
-      "low": 165.38,
-      "high": 248.8
+      "low": 161.67,
+      "high": 242.33
     },
     "dcf": {
       "low": 49.6,
       "high": 67.1
     },
     "bollinger": {
-      "low": 204.7612,
-      "high": 258.4348
+      "low": 206.191,
+      "high": 257.825
     },
     "ma_band": {
-      "low": 192.04,
-      "high": 371.21
+      "low": 191.67,
+      "high": 369.14
     },
     "52w_range": {
       "low": 193.21,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 12.1603,
+    "eps": 12.0381,
     "bvps": 23.618,
     "fcf_per_share": 3.85,
-    "dividend_per_share": 0.45,
+    "dividend_per_share": 0.44,
     "revenue_growth_pct": 0.37,
     "latest_growth_pct": 69.8,
     "revenue_cagr_pct": 0.37,
-    "current_pe": 18.6,
-    "sector_median_pe": 16.0
+    "current_pe": 18.3,
+    "sector_median_pe": 15.8
   }
 }

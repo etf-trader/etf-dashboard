@@ -1,39 +1,39 @@
 {
   "ticker": "PKG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 230.23,
+  "generated": "2026-12-25 02:38",
+  "last_close": 232.89,
   "fair_value_range": {
-    "low": 156.46,
-    "high": 190.17
+    "low": 157.04,
+    "high": 190.54
   },
-  "midpoint": 173.31,
-  "upside_to_midpoint_pct": -24.72,
+  "midpoint": 173.79,
+  "upside_to_midpoint_pct": -25.38,
   "verdict": "overvalued",
-  "rsi_note": "RSI 22.9 — 단기 과매도권",
+  "rsi_note": "RSI 26.0 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 131.78,
       "high": 131.78
     },
     "pe_multiple": {
-      "low": 195.86,
-      "high": 259.73
+      "low": 198.28,
+      "high": 261.29
     },
     "ddm": {
-      "low": 84.95,
-      "high": 103.83
+      "low": 85.93,
+      "high": 105.03
     },
     "dcf": {
       "low": 91.14,
       "high": 123.3
     },
     "bollinger": {
-      "low": 223.6131,
-      "high": 256.3189
+      "low": 222.9616,
+      "high": 255.5724
     },
     "ma_band": {
-      "low": 222.69,
-      "high": 250.05
+      "low": 222.76,
+      "high": 249.69
     },
     "52w_range": {
       "low": 200.1,
@@ -44,11 +44,11 @@
     "eps": 14.2239,
     "bvps": 54.261,
     "fcf_per_share": 6.87,
-    "dividend_per_share": 5.99,
+    "dividend_per_share": 6.06,
     "revenue_growth_pct": 1.97,
     "latest_growth_pct": 12.5,
     "revenue_cagr_pct": 1.97,
-    "current_pe": 16.2,
-    "sector_median_pe": 16.6
+    "current_pe": 16.4,
+    "sector_median_pe": 16.7
   }
 }

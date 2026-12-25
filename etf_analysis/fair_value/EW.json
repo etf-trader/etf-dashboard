@@ -1,23 +1,23 @@
 {
   "ticker": "EW",
-  "generated": "2026-12-24 12:16",
-  "last_close": 105.77,
+  "generated": "2026-12-25 02:38",
+  "last_close": 106.12,
   "fair_value_range": {
-    "low": 53.9,
-    "high": 76.94
+    "low": 54.09,
+    "high": 77.03
   },
-  "midpoint": 65.42,
-  "upside_to_midpoint_pct": -38.15,
+  "midpoint": 65.56,
+  "upside_to_midpoint_pct": -38.22,
   "verdict": "overvalued",
-  "rsi_note": "RSI 53.8 — 중립",
+  "rsi_note": "RSI 40.7 — 중립",
   "methods": {
     "graham": {
       "low": 38.01,
       "high": 38.01
     },
     "pe_multiple": {
-      "low": 51.93,
-      "high": 116.44
+      "low": 52.66,
+      "high": 116.82
     },
     "peg": {
       "low": 32.17,
@@ -28,12 +28,12 @@
       "high": 41.71
     },
     "bollinger": {
-      "low": 103.9229,
-      "high": 107.8261
+      "low": 103.9205,
+      "high": 107.8045
     },
     "ma_band": {
-      "low": 83.11,
-      "high": 110.02
+      "low": 83.33,
+      "high": 110.13
     },
     "52w_range": {
       "low": 75.87,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 10.5,
     "latest_growth_pct": 10.5,
     "revenue_cagr_pct": 10.77,
-    "current_pe": 31.1,
-    "sector_median_pe": 17.95
+    "current_pe": 31.2,
+    "sector_median_pe": 18.2
   }
 }

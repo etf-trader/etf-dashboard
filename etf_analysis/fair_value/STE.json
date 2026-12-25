@@ -1,35 +1,35 @@
 {
   "ticker": "STE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 250.5,
+  "generated": "2026-12-25 02:38",
+  "last_close": 252.4,
   "fair_value_range": {
-    "low": 178.39,
-    "high": 225.45
+    "low": 178.95,
+    "high": 225.72
   },
-  "midpoint": 201.92,
-  "upside_to_midpoint_pct": -19.39,
+  "midpoint": 202.34,
+  "upside_to_midpoint_pct": -19.83,
   "verdict": "overvalued",
-  "rsi_note": "RSI 41.0 — 중립",
+  "rsi_note": "RSI 35.8 — 중립",
   "methods": {
     "graham": {
-      "low": 145.03,
-      "high": 145.03
+      "low": 144.8,
+      "high": 144.8
     },
     "pe_multiple": {
-      "low": 190.83,
-      "high": 275.17
+      "low": 192.87,
+      "high": 277.03
     },
     "dcf": {
       "low": 127.19,
       "high": 172.09
     },
     "bollinger": {
-      "low": 243.4583,
-      "high": 264.3277
+      "low": 243.5856,
+      "high": 263.3234
     },
     "ma_band": {
-      "low": 214.39,
-      "high": 263.98
+      "low": 214.98,
+      "high": 263.84
     },
     "52w_range": {
       "low": 198.27,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 12.5075,
+    "eps": 12.4675,
     "bvps": 74.74,
     "fcf_per_share": 8.47,
-    "dividend_per_share": 2.76,
+    "dividend_per_share": 2.78,
     "revenue_growth_pct": 8.8,
     "latest_growth_pct": 8.8,
     "revenue_cagr_pct": 9.38,
-    "current_pe": 20.0,
-    "sector_median_pe": 17.95
+    "current_pe": 20.2,
+    "sector_median_pe": 18.2
   }
 }

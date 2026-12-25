@@ -1,22 +1,22 @@
 {
   "ticker": "TXN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 293.7,
+  "generated": "2026-12-25 02:38",
+  "last_close": 293.69,
   "fair_value_range": {
-    "low": 140.84,
-    "high": 203.83
+    "low": 140.6,
+    "high": 203.98
   },
-  "midpoint": 172.34,
-  "upside_to_midpoint_pct": -41.32,
+  "midpoint": 172.29,
+  "upside_to_midpoint_pct": -41.34,
   "verdict": "overvalued",
-  "rsi_note": "RSI 49.6 — 중립",
+  "rsi_note": "RSI 55.4 — 중립",
   "methods": {
     "graham": {
       "low": 74.57,
       "high": 74.57
     },
     "pe_multiple": {
-      "low": 160.11,
+      "low": 158.11,
       "high": 322.46
     },
     "ddm": {
@@ -28,12 +28,12 @@
       "high": 83.86
     },
     "bollinger": {
-      "low": 258.3198,
-      "high": 306.0112
+      "low": 259.6641,
+      "high": 307.0169
     },
     "ma_band": {
-      "low": 253.1,
-      "high": 297.86
+      "low": 253.4,
+      "high": 298.2
     },
     "52w_range": {
       "low": 169.79,
@@ -49,6 +49,6 @@
     "latest_growth_pct": 27.7,
     "revenue_cagr_pct": -4.07,
     "current_pe": 24.9,
-    "sector_median_pe": 16.0
+    "sector_median_pe": 15.8
   }
 }

@@ -1,39 +1,39 @@
 {
   "ticker": "TROW",
-  "generated": "2026-12-24 12:16",
-  "last_close": 93.97,
+  "generated": "2026-12-25 02:38",
+  "last_close": 95.12,
   "fair_value_range": {
-    "low": 97.79,
-    "high": 126.92
+    "low": 98.2,
+    "high": 127.25
   },
-  "midpoint": 112.35,
-  "upside_to_midpoint_pct": 19.56,
+  "midpoint": 112.73,
+  "upside_to_midpoint_pct": 18.51,
   "verdict": "undervalued",
-  "rsi_note": "RSI 20.8 — 단기 과매도권",
+  "rsi_note": "RSI 26.5 — 단기 과매도권",
   "methods": {
     "graham": {
       "low": 108.7,
       "high": 108.7
     },
     "pe_multiple": {
-      "low": 79.55,
-      "high": 133.29
+      "low": 81.23,
+      "high": 134.38
     },
     "ddm": {
-      "low": 73.35,
-      "high": 89.65
+      "low": 74.25,
+      "high": 90.75
     },
     "dcf": {
       "low": 135.4,
       "high": 183.18
     },
     "bollinger": {
-      "low": 88.7287,
-      "high": 107.4179
+      "low": 88.4918,
+      "high": 106.9577
     },
     "ma_band": {
-      "low": 96.01,
-      "high": 106.31
+      "low": 95.72,
+      "high": 106.32
     },
     "52w_range": {
       "low": 82.94,
@@ -44,11 +44,11 @@
     "eps": 9.8516,
     "bvps": 53.303,
     "fcf_per_share": 9.81,
-    "dividend_per_share": 5.17,
+    "dividend_per_share": 5.23,
     "revenue_growth_pct": 4.08,
     "latest_growth_pct": 5.9,
     "revenue_cagr_pct": 4.08,
-    "current_pe": 9.5,
-    "sector_median_pe": 12.3
+    "current_pe": 9.7,
+    "sector_median_pe": 12.4
   }
 }

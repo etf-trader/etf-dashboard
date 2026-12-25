@@ -1,35 +1,35 @@
 {
   "ticker": "CMI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 452.29,
+  "generated": "2026-12-25 02:38",
+  "last_close": 456.52,
   "fair_value_range": {
-    "low": 343.2,
-    "high": 504.45
+    "low": 344.06,
+    "high": 504.99
   },
-  "midpoint": 423.83,
-  "upside_to_midpoint_pct": -6.29,
+  "midpoint": 424.53,
+  "upside_to_midpoint_pct": -7.01,
   "verdict": "fair",
-  "rsi_note": "RSI 47.7 — 중립",
+  "rsi_note": "RSI 57.3 — 중립",
   "methods": {
     "graham": {
       "low": 271.16,
       "high": 271.16
     },
     "pe_multiple": {
-      "low": 385.6,
-      "high": 739.28
+      "low": 388.46,
+      "high": 741.13
     },
     "dcf": {
       "low": 245.34,
       "high": 331.94
     },
     "bollinger": {
-      "low": 413.545,
-      "high": 459.215
+      "low": 414.8954,
+      "high": 461.4446
     },
     "ma_band": {
-      "low": 419.0,
-      "high": 567.58
+      "low": 419.1,
+      "high": 566.59
     },
     "52w_range": {
       "low": 403.61,
@@ -40,11 +40,11 @@
     "eps": 33.6035,
     "bvps": 97.251,
     "fcf_per_share": 17.1,
-    "dividend_per_share": 9.05,
+    "dividend_per_share": 9.13,
     "revenue_growth_pct": 6.25,
     "latest_growth_pct": 13.5,
     "revenue_cagr_pct": 6.25,
-    "current_pe": 13.5,
-    "sector_median_pe": 20.0
+    "current_pe": 13.6,
+    "sector_median_pe": 20.05
   }
 }

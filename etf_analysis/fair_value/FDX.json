@@ -1,35 +1,35 @@
 {
   "ticker": "FDX",
-  "generated": "2026-12-24 12:16",
-  "last_close": 309.44,
+  "generated": "2026-12-25 02:38",
+  "last_close": 311.5,
   "fair_value_range": {
-    "low": 280.08,
-    "high": 374.58
+    "low": 280.59,
+    "high": 374.86
   },
-  "midpoint": 327.33,
-  "upside_to_midpoint_pct": 5.78,
+  "midpoint": 327.72,
+  "upside_to_midpoint_pct": 5.21,
   "verdict": "fair",
-  "rsi_note": "RSI 35.9 — 중립",
+  "rsi_note": "RSI 38.7 — 중립",
   "methods": {
     "graham": {
       "low": 264.07,
       "high": 264.07
     },
     "pe_multiple": {
-      "low": 262.14,
-      "high": 461.54
+      "low": 263.92,
+      "high": 462.7
     },
     "dcf": {
       "low": 318.78,
       "high": 431.28
     },
     "bollinger": {
-      "low": 286.004,
-      "high": 328.92
+      "low": 286.067,
+      "high": 329.12
     },
     "ma_band": {
-      "low": 285.83,
-      "high": 319.83
+      "low": 286.25,
+      "high": 319.7
     },
     "52w_range": {
       "low": 230.05,
@@ -40,11 +40,11 @@
     "eps": 20.9792,
     "bvps": 147.726,
     "fcf_per_share": 24.15,
-    "dividend_per_share": 4.95,
+    "dividend_per_share": 4.98,
     "revenue_growth_pct": 1.66,
     "latest_growth_pct": 11.9,
     "revenue_cagr_pct": 1.66,
-    "current_pe": 14.7,
-    "sector_median_pe": 20.0
+    "current_pe": 14.8,
+    "sector_median_pe": 20.05
   }
 }

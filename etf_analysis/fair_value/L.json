@@ -1,35 +1,35 @@
 {
   "ticker": "L",
-  "generated": "2026-12-24 12:16",
-  "last_close": 105.45,
+  "generated": "2026-12-25 02:38",
+  "last_close": 106.36,
   "fair_value_range": {
-    "low": 87.91,
-    "high": 123.63
+    "low": 87.98,
+    "high": 123.79
   },
-  "midpoint": 105.77,
-  "upside_to_midpoint_pct": 0.3,
+  "midpoint": 105.88,
+  "upside_to_midpoint_pct": -0.45,
   "verdict": "fair",
-  "rsi_note": "RSI 39.2 — 중립",
+  "rsi_note": "RSI 38.5 — 중립",
   "methods": {
     "graham": {
       "low": 76.73,
       "high": 76.73
     },
     "pe_multiple": {
-      "low": 30.32,
-      "high": 116.12
+      "low": 30.57,
+      "high": 117.07
     },
     "dcf": {
       "low": 131.04,
       "high": 177.28
     },
     "bollinger": {
-      "low": 100.5281,
-      "high": 113.0599
+      "low": 100.6295,
+      "high": 112.4825
     },
     "ma_band": {
-      "low": 105.08,
-      "high": 110.91
+      "low": 105.05,
+      "high": 110.85
     },
     "52w_range": {
       "low": 101.63,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 1.9,
     "latest_growth_pct": 1.9,
     "revenue_cagr_pct": 9.53,
-    "current_pe": 36.4,
-    "sector_median_pe": 12.3
+    "current_pe": 36.7,
+    "sector_median_pe": 12.4
   }
 }

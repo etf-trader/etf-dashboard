@@ -1,35 +1,35 @@
 {
   "ticker": "QCOM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 164.19,
+  "generated": "2026-12-25 02:38",
+  "last_close": 164.86,
   "fair_value_range": {
-    "low": 121.95,
-    "high": 165.14
+    "low": 122.22,
+    "high": 164.42
   },
-  "midpoint": 143.54,
-  "upside_to_midpoint_pct": -12.57,
-  "verdict": "fair",
-  "rsi_note": "RSI 46.7 — 중립",
+  "midpoint": 143.32,
+  "upside_to_midpoint_pct": -13.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.2 — 중립",
   "methods": {
     "graham": {
       "low": 88.02,
       "high": 88.02
     },
     "pe_multiple": {
-      "low": 139.34,
-      "high": 213.72
+      "low": 140.37,
+      "high": 211.05
     },
     "dcf": {
       "low": 92.79,
       "high": 125.53
     },
     "bollinger": {
-      "low": 145.9148,
-      "high": 178.3795
+      "low": 145.9291,
+      "high": 178.0784
     },
     "ma_band": {
-      "low": 156.59,
-      "high": 178.41
+      "low": 156.73,
+      "high": 178.19
     },
     "52w_range": {
       "low": 122.27,
@@ -40,11 +40,11 @@
     "eps": 12.143,
     "bvps": 28.359,
     "fcf_per_share": 8.51,
-    "dividend_per_share": 3.61,
+    "dividend_per_share": 3.63,
     "revenue_growth_pct": -8.4,
     "latest_growth_pct": -8.4,
     "revenue_cagr_pct": 6.38,
-    "current_pe": 13.5,
-    "sector_median_pe": 16.0
+    "current_pe": 13.6,
+    "sector_median_pe": 15.8
   }
 }

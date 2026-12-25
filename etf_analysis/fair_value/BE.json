@@ -1,35 +1,35 @@
 {
   "ticker": "BE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 217.51,
+  "generated": "2026-12-25 02:38",
+  "last_close": 212.42,
   "fair_value_range": {
-    "low": 100.99,
-    "high": 190.44
+    "low": 102.25,
+    "high": 188.48
   },
-  "midpoint": 145.72,
-  "upside_to_midpoint_pct": -33.01,
+  "midpoint": 145.37,
+  "upside_to_midpoint_pct": -31.57,
   "verdict": "overvalued",
-  "rsi_note": "RSI 45.8 — 중립",
+  "rsi_note": "RSI 48.6 — 중립",
   "methods": {
     "graham": {
       "low": 28.15,
       "high": 28.15
     },
     "pe_multiple": {
-      "low": 91.54,
-      "high": 239.3
+      "low": 91.77,
+      "high": 233.38
     },
     "peg": {
       "low": 92.37,
       "high": 112.89
     },
     "bollinger": {
-      "low": 153.9491,
-      "high": 240.5539
+      "low": 161.8623,
+      "high": 238.5937
     },
     "ma_band": {
-      "low": 166.62,
-      "high": 244.21
+      "low": 167.9,
+      "high": 243.29
     },
     "52w_range": {
       "low": 86.89,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 19.06,
     "latest_growth_pct": 138.1,
     "revenue_cagr_pct": 19.06,
-    "current_pe": 40.4,
-    "sector_median_pe": 20.0
+    "current_pe": 39.4,
+    "sector_median_pe": 20.05
   }
 }

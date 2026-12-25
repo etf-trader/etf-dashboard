@@ -1,39 +1,39 @@
 {
   "ticker": "CVNA",
-  "generated": "2026-12-24 12:16",
-  "last_close": 81.49,
+  "generated": "2026-12-25 02:38",
+  "last_close": 80.65,
   "fair_value_range": {
-    "low": 34.77,
-    "high": 55.69
+    "low": 34.97,
+    "high": 55.6
   },
-  "midpoint": 45.23,
-  "upside_to_midpoint_pct": -44.49,
+  "midpoint": 45.29,
+  "upside_to_midpoint_pct": -43.85,
   "verdict": "overvalued",
-  "rsi_note": "RSI 75.3 — 단기 과매수권",
+  "rsi_note": "RSI 69.3 — 중립",
   "methods": {
     "graham": {
-      "low": 17.05,
-      "high": 17.05
+      "low": 17.08,
+      "high": 17.08
     },
     "pe_multiple": {
-      "low": 30.23,
-      "high": 89.54
+      "low": 30.52,
+      "high": 88.68
     },
     "peg": {
-      "low": 27.59,
-      "high": 33.72
+      "low": 27.69,
+      "high": 33.85
     },
     "dcf": {
       "low": 14.93,
       "high": 20.21
     },
     "bollinger": {
-      "low": 67.7421,
-      "high": 83.3349
+      "low": 68.9624,
+      "high": 83.3956
     },
     "ma_band": {
       "low": 62.43,
-      "high": 79.4
+      "high": 79.84
     },
     "52w_range": {
       "low": 56.26,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 2.1421,
+    "eps": 2.1499,
     "bvps": 6.029,
     "fcf_per_share": 0.9,
     "dividend_per_share": null,
     "revenue_growth_pct": 14.31,
     "latest_growth_pct": 42.4,
     "revenue_cagr_pct": 14.31,
-    "current_pe": 38.0,
-    "sector_median_pe": 16.6
+    "current_pe": 37.5,
+    "sector_median_pe": 16.7
   }
 }

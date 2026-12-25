@@ -1,31 +1,31 @@
 {
   "ticker": "BKNG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 151.22,
+  "generated": "2026-12-25 02:38",
+  "last_close": 153.0,
   "fair_value_range": {
-    "low": 136.21,
-    "high": 190.11
+    "low": 136.52,
+    "high": 190.48
   },
-  "midpoint": 163.16,
-  "upside_to_midpoint_pct": 7.89,
+  "midpoint": 163.5,
+  "upside_to_midpoint_pct": 6.86,
   "verdict": "fair",
-  "rsi_note": "RSI 54.5 — 중립",
+  "rsi_note": "RSI 53.6 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 128.92,
-      "high": 223.35
+      "low": 129.96,
+      "high": 224.7
     },
     "dcf": {
       "low": 127.79,
       "high": 172.89
     },
     "bollinger": {
-      "low": 145.459,
-      "high": 155.4418
+      "low": 145.5737,
+      "high": 155.7185
     },
     "ma_band": {
       "low": 149.14,
-      "high": 176.63
+      "high": 176.37
     },
     "52w_range": {
       "low": 144.51,
@@ -36,11 +36,11 @@
     "eps": 12.2317,
     "bvps": -13.95,
     "fcf_per_share": 10.23,
-    "dividend_per_share": 1.66,
+    "dividend_per_share": 1.68,
     "revenue_growth_pct": -1.3,
     "latest_growth_pct": -1.3,
     "revenue_cagr_pct": 16.35,
-    "current_pe": 12.4,
-    "sector_median_pe": 16.6
+    "current_pe": 12.5,
+    "sector_median_pe": 16.7
   }
 }

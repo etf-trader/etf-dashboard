@@ -1,50 +1,50 @@
 {
   "ticker": "CCI",
-  "generated": "2026-12-24 12:16",
-  "last_close": 90.51,
+  "generated": "2026-12-25 02:38",
+  "last_close": 91.89,
   "fair_value_range": {
-    "low": 60.76,
-    "high": 79.37
+    "low": 61.28,
+    "high": 79.97
   },
-  "midpoint": 70.07,
-  "upside_to_midpoint_pct": -22.59,
+  "midpoint": 70.63,
+  "upside_to_midpoint_pct": -23.14,
   "verdict": "overvalued",
-  "rsi_note": "RSI 82.1 — 단기 과매수권",
+  "rsi_note": "RSI 79.6 — 단기 과매수권",
   "methods": {
     "pe_multiple": {
-      "low": 76.88,
-      "high": 111.49
+      "low": 78.14,
+      "high": 112.46
     },
     "ddm": {
-      "low": 61.66,
-      "high": 75.36
+      "low": 62.59,
+      "high": 76.51
     },
     "dcf": {
       "low": 24.35,
       "high": 32.95
     },
     "bollinger": {
-      "low": 80.068,
-      "high": 91.3255
+      "low": 80.0938,
+      "high": 92.2294
     },
     "ma_band": {
-      "low": 74.54,
-      "high": 90.64
+      "low": 74.9,
+      "high": 90.7
     },
     "52w_range": {
       "low": 65.3,
-      "high": 91.03
+      "high": 91.89
     }
   },
   "inputs_used": {
     "eps": 2.9463,
     "bvps": -8.038,
     "fcf_per_share": 2.31,
-    "dividend_per_share": 4.34,
+    "dividend_per_share": 4.41,
     "revenue_growth_pct": -15.17,
     "latest_growth_pct": -7.2,
     "revenue_cagr_pct": -15.17,
-    "current_pe": 30.7,
-    "sector_median_pe": 34.4
+    "current_pe": 31.2,
+    "sector_median_pe": 34.7
   }
 }

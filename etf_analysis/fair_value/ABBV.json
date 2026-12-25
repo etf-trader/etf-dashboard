@@ -1,35 +1,35 @@
 {
   "ticker": "ABBV",
-  "generated": "2026-12-24 12:16",
-  "last_close": 290.74,
+  "generated": "2026-12-25 02:38",
+  "last_close": 292.62,
   "fair_value_range": {
-    "low": 195.08,
-    "high": 245.37
+    "low": 195.65,
+    "high": 246.44
   },
-  "midpoint": 220.23,
-  "upside_to_midpoint_pct": -24.25,
+  "midpoint": 221.05,
+  "upside_to_midpoint_pct": -24.46,
   "verdict": "overvalued",
-  "rsi_note": "RSI 58.4 — 중립",
+  "rsi_note": "RSI 55.4 — 중립",
   "methods": {
     "pe_multiple": {
-      "low": 247.01,
-      "high": 320.55
+      "low": 248.22,
+      "high": 324.8
     },
     "ddm": {
-      "low": 99.03,
-      "high": 121.03
+      "low": 99.67,
+      "high": 121.83
     },
     "dcf": {
       "low": 132.33,
       "high": 179.03
     },
     "bollinger": {
-      "low": 281.2904,
-      "high": 295.4276
+      "low": 281.4938,
+      "high": 295.0382
     },
     "ma_band": {
-      "low": 247.16,
-      "high": 293.97
+      "low": 248.09,
+      "high": 293.71
     },
     "52w_range": {
       "low": 194.79,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 16.2347,
+    "eps": 16.2236,
     "bvps": -2.593,
     "fcf_per_share": 10.01,
-    "dividend_per_share": 6.98,
+    "dividend_per_share": 7.02,
     "revenue_growth_pct": 1.75,
     "latest_growth_pct": 10.3,
     "revenue_cagr_pct": 1.75,
-    "current_pe": 17.9,
-    "sector_median_pe": 17.95
+    "current_pe": 18.0,
+    "sector_median_pe": 18.2
   }
 }

@@ -1,39 +1,39 @@
 {
   "ticker": "EOG",
-  "generated": "2026-12-24 12:16",
-  "last_close": 146.37,
+  "generated": "2026-12-25 02:38",
+  "last_close": 147.72,
   "fair_value_range": {
-    "low": 181.7,
-    "high": 238.47
+    "low": 183.72,
+    "high": 241.54
   },
-  "midpoint": 210.08,
-  "upside_to_midpoint_pct": 43.53,
+  "midpoint": 212.63,
+  "upside_to_midpoint_pct": 43.94,
   "verdict": "undervalued",
-  "rsi_note": "RSI 44.2 — 중립",
+  "rsi_note": "RSI 46.4 — 중립",
   "methods": {
     "graham": {
-      "low": 154.11,
-      "high": 154.11
+      "low": 156.1,
+      "high": 156.1
     },
     "pe_multiple": {
-      "low": 124.03,
-      "high": 218.87
+      "low": 125.79,
+      "high": 224.54
     },
     "peg": {
-      "low": 373.07,
-      "high": 455.97
+      "low": 382.74,
+      "high": 467.8
     },
     "dcf": {
       "low": 212.36,
       "high": 287.3
     },
     "bollinger": {
-      "low": 134.2259,
-      "high": 157.4101
+      "low": 134.2201,
+      "high": 157.3569
     },
     "ma_band": {
-      "low": 132.82,
-      "high": 154.69
+      "low": 133.1,
+      "high": 154.5
     },
     "52w_range": {
       "low": 99.39,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 16.581,
+    "eps": 17.0108,
     "bvps": 63.664,
     "fcf_per_share": 10.72,
-    "dividend_per_share": 4.68,
+    "dividend_per_share": 4.73,
     "revenue_growth_pct": 42.7,
     "latest_growth_pct": 42.7,
     "revenue_cagr_pct": null,
-    "current_pe": 8.8,
+    "current_pe": 8.7,
     "sector_median_pe": 12.0
   }
 }

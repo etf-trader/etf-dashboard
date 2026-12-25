@@ -1,23 +1,23 @@
 {
   "ticker": "GRMN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 281.4,
+  "generated": "2026-12-25 02:38",
+  "last_close": 285.71,
   "fair_value_range": {
-    "low": 155.37,
-    "high": 210.87
+    "low": 155.01,
+    "high": 212.0
   },
-  "midpoint": 183.12,
-  "upside_to_midpoint_pct": -34.93,
+  "midpoint": 183.51,
+  "upside_to_midpoint_pct": -35.77,
   "verdict": "overvalued",
-  "rsi_note": "RSI 39.1 — 중립",
+  "rsi_note": "RSI 45.3 — 중립",
   "methods": {
     "graham": {
       "low": 113.05,
       "high": 113.05
     },
     "pe_multiple": {
-      "low": 155.92,
-      "high": 308.97
+      "low": 153.97,
+      "high": 314.01
     },
     "peg": {
       "low": 125.88,
@@ -28,12 +28,12 @@
       "high": 93.24
     },
     "bollinger": {
-      "low": 268.5993,
-      "high": 293.3493
+      "low": 268.8252,
+      "high": 293.8251
     },
     "ma_band": {
-      "low": 256.64,
-      "high": 287.34
+      "low": 256.86,
+      "high": 287.56
     },
     "52w_range": {
       "low": 195.56,
@@ -44,11 +44,11 @@
     "eps": 11.4644,
     "bvps": 49.542,
     "fcf_per_share": 4.32,
-    "dividend_per_share": 4.22,
+    "dividend_per_share": 4.29,
     "revenue_growth_pct": 12.2,
     "latest_growth_pct": 12.2,
     "revenue_cagr_pct": 14.24,
-    "current_pe": 24.5,
-    "sector_median_pe": 16.0
+    "current_pe": 24.9,
+    "sector_median_pe": 15.8
   }
 }

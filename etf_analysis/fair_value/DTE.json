@@ -1,35 +1,35 @@
 {
   "ticker": "DTE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 136.13,
+  "generated": "2026-12-25 02:38",
+  "last_close": 137.79,
   "fair_value_range": {
-    "low": 109.75,
-    "high": 127.67
+    "low": 110.48,
+    "high": 128.97
   },
-  "midpoint": 118.71,
-  "upside_to_midpoint_pct": -12.8,
+  "midpoint": 119.72,
+  "upside_to_midpoint_pct": -13.11,
   "verdict": "overvalued",
-  "rsi_note": "RSI 45.9 — 중립",
+  "rsi_note": "RSI 52.9 — 중립",
   "methods": {
     "graham": {
-      "low": 104.08,
-      "high": 104.08
+      "low": 104.77,
+      "high": 104.77
     },
     "pe_multiple": {
-      "low": 115.67,
-      "high": 152.31
+      "low": 117.22,
+      "high": 156.11
     },
     "ddm": {
-      "low": 67.62,
-      "high": 82.64
+      "low": 68.44,
+      "high": 83.66
     },
     "bollinger": {
-      "low": 130.3385,
-      "high": 139.2836
+      "low": 130.2651,
+      "high": 139.4874
     },
     "ma_band": {
-      "low": 129.26,
-      "high": 139.24
+      "low": 129.63,
+      "high": 139.06
     },
     "52w_range": {
       "low": 119.71,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 7.9121,
+    "eps": 8.0179,
     "bvps": 60.847,
     "fcf_per_share": -12.98,
-    "dividend_per_share": 4.76,
+    "dividend_per_share": 4.82,
     "revenue_growth_pct": -6.31,
     "latest_growth_pct": 5.7,
     "revenue_cagr_pct": -6.31,
     "current_pe": 17.2,
-    "sector_median_pe": 17.5
+    "sector_median_pe": 17.7
   }
 }

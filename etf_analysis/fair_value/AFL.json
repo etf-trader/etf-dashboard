@@ -1,35 +1,35 @@
 {
   "ticker": "AFL",
-  "generated": "2026-12-24 12:16",
-  "last_close": 115.27,
+  "generated": "2026-12-25 02:38",
+  "last_close": 116.3,
   "fair_value_range": {
-    "low": 94.19,
-    "high": 119.03
+    "low": 94.35,
+    "high": 119.08
   },
-  "midpoint": 106.61,
-  "upside_to_midpoint_pct": -7.51,
+  "midpoint": 106.72,
+  "upside_to_midpoint_pct": -8.24,
   "verdict": "fair",
-  "rsi_note": "RSI 28.0 — 단기 과매도권",
+  "rsi_note": "RSI 30.4 — 중립",
   "methods": {
     "graham": {
       "low": 101.47,
       "high": 101.47
     },
     "pe_multiple": {
-      "low": 80.98,
-      "high": 126.96
+      "low": 81.64,
+      "high": 127.81
     },
     "dcf": {
       "low": 81.05,
       "high": 109.65
     },
     "bollinger": {
-      "low": 108.0268,
-      "high": 131.6432
+      "low": 107.9457,
+      "high": 130.6033
     },
     "ma_band": {
-      "low": 111.52,
-      "high": 125.31
+      "low": 111.62,
+      "high": 125.06
     },
     "52w_range": {
       "low": 104.62,
@@ -40,11 +40,11 @@
     "eps": 7.746,
     "bvps": 59.08,
     "fcf_per_share": 7.67,
-    "dividend_per_share": 2.65,
+    "dividend_per_share": 2.67,
     "revenue_growth_pct": -31.0,
     "latest_growth_pct": -31.0,
     "revenue_cagr_pct": -3.57,
-    "current_pe": 14.9,
-    "sector_median_pe": 12.3
+    "current_pe": 15.0,
+    "sector_median_pe": 12.4
   }
 }

@@ -1,35 +1,35 @@
 {
   "ticker": "BEN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 31.24,
+  "generated": "2026-12-25 02:38",
+  "last_close": 31.39,
   "fair_value_range": {
-    "low": 28.55,
-    "high": 38.08
+    "low": 28.61,
+    "high": 38.26
   },
-  "midpoint": 33.32,
-  "upside_to_midpoint_pct": 6.64,
+  "midpoint": 33.44,
+  "upside_to_midpoint_pct": 6.52,
   "verdict": "fair",
-  "rsi_note": "RSI 26.6 — 단기 과매도권",
+  "rsi_note": "RSI 30.3 — 중립",
   "methods": {
     "graham": {
-      "low": 43.39,
-      "high": 43.39
+      "low": 43.5,
+      "high": 43.5
     },
     "pe_multiple": {
-      "low": 26.66,
-      "high": 48.78
+      "low": 26.8,
+      "high": 49.42
     },
     "ddm": {
-      "low": 18.62,
-      "high": 22.76
+      "low": 18.71,
+      "high": 22.87
     },
     "bollinger": {
-      "low": 29.2335,
-      "high": 36.0515
+      "low": 29.1104,
+      "high": 35.9536
     },
     "ma_band": {
       "low": 29.31,
-      "high": 34.33
+      "high": 34.28
     },
     "52w_range": {
       "low": 21.98,
@@ -37,14 +37,14 @@
     }
   },
   "inputs_used": {
-    "eps": 3.605,
+    "eps": 3.6234,
     "bvps": 23.207,
     "fcf_per_share": -7.15,
-    "dividend_per_share": 1.31,
+    "dividend_per_share": 1.32,
     "revenue_growth_pct": 3.9,
     "latest_growth_pct": 3.9,
     "revenue_cagr_pct": 6.25,
     "current_pe": 8.7,
-    "sector_median_pe": 12.3
+    "sector_median_pe": 12.4
   }
 }

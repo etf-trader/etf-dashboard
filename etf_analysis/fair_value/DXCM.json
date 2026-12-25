@@ -1,23 +1,23 @@
 {
   "ticker": "DXCM",
-  "generated": "2026-12-24 12:16",
-  "last_close": 80.56,
+  "generated": "2026-12-25 02:38",
+  "last_close": 81.62,
   "fair_value_range": {
-    "low": 45.88,
-    "high": 63.05
+    "low": 46.05,
+    "high": 63.29
   },
-  "midpoint": 54.47,
-  "upside_to_midpoint_pct": -32.39,
+  "midpoint": 54.67,
+  "upside_to_midpoint_pct": -33.02,
   "verdict": "overvalued",
-  "rsi_note": "RSI 79.2 — 단기 과매수권",
+  "rsi_note": "RSI 79.4 — 단기 과매수권",
   "methods": {
     "graham": {
       "low": 21.92,
       "high": 21.92
     },
     "pe_multiple": {
-      "low": 47.92,
-      "high": 88.44
+      "low": 48.59,
+      "high": 89.83
     },
     "peg": {
       "low": 31.66,
@@ -28,12 +28,12 @@
       "high": 46.15
     },
     "bollinger": {
-      "low": 71.4473,
-      "high": 86.9867
+      "low": 71.652,
+      "high": 86.46
     },
     "ma_band": {
-      "low": 74.94,
-      "high": 84.38
+      "low": 75.02,
+      "high": 84.37
     },
     "52w_range": {
       "low": 57.56,
@@ -48,7 +48,7 @@
     "revenue_growth_pct": 11.2,
     "latest_growth_pct": 11.2,
     "revenue_cagr_pct": 17.01,
-    "current_pe": 25.6,
-    "sector_median_pe": 17.95
+    "current_pe": 26.0,
+    "sector_median_pe": 18.2
   }
 }

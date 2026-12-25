@@ -1,39 +1,39 @@
 {
   "ticker": "ACN",
-  "generated": "2026-12-24 12:16",
-  "last_close": 223.89,
+  "generated": "2026-12-25 02:38",
+  "last_close": 225.76,
   "fair_value_range": {
-    "low": 173.94,
-    "high": 234.76
+    "low": 174.44,
+    "high": 233.98
   },
-  "midpoint": 204.35,
-  "upside_to_midpoint_pct": -8.73,
+  "midpoint": 204.21,
+  "upside_to_midpoint_pct": -9.54,
   "verdict": "fair",
-  "rsi_note": "RSI 32.6 — 중립",
+  "rsi_note": "RSI 27.7 — 단기 과매도권",
   "methods": {
     "graham": {
-      "low": 137.88,
-      "high": 137.88
+      "low": 137.91,
+      "high": 137.91
     },
     "pe_multiple": {
-      "low": 190.31,
-      "high": 275.56
+      "low": 191.73,
+      "high": 272.24
     },
     "ddm": {
-      "low": 98.51,
-      "high": 120.4
+      "low": 99.32,
+      "high": 121.4
     },
     "dcf": {
       "low": 220.68,
       "high": 298.56
     },
     "bollinger": {
-      "low": 210.7319,
-      "high": 259.0461
+      "low": 209.8169,
+      "high": 258.4881
     },
     "ma_band": {
-      "low": 190.98,
-      "high": 249.27
+      "low": 192.28,
+      "high": 247.98
     },
     "52w_range": {
       "low": 121.98,
@@ -41,14 +41,14 @@
     }
   },
   "inputs_used": {
-    "eps": 15.6569,
+    "eps": 15.6641,
     "bvps": 53.962,
     "fcf_per_share": 16.11,
-    "dividend_per_share": 6.94,
+    "dividend_per_share": 7.0,
     "revenue_growth_pct": 3.7,
     "latest_growth_pct": 3.7,
     "revenue_cagr_pct": 4.98,
-    "current_pe": 14.3,
-    "sector_median_pe": 16.0
+    "current_pe": 14.4,
+    "sector_median_pe": 15.8
   }
 }

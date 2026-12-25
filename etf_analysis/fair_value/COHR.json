@@ -1,35 +1,35 @@
 {
   "ticker": "COHR",
-  "generated": "2026-12-24 12:16",
-  "last_close": 261.73,
+  "generated": "2026-12-25 02:38",
+  "last_close": 257.4,
   "fair_value_range": {
-    "low": 186.83,
-    "high": 262.51
+    "low": 187.65,
+    "high": 260.4
   },
-  "midpoint": 224.67,
-  "upside_to_midpoint_pct": -14.16,
+  "midpoint": 224.03,
+  "upside_to_midpoint_pct": -12.97,
   "verdict": "fair",
-  "rsi_note": "RSI 47.6 — 중립",
+  "rsi_note": "RSI 54.3 — 중립",
   "methods": {
     "graham": {
       "low": 142.96,
       "high": 142.96
     },
     "pe_multiple": {
-      "low": 214.72,
-      "high": 288.29
+      "low": 212.03,
+      "high": 283.08
     },
     "peg": {
       "low": 160.85,
       "high": 196.59
     },
     "bollinger": {
-      "low": 207.0016,
-      "high": 297.6574
+      "low": 218.5513,
+      "high": 292.2287
     },
     "ma_band": {
-      "low": 209.24,
-      "high": 302.52
+      "low": 209.9,
+      "high": 302.12
     },
     "52w_range": {
       "low": 169.76,
@@ -44,7 +44,7 @@
     "revenue_growth_pct": 11.32,
     "latest_growth_pct": 49.9,
     "revenue_cagr_pct": 11.32,
-    "current_pe": 16.6,
-    "sector_median_pe": 16.0
+    "current_pe": 16.3,
+    "sector_median_pe": 15.8
   }
 }

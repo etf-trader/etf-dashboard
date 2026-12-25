@@ -1,22 +1,22 @@
 {
   "ticker": "CBOE",
-  "generated": "2026-12-24 12:16",
-  "last_close": 373.1,
+  "generated": "2026-12-25 02:38",
+  "last_close": 373.37,
   "fair_value_range": {
-    "low": 193.24,
-    "high": 297.45
+    "low": 194.17,
+    "high": 297.34
   },
-  "midpoint": 245.34,
-  "upside_to_midpoint_pct": -34.24,
+  "midpoint": 245.75,
+  "upside_to_midpoint_pct": -34.18,
   "verdict": "overvalued",
-  "rsi_note": "RSI 52.3 — 중립",
+  "rsi_note": "RSI 51.5 — 중립",
   "methods": {
     "graham": {
       "low": 141.51,
       "high": 141.51
     },
     "pe_multiple": {
-      "low": 163.88,
+      "low": 165.21,
       "high": 410.36
     },
     "dcf": {
@@ -24,12 +24,12 @@
       "high": 157.22
     },
     "bollinger": {
-      "low": 350.1201,
-      "high": 388.9287
+      "low": 353.2788,
+      "high": 388.0132
     },
     "ma_band": {
-      "low": 276.21,
-      "high": 384.7
+      "low": 277.76,
+      "high": 384.64
     },
     "52w_range": {
       "low": 230.3,
@@ -45,6 +45,6 @@
     "latest_growth_pct": 19.0,
     "revenue_cagr_pct": 6.0,
     "current_pe": 23.8,
-    "sector_median_pe": 12.3
+    "sector_median_pe": 12.4
   }
 }

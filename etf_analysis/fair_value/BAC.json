@@ -1,31 +1,31 @@
 {
   "ticker": "BAC",
-  "generated": "2026-12-24 12:16",
-  "last_close": 46.89,
+  "generated": "2026-12-25 02:38",
+  "last_close": 47.45,
   "fair_value_range": {
-    "low": 48.16,
-    "high": 62.44
+    "low": 48.3,
+    "high": 62.58
   },
-  "midpoint": 55.3,
-  "upside_to_midpoint_pct": 17.93,
+  "midpoint": 55.44,
+  "upside_to_midpoint_pct": 16.84,
   "verdict": "undervalued",
-  "rsi_note": "RSI 47.8 — 중립",
+  "rsi_note": "RSI 54.9 — 중립",
   "methods": {
     "graham": {
       "low": 67.45,
       "high": 67.45
     },
     "pe_multiple": {
-      "low": 39.84,
-      "high": 69.7
+      "low": 40.28,
+      "high": 70.26
     },
     "bollinger": {
-      "low": 43.9226,
-      "high": 49.2964
+      "low": 43.9597,
+      "high": 49.183
     },
     "ma_band": {
-      "low": 46.27,
-      "high": 54.95
+      "low": 46.28,
+      "high": 54.84
     },
     "52w_range": {
       "low": 44.21,
@@ -36,11 +36,11 @@
     "eps": 5.1512,
     "bvps": 39.255,
     "fcf_per_share": null,
-    "dividend_per_share": 1.31,
+    "dividend_per_share": 1.33,
     "revenue_growth_pct": 3.4,
     "latest_growth_pct": 3.4,
     "revenue_cagr_pct": 6.0,
-    "current_pe": 9.1,
-    "sector_median_pe": 12.3
+    "current_pe": 9.2,
+    "sector_median_pe": 12.4
   }
 }
