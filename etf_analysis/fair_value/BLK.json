@@ -1,0 +1,58 @@
+{
+  "ticker": "BLK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 1142.03,
+  "fair_value_range": {
+    "low": 737.78,
+    "high": 988.81
+  },
+  "midpoint": 863.3,
+  "upside_to_midpoint_pct": -24.41,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 737.26,
+      "high": 737.26
+    },
+    "pe_multiple": {
+      "low": 573.44,
+      "high": 1258.03
+    },
+    "peg": {
+      "low": 615.84,
+      "high": 752.7
+    },
+    "ddm": {
+      "low": 324.16,
+      "high": 396.2
+    },
+    "dcf": {
+      "low": 849.8,
+      "high": 1149.72
+    },
+    "bollinger": {
+      "low": 1058.4583,
+      "high": 1185.262
+    },
+    "ma_band": {
+      "low": 1042.54,
+      "high": 1170.74
+    },
+    "52w_range": {
+      "low": 908.43,
+      "high": 1220.11
+    }
+  },
+  "inputs_used": {
+    "eps": 64.2509,
+    "bvps": 375.994,
+    "fcf_per_share": 54.76,
+    "dividend_per_share": 22.84,
+    "revenue_growth_pct": 10.65,
+    "latest_growth_pct": 19.1,
+    "revenue_cagr_pct": 10.65,
+    "current_pe": 17.8,
+    "sector_median_pe": 10.5
+  }
+}

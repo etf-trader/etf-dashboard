@@ -1,0 +1,50 @@
+{
+  "ticker": "AYI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 313.37,
+  "fair_value_range": {
+    "low": 269.28,
+    "high": 362.19
+  },
+  "midpoint": 315.73,
+  "upside_to_midpoint_pct": 0.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 229.33,
+      "high": 229.33
+    },
+    "pe_multiple": {
+      "low": 265.84,
+      "high": 485.24
+    },
+    "dcf": {
+      "low": 265.32,
+      "high": 358.96
+    },
+    "bollinger": {
+      "low": 298.0068,
+      "high": 333.1852
+    },
+    "ma_band": {
+      "low": 306.19,
+      "high": 328.61
+    },
+    "52w_range": {
+      "low": 257.29,
+      "high": 376.19
+    }
+  },
+  "inputs_used": {
+    "eps": 23.34,
+    "bvps": 100.145,
+    "fcf_per_share": 19.65,
+    "dividend_per_share": 0.94,
+    "revenue_growth_pct": 2.9,
+    "latest_growth_pct": 2.9,
+    "revenue_cagr_pct": 5.51,
+    "current_pe": 13.4,
+    "sector_median_pe": 18.9
+  }
+}

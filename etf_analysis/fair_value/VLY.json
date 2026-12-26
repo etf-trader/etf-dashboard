@@ -1,0 +1,46 @@
+{
+  "ticker": "VLY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 12.35,
+  "fair_value_range": {
+    "low": 13.43,
+    "high": 16.9
+  },
+  "midpoint": 15.17,
+  "upside_to_midpoint_pct": 22.82,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 35.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.71,
+      "high": 21.71
+    },
+    "pe_multiple": {
+      "low": 10.53,
+      "high": 17.66
+    },
+    "bollinger": {
+      "low": 11.1622,
+      "high": 14.1466
+    },
+    "ma_band": {
+      "low": 12.19,
+      "high": 13.87
+    },
+    "52w_range": {
+      "low": 11.27,
+      "high": 14.93
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5289,
+    "bvps": 13.698,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": 9.7,
+    "latest_growth_pct": 9.7,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.1,
+    "sector_median_pe": 10.5
+  }
+}

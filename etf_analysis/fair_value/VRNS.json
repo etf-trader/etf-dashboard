@@ -1,0 +1,50 @@
+{
+  "ticker": "VRNS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 49.73,
+  "fair_value_range": {
+    "low": 21.69,
+    "high": 38.75
+  },
+  "midpoint": 30.22,
+  "upside_to_midpoint_pct": -39.23,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 6.02,
+      "high": 6.02
+    },
+    "pe_multiple": {
+      "low": 6.37,
+      "high": 54.69
+    },
+    "dcf": {
+      "low": 20.89,
+      "high": 28.27
+    },
+    "bollinger": {
+      "low": 49.3553,
+      "high": 50.0707
+    },
+    "ma_band": {
+      "low": 42.91,
+      "high": 49.68
+    },
+    "52w_range": {
+      "low": 20.19,
+      "high": 50.12
+    }
+  },
+  "inputs_used": {
+    "eps": 0.4279,
+    "bvps": 3.763,
+    "fcf_per_share": 1.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.6,
+    "latest_growth_pct": 17.3,
+    "revenue_cagr_pct": 9.6,
+    "current_pe": 116.2,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "OSK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 140.71,
+  "fair_value_range": {
+    "low": 130.63,
+    "high": 184.35
+  },
+  "midpoint": 157.49,
+  "upside_to_midpoint_pct": 11.92,
+  "verdict": "fair",
+  "rsi_note": "RSI 49.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 143.44,
+      "high": 143.44
+    },
+    "pe_multiple": {
+      "low": 119.34,
+      "high": 256.04
+    },
+    "dcf": {
+      "low": 138.63,
+      "high": 187.56
+    },
+    "bollinger": {
+      "low": 127.121,
+      "high": 146.0
+    },
+    "ma_band": {
+      "low": 131.67,
+      "high": 144.04
+    },
+    "52w_range": {
+      "low": 117.67,
+      "high": 175.79
+    }
+  },
+  "inputs_used": {
+    "eps": 12.3155,
+    "bvps": 74.256,
+    "fcf_per_share": 9.76,
+    "dividend_per_share": 2.25,
+    "revenue_growth_pct": 5.7,
+    "latest_growth_pct": 5.7,
+    "revenue_cagr_pct": 7.96,
+    "current_pe": 11.4,
+    "sector_median_pe": 18.9
+  }
+}

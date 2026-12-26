@@ -1,0 +1,50 @@
+{
+  "ticker": "SOFI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 13.36,
+  "fair_value_range": {
+    "low": 12.71,
+    "high": 18.01
+  },
+  "midpoint": 15.36,
+  "upside_to_midpoint_pct": 14.98,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.26,
+      "high": 13.26
+    },
+    "pe_multiple": {
+      "low": 8.01,
+      "high": 14.71
+    },
+    "peg": {
+      "low": 20.2,
+      "high": 24.68
+    },
+    "bollinger": {
+      "low": 11.9904,
+      "high": 14.0401
+    },
+    "ma_band": {
+      "low": 12.61,
+      "high": 18.18
+    },
+    "52w_range": {
+      "low": 11.98,
+      "high": 29.28
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8975,
+    "bvps": 8.711,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 31.93,
+    "latest_growth_pct": 43.9,
+    "revenue_cagr_pct": 31.93,
+    "current_pe": 14.9,
+    "sector_median_pe": 10.5
+  }
+}

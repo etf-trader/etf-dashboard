@@ -1,0 +1,50 @@
+{
+  "ticker": "SSNC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 82.2,
+  "fair_value_range": {
+    "low": 74.43,
+    "high": 105.6
+  },
+  "midpoint": 90.02,
+  "upside_to_midpoint_pct": 9.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 65.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.61,
+      "high": 70.61
+    },
+    "pe_multiple": {
+      "low": 69.77,
+      "high": 149.06
+    },
+    "dcf": {
+      "low": 86.9,
+      "high": 117.56
+    },
+    "bollinger": {
+      "low": 73.0542,
+      "high": 82.8539
+    },
+    "ma_band": {
+      "low": 73.9,
+      "high": 81.61
+    },
+    "52w_range": {
+      "low": 61.59,
+      "high": 89.2
+    }
+  },
+  "inputs_used": {
+    "eps": 7.7432,
+    "bvps": 28.615,
+    "fcf_per_share": 6.09,
+    "dividend_per_share": 1.23,
+    "revenue_growth_pct": 5.89,
+    "latest_growth_pct": 7.8,
+    "revenue_cagr_pct": 5.89,
+    "current_pe": 10.6,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "NTSK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 40.01,
+  "fair_value_range": {
+    "low": 7.71,
+    "high": 24.47
+  },
+  "midpoint": 16.09,
+  "upside_to_midpoint_pct": -59.78,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 0.41,
+      "high": 0.41
+    },
+    "pe_multiple": {
+      "low": 0.58,
+      "high": 44.03
+    },
+    "peg": {
+      "low": 0.88,
+      "high": 1.08
+    },
+    "dcf": {
+      "low": 11.36,
+      "high": 15.36
+    },
+    "bollinger": {
+      "low": 26.9682,
+      "high": 42.6378
+    },
+    "ma_band": {
+      "low": 13.55,
+      "high": 35.79
+    },
+    "52w_range": {
+      "low": 7.73,
+      "high": 40.01
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0391,
+    "bvps": 0.191,
+    "fcf_per_share": 0.57,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 26.7,
+    "latest_growth_pct": 26.7,
+    "revenue_cagr_pct": 32.0,
+    "current_pe": 1023.8,
+    "sector_median_pe": 17.5
+  }
+}

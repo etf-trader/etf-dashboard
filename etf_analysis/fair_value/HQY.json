@@ -1,0 +1,50 @@
+{
+  "ticker": "HQY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 103.31,
+  "fair_value_range": {
+    "low": 79.72,
+    "high": 98.58
+  },
+  "midpoint": 89.15,
+  "upside_to_midpoint_pct": -13.71,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 54.96,
+      "high": 54.96
+    },
+    "pe_multiple": {
+      "low": 87.67,
+      "high": 113.45
+    },
+    "dcf": {
+      "low": 76.56,
+      "high": 103.58
+    },
+    "bollinger": {
+      "low": 94.1732,
+      "high": 103.9328
+    },
+    "ma_band": {
+      "low": 90.41,
+      "high": 103.49
+    },
+    "52w_range": {
+      "low": 73.21,
+      "high": 108.84
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6359,
+    "bvps": 23.823,
+    "fcf_per_share": 5.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.7,
+    "latest_growth_pct": 8.7,
+    "revenue_cagr_pct": 15.08,
+    "current_pe": 18.3,
+    "sector_median_pe": 18.3
+  }
+}

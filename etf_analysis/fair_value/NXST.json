@@ -1,0 +1,54 @@
+{
+  "ticker": "NXST",
+  "generated": "2026-12-26 02:33",
+  "last_close": 214.86,
+  "fair_value_range": {
+    "low": 247.52,
+    "high": 330.44
+  },
+  "midpoint": 288.98,
+  "upside_to_midpoint_pct": 34.5,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 55.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 187.78,
+      "high": 187.78
+    },
+    "pe_multiple": {
+      "low": 182.68,
+      "high": 287.99
+    },
+    "ddm": {
+      "low": 106.73,
+      "high": 130.45
+    },
+    "dcf": {
+      "low": 557.06,
+      "high": 753.68
+    },
+    "bollinger": {
+      "low": 195.9817,
+      "high": 222.4553
+    },
+    "ma_band": {
+      "low": 164.91,
+      "high": 219.44
+    },
+    "52w_range": {
+      "low": 151.79,
+      "high": 246.53
+    }
+  },
+  "inputs_used": {
+    "eps": 19.5377,
+    "bvps": 80.212,
+    "fcf_per_share": 44.94,
+    "dividend_per_share": 7.52,
+    "revenue_growth_pct": -1.7,
+    "latest_growth_pct": 78.0,
+    "revenue_cagr_pct": -1.7,
+    "current_pe": 11.0,
+    "sector_median_pe": 13.4
+  }
+}

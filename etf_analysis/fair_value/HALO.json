@@ -1,0 +1,50 @@
+{
+  "ticker": "HALO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 103.28,
+  "fair_value_range": {
+    "low": 106.37,
+    "high": 163.95
+  },
+  "midpoint": 135.16,
+  "upside_to_midpoint_pct": 30.87,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 68.0 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 88.13,
+      "high": 212.97
+    },
+    "peg": {
+      "low": 238.04,
+      "high": 290.94
+    },
+    "dcf": {
+      "low": 74.32,
+      "high": 100.54
+    },
+    "bollinger": {
+      "low": 93.8982,
+      "high": 105.5718
+    },
+    "ma_band": {
+      "low": 81.22,
+      "high": 115.79
+    },
+    "52w_range": {
+      "low": 61.63,
+      "high": 131.18
+    }
+  },
+  "inputs_used": {
+    "eps": 10.5795,
+    "bvps": -0.485,
+    "fcf_per_share": 3.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 28.38,
+    "latest_growth_pct": 39.2,
+    "revenue_cagr_pct": 28.38,
+    "current_pe": 9.8,
+    "sector_median_pe": 18.3
+  }
+}

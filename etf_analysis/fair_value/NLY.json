@@ -1,0 +1,50 @@
+{
+  "ticker": "NLY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 18.2,
+  "fair_value_range": {
+    "low": 24.38,
+    "high": 51.58
+  },
+  "midpoint": 37.98,
+  "upside_to_midpoint_pct": 108.7,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 56.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.43,
+      "high": 35.43
+    },
+    "pe_multiple": {
+      "low": 15.4,
+      "high": 108.24
+    },
+    "ddm": {
+      "low": 42.62,
+      "high": 52.09
+    },
+    "bollinger": {
+      "low": 16.9655,
+      "high": 18.2915
+    },
+    "ma_band": {
+      "low": 17.55,
+      "high": 19.9
+    },
+    "52w_range": {
+      "low": 16.83,
+      "high": 22.86
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1239,
+    "bvps": 17.864,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.0,
+    "revenue_growth_pct": null,
+    "latest_growth_pct": null,
+    "revenue_cagr_pct": null,
+    "current_pe": 5.8,
+    "sector_median_pe": 31.5
+  }
+}

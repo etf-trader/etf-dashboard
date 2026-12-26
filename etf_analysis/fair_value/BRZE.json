@@ -1,0 +1,54 @@
+{
+  "ticker": "BRZE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 46.69,
+  "fair_value_range": {
+    "low": 24.24,
+    "high": 40.84
+  },
+  "midpoint": 32.54,
+  "upside_to_midpoint_pct": -30.32,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.88,
+      "high": 10.88
+    },
+    "pe_multiple": {
+      "low": 14.61,
+      "high": 51.41
+    },
+    "peg": {
+      "low": 21.21,
+      "high": 25.93
+    },
+    "dcf": {
+      "low": 35.95,
+      "high": 48.63
+    },
+    "bollinger": {
+      "low": 46.4862,
+      "high": 46.7388
+    },
+    "ma_band": {
+      "low": 26.13,
+      "high": 51.05
+    },
+    "52w_range": {
+      "low": 15.79,
+      "high": 46.75
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9819,
+    "bvps": 5.358,
+    "fcf_per_share": 1.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 24.0,
+    "latest_growth_pct": 24.0,
+    "revenue_cagr_pct": 27.59,
+    "current_pe": 47.6,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "TER",
+  "generated": "2026-12-26 02:33",
+  "last_close": 220.35,
+  "fair_value_range": {
+    "low": 138.5,
+    "high": 215.4
+  },
+  "midpoint": 176.95,
+  "upside_to_midpoint_pct": -19.69,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 80.39,
+      "high": 80.39
+    },
+    "pe_multiple": {
+      "low": 180.88,
+      "high": 242.11
+    },
+    "dcf": {
+      "low": 49.6,
+      "high": 67.1
+    },
+    "bollinger": {
+      "low": 206.191,
+      "high": 257.825
+    },
+    "ma_band": {
+      "low": 191.67,
+      "high": 369.15
+    },
+    "52w_range": {
+      "low": 193.21,
+      "high": 483.35
+    }
+  },
+  "inputs_used": {
+    "eps": 12.1603,
+    "bvps": 23.618,
+    "fcf_per_share": 3.85,
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": 0.37,
+    "latest_growth_pct": 69.8,
+    "revenue_cagr_pct": 0.37,
+    "current_pe": 18.1,
+    "sector_median_pe": 17.5
+  }
+}

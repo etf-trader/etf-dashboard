@@ -1,0 +1,50 @@
+{
+  "ticker": "GME",
+  "generated": "2026-12-26 02:33",
+  "last_close": 22.22,
+  "fair_value_range": {
+    "low": 16.86,
+    "high": 21.87
+  },
+  "midpoint": 19.36,
+  "upside_to_midpoint_pct": -12.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 35.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.81,
+      "high": 21.81
+    },
+    "pe_multiple": {
+      "low": 17.69,
+      "high": 24.43
+    },
+    "dcf": {
+      "low": 8.75,
+      "high": 11.83
+    },
+    "bollinger": {
+      "low": 18.4479,
+      "high": 28.0631
+    },
+    "ma_band": {
+      "low": 21.19,
+      "high": 25.73
+    },
+    "52w_range": {
+      "low": 17.87,
+      "high": 28.02
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3967,
+    "bvps": 15.143,
+    "fcf_per_share": 0.83,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -15.08,
+    "latest_growth_pct": -9.1,
+    "revenue_cagr_pct": -15.08,
+    "current_pe": 15.9,
+    "sector_median_pe": 14.9
+  }
+}

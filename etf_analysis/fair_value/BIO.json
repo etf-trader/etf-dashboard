@@ -1,0 +1,50 @@
+{
+  "ticker": "BIO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 353.23,
+  "fair_value_range": {
+    "low": 226.69,
+    "high": 318.26
+  },
+  "midpoint": 272.47,
+  "upside_to_midpoint_pct": -22.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 253.67,
+      "high": 253.67
+    },
+    "pe_multiple": {
+      "low": 157.34,
+      "high": 388.31
+    },
+    "dcf": {
+      "low": 151.42,
+      "high": 204.86
+    },
+    "bollinger": {
+      "low": 341.0172,
+      "high": 374.8348
+    },
+    "ma_band": {
+      "low": 329.07,
+      "high": 372.25
+    },
+    "52w_range": {
+      "low": 241.71,
+      "high": 390.34
+    }
+  },
+  "inputs_used": {
+    "eps": 10.115,
+    "bvps": 282.735,
+    "fcf_per_share": 12.44,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.68,
+    "latest_growth_pct": 0.5,
+    "revenue_cagr_pct": -2.68,
+    "current_pe": 34.9,
+    "sector_median_pe": 18.3
+  }
+}

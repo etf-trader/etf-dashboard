@@ -1,0 +1,46 @@
+{
+  "ticker": "WTFC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 131.46,
+  "fair_value_range": {
+    "low": 134.12,
+    "high": 163.64
+  },
+  "midpoint": 148.88,
+  "upside_to_midpoint_pct": 13.25,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 24.4 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 180.15,
+      "high": 180.15
+    },
+    "pe_multiple": {
+      "low": 112.07,
+      "high": 163.75
+    },
+    "bollinger": {
+      "low": 121.2468,
+      "high": 152.3792
+    },
+    "ma_band": {
+      "low": 133.84,
+      "high": 153.78
+    },
+    "52w_range": {
+      "low": 126.81,
+      "high": 165.75
+    }
+  },
+  "inputs_used": {
+    "eps": 14.1771,
+    "bvps": 101.738,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.23,
+    "revenue_growth_pct": 8.2,
+    "latest_growth_pct": 8.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 9.3,
+    "sector_median_pe": 10.5
+  }
+}

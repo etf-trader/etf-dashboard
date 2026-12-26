@@ -1,0 +1,54 @@
+{
+  "ticker": "VNO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 38.09,
+  "fair_value_range": {
+    "low": 20.35,
+    "high": 32.23
+  },
+  "midpoint": 26.29,
+  "upside_to_midpoint_pct": -30.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.61,
+      "high": 11.61
+    },
+    "pe_multiple": {
+      "low": 6.43,
+      "high": 41.9
+    },
+    "ddm": {
+      "low": 10.27,
+      "high": 12.55
+    },
+    "dcf": {
+      "low": 29.88,
+      "high": 40.42
+    },
+    "bollinger": {
+      "low": 34.4997,
+      "high": 38.2393
+    },
+    "ma_band": {
+      "low": 33.69,
+      "high": 37.17
+    },
+    "52w_range": {
+      "low": 24.71,
+      "high": 40.91
+    }
+  },
+  "inputs_used": {
+    "eps": 0.24,
+    "bvps": 24.944,
+    "fcf_per_share": 2.33,
+    "dividend_per_share": 0.72,
+    "revenue_growth_pct": 0.19,
+    "latest_growth_pct": 3.2,
+    "revenue_cagr_pct": 0.19,
+    "current_pe": 158.7,
+    "sector_median_pe": 31.5
+  }
+}

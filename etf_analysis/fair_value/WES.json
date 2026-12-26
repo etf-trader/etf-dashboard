@@ -1,0 +1,54 @@
+{
+  "ticker": "WES",
+  "generated": "2026-12-26 02:33",
+  "last_close": 42.36,
+  "fair_value_range": {
+    "low": 36.69,
+    "high": 44.33
+  },
+  "midpoint": 40.51,
+  "upside_to_midpoint_pct": -4.37,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.65,
+      "high": 29.65
+    },
+    "pe_multiple": {
+      "low": 35.23,
+      "high": 46.43
+    },
+    "ddm": {
+      "low": 52.9,
+      "high": 64.66
+    },
+    "dcf": {
+      "low": 27.94,
+      "high": 37.8
+    },
+    "bollinger": {
+      "low": 40.2748,
+      "high": 43.2702
+    },
+    "ma_band": {
+      "low": 40.66,
+      "high": 43.85
+    },
+    "52w_range": {
+      "low": 35.98,
+      "high": 48.8
+    }
+  },
+  "inputs_used": {
+    "eps": 3.8376,
+    "bvps": 10.178,
+    "fcf_per_share": 1.97,
+    "dividend_per_share": 3.73,
+    "revenue_growth_pct": 5.73,
+    "latest_growth_pct": 25.4,
+    "revenue_cagr_pct": 5.73,
+    "current_pe": 11.0,
+    "sector_median_pe": 10.8
+  }
+}

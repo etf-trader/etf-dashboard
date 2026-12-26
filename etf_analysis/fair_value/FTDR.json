@@ -1,0 +1,50 @@
+{
+  "ticker": "FTDR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 88.98,
+  "fair_value_range": {
+    "low": 62.02,
+    "high": 85.06
+  },
+  "midpoint": 73.54,
+  "upside_to_midpoint_pct": -17.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 23.19,
+      "high": 23.19
+    },
+    "pe_multiple": {
+      "low": 65.45,
+      "high": 97.77
+    },
+    "dcf": {
+      "low": 70.33,
+      "high": 95.15
+    },
+    "bollinger": {
+      "low": 85.9391,
+      "high": 97.5609
+    },
+    "ma_band": {
+      "low": 71.55,
+      "high": 96.15
+    },
+    "52w_range": {
+      "low": 51.95,
+      "high": 100.73
+    }
+  },
+  "inputs_used": {
+    "eps": 5.1677,
+    "bvps": 4.627,
+    "fcf_per_share": 4.92,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 6.0,
+    "latest_growth_pct": 6.0,
+    "revenue_cagr_pct": 7.99,
+    "current_pe": 17.2,
+    "sector_median_pe": 14.9
+  }
+}

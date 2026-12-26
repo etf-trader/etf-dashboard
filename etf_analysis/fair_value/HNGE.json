@@ -1,0 +1,54 @@
+{
+  "ticker": "HNGE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 131.26,
+  "fair_value_range": {
+    "low": 65.62,
+    "high": 110.32
+  },
+  "midpoint": 87.97,
+  "upside_to_midpoint_pct": -32.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 69.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.47,
+      "high": 16.47
+    },
+    "pe_multiple": {
+      "low": 50.89,
+      "high": 144.3
+    },
+    "peg": {
+      "low": 73.6,
+      "high": 89.96
+    },
+    "dcf": {
+      "low": 90.87,
+      "high": 122.95
+    },
+    "bollinger": {
+      "low": 105.8311,
+      "high": 136.4638
+    },
+    "ma_band": {
+      "low": 80.09,
+      "high": 124.96
+    },
+    "52w_range": {
+      "low": 31.17,
+      "high": 133.05
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2714,
+    "bvps": 3.687,
+    "fcf_per_share": 4.59,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 41.71,
+    "latest_growth_pct": 52.4,
+    "revenue_cagr_pct": 41.71,
+    "current_pe": 40.1,
+    "sector_median_pe": 18.3
+  }
+}

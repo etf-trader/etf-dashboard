@@ -1,0 +1,50 @@
+{
+  "ticker": "NUE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 275.76,
+  "fair_value_range": {
+    "low": 190.16,
+    "high": 261.43
+  },
+  "midpoint": 225.8,
+  "upside_to_midpoint_pct": -18.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 239.64,
+      "high": 239.64
+    },
+    "pe_multiple": {
+      "low": 235.33,
+      "high": 415.29
+    },
+    "dcf": {
+      "low": 75.96,
+      "high": 102.78
+    },
+    "bollinger": {
+      "low": 240.1728,
+      "high": 281.4172
+    },
+    "ma_band": {
+      "low": 225.66,
+      "high": 268.3
+    },
+    "52w_range": {
+      "low": 157.28,
+      "high": 277.65
+    }
+  },
+  "inputs_used": {
+    "eps": 25.1693,
+    "bvps": 101.407,
+    "fcf_per_share": 6.89,
+    "dividend_per_share": 2.21,
+    "revenue_growth_pct": -7.84,
+    "latest_growth_pct": 32.0,
+    "revenue_cagr_pct": -7.84,
+    "current_pe": 11.0,
+    "sector_median_pe": 15.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "JPM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 311.5,
+  "fair_value_range": {
+    "low": 263.28,
+    "high": 320.93
+  },
+  "midpoint": 292.11,
+  "upside_to_midpoint_pct": -6.23,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 276.06,
+      "high": 276.06
+    },
+    "pe_multiple": {
+      "low": 228.49,
+      "high": 343.57
+    },
+    "peg": {
+      "low": 235.02,
+      "high": 287.24
+    },
+    "bollinger": {
+      "low": 288.382,
+      "high": 331.006
+    },
+    "ma_band": {
+      "low": 305.64,
+      "high": 337.26
+    },
+    "52w_range": {
+      "low": 278.75,
+      "high": 363.37
+    }
+  },
+  "inputs_used": {
+    "eps": 25.6014,
+    "bvps": 132.297,
+    "fcf_per_share": null,
+    "dividend_per_share": 6.54,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 12.34,
+    "current_pe": 12.2,
+    "sector_median_pe": 10.5
+  }
+}

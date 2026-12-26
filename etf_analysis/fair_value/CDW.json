@@ -1,0 +1,50 @@
+{
+  "ticker": "CDW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 188.06,
+  "fair_value_range": {
+    "low": 120.15,
+    "high": 164.94
+  },
+  "midpoint": 142.54,
+  "upside_to_midpoint_pct": -24.2,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.84,
+      "high": 76.84
+    },
+    "pe_multiple": {
+      "low": 159.74,
+      "high": 239.58
+    },
+    "dcf": {
+      "low": 85.87,
+      "high": 116.17
+    },
+    "bollinger": {
+      "low": 164.7327,
+      "high": 192.1673
+    },
+    "ma_band": {
+      "low": 135.42,
+      "high": 183.61
+    },
+    "52w_range": {
+      "low": 97.84,
+      "high": 188.06
+    }
+  },
+  "inputs_used": {
+    "eps": 12.4455,
+    "bvps": 21.087,
+    "fcf_per_share": 6.95,
+    "dividend_per_share": 2.63,
+    "revenue_growth_pct": -1.89,
+    "latest_growth_pct": 17.7,
+    "revenue_cagr_pct": -1.89,
+    "current_pe": 15.1,
+    "sector_median_pe": 17.5
+  }
+}

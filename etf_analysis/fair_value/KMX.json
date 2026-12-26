@@ -1,0 +1,46 @@
+{
+  "ticker": "KMX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 60.6,
+  "fair_value_range": {
+    "low": 48.5,
+    "high": 62.07
+  },
+  "midpoint": 55.28,
+  "upside_to_midpoint_pct": -8.77,
+  "verdict": "fair",
+  "rsi_note": "RSI 74.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 60.16,
+      "high": 60.16
+    },
+    "pe_multiple": {
+      "low": 45.86,
+      "high": 66.51
+    },
+    "bollinger": {
+      "low": 44.4351,
+      "high": 61.5959
+    },
+    "ma_band": {
+      "low": 49.77,
+      "high": 56.56
+    },
+    "52w_range": {
+      "low": 36.27,
+      "high": 64.22
+    }
+  },
+  "inputs_used": {
+    "eps": 3.6208,
+    "bvps": 44.419,
+    "fcf_per_share": -0.26,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.47,
+    "latest_growth_pct": 14.3,
+    "revenue_cagr_pct": -4.47,
+    "current_pe": 16.7,
+    "sector_median_pe": 14.9
+  }
+}

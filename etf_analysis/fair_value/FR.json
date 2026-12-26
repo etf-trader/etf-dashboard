@@ -1,0 +1,54 @@
+{
+  "ticker": "FR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 57.65,
+  "fair_value_range": {
+    "low": 42.52,
+    "high": 51.53
+  },
+  "midpoint": 47.03,
+  "upside_to_midpoint_pct": -18.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.22,
+      "high": 29.22
+    },
+    "pe_multiple": {
+      "low": 48.51,
+      "high": 63.38
+    },
+    "ddm": {
+      "low": 28.64,
+      "high": 35.0
+    },
+    "dcf": {
+      "low": 38.17,
+      "high": 51.65
+    },
+    "bollinger": {
+      "low": 53.6231,
+      "high": 57.2829
+    },
+    "ma_band": {
+      "low": 54.22,
+      "high": 60.02
+    },
+    "52w_range": {
+      "low": 53.05,
+      "high": 68.3
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8119,
+    "bvps": 20.94,
+    "fcf_per_share": 2.55,
+    "dividend_per_share": 2.02,
+    "revenue_growth_pct": 8.5,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 10.43,
+    "current_pe": 31.8,
+    "sector_median_pe": 31.5
+  }
+}

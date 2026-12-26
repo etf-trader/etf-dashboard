@@ -1,0 +1,58 @@
+{
+  "ticker": "J",
+  "generated": "2026-12-26 02:33",
+  "last_close": 147.57,
+  "fair_value_range": {
+    "low": 102.86,
+    "high": 133.22
+  },
+  "midpoint": 118.04,
+  "upside_to_midpoint_pct": -20.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 78.04,
+      "high": 78.04
+    },
+    "pe_multiple": {
+      "low": 125.77,
+      "high": 195.93
+    },
+    "peg": {
+      "low": 112.73,
+      "high": 137.78
+    },
+    "ddm": {
+      "low": 20.94,
+      "high": 25.6
+    },
+    "dcf": {
+      "low": 104.97,
+      "high": 142.01
+    },
+    "bollinger": {
+      "low": 140.5277,
+      "high": 155.9057
+    },
+    "ma_band": {
+      "low": 134.04,
+      "high": 155.0
+    },
+    "52w_range": {
+      "low": 106.42,
+      "high": 159.86
+    }
+  },
+  "inputs_used": {
+    "eps": 9.4243,
+    "bvps": 28.724,
+    "fcf_per_share": 6.46,
+    "dividend_per_share": 1.48,
+    "revenue_growth_pct": 13.29,
+    "latest_growth_pct": 49.4,
+    "revenue_cagr_pct": 13.29,
+    "current_pe": 15.7,
+    "sector_median_pe": 18.9
+  }
+}

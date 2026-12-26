@@ -1,0 +1,54 @@
+{
+  "ticker": "PCOR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 74.92,
+  "fair_value_range": {
+    "low": 42.65,
+    "high": 64.41
+  },
+  "midpoint": 53.53,
+  "upside_to_midpoint_pct": -28.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 20.37,
+      "high": 20.37
+    },
+    "pe_multiple": {
+      "low": 37.82,
+      "high": 82.49
+    },
+    "peg": {
+      "low": 42.79,
+      "high": 52.29
+    },
+    "dcf": {
+      "low": 43.59,
+      "high": 58.97
+    },
+    "bollinger": {
+      "low": 70.8413,
+      "high": 82.2887
+    },
+    "ma_band": {
+      "low": 53.07,
+      "high": 80.62
+    },
+    "52w_range": {
+      "low": 38.3,
+      "high": 81.31
+    }
+  },
+  "inputs_used": {
+    "eps": 2.5422,
+    "bvps": 7.255,
+    "fcf_per_share": 2.44,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.7,
+    "latest_growth_pct": 18.7,
+    "revenue_cagr_pct": 22.46,
+    "current_pe": 29.5,
+    "sector_median_pe": 17.5
+  }
+}

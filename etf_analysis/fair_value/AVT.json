@@ -1,0 +1,46 @@
+{
+  "ticker": "AVT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 76.0,
+  "fair_value_range": {
+    "low": 82.53,
+    "high": 163.54
+  },
+  "midpoint": 123.04,
+  "upside_to_midpoint_pct": 61.89,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 145.52,
+      "high": 145.52
+    },
+    "pe_multiple": {
+      "low": 64.75,
+      "high": 282.01
+    },
+    "bollinger": {
+      "low": 72.1517,
+      "high": 80.5886
+    },
+    "ma_band": {
+      "low": 71.12,
+      "high": 90.48
+    },
+    "52w_range": {
+      "low": 47.23,
+      "high": 106.45
+    }
+  },
+  "inputs_used": {
+    "eps": 14.65,
+    "bvps": 64.239,
+    "fcf_per_share": -10.78,
+    "dividend_per_share": 1.44,
+    "revenue_growth_pct": 1.36,
+    "latest_growth_pct": 81.7,
+    "revenue_cagr_pct": 1.36,
+    "current_pe": 5.2,
+    "sector_median_pe": 17.5
+  }
+}

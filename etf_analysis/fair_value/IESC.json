@@ -1,0 +1,54 @@
+{
+  "ticker": "IESC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 178.02,
+  "fair_value_range": {
+    "low": 158.73,
+    "high": 250.89
+  },
+  "midpoint": 204.81,
+  "upside_to_midpoint_pct": 15.05,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 108.37,
+      "high": 108.37
+    },
+    "pe_multiple": {
+      "low": 151.7,
+      "high": 306.65
+    },
+    "peg": {
+      "low": 311.96,
+      "high": 381.28
+    },
+    "dcf": {
+      "low": 103.9,
+      "high": 140.58
+    },
+    "bollinger": {
+      "low": 164.4633,
+      "high": 204.8227
+    },
+    "ma_band": {
+      "low": 151.24,
+      "high": 304.02
+    },
+    "52w_range": {
+      "low": 145.58,
+      "high": 396.98
+    }
+  },
+  "inputs_used": {
+    "eps": 14.75,
+    "bvps": 35.385,
+    "fcf_per_share": 5.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 23.5,
+    "latest_growth_pct": 54.8,
+    "revenue_cagr_pct": 23.5,
+    "current_pe": 12.1,
+    "sector_median_pe": 18.9
+  }
+}

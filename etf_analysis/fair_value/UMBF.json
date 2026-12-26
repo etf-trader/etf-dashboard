@@ -1,0 +1,50 @@
+{
+  "ticker": "UMBF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 115.79,
+  "fair_value_range": {
+    "low": 129.6,
+    "high": 162.6
+  },
+  "midpoint": 146.1,
+  "upside_to_midpoint_pct": 26.18,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 27.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 177.85,
+      "high": 177.85
+    },
+    "pe_multiple": {
+      "low": 98.46,
+      "high": 163.16
+    },
+    "peg": {
+      "low": 165.28,
+      "high": 202.0
+    },
+    "bollinger": {
+      "low": 108.5817,
+      "high": 130.3165
+    },
+    "ma_band": {
+      "low": 118.01,
+      "high": 135.55
+    },
+    "52w_range": {
+      "low": 107.77,
+      "high": 150.88
+    }
+  },
+  "inputs_used": {
+    "eps": 14.1264,
+    "bvps": 99.521,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.97,
+    "revenue_growth_pct": 13.0,
+    "latest_growth_pct": 13.0,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.2,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "JLL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 355.52,
+  "fair_value_range": {
+    "low": 309.22,
+    "high": 533.04
+  },
+  "midpoint": 421.13,
+  "upside_to_midpoint_pct": 18.45,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 331.53,
+      "high": 331.53
+    },
+    "pe_multiple": {
+      "low": 301.69,
+      "high": 1008.05
+    },
+    "dcf": {
+      "low": 303.13,
+      "high": 410.11
+    },
+    "bollinger": {
+      "low": 332.7927,
+      "high": 383.6833
+    },
+    "ma_band": {
+      "low": 305.34,
+      "high": 381.08
+    },
+    "52w_range": {
+      "low": 280.16,
+      "high": 392.79
+    }
+  },
+  "inputs_used": {
+    "eps": 29.0924,
+    "bvps": 167.913,
+    "fcf_per_share": 20.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.77,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 7.77,
+    "current_pe": 12.2,
+    "sector_median_pe": 31.5
+  }
+}

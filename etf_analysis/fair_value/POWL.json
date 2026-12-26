@@ -1,0 +1,54 @@
+{
+  "ticker": "POWL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 166.42,
+  "fair_value_range": {
+    "low": 143.87,
+    "high": 201.64
+  },
+  "midpoint": 172.75,
+  "upside_to_midpoint_pct": 3.81,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.82,
+      "high": 70.82
+    },
+    "pe_multiple": {
+      "low": 141.05,
+      "high": 201.74
+    },
+    "peg": {
+      "low": 188.3,
+      "high": 230.14
+    },
+    "dcf": {
+      "low": 176.69,
+      "high": 239.05
+    },
+    "bollinger": {
+      "low": 142.1879,
+      "high": 185.8881
+    },
+    "ma_band": {
+      "low": 147.57,
+      "high": 198.74
+    },
+    "52w_range": {
+      "low": 106.06,
+      "high": 321.6
+    }
+  },
+  "inputs_used": {
+    "eps": 9.7039,
+    "bvps": 22.972,
+    "fcf_per_share": 9.44,
+    "dividend_per_share": 0.33,
+    "revenue_growth_pct": 21.56,
+    "latest_growth_pct": 33.1,
+    "revenue_cagr_pct": 21.56,
+    "current_pe": 17.1,
+    "sector_median_pe": 18.9
+  }
+}

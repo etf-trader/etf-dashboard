@@ -1,0 +1,58 @@
+{
+  "ticker": "OWL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 9.6,
+  "fair_value_range": {
+    "low": 14.67,
+    "high": 19.2
+  },
+  "midpoint": 16.94,
+  "upside_to_midpoint_pct": 76.41,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 48.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 7.79,
+      "high": 7.79
+    },
+    "pe_multiple": {
+      "low": 8.18,
+      "high": 11.23
+    },
+    "peg": {
+      "low": 9.45,
+      "high": 11.55
+    },
+    "ddm": {
+      "low": 12.94,
+      "high": 15.82
+    },
+    "dcf": {
+      "low": 39.55,
+      "high": 53.51
+    },
+    "bollinger": {
+      "low": 8.3251,
+      "high": 10.1389
+    },
+    "ma_band": {
+      "low": 8.87,
+      "high": 10.67
+    },
+    "52w_range": {
+      "low": 7.71,
+      "high": 14.74
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9722,
+    "bvps": 2.775,
+    "fcf_per_share": 2.54,
+    "dividend_per_share": 0.91,
+    "revenue_growth_pct": 10.8,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 27.97,
+    "current_pe": 9.9,
+    "sector_median_pe": 10.5
+  }
+}

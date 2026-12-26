@@ -1,0 +1,50 @@
+{
+  "ticker": "FDX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 311.5,
+  "fair_value_range": {
+    "low": 280.59,
+    "high": 368.44
+  },
+  "midpoint": 324.51,
+  "upside_to_midpoint_pct": 4.18,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 264.07,
+      "high": 264.07
+    },
+    "pe_multiple": {
+      "low": 263.92,
+      "high": 436.16
+    },
+    "dcf": {
+      "low": 318.78,
+      "high": 431.28
+    },
+    "bollinger": {
+      "low": 286.067,
+      "high": 329.12
+    },
+    "ma_band": {
+      "low": 286.25,
+      "high": 319.7
+    },
+    "52w_range": {
+      "low": 230.05,
+      "high": 338.02
+    }
+  },
+  "inputs_used": {
+    "eps": 20.9792,
+    "bvps": 147.726,
+    "fcf_per_share": 24.15,
+    "dividend_per_share": 4.98,
+    "revenue_growth_pct": 1.66,
+    "latest_growth_pct": 11.9,
+    "revenue_cagr_pct": 1.66,
+    "current_pe": 14.8,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "BJ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 96.56,
+  "fair_value_range": {
+    "low": 63.05,
+    "high": 81.48
+  },
+  "midpoint": 72.27,
+  "upside_to_midpoint_pct": -25.16,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.45,
+      "high": 46.45
+    },
+    "pe_multiple": {
+      "low": 65.78,
+      "high": 106.13
+    },
+    "dcf": {
+      "low": 31.36,
+      "high": 42.42
+    },
+    "bollinger": {
+      "low": 92.4017,
+      "high": 105.3543
+    },
+    "ma_band": {
+      "low": 92.18,
+      "high": 106.2
+    },
+    "52w_range": {
+      "low": 83.82,
+      "high": 111.88
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0253,
+    "bvps": 19.081,
+    "fcf_per_share": 2.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.57,
+    "latest_growth_pct": 17.5,
+    "revenue_cagr_pct": 3.57,
+    "current_pe": 19.2,
+    "sector_median_pe": 15.4
+  }
+}

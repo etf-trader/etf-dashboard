@@ -1,0 +1,54 @@
+{
+  "ticker": "LOAR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 80.1,
+  "fair_value_range": {
+    "low": 36.92,
+    "high": 58.28
+  },
+  "midpoint": 47.6,
+  "upside_to_midpoint_pct": -40.57,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 73.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 22.14,
+      "high": 22.14
+    },
+    "pe_multiple": {
+      "low": 26.85,
+      "high": 88.07
+    },
+    "peg": {
+      "low": 37.6,
+      "high": 45.96
+    },
+    "dcf": {
+      "low": 20.29,
+      "high": 27.45
+    },
+    "bollinger": {
+      "low": 65.4481,
+      "high": 84.0039
+    },
+    "ma_band": {
+      "low": 62.7,
+      "high": 78.77
+    },
+    "52w_range": {
+      "low": 53.75,
+      "high": 81.29
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6714,
+    "bvps": 13.038,
+    "fcf_per_share": 1.02,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 27.5,
+    "latest_growth_pct": 39.0,
+    "revenue_cagr_pct": 27.5,
+    "current_pe": 47.9,
+    "sector_median_pe": 18.9
+  }
+}

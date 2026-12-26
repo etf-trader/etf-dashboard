@@ -1,0 +1,50 @@
+{
+  "ticker": "STZ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 133.89,
+  "fair_value_range": {
+    "low": 110.88,
+    "high": 149.53
+  },
+  "midpoint": 130.2,
+  "upside_to_midpoint_pct": -2.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 19.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 117.45,
+      "high": 117.45
+    },
+    "pe_multiple": {
+      "low": 113.36,
+      "high": 205.38
+    },
+    "dcf": {
+      "low": 82.84,
+      "high": 112.08
+    },
+    "bollinger": {
+      "low": 130.9866,
+      "high": 149.9064
+    },
+    "ma_band": {
+      "low": 128.06,
+      "high": 147.03
+    },
+    "52w_range": {
+      "low": 111.88,
+      "high": 162.98
+    }
+  },
+  "inputs_used": {
+    "eps": 12.1237,
+    "bvps": 50.569,
+    "fcf_per_share": 6.61,
+    "dividend_per_share": 4.15,
+    "revenue_growth_pct": -1.12,
+    "latest_growth_pct": 6.1,
+    "revenue_cagr_pct": -1.12,
+    "current_pe": 11.0,
+    "sector_median_pe": 15.4
+  }
+}

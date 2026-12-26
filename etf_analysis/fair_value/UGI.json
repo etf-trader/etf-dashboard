@@ -1,0 +1,50 @@
+{
+  "ticker": "UGI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 32.81,
+  "fair_value_range": {
+    "low": 30.58,
+    "high": 42.94
+  },
+  "midpoint": 36.76,
+  "upside_to_midpoint_pct": 12.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.25,
+      "high": 42.25
+    },
+    "pe_multiple": {
+      "low": 27.79,
+      "high": 63.57
+    },
+    "ddm": {
+      "low": 21.42,
+      "high": 26.18
+    },
+    "bollinger": {
+      "low": 30.7313,
+      "high": 34.3196
+    },
+    "ma_band": {
+      "low": 31.92,
+      "high": 37.47
+    },
+    "52w_range": {
+      "low": 31.07,
+      "high": 38.93
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3025,
+    "bvps": 24.027,
+    "fcf_per_share": -1.31,
+    "dividend_per_share": 1.51,
+    "revenue_growth_pct": -6.68,
+    "latest_growth_pct": -3.3,
+    "revenue_cagr_pct": -6.68,
+    "current_pe": 9.9,
+    "sector_median_pe": 17.5
+  }
+}

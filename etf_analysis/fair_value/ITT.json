@@ -1,0 +1,50 @@
+{
+  "ticker": "ITT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 231.73,
+  "fair_value_range": {
+    "low": 145.37,
+    "high": 188.65
+  },
+  "midpoint": 167.01,
+  "upside_to_midpoint_pct": -27.93,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 109.42,
+      "high": 109.42
+    },
+    "pe_multiple": {
+      "low": 160.14,
+      "high": 254.39
+    },
+    "dcf": {
+      "low": 82.57,
+      "high": 111.71
+    },
+    "bollinger": {
+      "low": 217.1292,
+      "high": 235.9605
+    },
+    "ma_band": {
+      "low": 189.72,
+      "high": 229.61
+    },
+    "52w_range": {
+      "low": 172.2,
+      "high": 232.54
+    }
+  },
+  "inputs_used": {
+    "eps": 9.9681,
+    "bvps": 53.379,
+    "fcf_per_share": 5.41,
+    "dividend_per_share": 1.62,
+    "revenue_growth_pct": 9.65,
+    "latest_growth_pct": 44.2,
+    "revenue_cagr_pct": 9.65,
+    "current_pe": 23.2,
+    "sector_median_pe": 18.9
+  }
+}

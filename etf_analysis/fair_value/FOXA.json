@@ -1,0 +1,50 @@
+{
+  "ticker": "FOXA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 74.13,
+  "fair_value_range": {
+    "low": 57.0,
+    "high": 70.89
+  },
+  "midpoint": 63.94,
+  "upside_to_midpoint_pct": -13.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 59.51,
+      "high": 59.51
+    },
+    "pe_multiple": {
+      "low": 60.65,
+      "high": 81.42
+    },
+    "dcf": {
+      "low": 47.98,
+      "high": 64.92
+    },
+    "bollinger": {
+      "low": 65.2654,
+      "high": 74.1106
+    },
+    "ma_band": {
+      "low": 60.96,
+      "high": 70.91
+    },
+    "52w_range": {
+      "low": 48.58,
+      "high": 75.41
+    }
+  },
+  "inputs_used": {
+    "eps": 5.325,
+    "bvps": 29.558,
+    "fcf_per_share": 3.44,
+    "dividend_per_share": 0.59,
+    "revenue_growth_pct": 4.72,
+    "latest_growth_pct": 22.3,
+    "revenue_cagr_pct": 4.72,
+    "current_pe": 13.9,
+    "sector_median_pe": 13.4
+  }
+}

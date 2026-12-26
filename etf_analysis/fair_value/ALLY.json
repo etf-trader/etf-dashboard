@@ -1,0 +1,46 @@
+{
+  "ticker": "ALLY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 38.25,
+  "fair_value_range": {
+    "low": 43.34,
+    "high": 57.68
+  },
+  "midpoint": 50.51,
+  "upside_to_midpoint_pct": 32.05,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 60.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.33,
+      "high": 76.33
+    },
+    "pe_multiple": {
+      "low": 32.58,
+      "high": 69.18
+    },
+    "bollinger": {
+      "low": 34.7895,
+      "high": 38.8685
+    },
+    "ma_band": {
+      "low": 36.64,
+      "high": 40.55
+    },
+    "52w_range": {
+      "low": 34.98,
+      "high": 46.49
+    }
+  },
+  "inputs_used": {
+    "eps": 5.9896,
+    "bvps": 43.236,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.42,
+    "revenue_growth_pct": -2.08,
+    "latest_growth_pct": 5.0,
+    "revenue_cagr_pct": -2.08,
+    "current_pe": 6.4,
+    "sector_median_pe": 10.5
+  }
+}

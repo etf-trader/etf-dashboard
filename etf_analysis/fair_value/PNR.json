@@ -1,0 +1,50 @@
+{
+  "ticker": "PNR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 66.57,
+  "fair_value_range": {
+    "low": 52.38,
+    "high": 77.41
+  },
+  "midpoint": 64.9,
+  "upside_to_midpoint_pct": -2.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 32.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.7,
+      "high": 53.7
+    },
+    "pe_multiple": {
+      "low": 56.78,
+      "high": 110.22
+    },
+    "dcf": {
+      "low": 38.22,
+      "high": 51.7
+    },
+    "bollinger": {
+      "low": 62.9345,
+      "high": 73.6605
+    },
+    "ma_band": {
+      "low": 58.59,
+      "high": 78.45
+    },
+    "52w_range": {
+      "low": 51.86,
+      "high": 106.7
+    }
+  },
+  "inputs_used": {
+    "eps": 5.3016,
+    "bvps": 24.176,
+    "fcf_per_share": 3.25,
+    "dividend_per_share": 1.13,
+    "revenue_growth_pct": -4.5,
+    "latest_growth_pct": -4.5,
+    "revenue_cagr_pct": 0.44,
+    "current_pe": 12.6,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "OCTV",
+  "generated": "2026-12-26 02:33",
+  "last_close": 20.68,
+  "fair_value_range": {
+    "low": 18.68,
+    "high": 24.06
+  },
+  "midpoint": 21.37,
+  "upside_to_midpoint_pct": 3.34,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 24.99,
+      "high": 24.99
+    },
+    "pe_multiple": {
+      "low": 17.6,
+      "high": 27.87
+    },
+    "dcf": {
+      "low": 15.68,
+      "high": 21.22
+    },
+    "bollinger": {
+      "low": 19.4965,
+      "high": 23.1535
+    },
+    "ma_band": {
+      "low": 19.52,
+      "high": 21.79
+    },
+    "52w_range": {
+      "low": 15.5,
+      "high": 25.11
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4477,
+    "bvps": 19.174,
+    "fcf_per_share": 1.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.6,
+    "latest_growth_pct": 5.6,
+    "revenue_cagr_pct": 8.28,
+    "current_pe": 14.3,
+    "sector_median_pe": 17.5
+  }
+}

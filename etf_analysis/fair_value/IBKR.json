@@ -1,0 +1,50 @@
+{
+  "ticker": "IBKR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 82.87,
+  "fair_value_range": {
+    "low": 48.04,
+    "high": 71.96
+  },
+  "midpoint": 60.0,
+  "upside_to_midpoint_pct": -27.6,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.76,
+      "high": 31.76
+    },
+    "pe_multiple": {
+      "low": 29.16,
+      "high": 91.3
+    },
+    "peg": {
+      "low": 39.7,
+      "high": 48.52
+    },
+    "bollinger": {
+      "low": 73.3,
+      "high": 83.7631
+    },
+    "ma_band": {
+      "low": 75.57,
+      "high": 85.34
+    },
+    "52w_range": {
+      "low": 63.45,
+      "high": 97.92
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2676,
+    "bvps": 13.717,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.58,
+    "revenue_growth_pct": 13.5,
+    "latest_growth_pct": 13.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 25.4,
+    "sector_median_pe": 10.5
+  }
+}

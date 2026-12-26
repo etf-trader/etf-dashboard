@@ -1,0 +1,50 @@
+{
+  "ticker": "CBC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 33.99,
+  "fair_value_range": {
+    "low": 24.36,
+    "high": 33.63
+  },
+  "midpoint": 28.99,
+  "upside_to_midpoint_pct": -14.7,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 27.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 27.25,
+      "high": 27.25
+    },
+    "pe_multiple": {
+      "low": 18.37,
+      "high": 37.35
+    },
+    "peg": {
+      "low": 21.3,
+      "high": 26.04
+    },
+    "bollinger": {
+      "low": 31.5365,
+      "high": 37.5365
+    },
+    "ma_band": {
+      "low": 29.22,
+      "high": 36.88
+    },
+    "52w_range": {
+      "low": 22.9,
+      "high": 38.42
+    }
+  },
+  "inputs_used": {
+    "eps": 2.058,
+    "bvps": 16.036,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.54,
+    "revenue_growth_pct": 11.5,
+    "latest_growth_pct": 11.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 16.5,
+    "sector_median_pe": 10.5
+  }
+}

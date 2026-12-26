@@ -1,0 +1,54 @@
+{
+  "ticker": "YOU",
+  "generated": "2026-12-26 02:33",
+  "last_close": 54.55,
+  "fair_value_range": {
+    "low": 43.57,
+    "high": 58.6
+  },
+  "midpoint": 51.08,
+  "upside_to_midpoint_pct": -6.36,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.71,
+      "high": 8.71
+    },
+    "pe_multiple": {
+      "low": 41.5,
+      "high": 60.15
+    },
+    "peg": {
+      "low": 62.77,
+      "high": 76.73
+    },
+    "dcf": {
+      "low": 57.39,
+      "high": 77.65
+    },
+    "bollinger": {
+      "low": 51.069,
+      "high": 58.5695
+    },
+    "ma_band": {
+      "low": 42.53,
+      "high": 57.87
+    },
+    "52w_range": {
+      "low": 31.15,
+      "high": 61.8
+    }
+  },
+  "inputs_used": {
+    "eps": 2.79,
+    "bvps": 1.208,
+    "fcf_per_share": 2.9,
+    "dividend_per_share": 0.6,
+    "revenue_growth_pct": 27.22,
+    "latest_growth_pct": 27.8,
+    "revenue_cagr_pct": 27.22,
+    "current_pe": 19.6,
+    "sector_median_pe": 17.5
+  }
+}

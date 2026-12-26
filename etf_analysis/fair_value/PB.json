@@ -1,0 +1,54 @@
+{
+  "ticker": "PB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 62.64,
+  "fair_value_range": {
+    "low": 80.03,
+    "high": 97.62
+  },
+  "midpoint": 88.82,
+  "upside_to_midpoint_pct": 41.8,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 15.5 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 116.9,
+      "high": 116.9
+    },
+    "pe_multiple": {
+      "low": 53.2,
+      "high": 86.05
+    },
+    "peg": {
+      "low": 167.63,
+      "high": 204.89
+    },
+    "ddm": {
+      "low": 36.45,
+      "high": 44.55
+    },
+    "bollinger": {
+      "low": 58.6427,
+      "high": 71.5077
+    },
+    "ma_band": {
+      "low": 63.55,
+      "high": 71.66
+    },
+    "52w_range": {
+      "low": 61.61,
+      "high": 73.86
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4505,
+    "bvps": 81.524,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.57,
+    "revenue_growth_pct": 57.5,
+    "latest_growth_pct": 57.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ODFL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 172.2,
+  "fair_value_range": {
+    "low": 107.41,
+    "high": 146.23
+  },
+  "midpoint": 126.82,
+  "upside_to_midpoint_pct": -26.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 58.72,
+      "high": 58.72
+    },
+    "pe_multiple": {
+      "low": 108.87,
+      "high": 189.35
+    },
+    "dcf": {
+      "low": 57.17,
+      "high": 77.35
+    },
+    "bollinger": {
+      "low": 159.7668,
+      "high": 186.5434
+    },
+    "ma_band": {
+      "low": 168.35,
+      "high": 193.3
+    },
+    "52w_range": {
+      "low": 155.89,
+      "high": 247.95
+    }
+  },
+  "inputs_used": {
+    "eps": 6.7771,
+    "bvps": 22.609,
+    "fcf_per_share": 4.84,
+    "dividend_per_share": 1.21,
+    "revenue_growth_pct": -4.24,
+    "latest_growth_pct": 13.1,
+    "revenue_cagr_pct": -4.24,
+    "current_pe": 25.4,
+    "sector_median_pe": 18.9
+  }
+}

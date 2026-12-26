@@ -1,0 +1,50 @@
+{
+  "ticker": "SAIC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 147.86,
+  "fair_value_range": {
+    "low": 127.31,
+    "high": 183.53
+  },
+  "midpoint": 155.42,
+  "upside_to_midpoint_pct": 5.11,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 98.1,
+      "high": 98.1
+    },
+    "pe_multiple": {
+      "low": 125.91,
+      "high": 226.31
+    },
+    "dcf": {
+      "low": 165.44,
+      "high": 223.84
+    },
+    "bollinger": {
+      "low": 138.1542,
+      "high": 172.1338
+    },
+    "ma_band": {
+      "low": 116.81,
+      "high": 159.23
+    },
+    "52w_range": {
+      "low": 81.4,
+      "high": 169.67
+    }
+  },
+  "inputs_used": {
+    "eps": 11.7562,
+    "bvps": 36.381,
+    "fcf_per_share": 13.41,
+    "dividend_per_share": 1.48,
+    "revenue_growth_pct": -1.95,
+    "latest_growth_pct": 3.5,
+    "revenue_cagr_pct": -1.95,
+    "current_pe": 12.6,
+    "sector_median_pe": 17.5
+  }
+}

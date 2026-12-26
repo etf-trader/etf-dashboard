@@ -1,0 +1,50 @@
+{
+  "ticker": "TFC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 42.85,
+  "fair_value_range": {
+    "low": 43.17,
+    "high": 53.14
+  },
+  "midpoint": 48.16,
+  "upside_to_midpoint_pct": 12.38,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 31.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 71.72,
+      "high": 71.72
+    },
+    "pe_multiple": {
+      "low": 36.56,
+      "high": 56.45
+    },
+    "ddm": {
+      "low": 29.19,
+      "high": 35.67
+    },
+    "bollinger": {
+      "low": 38.7928,
+      "high": 49.1352
+    },
+    "ma_band": {
+      "low": 43.01,
+      "high": 49.68
+    },
+    "52w_range": {
+      "low": 40.27,
+      "high": 53.57
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8871,
+    "bvps": 46.776,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.06,
+    "revenue_growth_pct": -15.8,
+    "latest_growth_pct": -15.8,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.8,
+    "sector_median_pe": 10.5
+  }
+}

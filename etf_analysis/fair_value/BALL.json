@@ -1,0 +1,54 @@
+{
+  "ticker": "BALL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 64.78,
+  "fair_value_range": {
+    "low": 39.87,
+    "high": 47.91
+  },
+  "midpoint": 43.89,
+  "upside_to_midpoint_pct": -32.25,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.88,
+      "high": 46.88
+    },
+    "pe_multiple": {
+      "low": 55.18,
+      "high": 73.37
+    },
+    "ddm": {
+      "low": 11.03,
+      "high": 13.49
+    },
+    "dcf": {
+      "low": 12.83,
+      "high": 17.35
+    },
+    "bollinger": {
+      "low": 61.3574,
+      "high": 68.0643
+    },
+    "ma_band": {
+      "low": 58.19,
+      "high": 66.9
+    },
+    "52w_range": {
+      "low": 51.99,
+      "high": 67.86
+    }
+  },
+  "inputs_used": {
+    "eps": 4.4767,
+    "bvps": 21.821,
+    "fcf_per_share": 1.01,
+    "dividend_per_share": 0.78,
+    "revenue_growth_pct": -0.53,
+    "latest_growth_pct": 23.9,
+    "revenue_cagr_pct": -0.53,
+    "current_pe": 14.5,
+    "sector_median_pe": 14.9
+  }
+}

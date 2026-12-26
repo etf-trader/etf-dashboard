@@ -1,0 +1,50 @@
+{
+  "ticker": "RBRK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 142.82,
+  "fair_value_range": {
+    "low": 48.47,
+    "high": 110.33
+  },
+  "midpoint": 79.4,
+  "upside_to_midpoint_pct": -44.41,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.9 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 12.92,
+      "high": 157.13
+    },
+    "peg": {
+      "low": 19.55,
+      "high": 23.89
+    },
+    "dcf": {
+      "low": 61.01,
+      "high": 82.55
+    },
+    "bollinger": {
+      "low": 89.363,
+      "high": 146.407
+    },
+    "ma_band": {
+      "low": 85.6,
+      "high": 126.75
+    },
+    "52w_range": {
+      "low": 43.81,
+      "high": 142.82
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8689,
+    "bvps": -2.422,
+    "fcf_per_share": 3.08,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 29.95,
+    "latest_growth_pct": 31.8,
+    "revenue_cagr_pct": 29.95,
+    "current_pe": 164.4,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "VRT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 185.55,
+  "fair_value_range": {
+    "low": 148.43,
+    "high": 205.53
+  },
+  "midpoint": 176.98,
+  "upside_to_midpoint_pct": -4.62,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 56.34,
+      "high": 56.34
+    },
+    "pe_multiple": {
+      "low": 157.78,
+      "high": 205.28
+    },
+    "peg": {
+      "low": 191.86,
+      "high": 234.5
+    },
+    "dcf": {
+      "low": 143.99,
+      "high": 194.81
+    },
+    "bollinger": {
+      "low": 162.8193,
+      "high": 207.3737
+    },
+    "ma_band": {
+      "low": 173.56,
+      "high": 255.78
+    },
+    "52w_range": {
+      "low": 160.58,
+      "high": 375.86
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8739,
+    "bvps": 14.29,
+    "fcf_per_share": 7.69,
+    "dividend_per_share": 0.19,
+    "revenue_growth_pct": 21.59,
+    "latest_growth_pct": 61.2,
+    "revenue_cagr_pct": 21.59,
+    "current_pe": 18.8,
+    "sector_median_pe": 18.9
+  }
+}

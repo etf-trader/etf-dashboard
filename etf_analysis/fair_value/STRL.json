@@ -1,0 +1,54 @@
+{
+  "ticker": "STRL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 292.81,
+  "fair_value_range": {
+    "low": 233.34,
+    "high": 423.52
+  },
+  "midpoint": 328.43,
+  "upside_to_midpoint_pct": 12.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 175.89,
+      "high": 175.89
+    },
+    "pe_multiple": {
+      "low": 249.03,
+      "high": 580.1
+    },
+    "peg": {
+      "low": 302.86,
+      "high": 370.16
+    },
+    "dcf": {
+      "low": 183.91,
+      "high": 248.81
+    },
+    "bollinger": {
+      "low": 264.3219,
+      "high": 330.3911
+    },
+    "ma_band": {
+      "low": 244.7,
+      "high": 531.81
+    },
+    "52w_range": {
+      "low": 244.34,
+      "high": 993.74
+    }
+  },
+  "inputs_used": {
+    "eps": 27.9026,
+    "bvps": 49.279,
+    "fcf_per_share": 11.56,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 12.06,
+    "latest_growth_pct": 127.0,
+    "revenue_cagr_pct": 12.06,
+    "current_pe": 10.5,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "NXPI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 267.52,
+  "fair_value_range": {
+    "low": 204.94,
+    "high": 275.05
+  },
+  "midpoint": 240.0,
+  "upside_to_midpoint_pct": -10.29,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 140.71,
+      "high": 140.71
+    },
+    "pe_multiple": {
+      "low": 227.7,
+      "high": 353.2
+    },
+    "dcf": {
+      "low": 198.28,
+      "high": 268.26
+    },
+    "bollinger": {
+      "low": 238.4776,
+      "high": 284.1493
+    },
+    "ma_band": {
+      "low": 231.43,
+      "high": 269.14
+    },
+    "52w_range": {
+      "low": 185.18,
+      "high": 328.75
+    }
+  },
+  "inputs_used": {
+    "eps": 18.3483,
+    "bvps": 47.958,
+    "fcf_per_share": 16.21,
+    "dividend_per_share": 4.01,
+    "revenue_growth_pct": -2.42,
+    "latest_growth_pct": 19.3,
+    "revenue_cagr_pct": -2.42,
+    "current_pe": 14.6,
+    "sector_median_pe": 17.5
+  }
+}

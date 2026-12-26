@@ -1,0 +1,50 @@
+{
+  "ticker": "CACI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 705.56,
+  "fair_value_range": {
+    "low": 503.51,
+    "high": 653.09
+  },
+  "midpoint": 578.3,
+  "upside_to_midpoint_pct": -18.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 424.7,
+      "high": 424.7
+    },
+    "pe_multiple": {
+      "low": 569.61,
+      "high": 775.05
+    },
+    "dcf": {
+      "low": 414.88,
+      "high": 561.31
+    },
+    "bollinger": {
+      "low": 633.5473,
+      "high": 769.7007
+    },
+    "ma_band": {
+      "low": 556.46,
+      "high": 713.31
+    },
+    "52w_range": {
+      "low": 440.76,
+      "high": 735.69
+    }
+  },
+  "inputs_used": {
+    "eps": 38.2929,
+    "bvps": 209.343,
+    "fcf_per_share": 27.92,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.2,
+    "latest_growth_pct": 8.2,
+    "revenue_cagr_pct": 12.6,
+    "current_pe": 18.4,
+    "sector_median_pe": 17.5
+  }
+}

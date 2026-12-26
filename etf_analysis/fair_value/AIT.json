@@ -1,0 +1,50 @@
+{
+  "ticker": "AIT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 294.11,
+  "fair_value_range": {
+    "low": 199.02,
+    "high": 255.66
+  },
+  "midpoint": 227.34,
+  "upside_to_midpoint_pct": -22.7,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 123.84,
+      "high": 123.84
+    },
+    "pe_multiple": {
+      "low": 212.7,
+      "high": 323.32
+    },
+    "dcf": {
+      "low": 126.69,
+      "high": 171.41
+    },
+    "bollinger": {
+      "low": 279.1112,
+      "high": 305.8818
+    },
+    "ma_band": {
+      "low": 279.36,
+      "high": 324.38
+    },
+    "52w_range": {
+      "low": 252.57,
+      "high": 361.33
+    }
+  },
+  "inputs_used": {
+    "eps": 13.24,
+    "bvps": 51.485,
+    "fcf_per_share": 9.19,
+    "dividend_per_share": 2.06,
+    "revenue_growth_pct": 4.02,
+    "latest_growth_pct": 7.6,
+    "revenue_cagr_pct": 4.02,
+    "current_pe": 22.2,
+    "sector_median_pe": 18.9
+  }
+}

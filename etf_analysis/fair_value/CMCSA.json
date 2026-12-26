@@ -1,0 +1,54 @@
+{
+  "ticker": "CMCSA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 27.36,
+  "fair_value_range": {
+    "low": 29.5,
+    "high": 40.84
+  },
+  "midpoint": 35.17,
+  "upside_to_midpoint_pct": 28.53,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 69.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 45.53,
+      "high": 45.53
+    },
+    "pe_multiple": {
+      "low": 23.13,
+      "high": 52.08
+    },
+    "ddm": {
+      "low": 18.64,
+      "high": 22.78
+    },
+    "dcf": {
+      "low": 42.09,
+      "high": 56.95
+    },
+    "bollinger": {
+      "low": 24.3819,
+      "high": 27.7431
+    },
+    "ma_band": {
+      "low": 22.98,
+      "high": 27.15
+    },
+    "52w_range": {
+      "low": 20.66,
+      "high": 31.19
+    }
+  },
+  "inputs_used": {
+    "eps": 3.5334,
+    "bvps": 26.071,
+    "fcf_per_share": 3.69,
+    "dividend_per_share": 1.31,
+    "revenue_growth_pct": -6.1,
+    "latest_growth_pct": -6.1,
+    "revenue_cagr_pct": 0.62,
+    "current_pe": 7.7,
+    "sector_median_pe": 13.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "BILL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 61.71,
+  "fair_value_range": {
+    "low": 47.05,
+    "high": 64.02
+  },
+  "midpoint": 55.53,
+  "upside_to_midpoint_pct": -10.01,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.37,
+      "high": 63.37
+    },
+    "pe_multiple": {
+      "low": 52.51,
+      "high": 89.41
+    },
+    "peg": {
+      "low": 52.25,
+      "high": 63.87
+    },
+    "dcf": {
+      "low": 28.67,
+      "high": 38.79
+    },
+    "bollinger": {
+      "low": 61.482,
+      "high": 62.15
+    },
+    "ma_band": {
+      "low": 42.32,
+      "high": 64.86
+    },
+    "52w_range": {
+      "low": 31.96,
+      "high": 66.01
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6447,
+    "bvps": 38.426,
+    "fcf_per_share": 1.79,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 12.5,
+    "latest_growth_pct": 12.5,
+    "revenue_cagr_pct": 16.02,
+    "current_pe": 13.3,
+    "sector_median_pe": 17.5
+  }
+}

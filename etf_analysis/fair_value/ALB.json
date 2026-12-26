@@ -1,0 +1,50 @@
+{
+  "ticker": "ALB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 82.71,
+  "fair_value_range": {
+    "low": 87.83,
+    "high": 124.25
+  },
+  "midpoint": 106.04,
+  "upside_to_midpoint_pct": 28.21,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 46.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 99.21,
+      "high": 99.21
+    },
+    "pe_multiple": {
+      "low": 70.26,
+      "high": 102.54
+    },
+    "dcf": {
+      "low": 111.91,
+      "high": 151.41
+    },
+    "bollinger": {
+      "low": 76.1968,
+      "high": 86.648
+    },
+    "ma_band": {
+      "low": 80.55,
+      "high": 122.95
+    },
+    "52w_range": {
+      "low": 76.39,
+      "high": 213.28
+    }
+  },
+  "inputs_used": {
+    "eps": 6.2148,
+    "bvps": 70.388,
+    "fcf_per_share": 10.59,
+    "dividend_per_share": 1.65,
+    "revenue_growth_pct": -11.1,
+    "latest_growth_pct": 18.8,
+    "revenue_cagr_pct": -11.1,
+    "current_pe": 13.3,
+    "sector_median_pe": 15.0
+  }
+}

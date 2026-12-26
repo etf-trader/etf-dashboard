@@ -1,0 +1,50 @@
+{
+  "ticker": "TTC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 91.99,
+  "fair_value_range": {
+    "low": 74.82,
+    "high": 98.07
+  },
+  "midpoint": 86.44,
+  "upside_to_midpoint_pct": -6.03,
+  "verdict": "fair",
+  "rsi_note": "RSI 9.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 42.32,
+      "high": 42.32
+    },
+    "pe_multiple": {
+      "low": 78.04,
+      "high": 116.38
+    },
+    "dcf": {
+      "low": 75.47,
+      "high": 102.11
+    },
+    "bollinger": {
+      "low": 88.1071,
+      "high": 112.5111
+    },
+    "ma_band": {
+      "low": 90.92,
+      "high": 105.03
+    },
+    "52w_range": {
+      "low": 77.4,
+      "high": 108.37
+    }
+  },
+  "inputs_used": {
+    "eps": 5.598,
+    "bvps": 14.222,
+    "fcf_per_share": 5.67,
+    "dividend_per_share": 1.56,
+    "revenue_growth_pct": 2.13,
+    "latest_growth_pct": 9.1,
+    "revenue_cagr_pct": 2.13,
+    "current_pe": 16.4,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "UHAL-B",
+  "generated": "2026-12-26 02:33",
+  "last_close": 46.93,
+  "fair_value_range": {
+    "low": 34.85,
+    "high": 43.47
+  },
+  "midpoint": 39.16,
+  "upside_to_midpoint_pct": -16.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 44.81,
+      "high": 44.81
+    },
+    "pe_multiple": {
+      "low": 35.34,
+      "high": 51.55
+    },
+    "ddm": {
+      "low": 2.66,
+      "high": 3.26
+    },
+    "bollinger": {
+      "low": 44.8057,
+      "high": 50.3366
+    },
+    "ma_band": {
+      "low": 46.88,
+      "high": 54.18
+    },
+    "52w_range": {
+      "low": 39.8,
+      "high": 65.89
+    }
+  },
+  "inputs_used": {
+    "eps": 2.2,
+    "bvps": 40.566,
+    "fcf_per_share": -8.72,
+    "dividend_per_share": 0.19,
+    "revenue_growth_pct": 0.97,
+    "latest_growth_pct": 3.1,
+    "revenue_cagr_pct": 0.97,
+    "current_pe": 21.3,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SMCI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 27.68,
+  "fair_value_range": {
+    "low": 50.87,
+    "high": 92.67
+  },
+  "midpoint": 71.77,
+  "upside_to_midpoint_pct": 159.28,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 61.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 52.98,
+      "high": 52.98
+    },
+    "pe_multiple": {
+      "low": 23.61,
+      "high": 133.69
+    },
+    "peg": {
+      "low": 156.27,
+      "high": 190.99
+    },
+    "bollinger": {
+      "low": 20.2959,
+      "high": 28.3831
+    },
+    "ma_band": {
+      "low": 20.81,
+      "high": 38.77
+    },
+    "52w_range": {
+      "low": 20.53,
+      "high": 50.17
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9451,
+    "bvps": 17.965,
+    "fcf_per_share": -12.43,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 76.34,
+    "latest_growth_pct": 297.5,
+    "revenue_cagr_pct": 76.34,
+    "current_pe": 4.0,
+    "sector_median_pe": 17.5
+  }
+}

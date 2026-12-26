@@ -1,0 +1,50 @@
+{
+  "ticker": "SIGI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 102.83,
+  "fair_value_range": {
+    "low": 132.39,
+    "high": 170.13
+  },
+  "midpoint": 151.26,
+  "upside_to_midpoint_pct": 47.1,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 105.99,
+      "high": 105.99
+    },
+    "pe_multiple": {
+      "low": 80.99,
+      "high": 112.8
+    },
+    "dcf": {
+      "low": 268.9,
+      "high": 363.8
+    },
+    "bollinger": {
+      "low": 97.9773,
+      "high": 106.2837
+    },
+    "ma_band": {
+      "low": 85.08,
+      "high": 106.68
+    },
+    "52w_range": {
+      "low": 72.68,
+      "high": 105.71
+    }
+  },
+  "inputs_used": {
+    "eps": 9.075,
+    "bvps": 55.017,
+    "fcf_per_share": 22.02,
+    "dividend_per_share": 1.95,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": 14.47,
+    "current_pe": 11.3,
+    "sector_median_pe": 10.5
+  }
+}

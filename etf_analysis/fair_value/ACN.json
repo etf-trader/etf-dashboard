@@ -1,0 +1,54 @@
+{
+  "ticker": "ACN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 225.76,
+  "fair_value_range": {
+    "low": 173.98,
+    "high": 239.51
+  },
+  "midpoint": 206.74,
+  "upside_to_midpoint_pct": -8.42,
+  "verdict": "fair",
+  "rsi_note": "RSI 27.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 137.88,
+      "high": 137.88
+    },
+    "pe_multiple": {
+      "low": 191.64,
+      "high": 301.4
+    },
+    "ddm": {
+      "low": 96.12,
+      "high": 117.48
+    },
+    "dcf": {
+      "low": 220.68,
+      "high": 298.56
+    },
+    "bollinger": {
+      "low": 209.8169,
+      "high": 258.4881
+    },
+    "ma_band": {
+      "low": 192.28,
+      "high": 247.98
+    },
+    "52w_range": {
+      "low": 121.98,
+      "high": 280.46
+    }
+  },
+  "inputs_used": {
+    "eps": 15.6569,
+    "bvps": 53.962,
+    "fcf_per_share": 16.11,
+    "dividend_per_share": 6.77,
+    "revenue_growth_pct": 3.7,
+    "latest_growth_pct": 3.7,
+    "revenue_cagr_pct": 4.98,
+    "current_pe": 14.4,
+    "sector_median_pe": 17.5
+  }
+}

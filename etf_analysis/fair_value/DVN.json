@@ -1,0 +1,50 @@
+{
+  "ticker": "DVN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 43.59,
+  "fair_value_range": {
+    "low": 36.23,
+    "high": 46.07
+  },
+  "midpoint": 41.15,
+  "upside_to_midpoint_pct": -5.6,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 64.0,
+      "high": 64.0
+    },
+    "pe_multiple": {
+      "low": 36.97,
+      "high": 58.72
+    },
+    "dcf": {
+      "low": 13.97,
+      "high": 18.91
+    },
+    "bollinger": {
+      "low": 39.1093,
+      "high": 45.3467
+    },
+    "ma_band": {
+      "low": 40.06,
+      "high": 47.56
+    },
+    "52w_range": {
+      "low": 33.56,
+      "high": 51.74
+    }
+  },
+  "inputs_used": {
+    "eps": 4.943,
+    "bvps": 36.824,
+    "fcf_per_share": 1.17,
+    "dividend_per_share": 1.26,
+    "revenue_growth_pct": -3.57,
+    "latest_growth_pct": 74.0,
+    "revenue_cagr_pct": -3.57,
+    "current_pe": 8.8,
+    "sector_median_pe": 10.8
+  }
+}

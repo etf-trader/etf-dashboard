@@ -1,0 +1,50 @@
+{
+  "ticker": "POR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 45.23,
+  "fair_value_range": {
+    "low": 41.83,
+    "high": 52.8
+  },
+  "midpoint": 47.32,
+  "upside_to_midpoint_pct": 4.61,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.93,
+      "high": 53.93
+    },
+    "pe_multiple": {
+      "low": 38.31,
+      "high": 68.31
+    },
+    "ddm": {
+      "low": 31.46,
+      "high": 38.45
+    },
+    "bollinger": {
+      "low": 42.8298,
+      "high": 46.8722
+    },
+    "ma_band": {
+      "low": 44.11,
+      "high": 47.15
+    },
+    "52w_range": {
+      "low": 42.94,
+      "high": 52.35
+    }
+  },
+  "inputs_used": {
+    "eps": 3.5487,
+    "bvps": 36.432,
+    "fcf_per_share": -5.6,
+    "dividend_per_share": 2.22,
+    "revenue_growth_pct": 2.0,
+    "latest_growth_pct": 2.0,
+    "revenue_cagr_pct": 10.55,
+    "current_pe": 12.7,
+    "sector_median_pe": 17.5
+  }
+}

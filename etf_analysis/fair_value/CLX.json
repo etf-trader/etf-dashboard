@@ -1,0 +1,50 @@
+{
+  "ticker": "CLX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 105.84,
+  "fair_value_range": {
+    "low": 68.14,
+    "high": 90.5
+  },
+  "midpoint": 79.32,
+  "upside_to_midpoint_pct": -25.05,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.4 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 80.94,
+      "high": 116.3
+    },
+    "ddm": {
+      "low": 70.6,
+      "high": 86.28
+    },
+    "dcf": {
+      "low": 20.64,
+      "high": 27.92
+    },
+    "bollinger": {
+      "low": 103.5363,
+      "high": 116.6297
+    },
+    "ma_band": {
+      "low": 87.41,
+      "high": 115.69
+    },
+    "52w_range": {
+      "low": 79.26,
+      "high": 122.35
+    }
+  },
+  "inputs_used": {
+    "eps": 6.1831,
+    "bvps": -0.322,
+    "fcf_per_share": 1.71,
+    "dividend_per_share": 4.97,
+    "revenue_growth_pct": -3.11,
+    "latest_growth_pct": 33.3,
+    "revenue_cagr_pct": -3.11,
+    "current_pe": 17.1,
+    "sector_median_pe": 15.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "PFGC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 111.33,
+  "fair_value_range": {
+    "low": 84.31,
+    "high": 105.95
+  },
+  "midpoint": 95.13,
+  "upside_to_midpoint_pct": -14.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.3,
+      "high": 69.3
+    },
+    "pe_multiple": {
+      "low": 86.68,
+      "high": 122.38
+    },
+    "dcf": {
+      "low": 74.61,
+      "high": 100.95
+    },
+    "bollinger": {
+      "low": 109.5265,
+      "high": 112.9965
+    },
+    "ma_band": {
+      "low": 94.29,
+      "high": 115.16
+    },
+    "52w_range": {
+      "low": 81.03,
+      "high": 116.65
+    }
+  },
+  "inputs_used": {
+    "eps": 6.6222,
+    "bvps": 32.232,
+    "fcf_per_share": 5.27,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.5,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 5.82,
+    "current_pe": 16.8,
+    "sector_median_pe": 15.4
+  }
+}

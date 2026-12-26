@@ -1,0 +1,58 @@
+{
+  "ticker": "AUGO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 66.49,
+  "fair_value_range": {
+    "low": 73.78,
+    "high": 104.24
+  },
+  "midpoint": 89.01,
+  "upside_to_midpoint_pct": 33.87,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 39.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 32.13,
+      "high": 32.13
+    },
+    "pe_multiple": {
+      "low": 56.57,
+      "high": 120.67
+    },
+    "peg": {
+      "low": 164.55,
+      "high": 201.11
+    },
+    "ddm": {
+      "low": 40.58,
+      "high": 49.6
+    },
+    "dcf": {
+      "low": 102.34,
+      "high": 138.46
+    },
+    "bollinger": {
+      "low": 63.434,
+      "high": 73.0585
+    },
+    "ma_band": {
+      "low": 61.06,
+      "high": 79.14
+    },
+    "52w_range": {
+      "low": 47.8,
+      "high": 105.87
+    }
+  },
+  "inputs_used": {
+    "eps": 7.3134,
+    "bvps": 6.272,
+    "fcf_per_share": 5.17,
+    "dividend_per_share": 2.86,
+    "revenue_growth_pct": 32.9,
+    "latest_growth_pct": 55.7,
+    "revenue_cagr_pct": 32.9,
+    "current_pe": 9.1,
+    "sector_median_pe": 15.0
+  }
+}

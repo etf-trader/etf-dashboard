@@ -1,0 +1,54 @@
+{
+  "ticker": "IVZ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 28.3,
+  "fair_value_range": {
+    "low": 28.49,
+    "high": 35.98
+  },
+  "midpoint": 32.23,
+  "upside_to_midpoint_pct": 13.9,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 43.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 40.87,
+      "high": 40.87
+    },
+    "pe_multiple": {
+      "low": 24.11,
+      "high": 37.24
+    },
+    "ddm": {
+      "low": 12.05,
+      "high": 14.73
+    },
+    "dcf": {
+      "low": 39.72,
+      "high": 53.74
+    },
+    "bollinger": {
+      "low": 26.3568,
+      "high": 30.1552
+    },
+    "ma_band": {
+      "low": 26.85,
+      "high": 29.35
+    },
+    "52w_range": {
+      "low": 22.27,
+      "high": 33.06
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2239,
+    "bvps": 23.023,
+    "fcf_per_share": 3.0,
+    "dividend_per_share": 0.85,
+    "revenue_growth_pct": 1.78,
+    "latest_growth_pct": 14.2,
+    "revenue_cagr_pct": 1.78,
+    "current_pe": 8.8,
+    "sector_median_pe": 10.5
+  }
+}

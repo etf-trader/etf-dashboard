@@ -1,0 +1,54 @@
+{
+  "ticker": "QLYS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 237.87,
+  "fair_value_range": {
+    "low": 116.94,
+    "high": 184.04
+  },
+  "midpoint": 150.49,
+  "upside_to_midpoint_pct": -36.73,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.31,
+      "high": 60.31
+    },
+    "pe_multiple": {
+      "low": 129.84,
+      "high": 262.12
+    },
+    "peg": {
+      "low": 84.06,
+      "high": 102.74
+    },
+    "dcf": {
+      "low": 113.5,
+      "high": 153.56
+    },
+    "bollinger": {
+      "low": 204.7351,
+      "high": 255.6879
+    },
+    "ma_band": {
+      "low": 151.2,
+      "high": 233.85
+    },
+    "52w_range": {
+      "low": 76.2,
+      "high": 251.35
+    }
+  },
+  "inputs_used": {
+    "eps": 8.7287,
+    "bvps": 18.52,
+    "fcf_per_share": 7.31,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.7,
+    "latest_growth_pct": 10.7,
+    "revenue_cagr_pct": 10.96,
+    "current_pe": 27.3,
+    "sector_median_pe": 17.5
+  }
+}

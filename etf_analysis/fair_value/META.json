@@ -1,0 +1,54 @@
+{
+  "ticker": "META",
+  "generated": "2026-12-26 02:33",
+  "last_close": 736.89,
+  "fair_value_range": {
+    "low": 418.92,
+    "high": 581.82
+  },
+  "midpoint": 500.37,
+  "upside_to_midpoint_pct": -32.1,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 78.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 291.99,
+      "high": 291.99
+    },
+    "pe_multiple": {
+      "low": 405.0,
+      "high": 809.64
+    },
+    "peg": {
+      "low": 636.52,
+      "high": 777.96
+    },
+    "dcf": {
+      "low": 138.41,
+      "high": 187.27
+    },
+    "bollinger": {
+      "low": 595.6513,
+      "high": 747.9707
+    },
+    "ma_band": {
+      "low": 593.44,
+      "high": 711.74
+    },
+    "52w_range": {
+      "low": 524.42,
+      "high": 777.0
+    }
+  },
+  "inputs_used": {
+    "eps": 35.5574,
+    "bvps": 106.567,
+    "fcf_per_share": 7.61,
+    "dividend_per_share": 2.21,
+    "revenue_growth_pct": 19.89,
+    "latest_growth_pct": 26.1,
+    "revenue_cagr_pct": 19.89,
+    "current_pe": 20.7,
+    "sector_median_pe": 13.4
+  }
+}

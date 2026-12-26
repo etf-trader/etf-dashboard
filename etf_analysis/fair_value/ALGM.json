@@ -1,0 +1,50 @@
+{
+  "ticker": "ALGM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 32.95,
+  "fair_value_range": {
+    "low": 19.53,
+    "high": 29.75
+  },
+  "midpoint": 24.64,
+  "upside_to_midpoint_pct": -25.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.63,
+      "high": 13.63
+    },
+    "pe_multiple": {
+      "low": 22.85,
+      "high": 36.17
+    },
+    "dcf": {
+      "low": 8.69,
+      "high": 11.75
+    },
+    "bollinger": {
+      "low": 26.4872,
+      "high": 35.7563
+    },
+    "ma_band": {
+      "low": 28.8,
+      "high": 39.13
+    },
+    "52w_range": {
+      "low": 25.56,
+      "high": 69.62
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5364,
+    "bvps": 5.374,
+    "fcf_per_share": 0.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.95,
+    "latest_growth_pct": 29.2,
+    "revenue_cagr_pct": -2.95,
+    "current_pe": 21.4,
+    "sector_median_pe": 17.5
+  }
+}

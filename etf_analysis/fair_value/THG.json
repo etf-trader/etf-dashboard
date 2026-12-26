@@ -1,0 +1,50 @@
+{
+  "ticker": "THG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 226.87,
+  "fair_value_range": {
+    "low": 251.04,
+    "high": 321.63
+  },
+  "midpoint": 286.33,
+  "upside_to_midpoint_pct": 26.21,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 21.4 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 212.48,
+      "high": 212.48
+    },
+    "pe_multiple": {
+      "low": 179.53,
+      "high": 250.03
+    },
+    "dcf": {
+      "low": 424.95,
+      "high": 574.93
+    },
+    "bollinger": {
+      "low": 214.9312,
+      "high": 250.9125
+    },
+    "ma_band": {
+      "low": 204.58,
+      "high": 243.6
+    },
+    "52w_range": {
+      "low": 164.38,
+      "high": 249.88
+    }
+  },
+  "inputs_used": {
+    "eps": 20.115,
+    "bvps": 99.754,
+    "fcf_per_share": 30.73,
+    "dividend_per_share": 4.31,
+    "revenue_growth_pct": 4.2,
+    "latest_growth_pct": 4.2,
+    "revenue_cagr_pct": 6.44,
+    "current_pe": 11.3,
+    "sector_median_pe": 10.5
+  }
+}

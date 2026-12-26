@@ -1,0 +1,54 @@
+{
+  "ticker": "PCTY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 179.18,
+  "fair_value_range": {
+    "low": 129.7,
+    "high": 168.22
+  },
+  "midpoint": 148.96,
+  "upside_to_midpoint_pct": -16.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.69,
+      "high": 70.69
+    },
+    "pe_multiple": {
+      "low": 150.31,
+      "high": 196.75
+    },
+    "peg": {
+      "low": 97.31,
+      "high": 118.93
+    },
+    "dcf": {
+      "low": 155.51,
+      "high": 210.39
+    },
+    "bollinger": {
+      "low": 169.317,
+      "high": 189.7795
+    },
+    "ma_band": {
+      "low": 141.05,
+      "high": 183.77
+    },
+    "52w_range": {
+      "low": 95.1,
+      "high": 188.49
+    }
+  },
+  "inputs_used": {
+    "eps": 10.1051,
+    "bvps": 21.978,
+    "fcf_per_share": 10.01,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.7,
+    "latest_growth_pct": 10.7,
+    "revenue_cagr_pct": 14.68,
+    "current_pe": 17.7,
+    "sector_median_pe": 17.5
+  }
+}

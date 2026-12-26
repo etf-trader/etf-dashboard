@@ -1,0 +1,50 @@
+{
+  "ticker": "LQDA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 65.15,
+  "fair_value_range": {
+    "low": 71.89,
+    "high": 103.09
+  },
+  "midpoint": 87.49,
+  "upside_to_midpoint_pct": 34.29,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 60.6 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 55.42,
+      "high": 82.03
+    },
+    "peg": {
+      "low": 91.69,
+      "high": 112.07
+    },
+    "dcf": {
+      "low": 117.71,
+      "high": 159.25
+    },
+    "bollinger": {
+      "low": 57.1178,
+      "high": 68.9012
+    },
+    "ma_band": {
+      "low": 41.42,
+      "high": 71.42
+    },
+    "52w_range": {
+      "low": 25.91,
+      "high": 91.03
+    }
+  },
+  "inputs_used": {
+    "eps": 4.075,
+    "bvps": -0.283,
+    "fcf_per_share": 5.94,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 114.98,
+    "latest_growth_pct": 314.6,
+    "revenue_cagr_pct": 114.98,
+    "current_pe": 16.0,
+    "sector_median_pe": 18.3
+  }
+}

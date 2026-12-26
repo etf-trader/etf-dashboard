@@ -1,0 +1,50 @@
+{
+  "ticker": "TRMB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 58.29,
+  "fair_value_range": {
+    "low": 46.83,
+    "high": 62.06
+  },
+  "midpoint": 54.44,
+  "upside_to_midpoint_pct": -6.6,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 44.34,
+      "high": 44.34
+    },
+    "pe_multiple": {
+      "low": 49.69,
+      "high": 77.61
+    },
+    "dcf": {
+      "low": 38.87,
+      "high": 52.59
+    },
+    "bollinger": {
+      "low": 51.9759,
+      "high": 58.1591
+    },
+    "ma_band": {
+      "low": 52.33,
+      "high": 63.63
+    },
+    "52w_range": {
+      "low": 48.87,
+      "high": 81.55
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0315,
+    "bvps": 21.672,
+    "fcf_per_share": 3.08,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.81,
+    "latest_growth_pct": 7.3,
+    "revenue_cagr_pct": -0.81,
+    "current_pe": 14.5,
+    "sector_median_pe": 17.5
+  }
+}

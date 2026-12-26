@@ -1,0 +1,50 @@
+{
+  "ticker": "SBAC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 192.57,
+  "fair_value_range": {
+    "low": 130.5,
+    "high": 177.11
+  },
+  "midpoint": 153.8,
+  "upside_to_midpoint_pct": -20.13,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.3 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 163.49,
+      "high": 274.27
+    },
+    "ddm": {
+      "low": 71.06,
+      "high": 86.85
+    },
+    "dcf": {
+      "low": 80.06,
+      "high": 108.32
+    },
+    "bollinger": {
+      "low": 172.1168,
+      "high": 192.5772
+    },
+    "ma_band": {
+      "low": 173.74,
+      "high": 192.81
+    },
+    "52w_range": {
+      "low": 156.98,
+      "high": 219.43
+    }
+  },
+  "inputs_used": {
+    "eps": 7.9154,
+    "bvps": -46.298,
+    "fcf_per_share": 6.56,
+    "dividend_per_share": 5.01,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": 2.25,
+    "current_pe": 24.3,
+    "sector_median_pe": 31.5
+  }
+}

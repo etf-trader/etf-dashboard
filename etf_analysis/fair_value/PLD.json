@@ -1,0 +1,58 @@
+{
+  "ticker": "PLD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 133.04,
+  "fair_value_range": {
+    "low": 87.48,
+    "high": 108.36
+  },
+  "midpoint": 97.92,
+  "upside_to_midpoint_pct": -26.4,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 68.99,
+      "high": 68.99
+    },
+    "pe_multiple": {
+      "low": 96.39,
+      "high": 146.52
+    },
+    "peg": {
+      "low": 33.05,
+      "high": 40.39
+    },
+    "ddm": {
+      "low": 60.42,
+      "high": 73.84
+    },
+    "dcf": {
+      "low": 92.03,
+      "high": 124.51
+    },
+    "bollinger": {
+      "low": 122.654,
+      "high": 131.9616
+    },
+    "ma_band": {
+      "low": 125.68,
+      "high": 132.57
+    },
+    "52w_range": {
+      "low": 121.47,
+      "high": 147.63
+    }
+  },
+  "inputs_used": {
+    "eps": 3.6,
+    "bvps": 58.76,
+    "fcf_per_share": 5.98,
+    "dividend_per_share": 4.26,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 13.74,
+    "current_pe": 37.0,
+    "sector_median_pe": 31.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "MDB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 282.11,
+  "fair_value_range": {
+    "low": 167.78,
+    "high": 265.81
+  },
+  "midpoint": 216.79,
+  "upside_to_midpoint_pct": -23.15,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 66.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 82.35,
+      "high": 82.35
+    },
+    "pe_multiple": {
+      "low": 121.57,
+      "high": 310.15
+    },
+    "peg": {
+      "low": 178.44,
+      "high": 218.1
+    },
+    "dcf": {
+      "low": 152.94,
+      "high": 206.92
+    },
+    "bollinger": {
+      "low": 227.7373,
+      "high": 324.6097
+    },
+    "ma_band": {
+      "low": 263.07,
+      "high": 374.39
+    },
+    "52w_range": {
+      "low": 225.95,
+      "high": 472.29
+    }
+  },
+  "inputs_used": {
+    "eps": 8.1726,
+    "bvps": 36.88,
+    "fcf_per_share": 7.82,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 24.26,
+    "latest_growth_pct": 24.4,
+    "revenue_cagr_pct": 24.26,
+    "current_pe": 34.5,
+    "sector_median_pe": 17.5
+  }
+}

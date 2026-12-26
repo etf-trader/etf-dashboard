@@ -1,0 +1,54 @@
+{
+  "ticker": "MTZ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 190.04,
+  "fair_value_range": {
+    "low": 125.57,
+    "high": 189.15
+  },
+  "midpoint": 157.36,
+  "upside_to_midpoint_pct": -17.2,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 120.23,
+      "high": 120.23
+    },
+    "pe_multiple": {
+      "low": 161.63,
+      "high": 256.71
+    },
+    "peg": {
+      "low": 150.14,
+      "high": 183.5
+    },
+    "dcf": {
+      "low": 28.53,
+      "high": 38.61
+    },
+    "bollinger": {
+      "low": 155.0303,
+      "high": 199.5107
+    },
+    "ma_band": {
+      "low": 167.61,
+      "high": 256.74
+    },
+    "52w_range": {
+      "low": 144.71,
+      "high": 437.51
+    }
+  },
+  "inputs_used": {
+    "eps": 12.3477,
+    "bvps": 52.032,
+    "fcf_per_share": 1.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.51,
+    "latest_growth_pct": 29.9,
+    "revenue_cagr_pct": 13.51,
+    "current_pe": 15.4,
+    "sector_median_pe": 18.9
+  }
+}

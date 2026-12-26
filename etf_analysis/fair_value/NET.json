@@ -1,0 +1,54 @@
+{
+  "ticker": "NET",
+  "generated": "2026-12-26 02:33",
+  "last_close": 396.92,
+  "fair_value_range": {
+    "low": 97.64,
+    "high": 233.31
+  },
+  "midpoint": 165.48,
+  "upside_to_midpoint_pct": -58.31,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.11,
+      "high": 13.11
+    },
+    "pe_multiple": {
+      "low": 27.8,
+      "high": 436.7
+    },
+    "peg": {
+      "low": 42.06,
+      "high": 51.4
+    },
+    "dcf": {
+      "low": 48.82,
+      "high": 66.04
+    },
+    "bollinger": {
+      "low": 292.8152,
+      "high": 417.2078
+    },
+    "ma_band": {
+      "low": 247.87,
+      "high": 370.19
+    },
+    "52w_range": {
+      "low": 160.19,
+      "high": 398.0
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8691,
+    "bvps": 4.089,
+    "fcf_per_share": 2.47,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 30.51,
+    "latest_growth_pct": 39.2,
+    "revenue_cagr_pct": 30.51,
+    "current_pe": 212.4,
+    "sector_median_pe": 17.5
+  }
+}

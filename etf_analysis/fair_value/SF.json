@@ -1,0 +1,46 @@
+{
+  "ticker": "SF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 64.98,
+  "fair_value_range": {
+    "low": 63.21,
+    "high": 77.48
+  },
+  "midpoint": 70.34,
+  "upside_to_midpoint_pct": 8.25,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.14,
+      "high": 75.14
+    },
+    "pe_multiple": {
+      "low": 55.53,
+      "high": 81.13
+    },
+    "bollinger": {
+      "low": 60.9373,
+      "high": 69.6765
+    },
+    "ma_band": {
+      "low": 64.81,
+      "high": 74.96
+    },
+    "52w_range": {
+      "low": 62.34,
+      "high": 87.17
+    }
+  },
+  "inputs_used": {
+    "eps": 7.0244,
+    "bvps": 35.727,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.36,
+    "revenue_growth_pct": -0.2,
+    "latest_growth_pct": -0.2,
+    "revenue_cagr_pct": 11.39,
+    "current_pe": 9.3,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "PNC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 203.0,
+  "fair_value_range": {
+    "low": 201.62,
+    "high": 244.2
+  },
+  "midpoint": 222.91,
+  "upside_to_midpoint_pct": 9.81,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 261.34,
+      "high": 261.34
+    },
+    "pe_multiple": {
+      "low": 172.42,
+      "high": 246.62
+    },
+    "bollinger": {
+      "low": 185.3876,
+      "high": 225.5574
+    },
+    "ma_band": {
+      "low": 202.66,
+      "high": 231.28
+    },
+    "52w_range": {
+      "low": 190.41,
+      "high": 254.63
+    }
+  },
+  "inputs_used": {
+    "eps": 21.3526,
+    "bvps": 142.157,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.92,
+    "revenue_growth_pct": 3.03,
+    "latest_growth_pct": 10.9,
+    "revenue_cagr_pct": 3.03,
+    "current_pe": 9.5,
+    "sector_median_pe": 10.5
+  }
+}

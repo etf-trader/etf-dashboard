@@ -1,0 +1,42 @@
+{
+  "ticker": "FDXF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 124.74,
+  "fair_value_range": {
+    "low": 100.51,
+    "high": 144.58
+  },
+  "midpoint": 122.54,
+  "upside_to_midpoint_pct": -1.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.4 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 82.73,
+      "high": 137.09
+    },
+    "bollinger": {
+      "low": 113.144,
+      "high": 132.962
+    },
+    "ma_band": {
+      "low": 114.61,
+      "high": 142.01
+    },
+    "52w_range": {
+      "low": 107.95,
+      "high": 188.46
+    }
+  },
+  "inputs_used": {
+    "eps": 5.15,
+    "bvps": -1.68,
+    "fcf_per_share": -3.42,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.46,
+    "latest_growth_pct": 8.1,
+    "revenue_cagr_pct": -4.46,
+    "current_pe": 24.2,
+    "sector_median_pe": 18.9
+  }
+}

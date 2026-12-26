@@ -1,0 +1,50 @@
+{
+  "ticker": "TTEK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 35.01,
+  "fair_value_range": {
+    "low": 25.66,
+    "high": 32.62
+  },
+  "midpoint": 29.14,
+  "upside_to_midpoint_pct": -16.77,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 24.3 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 17.84,
+      "high": 17.84
+    },
+    "pe_multiple": {
+      "low": 29.75,
+      "high": 39.54
+    },
+    "dcf": {
+      "low": 18.62,
+      "high": 25.2
+    },
+    "bollinger": {
+      "low": 33.1487,
+      "high": 39.3224
+    },
+    "ma_band": {
+      "low": 32.45,
+      "high": 38.61
+    },
+    "52w_range": {
+      "low": 26.08,
+      "high": 42.26
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9019,
+    "bvps": 7.437,
+    "fcf_per_share": 1.48,
+    "dividend_per_share": 0.28,
+    "revenue_growth_pct": -0.9,
+    "latest_growth_pct": -0.9,
+    "revenue_cagr_pct": 3.93,
+    "current_pe": 18.4,
+    "sector_median_pe": 18.9
+  }
+}

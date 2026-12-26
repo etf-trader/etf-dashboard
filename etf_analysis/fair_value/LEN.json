@@ -1,0 +1,46 @@
+{
+  "ticker": "LEN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 63.16,
+  "fair_value_range": {
+    "low": 69.02,
+    "high": 94.05
+  },
+  "midpoint": 81.53,
+  "upside_to_midpoint_pct": 29.09,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 15.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 101.61,
+      "high": 101.61
+    },
+    "pe_multiple": {
+      "low": 53.8,
+      "high": 82.98
+    },
+    "bollinger": {
+      "low": 58.4933,
+      "high": 88.4157
+    },
+    "ma_band": {
+      "low": 69.76,
+      "high": 93.75
+    },
+    "52w_range": {
+      "low": 62.76,
+      "high": 120.62
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0631,
+    "bvps": 90.622,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.02,
+    "revenue_growth_pct": -18.4,
+    "latest_growth_pct": -18.4,
+    "revenue_cagr_pct": 0.51,
+    "current_pe": 12.5,
+    "sector_median_pe": 14.9
+  }
+}

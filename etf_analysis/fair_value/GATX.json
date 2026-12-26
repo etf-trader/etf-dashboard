@@ -1,0 +1,50 @@
+{
+  "ticker": "GATX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 181.08,
+  "fair_value_range": {
+    "low": 149.31,
+    "high": 185.91
+  },
+  "midpoint": 167.61,
+  "upside_to_midpoint_pct": -7.44,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.4 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 142.28,
+      "high": 142.28
+    },
+    "pe_multiple": {
+      "low": 154.29,
+      "high": 234.4
+    },
+    "peg": {
+      "low": 111.52,
+      "high": 136.3
+    },
+    "bollinger": {
+      "low": 169.4467,
+      "high": 198.5915
+    },
+    "ma_band": {
+      "low": 166.66,
+      "high": 191.23
+    },
+    "52w_range": {
+      "low": 161.08,
+      "high": 198.53
+    }
+  },
+  "inputs_used": {
+    "eps": 11.2746,
+    "bvps": 79.796,
+    "fcf_per_share": -133.78,
+    "dividend_per_share": 2.72,
+    "revenue_growth_pct": 10.99,
+    "latest_growth_pct": 36.1,
+    "revenue_cagr_pct": 10.99,
+    "current_pe": 16.1,
+    "sector_median_pe": 18.9
+  }
+}

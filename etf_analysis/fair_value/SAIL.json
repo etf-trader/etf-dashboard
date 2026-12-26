@@ -1,0 +1,54 @@
+{
+  "ticker": "SAIL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 28.02,
+  "fair_value_range": {
+    "low": 11.05,
+    "high": 20.47
+  },
+  "midpoint": 15.76,
+  "upside_to_midpoint_pct": -43.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.5,
+      "high": 10.5
+    },
+    "pe_multiple": {
+      "low": 6.08,
+      "high": 30.82
+    },
+    "peg": {
+      "low": 6.08,
+      "high": 7.43
+    },
+    "dcf": {
+      "low": 11.1,
+      "high": 15.02
+    },
+    "bollinger": {
+      "low": 21.6024,
+      "high": 29.1226
+    },
+    "ma_band": {
+      "low": 16.87,
+      "high": 25.97
+    },
+    "52w_range": {
+      "low": 10.49,
+      "high": 28.73
+    }
+  },
+  "inputs_used": {
+    "eps": 0.409,
+    "bvps": 11.977,
+    "fcf_per_share": 0.65,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.5,
+    "latest_growth_pct": 16.5,
+    "revenue_cagr_pct": 33.53,
+    "current_pe": 68.5,
+    "sector_median_pe": 17.5
+  }
+}

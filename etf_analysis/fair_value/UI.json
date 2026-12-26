@@ -1,0 +1,54 @@
+{
+  "ticker": "UI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 842.15,
+  "fair_value_range": {
+    "low": 359.88,
+    "high": 604.14
+  },
+  "midpoint": 482.01,
+  "upside_to_midpoint_pct": -42.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 115.99,
+      "high": 115.99
+    },
+    "pe_multiple": {
+      "low": 319.5,
+      "high": 926.17
+    },
+    "peg": {
+      "low": 368.25,
+      "high": 450.09
+    },
+    "dcf": {
+      "low": 236.42,
+      "high": 319.86
+    },
+    "bollinger": {
+      "low": 651.1783,
+      "high": 857.1587
+    },
+    "ma_band": {
+      "low": 560.48,
+      "high": 774.85
+    },
+    "52w_range": {
+      "low": 513.43,
+      "high": 1079.69
+    }
+  },
+  "inputs_used": {
+    "eps": 21.479,
+    "bvps": 27.84,
+    "fcf_per_share": 13.18,
+    "dividend_per_share": 4.21,
+    "revenue_growth_pct": 19.05,
+    "latest_growth_pct": 39.9,
+    "revenue_cagr_pct": 19.05,
+    "current_pe": 39.2,
+    "sector_median_pe": 17.5
+  }
+}

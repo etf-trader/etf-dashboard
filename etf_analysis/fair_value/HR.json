@@ -1,0 +1,54 @@
+{
+  "ticker": "HR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 21.0,
+  "fair_value_range": {
+    "low": 13.52,
+    "high": 21.3
+  },
+  "midpoint": 17.41,
+  "upside_to_midpoint_pct": -17.1,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 4.03,
+      "high": 4.03
+    },
+    "pe_multiple": {
+      "low": 1.61,
+      "high": 23.1
+    },
+    "ddm": {
+      "low": 13.71,
+      "high": 16.75
+    },
+    "dcf": {
+      "low": 25.41,
+      "high": 34.37
+    },
+    "bollinger": {
+      "low": 19.9668,
+      "high": 20.9112
+    },
+    "ma_band": {
+      "low": 17.32,
+      "high": 21.06
+    },
+    "52w_range": {
+      "low": 15.55,
+      "high": 21.33
+    }
+  },
+  "inputs_used": {
+    "eps": 0.06,
+    "bvps": 12.001,
+    "fcf_per_share": 2.12,
+    "dividend_per_share": 0.97,
+    "revenue_growth_pct": -3.6,
+    "latest_growth_pct": -3.6,
+    "revenue_cagr_pct": 8.17,
+    "current_pe": 350.0,
+    "sector_median_pe": 31.5
+  }
+}

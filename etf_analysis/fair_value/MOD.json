@@ -1,0 +1,50 @@
+{
+  "ticker": "MOD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 252.48,
+  "fair_value_range": {
+    "low": 123.36,
+    "high": 216.99
+  },
+  "midpoint": 170.18,
+  "upside_to_midpoint_pct": -32.6,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 97.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 74.25,
+      "high": 74.25
+    },
+    "pe_multiple": {
+      "low": 170.14,
+      "high": 277.27
+    },
+    "peg": {
+      "low": 109.14,
+      "high": 133.4
+    },
+    "bollinger": {
+      "low": 113.6351,
+      "high": 315.3619
+    },
+    "ma_band": {
+      "low": 139.34,
+      "high": 239.11
+    },
+    "52w_range": {
+      "low": 91.39,
+      "high": 306.89
+    }
+  },
+  "inputs_used": {
+    "eps": 10.5909,
+    "bvps": 23.135,
+    "fcf_per_share": -2.05,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.45,
+    "latest_growth_pct": 34.6,
+    "revenue_cagr_pct": 11.45,
+    "current_pe": 23.8,
+    "sector_median_pe": 18.9
+  }
+}

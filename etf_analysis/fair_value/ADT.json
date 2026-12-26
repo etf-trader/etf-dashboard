@@ -1,0 +1,50 @@
+{
+  "ticker": "ADT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 10.0,
+  "fair_value_range": {
+    "low": 12.83,
+    "high": 19.01
+  },
+  "midpoint": 15.92,
+  "upside_to_midpoint_pct": 59.2,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 76.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 10.49,
+      "high": 10.49
+    },
+    "pe_multiple": {
+      "low": 8.5,
+      "high": 20.39
+    },
+    "dcf": {
+      "low": 26.59,
+      "high": 35.97
+    },
+    "bollinger": {
+      "low": 9.8999,
+      "high": 9.9861
+    },
+    "ma_band": {
+      "low": 6.44,
+      "high": 10.85
+    },
+    "52w_range": {
+      "low": 6.08,
+      "high": 10.0
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9808,
+    "bvps": 4.983,
+    "fcf_per_share": 1.93,
+    "dividend_per_share": 0.22,
+    "revenue_growth_pct": 3.9,
+    "latest_growth_pct": 3.9,
+    "revenue_cagr_pct": 5.39,
+    "current_pe": 10.2,
+    "sector_median_pe": 18.9
+  }
+}

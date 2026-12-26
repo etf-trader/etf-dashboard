@@ -1,0 +1,46 @@
+{
+  "ticker": "EWBC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 114.85,
+  "fair_value_range": {
+    "low": 110.19,
+    "high": 132.32
+  },
+  "midpoint": 121.26,
+  "upside_to_midpoint_pct": 5.58,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 132.43,
+      "high": 132.43
+    },
+    "pe_multiple": {
+      "low": 97.41,
+      "high": 136.45
+    },
+    "bollinger": {
+      "low": 106.0802,
+      "high": 126.8018
+    },
+    "ma_band": {
+      "low": 114.41,
+      "high": 128.16
+    },
+    "52w_range": {
+      "low": 101.39,
+      "high": 135.76
+    }
+  },
+  "inputs_used": {
+    "eps": 11.814,
+    "bvps": 65.974,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.22,
+    "revenue_growth_pct": 3.8,
+    "latest_growth_pct": 3.8,
+    "revenue_cagr_pct": null,
+    "current_pe": 9.7,
+    "sector_median_pe": 10.5
+  }
+}

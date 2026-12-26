@@ -1,0 +1,54 @@
+{
+  "ticker": "EMN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 55.85,
+  "fair_value_range": {
+    "low": 54.18,
+    "high": 75.49
+  },
+  "midpoint": 64.83,
+  "upside_to_midpoint_pct": 16.08,
+  "verdict": "fair",
+  "rsi_note": "RSI 28.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 89.36,
+      "high": 89.36
+    },
+    "pe_multiple": {
+      "low": 47.26,
+      "high": 106.67
+    },
+    "ddm": {
+      "low": 48.35,
+      "high": 59.09
+    },
+    "dcf": {
+      "low": 41.47,
+      "high": 56.11
+    },
+    "bollinger": {
+      "low": 51.8131,
+      "high": 62.5928
+    },
+    "ma_band": {
+      "low": 56.34,
+      "high": 68.41
+    },
+    "52w_range": {
+      "low": 53.35,
+      "high": 77.31
+    }
+  },
+  "inputs_used": {
+    "eps": 6.4651,
+    "bvps": 54.894,
+    "fcf_per_share": 3.64,
+    "dividend_per_share": 3.41,
+    "revenue_growth_pct": -6.13,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": -6.13,
+    "current_pe": 8.6,
+    "sector_median_pe": 15.0
+  }
+}

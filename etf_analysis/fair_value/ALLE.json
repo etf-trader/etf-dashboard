@@ -1,0 +1,50 @@
+{
+  "ticker": "ALLE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 182.76,
+  "fair_value_range": {
+    "low": 128.19,
+    "high": 165.25
+  },
+  "midpoint": 146.72,
+  "upside_to_midpoint_pct": -19.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.56,
+      "high": 76.56
+    },
+    "pe_multiple": {
+      "low": 155.56,
+      "high": 210.21
+    },
+    "dcf": {
+      "low": 101.16,
+      "high": 136.86
+    },
+    "bollinger": {
+      "low": 175.6301,
+      "high": 194.9973
+    },
+    "ma_band": {
+      "low": 148.04,
+      "high": 194.82
+    },
+    "52w_range": {
+      "low": 124.32,
+      "high": 192.16
+    }
+  },
+  "inputs_used": {
+    "eps": 10.1113,
+    "bvps": 25.764,
+    "fcf_per_share": 6.89,
+    "dividend_per_share": 2.19,
+    "revenue_growth_pct": 7.52,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": 7.52,
+    "current_pe": 18.1,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "PAYC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 245.56,
+  "fair_value_range": {
+    "low": 173.64,
+    "high": 233.28
+  },
+  "midpoint": 203.46,
+  "upside_to_midpoint_pct": -17.15,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 74.34,
+      "high": 74.34
+    },
+    "pe_multiple": {
+      "low": 208.32,
+      "high": 291.23
+    },
+    "peg": {
+      "low": 138.88,
+      "high": 169.74
+    },
+    "dcf": {
+      "low": 207.98,
+      "high": 281.38
+    },
+    "bollinger": {
+      "low": 231.0611,
+      "high": 262.2379
+    },
+    "ma_band": {
+      "low": 194.3,
+      "high": 255.96
+    },
+    "52w_range": {
+      "low": 112.92,
+      "high": 274.16
+    }
+  },
+  "inputs_used": {
+    "eps": 15.1286,
+    "bvps": 16.235,
+    "fcf_per_share": 13.51,
+    "dividend_per_share": 1.47,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 14.27,
+    "current_pe": 16.2,
+    "sector_median_pe": 17.5
+  }
+}

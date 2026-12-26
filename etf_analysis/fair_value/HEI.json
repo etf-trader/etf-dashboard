@@ -1,0 +1,54 @@
+{
+  "ticker": "HEI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 348.14,
+  "fair_value_range": {
+    "low": 196.49,
+    "high": 293.09
+  },
+  "midpoint": 244.79,
+  "upside_to_midpoint_pct": -29.69,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.93,
+      "high": 75.93
+    },
+    "pe_multiple": {
+      "low": 116.26,
+      "high": 382.91
+    },
+    "peg": {
+      "low": 134.17,
+      "high": 163.99
+    },
+    "dcf": {
+      "low": 240.14,
+      "high": 324.9
+    },
+    "bollinger": {
+      "low": 334.8298,
+      "high": 370.3182
+    },
+    "ma_band": {
+      "low": 305.18,
+      "high": 362.08
+    },
+    "52w_range": {
+      "low": 260.89,
+      "high": 374.67
+    }
+  },
+  "inputs_used": {
+    "eps": 7.2371,
+    "bvps": 35.403,
+    "fcf_per_share": 13.04,
+    "dividend_per_share": 0.35,
+    "revenue_growth_pct": 20.6,
+    "latest_growth_pct": 20.6,
+    "revenue_cagr_pct": 22.28,
+    "current_pe": 48.1,
+    "sector_median_pe": 18.9
+  }
+}

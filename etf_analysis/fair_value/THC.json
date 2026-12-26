@@ -1,0 +1,50 @@
+{
+  "ticker": "THC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 310.7,
+  "fair_value_range": {
+    "low": 256.75,
+    "high": 348.95
+  },
+  "midpoint": 302.85,
+  "upside_to_midpoint_pct": -2.53,
+  "verdict": "fair",
+  "rsi_note": "RSI 79.4 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 176.42,
+      "high": 176.42
+    },
+    "pe_multiple": {
+      "low": 264.72,
+      "high": 407.08
+    },
+    "dcf": {
+      "low": 348.41,
+      "high": 471.38
+    },
+    "bollinger": {
+      "low": 261.2573,
+      "high": 313.3517
+    },
+    "ma_band": {
+      "low": 232.17,
+      "high": 294.36
+    },
+    "52w_range": {
+      "low": 161.37,
+      "high": 311.39
+    }
+  },
+  "inputs_used": {
+    "eps": 20.2228,
+    "bvps": 68.406,
+    "fcf_per_share": 25.48,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.58,
+    "latest_growth_pct": 6.5,
+    "revenue_cagr_pct": 3.58,
+    "current_pe": 15.4,
+    "sector_median_pe": 18.3
+  }
+}

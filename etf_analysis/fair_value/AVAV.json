@@ -1,0 +1,50 @@
+{
+  "ticker": "AVAV",
+  "generated": "2026-12-26 02:33",
+  "last_close": 135.39,
+  "fair_value_range": {
+    "low": 85.63,
+    "high": 154.78
+  },
+  "midpoint": 120.21,
+  "upside_to_midpoint_pct": -11.21,
+  "verdict": "fair",
+  "rsi_note": "RSI 67.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 95.34,
+      "high": 95.34
+    },
+    "pe_multiple": {
+      "low": 74.35,
+      "high": 149.17
+    },
+    "peg": {
+      "low": 67.9,
+      "high": 82.98
+    },
+    "bollinger": {
+      "low": 87.6864,
+      "high": 156.6456
+    },
+    "ma_band": {
+      "low": 108.56,
+      "high": 174.1
+    },
+    "52w_range": {
+      "low": 86.79,
+      "high": 392.86
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6283,
+    "bvps": 87.283,
+    "fcf_per_share": -2.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.3,
+    "latest_growth_pct": 16.3,
+    "revenue_cagr_pct": 54.07,
+    "current_pe": 29.3,
+    "sector_median_pe": 18.9
+  }
+}

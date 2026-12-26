@@ -1,0 +1,50 @@
+{
+  "ticker": "BMNR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 13.7,
+  "fair_value_range": {
+    "low": 14.03,
+    "high": 21.64
+  },
+  "midpoint": 17.84,
+  "upside_to_midpoint_pct": 30.19,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 61.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.84,
+      "high": 22.84
+    },
+    "pe_multiple": {
+      "low": 8.39,
+      "high": 15.1
+    },
+    "peg": {
+      "low": 21.15,
+      "high": 25.85
+    },
+    "bollinger": {
+      "low": 10.3927,
+      "high": 14.6394
+    },
+    "ma_band": {
+      "low": 10.81,
+      "high": 25.1
+    },
+    "52w_range": {
+      "low": 10.66,
+      "high": 33.32
+    }
+  },
+  "inputs_used": {
+    "eps": 0.94,
+    "bvps": 24.659,
+    "fcf_per_share": -0.16,
+    "dividend_per_share": 0.01,
+    "revenue_growth_pct": 478.32,
+    "latest_growth_pct": 4801.3,
+    "revenue_cagr_pct": 478.32,
+    "current_pe": 14.6,
+    "sector_median_pe": 10.5
+  }
+}

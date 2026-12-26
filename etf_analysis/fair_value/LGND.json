@@ -1,0 +1,50 @@
+{
+  "ticker": "LGND",
+  "generated": "2026-12-26 02:33",
+  "last_close": 287.72,
+  "fair_value_range": {
+    "low": 159.01,
+    "high": 217.39
+  },
+  "midpoint": 188.2,
+  "upside_to_midpoint_pct": -34.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 113.73,
+      "high": 113.73
+    },
+    "pe_multiple": {
+      "low": 185.95,
+      "high": 316.92
+    },
+    "dcf": {
+      "low": 32.98,
+      "high": 44.62
+    },
+    "bollinger": {
+      "low": 273.5483,
+      "high": 317.7267
+    },
+    "ma_band": {
+      "low": 261.41,
+      "high": 307.98
+    },
+    "52w_range": {
+      "low": 181.65,
+      "high": 322.75
+    }
+  },
+  "inputs_used": {
+    "eps": 11.9546,
+    "bvps": 48.086,
+    "fcf_per_share": 3.12,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -31.8,
+    "latest_growth_pct": -31.8,
+    "revenue_cagr_pct": 10.96,
+    "current_pe": 24.1,
+    "sector_median_pe": 18.3
+  }
+}

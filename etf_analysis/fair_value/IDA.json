@@ -1,0 +1,50 @@
+{
+  "ticker": "IDA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 138.44,
+  "fair_value_range": {
+    "low": 104.86,
+    "high": 126.23
+  },
+  "midpoint": 115.54,
+  "upside_to_midpoint_pct": -16.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 105.18,
+      "high": 105.18
+    },
+    "pe_multiple": {
+      "low": 103.83,
+      "high": 152.03
+    },
+    "ddm": {
+      "low": 51.08,
+      "high": 62.44
+    },
+    "bollinger": {
+      "low": 130.7054,
+      "high": 147.3416
+    },
+    "ma_band": {
+      "low": 132.79,
+      "high": 144.36
+    },
+    "52w_range": {
+      "low": 122.8,
+      "high": 152.67
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9802,
+    "bvps": 70.437,
+    "fcf_per_share": -21.1,
+    "dividend_per_share": 3.6,
+    "revenue_growth_pct": 3.32,
+    "latest_growth_pct": 15.9,
+    "revenue_cagr_pct": 3.32,
+    "current_pe": 19.8,
+    "sector_median_pe": 17.5
+  }
+}

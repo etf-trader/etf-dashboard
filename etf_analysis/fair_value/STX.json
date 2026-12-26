@@ -1,0 +1,54 @@
+{
+  "ticker": "STX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 601.03,
+  "fair_value_range": {
+    "low": 443.73,
+    "high": 752.52
+  },
+  "midpoint": 598.12,
+  "upside_to_midpoint_pct": -0.48,
+  "verdict": "fair",
+  "rsi_note": "RSI 59.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.92,
+      "high": 147.92
+    },
+    "pe_multiple": {
+      "low": 511.38,
+      "high": 1245.29
+    },
+    "peg": {
+      "low": 1059.63,
+      "high": 1295.11
+    },
+    "dcf": {
+      "low": 176.89,
+      "high": 239.33
+    },
+    "bollinger": {
+      "low": 474.2536,
+      "high": 644.5188
+    },
+    "ma_band": {
+      "low": 485.82,
+      "high": 751.52
+    },
+    "52w_range": {
+      "low": 274.14,
+      "high": 1090.98
+    }
+  },
+  "inputs_used": {
+    "eps": 64.6906,
+    "bvps": 15.032,
+    "fcf_per_share": 10.0,
+    "dividend_per_share": 3.01,
+    "revenue_growth_pct": 18.2,
+    "latest_growth_pct": 61.0,
+    "revenue_cagr_pct": 18.2,
+    "current_pe": 9.3,
+    "sector_median_pe": 17.5
+  }
+}

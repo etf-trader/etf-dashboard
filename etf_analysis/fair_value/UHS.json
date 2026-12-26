@@ -1,0 +1,50 @@
+{
+  "ticker": "UHS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 198.05,
+  "fair_value_range": {
+    "low": 191.26,
+    "high": 293.33
+  },
+  "midpoint": 242.3,
+  "upside_to_midpoint_pct": 22.34,
+  "verdict": "fair",
+  "rsi_note": "RSI 81.2 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 260.05,
+      "high": 260.05
+    },
+    "pe_multiple": {
+      "low": 168.67,
+      "high": 459.14
+    },
+    "dcf": {
+      "low": 208.51,
+      "high": 282.11
+    },
+    "bollinger": {
+      "low": 168.1444,
+      "high": 197.7959
+    },
+    "ma_band": {
+      "low": 171.89,
+      "high": 191.17
+    },
+    "52w_range": {
+      "low": 140.85,
+      "high": 234.21
+    }
+  },
+  "inputs_used": {
+    "eps": 22.8085,
+    "bvps": 131.771,
+    "fcf_per_share": 14.78,
+    "dividend_per_share": 0.79,
+    "revenue_growth_pct": 5.3,
+    "latest_growth_pct": 5.3,
+    "revenue_cagr_pct": 9.03,
+    "current_pe": 8.7,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "AAON",
+  "generated": "2026-12-26 02:33",
+  "last_close": 87.3,
+  "fair_value_range": {
+    "low": 60.46,
+    "high": 85.7
+  },
+  "midpoint": 73.08,
+  "upside_to_midpoint_pct": -16.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.06,
+      "high": 34.06
+    },
+    "pe_multiple": {
+      "low": 62.95,
+      "high": 96.12
+    },
+    "peg": {
+      "low": 61.75,
+      "high": 75.47
+    },
+    "bollinger": {
+      "low": 76.8068,
+      "high": 92.1042
+    },
+    "ma_band": {
+      "low": 73.45,
+      "high": 96.42
+    },
+    "52w_range": {
+      "low": 54.35,
+      "high": 147.76
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9183,
+    "bvps": 13.155,
+    "fcf_per_share": -1.48,
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": 17.51,
+    "latest_growth_pct": 84.1,
+    "revenue_cagr_pct": 17.51,
+    "current_pe": 22.3,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ED",
+  "generated": "2026-12-26 02:33",
+  "last_close": 118.09,
+  "fair_value_range": {
+    "low": 92.63,
+    "high": 109.89
+  },
+  "midpoint": 101.26,
+  "upside_to_midpoint_pct": -14.25,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.85,
+      "high": 101.85
+    },
+    "pe_multiple": {
+      "low": 96.75,
+      "high": 130.22
+    },
+    "ddm": {
+      "low": 50.28,
+      "high": 61.46
+    },
+    "bollinger": {
+      "low": 112.5296,
+      "high": 122.6594
+    },
+    "ma_band": {
+      "low": 104.27,
+      "high": 121.05
+    },
+    "52w_range": {
+      "low": 95.42,
+      "high": 121.69
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5045,
+    "bvps": 70.876,
+    "fcf_per_share": -3.62,
+    "dividend_per_share": 3.54,
+    "revenue_growth_pct": 2.59,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 2.59,
+    "current_pe": 18.2,
+    "sector_median_pe": 17.5
+  }
+}

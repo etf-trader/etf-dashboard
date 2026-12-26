@@ -1,0 +1,50 @@
+{
+  "ticker": "WEX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 180.33,
+  "fair_value_range": {
+    "low": 167.59,
+    "high": 268.36
+  },
+  "midpoint": 217.97,
+  "upside_to_midpoint_pct": 20.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 132.42,
+      "high": 132.42
+    },
+    "pe_multiple": {
+      "low": 153.17,
+      "high": 433.6
+    },
+    "dcf": {
+      "low": 223.52,
+      "high": 302.4
+    },
+    "bollinger": {
+      "low": 161.3944,
+      "high": 197.6326
+    },
+    "ma_band": {
+      "low": 165.19,
+      "high": 187.44
+    },
+    "52w_range": {
+      "low": 126.86,
+      "high": 203.25
+    }
+  },
+  "inputs_used": {
+    "eps": 22.5245,
+    "bvps": 34.598,
+    "fcf_per_share": 16.16,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.22,
+    "latest_growth_pct": 12.8,
+    "revenue_cagr_pct": 4.22,
+    "current_pe": 8.0,
+    "sector_median_pe": 17.5
+  }
+}

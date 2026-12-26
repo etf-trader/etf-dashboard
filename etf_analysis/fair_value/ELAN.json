@@ -1,0 +1,50 @@
+{
+  "ticker": "ELAN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 26.94,
+  "fair_value_range": {
+    "low": 20.56,
+    "high": 26.41
+  },
+  "midpoint": 23.49,
+  "upside_to_midpoint_pct": -12.82,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.69,
+      "high": 19.69
+    },
+    "pe_multiple": {
+      "low": 20.21,
+      "high": 29.58
+    },
+    "dcf": {
+      "low": 18.29,
+      "high": 24.75
+    },
+    "bollinger": {
+      "low": 25.8928,
+      "high": 28.6982
+    },
+    "ma_band": {
+      "low": 22.02,
+      "high": 28.17
+    },
+    "52w_range": {
+      "low": 19.8,
+      "high": 28.61
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2991,
+    "bvps": 13.263,
+    "fcf_per_share": 1.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.25,
+    "latest_growth_pct": 11.3,
+    "revenue_cagr_pct": 2.25,
+    "current_pe": 20.7,
+    "sector_median_pe": 18.3
+  }
+}

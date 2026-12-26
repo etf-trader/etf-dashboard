@@ -1,0 +1,50 @@
+{
+  "ticker": "RBC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 541.86,
+  "fair_value_range": {
+    "low": 307.95,
+    "high": 429.66
+  },
+  "midpoint": 368.81,
+  "upside_to_midpoint_pct": -31.94,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 208.97,
+      "high": 208.97
+    },
+    "pe_multiple": {
+      "low": 276.64,
+      "high": 596.67
+    },
+    "dcf": {
+      "low": 157.39,
+      "high": 212.93
+    },
+    "bollinger": {
+      "low": 483.7768,
+      "high": 546.1892
+    },
+    "ma_band": {
+      "low": 486.4,
+      "high": 533.77
+    },
+    "52w_range": {
+      "low": 448.43,
+      "high": 648.89
+    }
+  },
+  "inputs_used": {
+    "eps": 17.22,
+    "bvps": 112.703,
+    "fcf_per_share": 10.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.39,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 8.39,
+    "current_pe": 31.5,
+    "sector_median_pe": 18.9
+  }
+}

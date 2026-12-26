@@ -1,0 +1,50 @@
+{
+  "ticker": "ALSN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 125.59,
+  "fair_value_range": {
+    "low": 91.67,
+    "high": 124.61
+  },
+  "midpoint": 108.14,
+  "upside_to_midpoint_pct": -13.89,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 81.22,
+      "high": 81.22
+    },
+    "pe_multiple": {
+      "low": 106.47,
+      "high": 190.1
+    },
+    "dcf": {
+      "low": 57.74,
+      "high": 78.12
+    },
+    "bollinger": {
+      "low": 118.0373,
+      "high": 132.2447
+    },
+    "ma_band": {
+      "low": 109.74,
+      "high": 128.98
+    },
+    "52w_range": {
+      "low": 96.95,
+      "high": 135.02
+    }
+  },
+  "inputs_used": {
+    "eps": 11.5985,
+    "bvps": 25.281,
+    "fcf_per_share": 4.28,
+    "dividend_per_share": 1.13,
+    "revenue_growth_pct": 2.82,
+    "latest_growth_pct": 121.4,
+    "revenue_cagr_pct": 2.82,
+    "current_pe": 10.8,
+    "sector_median_pe": 14.9
+  }
+}

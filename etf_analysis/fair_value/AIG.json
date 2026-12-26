@@ -1,0 +1,50 @@
+{
+  "ticker": "AIG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 77.43,
+  "fair_value_range": {
+    "low": 103.1,
+    "high": 130.08
+  },
+  "midpoint": 116.59,
+  "upside_to_midpoint_pct": 50.58,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 121.55,
+      "high": 121.55
+    },
+    "pe_multiple": {
+      "low": 65.52,
+      "high": 101.17
+    },
+    "dcf": {
+      "low": 173.69,
+      "high": 234.99
+    },
+    "bollinger": {
+      "low": 71.0249,
+      "high": 83.0014
+    },
+    "ma_band": {
+      "low": 74.11,
+      "high": 80.49
+    },
+    "52w_range": {
+      "low": 70.05,
+      "high": 84.26
+    }
+  },
+  "inputs_used": {
+    "eps": 8.7594,
+    "bvps": 74.96,
+    "fcf_per_share": 14.56,
+    "dividend_per_share": 2.01,
+    "revenue_growth_pct": -3.72,
+    "latest_growth_pct": 16.4,
+    "revenue_cagr_pct": -3.72,
+    "current_pe": 8.8,
+    "sector_median_pe": 10.5
+  }
+}

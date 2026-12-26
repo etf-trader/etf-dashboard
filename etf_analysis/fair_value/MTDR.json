@@ -1,0 +1,46 @@
+{
+  "ticker": "MTDR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 45.35,
+  "fair_value_range": {
+    "low": 53.77,
+    "high": 85.23
+  },
+  "midpoint": 69.5,
+  "upside_to_midpoint_pct": 53.25,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 31.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 103.25,
+      "high": 103.25
+    },
+    "pe_multiple": {
+      "low": 38.71,
+      "high": 115.11
+    },
+    "bollinger": {
+      "low": 40.0685,
+      "high": 52.1695
+    },
+    "ma_band": {
+      "low": 44.01,
+      "high": 56.17
+    },
+    "52w_range": {
+      "low": 38.71,
+      "high": 63.95
+    }
+  },
+  "inputs_used": {
+    "eps": 9.6898,
+    "bvps": 48.893,
+    "fcf_per_share": -9.73,
+    "dividend_per_share": 1.77,
+    "revenue_growth_pct": 6.52,
+    "latest_growth_pct": 52.0,
+    "revenue_cagr_pct": 6.52,
+    "current_pe": 4.7,
+    "sector_median_pe": 10.8
+  }
+}

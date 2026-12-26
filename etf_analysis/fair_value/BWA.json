@@ -1,0 +1,50 @@
+{
+  "ticker": "BWA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 50.01,
+  "fair_value_range": {
+    "low": 51.09,
+    "high": 74.37
+  },
+  "midpoint": 62.73,
+  "upside_to_midpoint_pct": 25.43,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 44.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.72,
+      "high": 60.72
+    },
+    "pe_multiple": {
+      "low": 42.41,
+      "high": 95.1
+    },
+    "dcf": {
+      "low": 60.24,
+      "high": 81.5
+    },
+    "bollinger": {
+      "low": 46.4871,
+      "high": 52.6409
+    },
+    "ma_band": {
+      "low": 47.23,
+      "high": 60.32
+    },
+    "52w_range": {
+      "low": 44.55,
+      "high": 76.57
+    }
+  },
+  "inputs_used": {
+    "eps": 5.8021,
+    "bvps": 28.24,
+    "fcf_per_share": 4.97,
+    "dividend_per_share": 0.7,
+    "revenue_growth_pct": -2.9,
+    "latest_growth_pct": -2.9,
+    "revenue_cagr_pct": 4.25,
+    "current_pe": 8.6,
+    "sector_median_pe": 14.9
+  }
+}

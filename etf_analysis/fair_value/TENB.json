@@ -1,0 +1,46 @@
+{
+  "ticker": "TENB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 56.62,
+  "fair_value_range": {
+    "low": 35.82,
+    "high": 57.12
+  },
+  "midpoint": 46.47,
+  "upside_to_midpoint_pct": -17.92,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.2 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 36.74,
+      "high": 62.21
+    },
+    "dcf": {
+      "low": 38.84,
+      "high": 52.55
+    },
+    "bollinger": {
+      "low": 47.4791,
+      "high": 59.4099
+    },
+    "ma_band": {
+      "low": 31.63,
+      "high": 54.55
+    },
+    "52w_range": {
+      "low": 16.04,
+      "high": 57.54
+    }
+  },
+  "inputs_used": {
+    "eps": 2.4696,
+    "bvps": -0.252,
+    "fcf_per_share": 2.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.5,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 13.52,
+    "current_pe": 22.9,
+    "sector_median_pe": 17.5
+  }
+}

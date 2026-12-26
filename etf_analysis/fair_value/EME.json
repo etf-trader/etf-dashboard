@@ -1,0 +1,54 @@
+{
+  "ticker": "EME",
+  "generated": "2026-12-26 02:33",
+  "last_close": 690.09,
+  "fair_value_range": {
+    "low": 533.9,
+    "high": 696.29
+  },
+  "midpoint": 615.1,
+  "upside_to_midpoint_pct": -10.87,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 299.67,
+      "high": 299.67
+    },
+    "pe_multiple": {
+      "low": 586.38,
+      "high": 853.69
+    },
+    "peg": {
+      "low": 566.17,
+      "high": 691.99
+    },
+    "dcf": {
+      "low": 494.11,
+      "high": 668.51
+    },
+    "bollinger": {
+      "low": 620.9466,
+      "high": 708.8484
+    },
+    "ma_band": {
+      "low": 625.19,
+      "high": 770.75
+    },
+    "52w_range": {
+      "low": 595.32,
+      "high": 942.76
+    }
+  },
+  "inputs_used": {
+    "eps": 41.0627,
+    "bvps": 97.195,
+    "fcf_per_share": 29.35,
+    "dividend_per_share": 1.38,
+    "revenue_growth_pct": 15.32,
+    "latest_growth_pct": 28.8,
+    "revenue_cagr_pct": 15.32,
+    "current_pe": 16.8,
+    "sector_median_pe": 18.9
+  }
+}

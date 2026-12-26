@@ -1,0 +1,50 @@
+{
+  "ticker": "MCD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 287.03,
+  "fair_value_range": {
+    "low": 175.13,
+    "high": 239.09
+  },
+  "midpoint": 207.11,
+  "upside_to_midpoint_pct": -27.84,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.6 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 172.55,
+      "high": 316.21
+    },
+    "ddm": {
+      "low": 109.99,
+      "high": 134.43
+    },
+    "dcf": {
+      "low": 104.93,
+      "high": 141.97
+    },
+    "bollinger": {
+      "low": 274.6984,
+      "high": 289.1877
+    },
+    "ma_band": {
+      "low": 252.68,
+      "high": 292.13
+    },
+    "52w_range": {
+      "low": 229.28,
+      "high": 332.18
+    }
+  },
+  "inputs_used": {
+    "eps": 13.6238,
+    "bvps": -0.486,
+    "fcf_per_share": 8.03,
+    "dividend_per_share": 7.75,
+    "revenue_growth_pct": 1.1,
+    "latest_growth_pct": 1.1,
+    "revenue_cagr_pct": 5.06,
+    "current_pe": 21.1,
+    "sector_median_pe": 14.9
+  }
+}

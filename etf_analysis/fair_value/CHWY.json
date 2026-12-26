@@ -1,0 +1,50 @@
+{
+  "ticker": "CHWY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 26.86,
+  "fair_value_range": {
+    "low": 21.6,
+    "high": 30.3
+  },
+  "midpoint": 25.95,
+  "upside_to_midpoint_pct": -3.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 73.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 5.8,
+      "high": 5.8
+    },
+    "pe_multiple": {
+      "low": 22.88,
+      "high": 30.85
+    },
+    "dcf": {
+      "low": 35.0,
+      "high": 47.36
+    },
+    "bollinger": {
+      "low": 17.404,
+      "high": 30.62
+    },
+    "ma_band": {
+      "low": 20.36,
+      "high": 26.31
+    },
+    "52w_range": {
+      "low": 17.51,
+      "high": 33.99
+    }
+  },
+  "inputs_used": {
+    "eps": 1.882,
+    "bvps": 0.794,
+    "fcf_per_share": 2.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.59,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": 7.59,
+    "current_pe": 14.3,
+    "sector_median_pe": 14.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "DKNG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 17.7,
+  "fair_value_range": {
+    "low": 12.81,
+    "high": 18.1
+  },
+  "midpoint": 15.45,
+  "upside_to_midpoint_pct": -12.69,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 3.25,
+      "high": 3.25
+    },
+    "pe_multiple": {
+      "low": 15.06,
+      "high": 21.36
+    },
+    "peg": {
+      "low": 19.0,
+      "high": 23.22
+    },
+    "dcf": {
+      "low": 7.88,
+      "high": 10.66
+    },
+    "bollinger": {
+      "low": 15.8482,
+      "high": 18.5338
+    },
+    "ma_band": {
+      "low": 16.62,
+      "high": 24.72
+    },
+    "52w_range": {
+      "low": 15.7,
+      "high": 36.24
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3032,
+    "bvps": 0.361,
+    "fcf_per_share": 0.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.2,
+    "latest_growth_pct": 16.2,
+    "revenue_cagr_pct": 39.29,
+    "current_pe": 13.6,
+    "sector_median_pe": 14.9
+  }
+}

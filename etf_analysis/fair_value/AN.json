@@ -1,0 +1,50 @@
+{
+  "ticker": "AN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 179.11,
+  "fair_value_range": {
+    "low": 172.79,
+    "high": 257.68
+  },
+  "midpoint": 215.24,
+  "upside_to_midpoint_pct": 20.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 191.57,
+      "high": 191.57
+    },
+    "pe_multiple": {
+      "low": 152.12,
+      "high": 380.95
+    },
+    "dcf": {
+      "low": 192.96,
+      "high": 261.06
+    },
+    "bollinger": {
+      "low": 169.1676,
+      "high": 187.4014
+    },
+    "ma_band": {
+      "low": 167.18,
+      "high": 196.89
+    },
+    "52w_range": {
+      "low": 153.01,
+      "high": 229.98
+    }
+  },
+  "inputs_used": {
+    "eps": 23.2427,
+    "bvps": 70.174,
+    "fcf_per_share": 15.19,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.4,
+    "latest_growth_pct": -0.4,
+    "revenue_cagr_pct": 0.79,
+    "current_pe": 7.7,
+    "sector_median_pe": 14.9
+  }
+}

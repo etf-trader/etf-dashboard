@@ -1,0 +1,50 @@
+{
+  "ticker": "IBP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 202.17,
+  "fair_value_range": {
+    "low": 141.46,
+    "high": 200.98
+  },
+  "midpoint": 171.22,
+  "upside_to_midpoint_pct": -15.31,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 16.5 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 78.97,
+      "high": 78.97
+    },
+    "pe_multiple": {
+      "low": 133.17,
+      "high": 222.08
+    },
+    "dcf": {
+      "low": 116.6,
+      "high": 157.76
+    },
+    "bollinger": {
+      "low": 191.6736,
+      "high": 258.7497
+    },
+    "ma_band": {
+      "low": 199.25,
+      "high": 246.48
+    },
+    "52w_range": {
+      "low": 180.01,
+      "high": 339.52
+    }
+  },
+  "inputs_used": {
+    "eps": 10.515,
+    "bvps": 26.36,
+    "fcf_per_share": 8.52,
+    "dividend_per_share": 1.62,
+    "revenue_growth_pct": 3.63,
+    "latest_growth_pct": 3.9,
+    "revenue_cagr_pct": 3.63,
+    "current_pe": 19.2,
+    "sector_median_pe": 14.9
+  }
+}

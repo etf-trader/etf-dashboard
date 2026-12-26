@@ -1,0 +1,50 @@
+{
+  "ticker": "NYT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 79.12,
+  "fair_value_range": {
+    "low": 47.51,
+    "high": 68.03
+  },
+  "midpoint": 57.77,
+  "upside_to_midpoint_pct": -26.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.3 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 30.14,
+      "high": 30.14
+    },
+    "pe_multiple": {
+      "low": 36.07,
+      "high": 87.08
+    },
+    "dcf": {
+      "low": 43.11,
+      "high": 58.33
+    },
+    "bollinger": {
+      "low": 68.8717,
+      "high": 78.8773
+    },
+    "ma_band": {
+      "low": 66.61,
+      "high": 75.69
+    },
+    "52w_range": {
+      "low": 61.67,
+      "high": 85.28
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1667,
+    "bvps": 12.751,
+    "fcf_per_share": 2.97,
+    "dividend_per_share": 0.95,
+    "revenue_growth_pct": 6.96,
+    "latest_growth_pct": 9.8,
+    "revenue_cagr_pct": 6.96,
+    "current_pe": 25.0,
+    "sector_median_pe": 13.4
+  }
+}

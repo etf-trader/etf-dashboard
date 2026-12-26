@@ -1,0 +1,46 @@
+{
+  "ticker": "BYD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 77.89,
+  "fair_value_range": {
+    "low": 71.0,
+    "high": 95.16
+  },
+  "midpoint": 83.08,
+  "upside_to_midpoint_pct": 6.66,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 77.0,
+      "high": 77.0
+    },
+    "pe_multiple": {
+      "low": 66.43,
+      "high": 125.58
+    },
+    "bollinger": {
+      "low": 73.8061,
+      "high": 78.503
+    },
+    "ma_band": {
+      "low": 72.44,
+      "high": 81.52
+    },
+    "52w_range": {
+      "low": 65.9,
+      "high": 90.79
+    }
+  },
+  "inputs_used": {
+    "eps": 7.6617,
+    "bvps": 34.396,
+    "fcf_per_share": -2.13,
+    "dividend_per_share": 0.78,
+    "revenue_growth_pct": -1.4,
+    "latest_growth_pct": -1.4,
+    "revenue_cagr_pct": 4.8,
+    "current_pe": 10.2,
+    "sector_median_pe": 14.9
+  }
+}

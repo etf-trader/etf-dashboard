@@ -1,0 +1,54 @@
+{
+  "ticker": "CNA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 46.65,
+  "fair_value_range": {
+    "low": 62.18,
+    "high": 77.54
+  },
+  "midpoint": 69.86,
+  "upside_to_midpoint_pct": 49.75,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.55,
+      "high": 62.55
+    },
+    "pe_multiple": {
+      "low": 39.49,
+      "high": 53.13
+    },
+    "ddm": {
+      "low": 27.14,
+      "high": 33.18
+    },
+    "dcf": {
+      "low": 134.62,
+      "high": 182.14
+    },
+    "bollinger": {
+      "low": 43.9924,
+      "high": 49.1456
+    },
+    "ma_band": {
+      "low": 45.5,
+      "high": 48.11
+    },
+    "52w_range": {
+      "low": 41.1,
+      "high": 54.25
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6,
+    "bvps": 37.8,
+    "fcf_per_share": 10.5,
+    "dividend_per_share": 1.91,
+    "revenue_growth_pct": 0.1,
+    "latest_growth_pct": 0.1,
+    "revenue_cagr_pct": 8.06,
+    "current_pe": 10.1,
+    "sector_median_pe": 10.5
+  }
+}

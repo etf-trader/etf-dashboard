@@ -1,0 +1,50 @@
+{
+  "ticker": "PTGX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 152.44,
+  "fair_value_range": {
+    "low": 49.09,
+    "high": 106.29
+  },
+  "midpoint": 77.69,
+  "upside_to_midpoint_pct": -49.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.41,
+      "high": 11.41
+    },
+    "pe_multiple": {
+      "low": 5.41,
+      "high": 167.71
+    },
+    "peg": {
+      "low": 6.29,
+      "high": 7.69
+    },
+    "bollinger": {
+      "low": 135.6936,
+      "high": 153.9814
+    },
+    "ma_band": {
+      "low": 119.15,
+      "high": 148.07
+    },
+    "52w_range": {
+      "low": 79.73,
+      "high": 158.62
+    }
+  },
+  "inputs_used": {
+    "eps": 0.3481,
+    "bvps": 16.636,
+    "fcf_per_share": -0.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.07,
+    "latest_growth_pct": 5723.6,
+    "revenue_cagr_pct": 20.07,
+    "current_pe": 438.0,
+    "sector_median_pe": 18.3
+  }
+}

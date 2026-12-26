@@ -1,0 +1,54 @@
+{
+  "ticker": "ELF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 96.14,
+  "fair_value_range": {
+    "low": 75.46,
+    "high": 108.16
+  },
+  "midpoint": 91.81,
+  "upside_to_midpoint_pct": -4.5,
+  "verdict": "fair",
+  "rsi_note": "RSI 19.4 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 44.25,
+      "high": 44.25
+    },
+    "pe_multiple": {
+      "low": 54.92,
+      "high": 105.68
+    },
+    "peg": {
+      "low": 94.4,
+      "high": 115.38
+    },
+    "dcf": {
+      "low": 93.6,
+      "high": 126.64
+    },
+    "bollinger": {
+      "low": 94.4753,
+      "high": 131.2157
+    },
+    "ma_band": {
+      "low": 90.98,
+      "high": 116.21
+    },
+    "52w_range": {
+      "low": 49.57,
+      "high": 125.23
+    }
+  },
+  "inputs_used": {
+    "eps": 4.1954,
+    "bvps": 20.745,
+    "fcf_per_share": 4.73,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 41.4,
+    "latest_growth_pct": 51.4,
+    "revenue_cagr_pct": 41.4,
+    "current_pe": 22.9,
+    "sector_median_pe": 15.4
+  }
+}

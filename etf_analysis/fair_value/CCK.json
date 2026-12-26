@@ -1,0 +1,50 @@
+{
+  "ticker": "CCK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 122.12,
+  "fair_value_range": {
+    "low": 95.25,
+    "high": 120.01
+  },
+  "midpoint": 107.63,
+  "upside_to_midpoint_pct": -11.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 74.92,
+      "high": 74.92
+    },
+    "pe_multiple": {
+      "low": 104.16,
+      "high": 148.77
+    },
+    "dcf": {
+      "low": 83.46,
+      "high": 112.92
+    },
+    "bollinger": {
+      "low": 116.8249,
+      "high": 126.9281
+    },
+    "ma_band": {
+      "low": 106.66,
+      "high": 125.08
+    },
+    "52w_range": {
+      "low": 91.52,
+      "high": 125.33
+    }
+  },
+  "inputs_used": {
+    "eps": 9.0768,
+    "bvps": 27.481,
+    "fcf_per_share": 6.71,
+    "dividend_per_share": 1.34,
+    "revenue_growth_pct": -1.51,
+    "latest_growth_pct": 15.9,
+    "revenue_cagr_pct": -1.51,
+    "current_pe": 13.5,
+    "sector_median_pe": 14.9
+  }
+}

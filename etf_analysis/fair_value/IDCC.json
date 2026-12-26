@@ -1,0 +1,54 @@
+{
+  "ticker": "IDCC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 264.56,
+  "fair_value_range": {
+    "low": 197.46,
+    "high": 272.45
+  },
+  "midpoint": 234.96,
+  "upside_to_midpoint_pct": -11.19,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 104.9,
+      "high": 104.9
+    },
+    "pe_multiple": {
+      "low": 150.24,
+      "high": 291.08
+    },
+    "peg": {
+      "low": 159.08,
+      "high": 194.43
+    },
+    "dcf": {
+      "low": 254.55,
+      "high": 344.39
+    },
+    "bollinger": {
+      "low": 251.5597,
+      "high": 272.8173
+    },
+    "ma_band": {
+      "low": 249.71,
+      "high": 329.96
+    },
+    "52w_range": {
+      "low": 249.55,
+      "high": 376.37
+    }
+  },
+  "inputs_used": {
+    "eps": 10.1,
+    "bvps": 48.425,
+    "fcf_per_share": 14.57,
+    "dividend_per_share": 2.91,
+    "revenue_growth_pct": 17.5,
+    "latest_growth_pct": 17.5,
+    "revenue_cagr_pct": 22.13,
+    "current_pe": 26.2,
+    "sector_median_pe": 17.5
+  }
+}

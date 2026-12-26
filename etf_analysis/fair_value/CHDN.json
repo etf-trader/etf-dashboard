@@ -1,0 +1,50 @@
+{
+  "ticker": "CHDN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 96.15,
+  "fair_value_range": {
+    "low": 74.13,
+    "high": 96.33
+  },
+  "midpoint": 85.23,
+  "upside_to_midpoint_pct": -11.36,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 57.83,
+      "high": 57.83
+    },
+    "pe_multiple": {
+      "low": 81.56,
+      "high": 121.91
+    },
+    "dcf": {
+      "low": 64.85,
+      "high": 87.73
+    },
+    "bollinger": {
+      "low": 89.4789,
+      "high": 97.7025
+    },
+    "ma_band": {
+      "low": 82.76,
+      "high": 99.51
+    },
+    "52w_range": {
+      "low": 73.58,
+      "high": 114.07
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4378,
+    "bvps": 19.986,
+    "fcf_per_share": 4.89,
+    "dividend_per_share": 0.48,
+    "revenue_growth_pct": 1.9,
+    "latest_growth_pct": 1.9,
+    "revenue_cagr_pct": 17.37,
+    "current_pe": 12.9,
+    "sector_median_pe": 14.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ACT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 42.23,
+  "fair_value_range": {
+    "low": 45.86,
+    "high": 57.91
+  },
+  "midpoint": 51.88,
+  "upside_to_midpoint_pct": 22.86,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 65.88,
+      "high": 65.88
+    },
+    "pe_multiple": {
+      "low": 35.96,
+      "high": 58.18
+    },
+    "dcf": {
+      "low": 50.79,
+      "high": 68.71
+    },
+    "bollinger": {
+      "low": 39.7481,
+      "high": 45.4909
+    },
+    "ma_band": {
+      "low": 41.96,
+      "high": 46.06
+    },
+    "52w_range": {
+      "low": 37.08,
+      "high": 49.8
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0371,
+    "bvps": 38.3,
+    "fcf_per_share": 3.94,
+    "dividend_per_share": 0.97,
+    "revenue_growth_pct": 0.4,
+    "latest_growth_pct": 0.4,
+    "revenue_cagr_pct": 4.11,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.5
+  }
+}

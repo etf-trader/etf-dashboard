@@ -1,0 +1,50 @@
+{
+  "ticker": "ETR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 106.73,
+  "fair_value_range": {
+    "low": 76.47,
+    "high": 94.24
+  },
+  "midpoint": 85.36,
+  "upside_to_midpoint_pct": -20.03,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.04,
+      "high": 69.04
+    },
+    "pe_multiple": {
+      "low": 76.04,
+      "high": 117.52
+    },
+    "ddm": {
+      "low": 37.87,
+      "high": 46.29
+    },
+    "bollinger": {
+      "low": 98.8435,
+      "high": 112.0275
+    },
+    "ma_band": {
+      "low": 101.21,
+      "high": 109.17
+    },
+    "52w_range": {
+      "low": 89.02,
+      "high": 115.95
+    }
+  },
+  "inputs_used": {
+    "eps": 5.112,
+    "bvps": 41.44,
+    "fcf_per_share": -10.67,
+    "dividend_per_share": 2.67,
+    "revenue_growth_pct": -2.02,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": -2.02,
+    "current_pe": 20.9,
+    "sector_median_pe": 17.5
+  }
+}

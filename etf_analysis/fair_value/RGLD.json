@@ -1,0 +1,54 @@
+{
+  "ticker": "RGLD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 260.06,
+  "fair_value_range": {
+    "low": 196.85,
+    "high": 260.94
+  },
+  "midpoint": 228.9,
+  "upside_to_midpoint_pct": -11.98,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 160.9,
+      "high": 160.9
+    },
+    "pe_multiple": {
+      "low": 160.37,
+      "high": 286.41
+    },
+    "peg": {
+      "low": 221.2,
+      "high": 270.36
+    },
+    "dcf": {
+      "low": 203.68,
+      "high": 275.56
+    },
+    "bollinger": {
+      "low": 246.992,
+      "high": 269.033
+    },
+    "ma_band": {
+      "low": 222.77,
+      "high": 265.03
+    },
+    "52w_range": {
+      "low": 186.98,
+      "high": 302.4
+    }
+  },
+  "inputs_used": {
+    "eps": 12.5782,
+    "bvps": 91.474,
+    "fcf_per_share": 11.26,
+    "dividend_per_share": 2.08,
+    "revenue_growth_pct": 19.54,
+    "latest_growth_pct": 84.8,
+    "revenue_cagr_pct": 19.54,
+    "current_pe": 20.7,
+    "sector_median_pe": 15.0
+  }
+}

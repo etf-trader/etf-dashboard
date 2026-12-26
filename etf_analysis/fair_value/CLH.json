@@ -1,0 +1,50 @@
+{
+  "ticker": "CLH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 290.76,
+  "fair_value_range": {
+    "low": 178.03,
+    "high": 241.74
+  },
+  "midpoint": 209.88,
+  "upside_to_midpoint_pct": -27.82,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 113.63,
+      "high": 113.63
+    },
+    "pe_multiple": {
+      "low": 155.94,
+      "high": 320.33
+    },
+    "dcf": {
+      "low": 110.5,
+      "high": 149.5
+    },
+    "bollinger": {
+      "low": 277.2349,
+      "high": 298.8661
+    },
+    "ma_band": {
+      "low": 279.17,
+      "high": 308.05
+    },
+    "52w_range": {
+      "low": 234.48,
+      "high": 326.34
+    }
+  },
+  "inputs_used": {
+    "eps": 9.7069,
+    "bvps": 59.118,
+    "fcf_per_share": 7.84,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.29,
+    "latest_growth_pct": 20.7,
+    "revenue_cagr_pct": 5.29,
+    "current_pe": 30.0,
+    "sector_median_pe": 18.9
+  }
+}

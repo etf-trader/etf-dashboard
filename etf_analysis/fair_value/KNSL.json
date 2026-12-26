@@ -1,0 +1,50 @@
+{
+  "ticker": "KNSL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 407.71,
+  "fair_value_range": {
+    "low": 310.43,
+    "high": 433.34
+  },
+  "midpoint": 371.89,
+  "upside_to_midpoint_pct": -8.79,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 204.86,
+      "high": 204.86
+    },
+    "pe_multiple": {
+      "low": 195.28,
+      "high": 447.66
+    },
+    "dcf": {
+      "low": 440.27,
+      "high": 595.67
+    },
+    "bollinger": {
+      "low": 391.5815,
+      "high": 416.8735
+    },
+    "ma_band": {
+      "low": 347.47,
+      "high": 416.9
+    },
+    "52w_range": {
+      "low": 289.84,
+      "high": 416.26
+    }
+  },
+  "inputs_used": {
+    "eps": 21.8796,
+    "bvps": 85.252,
+    "fcf_per_share": 40.54,
+    "dividend_per_share": 0.82,
+    "revenue_growth_pct": -8.6,
+    "latest_growth_pct": -8.6,
+    "revenue_cagr_pct": 30.73,
+    "current_pe": 18.6,
+    "sector_median_pe": 10.5
+  }
+}

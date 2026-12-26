@@ -1,0 +1,54 @@
+{
+  "ticker": "IBM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 284.53,
+  "fair_value_range": {
+    "low": 176.29,
+    "high": 236.7
+  },
+  "midpoint": 206.49,
+  "upside_to_midpoint_pct": -27.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 105.91,
+      "high": 105.91
+    },
+    "pe_multiple": {
+      "low": 197.22,
+      "high": 313.57
+    },
+    "ddm": {
+      "low": 96.91,
+      "high": 118.45
+    },
+    "dcf": {
+      "low": 179.18,
+      "high": 242.42
+    },
+    "bollinger": {
+      "low": 244.6725,
+      "high": 296.0985
+    },
+    "ma_band": {
+      "low": 229.12,
+      "high": 276.3
+    },
+    "52w_range": {
+      "low": 202.9,
+      "high": 324.64
+    }
+  },
+  "inputs_used": {
+    "eps": 13.2588,
+    "bvps": 37.6,
+    "fcf_per_share": 13.07,
+    "dividend_per_share": 6.83,
+    "revenue_growth_pct": 3.72,
+    "latest_growth_pct": 4.7,
+    "revenue_cagr_pct": 3.72,
+    "current_pe": 21.5,
+    "sector_median_pe": 17.5
+  }
+}

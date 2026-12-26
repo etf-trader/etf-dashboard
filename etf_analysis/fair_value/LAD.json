@@ -1,0 +1,50 @@
+{
+  "ticker": "LAD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 288.92,
+  "fair_value_range": {
+    "low": 304.32,
+    "high": 449.44
+  },
+  "midpoint": 376.88,
+  "upside_to_midpoint_pct": 30.45,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 49.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 525.01,
+      "high": 525.01
+    },
+    "pe_multiple": {
+      "low": 245.96,
+      "high": 658.71
+    },
+    "dcf": {
+      "low": 262.14,
+      "high": 354.66
+    },
+    "bollinger": {
+      "low": 275.1861,
+      "high": 302.2839
+    },
+    "ma_band": {
+      "low": 286.27,
+      "high": 317.04
+    },
+    "52w_range": {
+      "low": 241.5,
+      "high": 425.67
+    }
+  },
+  "inputs_used": {
+    "eps": 40.1898,
+    "bvps": 304.82,
+    "fcf_per_share": 19.45,
+    "dividend_per_share": 2.89,
+    "revenue_growth_pct": 2.8,
+    "latest_growth_pct": 2.8,
+    "revenue_cagr_pct": 10.11,
+    "current_pe": 7.2,
+    "sector_median_pe": 14.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "EXE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 86.14,
+  "fair_value_range": {
+    "low": 84.78,
+    "high": 104.77
+  },
+  "midpoint": 94.77,
+  "upside_to_midpoint_pct": 10.02,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 117.26,
+      "high": 117.26
+    },
+    "pe_multiple": {
+      "low": 66.44,
+      "high": 94.73
+    },
+    "peg": {
+      "low": 75.56,
+      "high": 92.35
+    },
+    "dcf": {
+      "low": 93.39,
+      "high": 126.35
+    },
+    "bollinger": {
+      "low": 79.3961,
+      "high": 89.0859
+    },
+    "ma_band": {
+      "low": 82.18,
+      "high": 94.81
+    },
+    "52w_range": {
+      "low": 80.2,
+      "high": 111.83
+    }
+  },
+  "inputs_used": {
+    "eps": 7.2371,
+    "bvps": 84.436,
+    "fcf_per_share": 5.92,
+    "dividend_per_share": 2.33,
+    "revenue_growth_pct": 11.6,
+    "latest_growth_pct": 11.6,
+    "revenue_cagr_pct": null,
+    "current_pe": 11.9,
+    "sector_median_pe": 10.8
+  }
+}

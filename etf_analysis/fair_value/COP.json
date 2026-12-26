@@ -1,0 +1,50 @@
+{
+  "ticker": "COP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 136.24,
+  "fair_value_range": {
+    "low": 108.87,
+    "high": 140.82
+  },
+  "midpoint": 124.85,
+  "upside_to_midpoint_pct": -8.36,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 117.91,
+      "high": 117.91
+    },
+    "pe_multiple": {
+      "low": 101.64,
+      "high": 149.8
+    },
+    "dcf": {
+      "low": 104.24,
+      "high": 141.04
+    },
+    "bollinger": {
+      "low": 122.7048,
+      "high": 144.4152
+    },
+    "ma_band": {
+      "low": 117.9,
+      "high": 141.34
+    },
+    "52w_range": {
+      "low": 88.98,
+      "high": 153.02
+    }
+  },
+  "inputs_used": {
+    "eps": 11.0715,
+    "bvps": 55.814,
+    "fcf_per_share": 9.7,
+    "dividend_per_share": 3.68,
+    "revenue_growth_pct": -9.11,
+    "latest_growth_pct": 29.3,
+    "revenue_cagr_pct": -9.11,
+    "current_pe": 12.3,
+    "sector_median_pe": 10.8
+  }
+}

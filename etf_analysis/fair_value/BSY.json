@@ -1,0 +1,54 @@
+{
+  "ticker": "BSY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 37.01,
+  "fair_value_range": {
+    "low": 23.07,
+    "high": 31.91
+  },
+  "midpoint": 27.49,
+  "upside_to_midpoint_pct": -25.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 15.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 12.12,
+      "high": 12.12
+    },
+    "pe_multiple": {
+      "low": 23.44,
+      "high": 40.73
+    },
+    "peg": {
+      "low": 15.56,
+      "high": 19.02
+    },
+    "dcf": {
+      "low": 19.84,
+      "high": 26.84
+    },
+    "bollinger": {
+      "low": 35.8241,
+      "high": 44.8836
+    },
+    "ma_band": {
+      "low": 34.26,
+      "high": 43.2
+    },
+    "52w_range": {
+      "low": 28.3,
+      "high": 45.31
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5758,
+    "bvps": 4.14,
+    "fcf_per_share": 1.27,
+    "dividend_per_share": 0.33,
+    "revenue_growth_pct": 10.97,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 10.97,
+    "current_pe": 23.5,
+    "sector_median_pe": 17.5
+  }
+}

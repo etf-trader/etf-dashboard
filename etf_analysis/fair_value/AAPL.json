@@ -1,0 +1,50 @@
+{
+  "ticker": "AAPL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 345.67,
+  "fair_value_range": {
+    "low": 177.13,
+    "high": 260.18
+  },
+  "midpoint": 218.66,
+  "upside_to_midpoint_pct": -36.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.84,
+      "high": 42.84
+    },
+    "pe_multiple": {
+      "low": 157.27,
+      "high": 380.31
+    },
+    "dcf": {
+      "low": 107.09,
+      "high": 144.89
+    },
+    "bollinger": {
+      "low": 324.8544,
+      "high": 361.9776
+    },
+    "ma_band": {
+      "low": 308.5,
+      "high": 349.84
+    },
+    "52w_range": {
+      "low": 245.84,
+      "high": 358.54
+    }
+  },
+  "inputs_used": {
+    "eps": 10.5729,
+    "bvps": 7.713,
+    "fcf_per_share": 7.27,
+    "dividend_per_share": 1.04,
+    "revenue_growth_pct": 7.7,
+    "latest_growth_pct": 11.7,
+    "revenue_cagr_pct": 7.7,
+    "current_pe": 32.7,
+    "sector_median_pe": 17.5
+  }
+}

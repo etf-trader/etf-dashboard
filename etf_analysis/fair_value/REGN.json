@@ -1,0 +1,50 @@
+{
+  "ticker": "REGN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 1049.51,
+  "fair_value_range": {
+    "low": 694.88,
+    "high": 970.03
+  },
+  "midpoint": 832.46,
+  "upside_to_midpoint_pct": -20.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 739.99,
+      "high": 739.99
+    },
+    "pe_multiple": {
+      "low": 892.07,
+      "high": 1467.11
+    },
+    "dcf": {
+      "low": 360.17,
+      "high": 487.29
+    },
+    "bollinger": {
+      "low": 973.9672,
+      "high": 1071.9108
+    },
+    "ma_band": {
+      "low": 708.48,
+      "high": 1062.04
+    },
+    "52w_range": {
+      "low": 599.35,
+      "high": 1060.48
+    }
+  },
+  "inputs_used": {
+    "eps": 72.8816,
+    "bvps": 333.926,
+    "fcf_per_share": 25.39,
+    "dividend_per_share": 4.2,
+    "revenue_growth_pct": 5.62,
+    "latest_growth_pct": 36.3,
+    "revenue_cagr_pct": 5.62,
+    "current_pe": 14.4,
+    "sector_median_pe": 18.3
+  }
+}

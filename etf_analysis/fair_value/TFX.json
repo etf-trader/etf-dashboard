@@ -1,0 +1,54 @@
+{
+  "ticker": "TFX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 164.58,
+  "fair_value_range": {
+    "low": 129.99,
+    "high": 173.51
+  },
+  "midpoint": 151.75,
+  "upside_to_midpoint_pct": -7.8,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 145.77,
+      "high": 145.77
+    },
+    "pe_multiple": {
+      "low": 139.53,
+      "high": 220.29
+    },
+    "ddm": {
+      "low": 18.68,
+      "high": 22.84
+    },
+    "dcf": {
+      "low": 184.41,
+      "high": 249.49
+    },
+    "bollinger": {
+      "low": 162.0474,
+      "high": 169.4286
+    },
+    "ma_band": {
+      "low": 122.44,
+      "high": 172.75
+    },
+    "52w_range": {
+      "low": 99.33,
+      "high": 169.22
+    }
+  },
+  "inputs_used": {
+    "eps": 10.9434,
+    "bvps": 86.303,
+    "fcf_per_share": 17.46,
+    "dividend_per_share": 1.32,
+    "revenue_growth_pct": -10.62,
+    "latest_growth_pct": 0.1,
+    "revenue_cagr_pct": -10.62,
+    "current_pe": 15.0,
+    "sector_median_pe": 18.3
+  }
+}

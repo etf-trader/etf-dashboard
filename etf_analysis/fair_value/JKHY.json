@@ -1,0 +1,50 @@
+{
+  "ticker": "JKHY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 158.8,
+  "fair_value_range": {
+    "low": 110.19,
+    "high": 145.99
+  },
+  "midpoint": 128.09,
+  "upside_to_midpoint_pct": -19.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 73.57,
+      "high": 73.57
+    },
+    "pe_multiple": {
+      "low": 118.81,
+      "high": 174.83
+    },
+    "dcf": {
+      "low": 84.38,
+      "high": 114.16
+    },
+    "bollinger": {
+      "low": 138.8433,
+      "high": 185.2569
+    },
+    "ma_band": {
+      "low": 146.4,
+      "high": 173.57
+    },
+    "52w_range": {
+      "low": 122.51,
+      "high": 189.64
+    }
+  },
+  "inputs_used": {
+    "eps": 7.9869,
+    "bvps": 30.116,
+    "fcf_per_share": 5.8,
+    "dividend_per_share": 2.38,
+    "revenue_growth_pct": 6.99,
+    "latest_growth_pct": 8.8,
+    "revenue_cagr_pct": 6.99,
+    "current_pe": 19.9,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "MDLZ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 63.89,
+  "fair_value_range": {
+    "low": 42.64,
+    "high": 54.22
+  },
+  "midpoint": 48.43,
+  "upside_to_midpoint_pct": -24.2,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.81,
+      "high": 39.81
+    },
+    "pe_multiple": {
+      "low": 44.01,
+      "high": 70.27
+    },
+    "ddm": {
+      "low": 29.93,
+      "high": 36.58
+    },
+    "dcf": {
+      "low": 29.37,
+      "high": 39.73
+    },
+    "bollinger": {
+      "low": 61.143,
+      "high": 68.675
+    },
+    "ma_band": {
+      "low": 59.27,
+      "high": 67.01
+    },
+    "52w_range": {
+      "low": 50.2,
+      "high": 67.81
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3623,
+    "bvps": 20.948,
+    "fcf_per_share": 2.2,
+    "dividend_per_share": 2.11,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 6.96,
+    "current_pe": 19.0,
+    "sector_median_pe": 15.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SXT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 124.84,
+  "fair_value_range": {
+    "low": 72.52,
+    "high": 102.31
+  },
+  "midpoint": 87.42,
+  "upside_to_midpoint_pct": -29.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 58.07,
+      "high": 58.07
+    },
+    "pe_multiple": {
+      "low": 62.91,
+      "high": 137.31
+    },
+    "ddm": {
+      "low": 23.03,
+      "high": 28.15
+    },
+    "bollinger": {
+      "low": 120.045,
+      "high": 131.213
+    },
+    "ma_band": {
+      "low": 112.84,
+      "high": 130.62
+    },
+    "52w_range": {
+      "low": 82.11,
+      "high": 136.98
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9338,
+    "bvps": 30.379,
+    "fcf_per_share": -0.81,
+    "dividend_per_share": 1.62,
+    "revenue_growth_pct": 3.91,
+    "latest_growth_pct": 10.6,
+    "revenue_cagr_pct": 3.91,
+    "current_pe": 25.3,
+    "sector_median_pe": 15.0
+  }
+}

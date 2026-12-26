@@ -1,0 +1,50 @@
+{
+  "ticker": "TTD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 15.33,
+  "fair_value_range": {
+    "low": 15.58,
+    "high": 22.49
+  },
+  "midpoint": 19.04,
+  "upside_to_midpoint_pct": 24.17,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 52.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.37,
+      "high": 12.37
+    },
+    "pe_multiple": {
+      "low": 13.04,
+      "high": 17.53
+    },
+    "dcf": {
+      "low": 23.84,
+      "high": 32.26
+    },
+    "bollinger": {
+      "low": 13.9681,
+      "high": 15.7289
+    },
+    "ma_band": {
+      "low": 13.19,
+      "high": 21.3
+    },
+    "52w_range": {
+      "low": 11.92,
+      "high": 40.11
+    }
+  },
+  "inputs_used": {
+    "eps": 1.1894,
+    "bvps": 5.715,
+    "fcf_per_share": 1.88,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.5,
+    "latest_growth_pct": -0.5,
+    "revenue_cagr_pct": 22.44,
+    "current_pe": 12.9,
+    "sector_median_pe": 13.4
+  }
+}

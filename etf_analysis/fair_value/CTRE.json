@@ -1,0 +1,54 @@
+{
+  "ticker": "CTRE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 39.86,
+  "fair_value_range": {
+    "low": 33.76,
+    "high": 44.57
+  },
+  "midpoint": 39.17,
+  "upside_to_midpoint_pct": -1.74,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.94,
+      "high": 29.94
+    },
+    "pe_multiple": {
+      "low": 33.87,
+      "high": 66.7
+    },
+    "peg": {
+      "low": 43.31,
+      "high": 52.93
+    },
+    "ddm": {
+      "low": 22.06,
+      "high": 26.96
+    },
+    "bollinger": {
+      "low": 37.3245,
+      "high": 39.8995
+    },
+    "ma_band": {
+      "low": 36.48,
+      "high": 39.33
+    },
+    "52w_range": {
+      "low": 34.97,
+      "high": 42.95
+    }
+  },
+  "inputs_used": {
+    "eps": 1.925,
+    "bvps": 20.702,
+    "fcf_per_share": -3.06,
+    "dividend_per_share": 1.55,
+    "revenue_growth_pct": 33.2,
+    "latest_growth_pct": 33.2,
+    "revenue_cagr_pct": 34.42,
+    "current_pe": 20.7,
+    "sector_median_pe": 31.5
+  }
+}

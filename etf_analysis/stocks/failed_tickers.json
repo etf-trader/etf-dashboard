@@ -1,0 +1,8 @@
+{
+  "generated": "2026-12-26 02:33",
+  "count": 2,
+  "failures": {
+    "ANT": "insufficient_history (25행 < 60일)",
+    "BEPC": "insufficient_history (1행 < 60일)"
+  }
+}

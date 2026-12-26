@@ -1,0 +1,50 @@
+{
+  "ticker": "AXSM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 143.33,
+  "fair_value_range": {
+    "low": 77.87,
+    "high": 131.67
+  },
+  "midpoint": 104.77,
+  "upside_to_midpoint_pct": -26.9,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.41,
+      "high": 11.41
+    },
+    "pe_multiple": {
+      "low": 44.88,
+      "high": 157.75
+    },
+    "peg": {
+      "low": 64.93,
+      "high": 79.35
+    },
+    "bollinger": {
+      "low": 137.7294,
+      "high": 155.0601
+    },
+    "ma_band": {
+      "low": 139.08,
+      "high": 187.03
+    },
+    "52w_range": {
+      "low": 129.36,
+      "high": 255.17
+    }
+  },
+  "inputs_used": {
+    "eps": 2.8855,
+    "bvps": 2.005,
+    "fcf_per_share": -0.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 51.9,
+    "latest_growth_pct": 51.9,
+    "revenue_cagr_pct": 133.68,
+    "current_pe": 49.7,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "TOL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 131.23,
+  "fair_value_range": {
+    "low": 112.71,
+    "high": 149.55
+  },
+  "midpoint": 131.13,
+  "upside_to_midpoint_pct": -0.08,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 162.49,
+      "high": 162.49
+    },
+    "pe_multiple": {
+      "low": 111.97,
+      "high": 201.78
+    },
+    "dcf": {
+      "low": 60.07,
+      "high": 81.27
+    },
+    "bollinger": {
+      "low": 121.2568,
+      "high": 154.4832
+    },
+    "ma_band": {
+      "low": 131.52,
+      "high": 149.43
+    },
+    "52w_range": {
+      "low": 123.68,
+      "high": 165.2
+    }
+  },
+  "inputs_used": {
+    "eps": 12.3109,
+    "bvps": 95.321,
+    "fcf_per_share": 4.43,
+    "dividend_per_share": 1.05,
+    "revenue_growth_pct": 3.15,
+    "latest_growth_pct": 6.1,
+    "revenue_cagr_pct": 3.15,
+    "current_pe": 10.7,
+    "sector_median_pe": 14.9
+  }
+}

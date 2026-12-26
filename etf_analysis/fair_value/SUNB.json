@@ -1,0 +1,50 @@
+{
+  "ticker": "SUNB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 82.47,
+  "fair_value_range": {
+    "low": 59.76,
+    "high": 76.24
+  },
+  "midpoint": 68.0,
+  "upside_to_midpoint_pct": -17.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.49,
+      "high": 46.49
+    },
+    "pe_multiple": {
+      "low": 70.02,
+      "high": 104.42
+    },
+    "dcf": {
+      "low": 41.72,
+      "high": 56.44
+    },
+    "bollinger": {
+      "low": 75.1144,
+      "high": 85.9153
+    },
+    "ma_band": {
+      "low": 72.88,
+      "high": 82.32
+    },
+    "52w_range": {
+      "low": 61.96,
+      "high": 84.87
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0228,
+    "bvps": 19.125,
+    "fcf_per_share": 2.98,
+    "dividend_per_share": 1.32,
+    "revenue_growth_pct": 4.88,
+    "latest_growth_pct": 12.8,
+    "revenue_cagr_pct": 4.88,
+    "current_pe": 16.4,
+    "sector_median_pe": 18.9
+  }
+}

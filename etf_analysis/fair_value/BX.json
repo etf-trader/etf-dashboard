@@ -1,0 +1,50 @@
+{
+  "ticker": "BX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 115.67,
+  "fair_value_range": {
+    "low": 78.91,
+    "high": 108.14
+  },
+  "midpoint": 93.52,
+  "upside_to_midpoint_pct": -19.15,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.78,
+      "high": 42.78
+    },
+    "pe_multiple": {
+      "low": 65.69,
+      "high": 127.11
+    },
+    "ddm": {
+      "low": 72.23,
+      "high": 88.29
+    },
+    "bollinger": {
+      "low": 106.6746,
+      "high": 126.2974
+    },
+    "ma_band": {
+      "low": 111.96,
+      "high": 127.73
+    },
+    "52w_range": {
+      "low": 99.21,
+      "high": 157.02
+    }
+  },
+  "inputs_used": {
+    "eps": 7.3601,
+    "bvps": 11.051,
+    "fcf_per_share": null,
+    "dividend_per_share": 5.09,
+    "revenue_growth_pct": -0.5,
+    "latest_growth_pct": -0.5,
+    "revenue_cagr_pct": 19.27,
+    "current_pe": 15.7,
+    "sector_median_pe": 10.5
+  }
+}

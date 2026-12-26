@@ -1,0 +1,54 @@
+{
+  "ticker": "ARCC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 18.29,
+  "fair_value_range": {
+    "low": 22.33,
+    "high": 27.16
+  },
+  "midpoint": 24.74,
+  "upside_to_midpoint_pct": 35.29,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 43.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.07,
+      "high": 29.07
+    },
+    "pe_multiple": {
+      "low": 15.53,
+      "high": 22.45
+    },
+    "ddm": {
+      "low": 27.25,
+      "high": 33.31
+    },
+    "dcf": {
+      "low": 28.65,
+      "high": 38.76
+    },
+    "bollinger": {
+      "low": 17.486,
+      "high": 18.8162
+    },
+    "ma_band": {
+      "low": 17.84,
+      "high": 18.6
+    },
+    "52w_range": {
+      "low": 16.17,
+      "high": 19.19
+    }
+  },
+  "inputs_used": {
+    "eps": 1.944,
+    "bvps": 19.316,
+    "fcf_per_share": 2.34,
+    "dividend_per_share": 1.92,
+    "revenue_growth_pct": -2.4,
+    "latest_growth_pct": -2.4,
+    "revenue_cagr_pct": 13.34,
+    "current_pe": 9.4,
+    "sector_median_pe": 10.5
+  }
+}

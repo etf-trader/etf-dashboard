@@ -1,0 +1,50 @@
+{
+  "ticker": "MDLN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 42.1,
+  "fair_value_range": {
+    "low": 27.68,
+    "high": 38.11
+  },
+  "midpoint": 32.89,
+  "upside_to_midpoint_pct": -21.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 21.64,
+      "high": 21.64
+    },
+    "pe_multiple": {
+      "low": 24.12,
+      "high": 46.39
+    },
+    "dcf": {
+      "low": 23.7,
+      "high": 32.06
+    },
+    "bollinger": {
+      "low": 38.2095,
+      "high": 42.8615
+    },
+    "ma_band": {
+      "low": 35.67,
+      "high": 41.97
+    },
+    "52w_range": {
+      "low": 31.64,
+      "high": 49.99
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5505,
+    "bvps": 13.425,
+    "fcf_per_share": 1.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.85,
+    "latest_growth_pct": 10.4,
+    "revenue_cagr_pct": 9.85,
+    "current_pe": 27.2,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MAIR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 27.41,
+  "fair_value_range": {
+    "low": 20.92,
+    "high": 27.77
+  },
+  "midpoint": 24.34,
+  "upside_to_midpoint_pct": -11.19,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.17,
+      "high": 17.17
+    },
+    "pe_multiple": {
+      "low": 20.87,
+      "high": 30.16
+    },
+    "peg": {
+      "low": 20.27,
+      "high": 24.77
+    },
+    "bollinger": {
+      "low": 22.911,
+      "high": 27.777
+    },
+    "ma_band": {
+      "low": 23.73,
+      "high": 29.74
+    },
+    "52w_range": {
+      "low": 21.42,
+      "high": 43.86
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2993,
+    "bvps": 10.082,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.33,
+    "latest_growth_pct": 25.4,
+    "revenue_cagr_pct": 17.33,
+    "current_pe": 21.1,
+    "sector_median_pe": 18.9
+  }
+}

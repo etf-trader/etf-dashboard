@@ -1,0 +1,50 @@
+{
+  "ticker": "VSEC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 202.14,
+  "fair_value_range": {
+    "low": 146.37,
+    "high": 193.8
+  },
+  "midpoint": 170.08,
+  "upside_to_midpoint_pct": -15.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 133.49,
+      "high": 133.49
+    },
+    "pe_multiple": {
+      "low": 134.3,
+      "high": 222.54
+    },
+    "peg": {
+      "low": 138.74,
+      "high": 169.58
+    },
+    "bollinger": {
+      "low": 173.182,
+      "high": 207.031
+    },
+    "ma_band": {
+      "low": 168.3,
+      "high": 201.17
+    },
+    "52w_range": {
+      "low": 142.17,
+      "high": 243.33
+    }
+  },
+  "inputs_used": {
+    "eps": 8.36,
+    "bvps": 94.736,
+    "fcf_per_share": -8.83,
+    "dividend_per_share": 0.4,
+    "revenue_growth_pct": 18.44,
+    "latest_growth_pct": 91.2,
+    "revenue_cagr_pct": 18.44,
+    "current_pe": 24.2,
+    "sector_median_pe": 18.9
+  }
+}

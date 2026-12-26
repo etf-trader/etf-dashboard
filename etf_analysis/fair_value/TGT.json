@@ -1,0 +1,54 @@
+{
+  "ticker": "TGT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 157.95,
+  "fair_value_range": {
+    "low": 103.24,
+    "high": 133.15
+  },
+  "midpoint": 118.19,
+  "upside_to_midpoint_pct": -25.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 27.5 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 94.44,
+      "high": 94.44
+    },
+    "pe_multiple": {
+      "low": 127.9,
+      "high": 174.12
+    },
+    "ddm": {
+      "low": 65.01,
+      "high": 79.45
+    },
+    "dcf": {
+      "low": 67.31,
+      "high": 91.07
+    },
+    "bollinger": {
+      "low": 153.7977,
+      "high": 181.0793
+    },
+    "ma_band": {
+      "low": 136.29,
+      "high": 170.88
+    },
+    "52w_range": {
+      "low": 94.16,
+      "high": 178.7
+    }
+  },
+  "inputs_used": {
+    "eps": 9.7708,
+    "bvps": 40.569,
+    "fcf_per_share": 5.39,
+    "dividend_per_share": 4.58,
+    "revenue_growth_pct": -1.34,
+    "latest_growth_pct": 7.1,
+    "revenue_cagr_pct": -1.34,
+    "current_pe": 16.2,
+    "sector_median_pe": 15.4
+  }
+}

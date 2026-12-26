@@ -1,0 +1,54 @@
+{
+  "ticker": "FLS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 84.65,
+  "fair_value_range": {
+    "low": 52.96,
+    "high": 66.81
+  },
+  "midpoint": 59.88,
+  "upside_to_midpoint_pct": -29.26,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.68,
+      "high": 43.68
+    },
+    "pe_multiple": {
+      "low": 71.85,
+      "high": 96.55
+    },
+    "ddm": {
+      "low": 12.02,
+      "high": 14.69
+    },
+    "dcf": {
+      "low": 41.44,
+      "high": 56.06
+    },
+    "bollinger": {
+      "low": 77.0505,
+      "high": 88.718
+    },
+    "ma_band": {
+      "low": 69.79,
+      "high": 86.13
+    },
+    "52w_range": {
+      "low": 63.85,
+      "high": 90.99
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6443,
+    "bvps": 18.256,
+    "fcf_per_share": 2.93,
+    "dividend_per_share": 0.85,
+    "revenue_growth_pct": 5.4,
+    "latest_growth_pct": 5.4,
+    "revenue_cagr_pct": 9.37,
+    "current_pe": 18.2,
+    "sector_median_pe": 18.9
+  }
+}

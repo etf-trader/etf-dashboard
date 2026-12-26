@@ -1,0 +1,54 @@
+{
+  "ticker": "TT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 397.33,
+  "fair_value_range": {
+    "low": 266.4,
+    "high": 345.51
+  },
+  "midpoint": 305.96,
+  "upside_to_midpoint_pct": -23.0,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 128.75,
+      "high": 128.75
+    },
+    "pe_multiple": {
+      "low": 284.66,
+      "high": 436.6
+    },
+    "peg": {
+      "low": 160.43,
+      "high": 196.08
+    },
+    "dcf": {
+      "low": 243.13,
+      "high": 328.93
+    },
+    "bollinger": {
+      "low": 378.4766,
+      "high": 429.7353
+    },
+    "ma_band": {
+      "low": 385.83,
+      "high": 463.23
+    },
+    "52w_range": {
+      "low": 372.88,
+      "high": 501.06
+    }
+  },
+  "inputs_used": {
+    "eps": 17.719,
+    "bvps": 41.579,
+    "fcf_per_share": 15.83,
+    "dividend_per_share": 4.37,
+    "revenue_growth_pct": 10.06,
+    "latest_growth_pct": 17.7,
+    "revenue_cagr_pct": 10.06,
+    "current_pe": 22.4,
+    "sector_median_pe": 18.9
+  }
+}

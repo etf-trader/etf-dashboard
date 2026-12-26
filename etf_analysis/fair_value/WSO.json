@@ -1,0 +1,54 @@
+{
+  "ticker": "WSO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 281.39,
+  "fair_value_range": {
+    "low": 208.58,
+    "high": 273.36
+  },
+  "midpoint": 240.97,
+  "upside_to_midpoint_pct": -14.37,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 26.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 150.77,
+      "high": 150.77
+    },
+    "pe_multiple": {
+      "low": 207.28,
+      "high": 309.4
+    },
+    "ddm": {
+      "low": 187.7,
+      "high": 229.41
+    },
+    "dcf": {
+      "low": 160.3,
+      "high": 216.88
+    },
+    "bollinger": {
+      "low": 267.2955,
+      "high": 328.6446
+    },
+    "ma_band": {
+      "low": 287.01,
+      "high": 344.52
+    },
+    "52w_range": {
+      "low": 275.62,
+      "high": 447.98
+    }
+  },
+  "inputs_used": {
+    "eps": 12.9024,
+    "bvps": 78.298,
+    "fcf_per_share": 12.56,
+    "dividend_per_share": 13.23,
+    "revenue_growth_pct": -0.16,
+    "latest_growth_pct": 7.4,
+    "revenue_cagr_pct": -0.16,
+    "current_pe": 21.8,
+    "sector_median_pe": 18.9
+  }
+}

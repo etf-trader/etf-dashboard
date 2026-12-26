@@ -1,0 +1,54 @@
+{
+  "ticker": "LFST",
+  "generated": "2026-12-26 02:33",
+  "last_close": 14.85,
+  "fair_value_range": {
+    "low": 8.19,
+    "high": 12.44
+  },
+  "midpoint": 10.31,
+  "upside_to_midpoint_pct": -30.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 6.29,
+      "high": 6.29
+    },
+    "pe_multiple": {
+      "low": 6.96,
+      "high": 16.35
+    },
+    "peg": {
+      "low": 7.38,
+      "high": 9.02
+    },
+    "dcf": {
+      "low": 8.01,
+      "high": 10.83
+    },
+    "bollinger": {
+      "low": 13.4392,
+      "high": 15.5748
+    },
+    "ma_band": {
+      "low": 10.33,
+      "high": 14.98
+    },
+    "52w_range": {
+      "low": 6.24,
+      "high": 15.16
+    }
+  },
+  "inputs_used": {
+    "eps": 0.4476,
+    "bvps": 3.925,
+    "fcf_per_share": 0.45,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.33,
+    "latest_growth_pct": 25.3,
+    "revenue_cagr_pct": 18.33,
+    "current_pe": 33.2,
+    "sector_median_pe": 18.3
+  }
+}

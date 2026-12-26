@@ -1,0 +1,50 @@
+{
+  "ticker": "EAT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 219.72,
+  "fair_value_range": {
+    "low": 151.7,
+    "high": 197.5
+  },
+  "midpoint": 174.6,
+  "upside_to_midpoint_pct": -20.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 56.62,
+      "high": 56.62
+    },
+    "pe_multiple": {
+      "low": 186.56,
+      "high": 244.71
+    },
+    "dcf": {
+      "low": 147.48,
+      "high": 199.54
+    },
+    "bollinger": {
+      "low": 200.5679,
+      "high": 223.8311
+    },
+    "ma_band": {
+      "low": 179.31,
+      "high": 217.84
+    },
+    "52w_range": {
+      "low": 126.33,
+      "high": 253.94
+    }
+  },
+  "inputs_used": {
+    "eps": 14.9307,
+    "bvps": 9.544,
+    "fcf_per_share": 9.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.4,
+    "latest_growth_pct": 9.4,
+    "revenue_cagr_pct": 12.0,
+    "current_pe": 14.7,
+    "sector_median_pe": 14.9
+  }
+}

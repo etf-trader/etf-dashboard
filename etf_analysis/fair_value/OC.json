@@ -1,0 +1,54 @@
+{
+  "ticker": "OC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 130.77,
+  "fair_value_range": {
+    "low": 101.8,
+    "high": 133.11
+  },
+  "midpoint": 117.45,
+  "upside_to_midpoint_pct": -10.18,
+  "verdict": "fair",
+  "rsi_note": "RSI 59.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 87.68,
+      "high": 87.68
+    },
+    "pe_multiple": {
+      "low": 111.15,
+      "high": 173.16
+    },
+    "ddm": {
+      "low": 46.39,
+      "high": 56.7
+    },
+    "dcf": {
+      "low": 121.98,
+      "high": 165.04
+    },
+    "bollinger": {
+      "low": 117.7372,
+      "high": 136.2888
+    },
+    "ma_band": {
+      "low": 117.4,
+      "high": 132.37
+    },
+    "52w_range": {
+      "low": 98.72,
+      "high": 157.81
+    }
+  },
+  "inputs_used": {
+    "eps": 8.3291,
+    "bvps": 41.025,
+    "fcf_per_share": 10.95,
+    "dividend_per_share": 3.27,
+    "revenue_growth_pct": -7.3,
+    "latest_growth_pct": -7.3,
+    "revenue_cagr_pct": 1.15,
+    "current_pe": 15.7,
+    "sector_median_pe": 18.9
+  }
+}

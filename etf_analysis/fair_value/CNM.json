@@ -1,0 +1,50 @@
+{
+  "ticker": "CNM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 38.46,
+  "fair_value_range": {
+    "low": 32.94,
+    "high": 48.62
+  },
+  "midpoint": 40.78,
+  "upside_to_midpoint_pct": 6.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.78,
+      "high": 28.78
+    },
+    "pe_multiple": {
+      "low": 32.79,
+      "high": 69.13
+    },
+    "dcf": {
+      "low": 29.87,
+      "high": 40.41
+    },
+    "bollinger": {
+      "low": 34.9692,
+      "high": 44.3048
+    },
+    "ma_band": {
+      "low": 38.38,
+      "high": 47.82
+    },
+    "52w_range": {
+      "low": 37.26,
+      "high": 59.09
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3251,
+    "bvps": 11.073,
+    "fcf_per_share": 2.2,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.1,
+    "latest_growth_pct": 3.1,
+    "revenue_cagr_pct": 4.76,
+    "current_pe": 11.6,
+    "sector_median_pe": 18.9
+  }
+}

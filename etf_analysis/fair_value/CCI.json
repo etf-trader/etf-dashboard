@@ -1,0 +1,50 @@
+{
+  "ticker": "CCI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 91.89,
+  "fair_value_range": {
+    "low": 60.86,
+    "high": 76.95
+  },
+  "midpoint": 68.91,
+  "upside_to_midpoint_pct": -25.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 79.6 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 78.14,
+      "high": 102.09
+    },
+    "ddm": {
+      "low": 59.99,
+      "high": 73.33
+    },
+    "dcf": {
+      "low": 24.35,
+      "high": 32.95
+    },
+    "bollinger": {
+      "low": 80.0938,
+      "high": 92.2294
+    },
+    "ma_band": {
+      "low": 74.9,
+      "high": 90.7
+    },
+    "52w_range": {
+      "low": 65.3,
+      "high": 91.89
+    }
+  },
+  "inputs_used": {
+    "eps": 2.9463,
+    "bvps": -8.038,
+    "fcf_per_share": 2.31,
+    "dividend_per_share": 4.23,
+    "revenue_growth_pct": -15.17,
+    "latest_growth_pct": -7.2,
+    "revenue_cagr_pct": -15.17,
+    "current_pe": 31.2,
+    "sector_median_pe": 31.5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "ONB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 21.38,
+  "fair_value_range": {
+    "low": 23.25,
+    "high": 29.98
+  },
+  "midpoint": 26.62,
+  "upside_to_midpoint_pct": 24.49,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 36.62,
+      "high": 36.62
+    },
+    "pe_multiple": {
+      "low": 18.08,
+      "high": 32.33
+    },
+    "bollinger": {
+      "low": 19.6558,
+      "high": 24.2579
+    },
+    "ma_band": {
+      "low": 21.59,
+      "high": 25.34
+    },
+    "52w_range": {
+      "low": 20.38,
+      "high": 26.97
+    }
+  },
+  "inputs_used": {
+    "eps": 2.799,
+    "bvps": 21.299,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.58,
+    "revenue_growth_pct": -0.0,
+    "latest_growth_pct": -0.0,
+    "revenue_cagr_pct": null,
+    "current_pe": 7.6,
+    "sector_median_pe": 10.5
+  }
+}

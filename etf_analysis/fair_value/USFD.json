@@ -1,0 +1,50 @@
+{
+  "ticker": "USFD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 110.09,
+  "fair_value_range": {
+    "low": 73.1,
+    "high": 97.33
+  },
+  "midpoint": 85.22,
+  "upside_to_midpoint_pct": -22.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.04,
+      "high": 50.04
+    },
+    "pe_multiple": {
+      "low": 72.16,
+      "high": 121.28
+    },
+    "dcf": {
+      "low": 59.23,
+      "high": 80.13
+    },
+    "bollinger": {
+      "low": 107.8255,
+      "high": 115.1135
+    },
+    "ma_band": {
+      "low": 93.32,
+      "high": 113.63
+    },
+    "52w_range": {
+      "low": 74.64,
+      "high": 114.16
+    }
+  },
+  "inputs_used": {
+    "eps": 5.5129,
+    "bvps": 20.191,
+    "fcf_per_share": 4.45,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.1,
+    "latest_growth_pct": 2.1,
+    "revenue_cagr_pct": 5.0,
+    "current_pe": 20.0,
+    "sector_median_pe": 15.4
+  }
+}

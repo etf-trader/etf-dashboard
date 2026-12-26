@@ -1,0 +1,54 @@
+{
+  "ticker": "HBAN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 13.59,
+  "fair_value_range": {
+    "low": 17.56,
+    "high": 22.29
+  },
+  "midpoint": 19.92,
+  "upside_to_midpoint_pct": 46.61,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.91,
+      "high": 23.91
+    },
+    "pe_multiple": {
+      "low": 11.59,
+      "high": 20.19
+    },
+    "peg": {
+      "low": 39.33,
+      "high": 48.07
+    },
+    "ddm": {
+      "low": 8.87,
+      "high": 10.85
+    },
+    "bollinger": {
+      "low": 12.1209,
+      "high": 15.0769
+    },
+    "ma_band": {
+      "low": 13.41,
+      "high": 16.44
+    },
+    "52w_range": {
+      "low": 12.48,
+      "high": 18.5
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7478,
+    "bvps": 14.537,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.63,
+    "revenue_growth_pct": 32.2,
+    "latest_growth_pct": 32.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 7.8,
+    "sector_median_pe": 10.5
+  }
+}

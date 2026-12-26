@@ -1,0 +1,54 @@
+{
+  "ticker": "DT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 52.82,
+  "fair_value_range": {
+    "low": 32.81,
+    "high": 47.04
+  },
+  "midpoint": 39.93,
+  "upside_to_midpoint_pct": -24.41,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.58,
+      "high": 19.58
+    },
+    "pe_multiple": {
+      "low": 31.9,
+      "high": 58.03
+    },
+    "peg": {
+      "low": 33.59,
+      "high": 41.05
+    },
+    "dcf": {
+      "low": 30.99,
+      "high": 41.93
+    },
+    "bollinger": {
+      "low": 45.0862,
+      "high": 53.4828
+    },
+    "ma_band": {
+      "low": 41.02,
+      "high": 58.06
+    },
+    "52w_range": {
+      "low": 32.36,
+      "high": 65.25
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1446,
+    "bvps": 7.942,
+    "fcf_per_share": 1.78,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.4,
+    "latest_growth_pct": 17.4,
+    "revenue_cagr_pct": 20.33,
+    "current_pe": 24.6,
+    "sector_median_pe": 17.5
+  }
+}

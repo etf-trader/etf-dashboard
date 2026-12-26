@@ -1,0 +1,50 @@
+{
+  "ticker": "ARMK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 60.92,
+  "fair_value_range": {
+    "low": 42.03,
+    "high": 52.6
+  },
+  "midpoint": 47.31,
+  "upside_to_midpoint_pct": -22.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.27,
+      "high": 31.27
+    },
+    "pe_multiple": {
+      "low": 51.9,
+      "high": 68.25
+    },
+    "dcf": {
+      "low": 28.69,
+      "high": 38.81
+    },
+    "bollinger": {
+      "low": 56.9219,
+      "high": 61.6868
+    },
+    "ma_band": {
+      "low": 50.46,
+      "high": 60.01
+    },
+    "52w_range": {
+      "low": 36.23,
+      "high": 62.12
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2828,
+    "bvps": 13.234,
+    "fcf_per_share": 2.05,
+    "dividend_per_share": 0.55,
+    "revenue_growth_pct": 4.8,
+    "latest_growth_pct": 4.8,
+    "revenue_cagr_pct": 7.7,
+    "current_pe": 18.6,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "FSS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 124.64,
+  "fair_value_range": {
+    "low": 84.62,
+    "high": 104.93
+  },
+  "midpoint": 94.78,
+  "upside_to_midpoint_pct": -23.96,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 58.27,
+      "high": 58.27
+    },
+    "pe_multiple": {
+      "low": 93.68,
+      "high": 137.27
+    },
+    "peg": {
+      "low": 78.57,
+      "high": 96.03
+    },
+    "dcf": {
+      "low": 59.46,
+      "high": 80.44
+    },
+    "bollinger": {
+      "low": 111.4156,
+      "high": 125.2284
+    },
+    "ma_band": {
+      "low": 112.55,
+      "high": 120.23
+    },
+    "52w_range": {
+      "low": 104.37,
+      "high": 133.52
+    }
+  },
+  "inputs_used": {
+    "eps": 5.8315,
+    "bvps": 25.875,
+    "fcf_per_share": 3.55,
+    "dividend_per_share": 0.62,
+    "revenue_growth_pct": 14.97,
+    "latest_growth_pct": 18.1,
+    "revenue_cagr_pct": 14.97,
+    "current_pe": 21.4,
+    "sector_median_pe": 18.9
+  }
+}

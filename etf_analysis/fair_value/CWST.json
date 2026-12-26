@@ -1,0 +1,54 @@
+{
+  "ticker": "CWST",
+  "generated": "2026-12-26 02:33",
+  "last_close": 97.67,
+  "fair_value_range": {
+    "low": 44.33,
+    "high": 69.42
+  },
+  "midpoint": 56.88,
+  "upside_to_midpoint_pct": -41.77,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.93,
+      "high": 28.93
+    },
+    "pe_multiple": {
+      "low": 24.08,
+      "high": 107.49
+    },
+    "peg": {
+      "low": 20.5,
+      "high": 25.06
+    },
+    "dcf": {
+      "low": 28.93,
+      "high": 39.15
+    },
+    "bollinger": {
+      "low": 94.0443,
+      "high": 100.5567
+    },
+    "ma_band": {
+      "low": 86.95,
+      "high": 101.8
+    },
+    "52w_range": {
+      "low": 74.97,
+      "high": 107.34
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4988,
+    "bvps": 24.811,
+    "fcf_per_share": 1.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.2,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 19.18,
+    "current_pe": 65.2,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "SUPN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 33.99,
+  "fair_value_range": {
+    "low": 23.42,
+    "high": 41.37
+  },
+  "midpoint": 32.4,
+  "upside_to_midpoint_pct": -4.68,
+  "verdict": "fair",
+  "rsi_note": "RSI 62.6 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 28.89,
+      "high": 75.19
+    },
+    "dcf": {
+      "low": 14.66,
+      "high": 19.84
+    },
+    "bollinger": {
+      "low": 27.7396,
+      "high": 34.0654
+    },
+    "ma_band": {
+      "low": 25.89,
+      "high": 31.76
+    },
+    "52w_range": {
+      "low": 22.33,
+      "high": 33.99
+    }
+  },
+  "inputs_used": {
+    "eps": 3.7353,
+    "bvps": -0.508,
+    "fcf_per_share": 1.09,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.52,
+    "latest_growth_pct": 13.4,
+    "revenue_cagr_pct": 2.52,
+    "current_pe": 9.1,
+    "sector_median_pe": 18.3
+  }
+}

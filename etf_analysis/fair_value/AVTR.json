@@ -1,0 +1,50 @@
+{
+  "ticker": "AVTR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 14.1,
+  "fair_value_range": {
+    "low": 10.9,
+    "high": 14.54
+  },
+  "midpoint": 12.72,
+  "upside_to_midpoint_pct": -9.78,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.05,
+      "high": 13.05
+    },
+    "pe_multiple": {
+      "low": 12.02,
+      "high": 17.68
+    },
+    "dcf": {
+      "low": 7.66,
+      "high": 10.36
+    },
+    "bollinger": {
+      "low": 12.7935,
+      "high": 15.3545
+    },
+    "ma_band": {
+      "low": 12.33,
+      "high": 15.67
+    },
+    "52w_range": {
+      "low": 7.41,
+      "high": 17.29
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8784,
+    "bvps": 8.611,
+    "fcf_per_share": 0.65,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.46,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": -4.46,
+    "current_pe": 16.1,
+    "sector_median_pe": 18.3
+  }
+}

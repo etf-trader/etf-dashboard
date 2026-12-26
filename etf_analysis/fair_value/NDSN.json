@@ -1,0 +1,50 @@
+{
+  "ticker": "NDSN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 326.45,
+  "fair_value_range": {
+    "low": 218.98,
+    "high": 279.01
+  },
+  "midpoint": 248.99,
+  "upside_to_midpoint_pct": -23.73,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 139.2,
+      "high": 139.2
+    },
+    "pe_multiple": {
+      "low": 231.98,
+      "high": 358.98
+    },
+    "dcf": {
+      "low": 156.33,
+      "high": 211.51
+    },
+    "bollinger": {
+      "low": 315.2853,
+      "high": 337.9087
+    },
+    "ma_band": {
+      "low": 296.5,
+      "high": 329.56
+    },
+    "52w_range": {
+      "low": 237.61,
+      "high": 337.61
+    }
+  },
+  "inputs_used": {
+    "eps": 14.44,
+    "bvps": 59.64,
+    "fcf_per_share": 11.07,
+    "dividend_per_share": 3.59,
+    "revenue_growth_pct": 5.38,
+    "latest_growth_pct": 12.8,
+    "revenue_cagr_pct": 5.38,
+    "current_pe": 22.6,
+    "sector_median_pe": 18.9
+  }
+}

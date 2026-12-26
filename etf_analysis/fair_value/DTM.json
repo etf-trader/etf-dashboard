@@ -1,0 +1,54 @@
+{
+  "ticker": "DTM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 127.8,
+  "fair_value_range": {
+    "low": 69.23,
+    "high": 99.25
+  },
+  "midpoint": 84.24,
+  "upside_to_midpoint_pct": -34.08,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 72.97,
+      "high": 72.97
+    },
+    "pe_multiple": {
+      "low": 46.02,
+      "high": 140.62
+    },
+    "ddm": {
+      "low": 50.79,
+      "high": 62.07
+    },
+    "dcf": {
+      "low": 37.54,
+      "high": 50.78
+    },
+    "bollinger": {
+      "low": 111.727,
+      "high": 127.8799
+    },
+    "ma_band": {
+      "low": 116.11,
+      "high": 128.67
+    },
+    "52w_range": {
+      "low": 110.06,
+      "high": 148.55
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0133,
+    "bvps": 47.199,
+    "fcf_per_share": 2.58,
+    "dividend_per_share": 3.58,
+    "revenue_growth_pct": 7.0,
+    "latest_growth_pct": 7.0,
+    "revenue_cagr_pct": 10.55,
+    "current_pe": 25.5,
+    "sector_median_pe": 10.8
+  }
+}

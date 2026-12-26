@@ -1,0 +1,54 @@
+{
+  "ticker": "WM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 241.52,
+  "fair_value_range": {
+    "low": 132.42,
+    "high": 175.35
+  },
+  "midpoint": 153.89,
+  "upside_to_midpoint_pct": -36.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.66,
+      "high": 70.66
+    },
+    "pe_multiple": {
+      "low": 143.69,
+      "high": 265.65
+    },
+    "ddm": {
+      "low": 54.85,
+      "high": 67.03
+    },
+    "dcf": {
+      "low": 89.55,
+      "high": 121.15
+    },
+    "bollinger": {
+      "low": 233.3032,
+      "high": 247.6895
+    },
+    "ma_band": {
+      "low": 214.2,
+      "high": 248.08
+    },
+    "52w_range": {
+      "low": 201.11,
+      "high": 246.32
+    }
+  },
+  "inputs_used": {
+    "eps": 8.9443,
+    "bvps": 24.809,
+    "fcf_per_share": 6.23,
+    "dividend_per_share": 3.86,
+    "revenue_growth_pct": 6.3,
+    "latest_growth_pct": 6.3,
+    "revenue_cagr_pct": 8.56,
+    "current_pe": 27.0,
+    "sector_median_pe": 18.9
+  }
+}

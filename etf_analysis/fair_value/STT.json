@@ -1,0 +1,46 @@
+{
+  "ticker": "STT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 158.82,
+  "fair_value_range": {
+    "low": 148.32,
+    "high": 176.79
+  },
+  "midpoint": 162.56,
+  "upside_to_midpoint_pct": 2.35,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 177.33,
+      "high": 177.33
+    },
+    "pe_multiple": {
+      "low": 135.4,
+      "high": 178.62
+    },
+    "bollinger": {
+      "low": 148.4139,
+      "high": 168.8331
+    },
+    "ma_band": {
+      "low": 153.69,
+      "high": 170.87
+    },
+    "52w_range": {
+      "low": 118.2,
+      "high": 193.24
+    }
+  },
+  "inputs_used": {
+    "eps": 15.465,
+    "bvps": 90.368,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.65,
+    "revenue_growth_pct": 4.7,
+    "latest_growth_pct": 13.3,
+    "revenue_cagr_pct": 4.7,
+    "current_pe": 10.3,
+    "sector_median_pe": 10.5
+  }
+}

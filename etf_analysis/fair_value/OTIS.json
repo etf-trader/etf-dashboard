@@ -1,0 +1,50 @@
+{
+  "ticker": "OTIS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 71.34,
+  "fair_value_range": {
+    "low": 53.96,
+    "high": 72.56
+  },
+  "midpoint": 63.26,
+  "upside_to_midpoint_pct": -11.32,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.6 — 단기 과매도권",
+  "methods": {
+    "pe_multiple": {
+      "low": 60.8,
+      "high": 92.37
+    },
+    "ddm": {
+      "low": 25.31,
+      "high": 30.93
+    },
+    "dcf": {
+      "low": 48.14,
+      "high": 65.12
+    },
+    "bollinger": {
+      "low": 64.9311,
+      "high": 81.8739
+    },
+    "ma_band": {
+      "low": 68.55,
+      "high": 79.43
+    },
+    "52w_range": {
+      "low": 63.68,
+      "high": 91.97
+    }
+  },
+  "inputs_used": {
+    "eps": 4.4431,
+    "bvps": -14.263,
+    "fcf_per_share": 3.64,
+    "dividend_per_share": 1.78,
+    "revenue_growth_pct": 1.79,
+    "latest_growth_pct": 6.1,
+    "revenue_cagr_pct": 1.79,
+    "current_pe": 16.1,
+    "sector_median_pe": 18.9
+  }
+}

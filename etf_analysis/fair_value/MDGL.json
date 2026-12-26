@@ -1,0 +1,50 @@
+{
+  "ticker": "MDGL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 456.09,
+  "fair_value_range": {
+    "low": 238.37,
+    "high": 383.23
+  },
+  "midpoint": 310.8,
+  "upside_to_midpoint_pct": -31.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.63,
+      "high": 70.63
+    },
+    "pe_multiple": {
+      "low": 127.76,
+      "high": 501.42
+    },
+    "peg": {
+      "low": 184.8,
+      "high": 225.86
+    },
+    "bollinger": {
+      "low": 425.6768,
+      "high": 478.1832
+    },
+    "ma_band": {
+      "low": 424.14,
+      "high": 501.59
+    },
+    "52w_range": {
+      "low": 379.1,
+      "high": 598.91
+    }
+  },
+  "inputs_used": {
+    "eps": 8.2133,
+    "bvps": 26.998,
+    "fcf_per_share": -4.84,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 50.1,
+    "latest_growth_pct": 50.1,
+    "revenue_cagr_pct": null,
+    "current_pe": 55.5,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "VNOM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 39.73,
+  "fair_value_range": {
+    "low": 44.38,
+    "high": 57.69
+  },
+  "midpoint": 51.03,
+  "upside_to_midpoint_pct": 28.45,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 32.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.65,
+      "high": 39.65
+    },
+    "pe_multiple": {
+      "low": 24.17,
+      "high": 43.73
+    },
+    "peg": {
+      "low": 59.24,
+      "high": 72.4
+    },
+    "ddm": {
+      "low": 28.2,
+      "high": 34.46
+    },
+    "dcf": {
+      "low": 79.5,
+      "high": 107.56
+    },
+    "bollinger": {
+      "low": 36.7303,
+      "high": 44.3127
+    },
+    "ma_band": {
+      "low": 38.59,
+      "high": 44.16
+    },
+    "52w_range": {
+      "low": 33.97,
+      "high": 48.84
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6329,
+    "bvps": 26.538,
+    "fcf_per_share": 4.01,
+    "dividend_per_share": 1.99,
+    "revenue_growth_pct": 49.8,
+    "latest_growth_pct": 49.8,
+    "revenue_cagr_pct": null,
+    "current_pe": 15.1,
+    "sector_median_pe": 10.8
+  }
+}

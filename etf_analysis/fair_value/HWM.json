@@ -1,0 +1,54 @@
+{
+  "ticker": "HWM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 249.84,
+  "fair_value_range": {
+    "low": 114.62,
+    "high": 171.42
+  },
+  "midpoint": 143.02,
+  "upside_to_midpoint_pct": -42.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.6,
+      "high": 46.6
+    },
+    "pe_multiple": {
+      "low": 107.03,
+      "high": 274.81
+    },
+    "peg": {
+      "low": 80.16,
+      "high": 97.98
+    },
+    "dcf": {
+      "low": 52.84,
+      "high": 71.5
+    },
+    "bollinger": {
+      "low": 215.4217,
+      "high": 252.0343
+    },
+    "ma_band": {
+      "low": 214.98,
+      "high": 247.52
+    },
+    "52w_range": {
+      "low": 185.78,
+      "high": 292.45
+    }
+  },
+  "inputs_used": {
+    "eps": 6.662,
+    "bvps": 14.49,
+    "fcf_per_share": 3.25,
+    "dividend_per_share": 0.5,
+    "revenue_growth_pct": 13.37,
+    "latest_growth_pct": 29.4,
+    "revenue_cagr_pct": 13.37,
+    "current_pe": 37.5,
+    "sector_median_pe": 18.9
+  }
+}

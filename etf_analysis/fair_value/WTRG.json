@@ -1,0 +1,50 @@
+{
+  "ticker": "WTRG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 46.74,
+  "fair_value_range": {
+    "low": 34.66,
+    "high": 42.86
+  },
+  "midpoint": 38.76,
+  "upside_to_midpoint_pct": -17.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 36.41,
+      "high": 36.41
+    },
+    "pe_multiple": {
+      "low": 35.22,
+      "high": 51.3
+    },
+    "ddm": {
+      "low": 20.57,
+      "high": 25.14
+    },
+    "bollinger": {
+      "low": 45.4587,
+      "high": 48.2193
+    },
+    "ma_band": {
+      "low": 38.1,
+      "high": 48.05
+    },
+    "52w_range": {
+      "low": 35.63,
+      "high": 48.03
+    }
+  },
+  "inputs_used": {
+    "eps": 2.3675,
+    "bvps": 24.89,
+    "fcf_per_share": -2.48,
+    "dividend_per_share": 1.45,
+    "revenue_growth_pct": 2.65,
+    "latest_growth_pct": 6.6,
+    "revenue_cagr_pct": 2.65,
+    "current_pe": 19.7,
+    "sector_median_pe": 17.5
+  }
+}

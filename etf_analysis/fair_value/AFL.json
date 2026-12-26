@@ -1,0 +1,50 @@
+{
+  "ticker": "AFL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 116.3,
+  "fair_value_range": {
+    "low": 91.33,
+    "high": 119.08
+  },
+  "midpoint": 105.2,
+  "upside_to_midpoint_pct": -9.54,
+  "verdict": "fair",
+  "rsi_note": "RSI 30.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.47,
+      "high": 101.47
+    },
+    "pe_multiple": {
+      "low": 69.13,
+      "high": 127.81
+    },
+    "dcf": {
+      "low": 81.05,
+      "high": 109.65
+    },
+    "bollinger": {
+      "low": 107.9457,
+      "high": 130.6033
+    },
+    "ma_band": {
+      "low": 111.62,
+      "high": 125.06
+    },
+    "52w_range": {
+      "low": 104.62,
+      "high": 128.28
+    }
+  },
+  "inputs_used": {
+    "eps": 7.746,
+    "bvps": 59.08,
+    "fcf_per_share": 7.67,
+    "dividend_per_share": 2.56,
+    "revenue_growth_pct": -31.0,
+    "latest_growth_pct": -31.0,
+    "revenue_cagr_pct": -3.57,
+    "current_pe": 15.0,
+    "sector_median_pe": 10.5
+  }
+}

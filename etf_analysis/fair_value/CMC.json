@@ -1,0 +1,50 @@
+{
+  "ticker": "CMC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 59.9,
+  "fair_value_range": {
+    "low": 46.92,
+    "high": 73.88
+  },
+  "midpoint": 60.4,
+  "upside_to_midpoint_pct": 0.84,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 79.57,
+      "high": 79.57
+    },
+    "pe_multiple": {
+      "low": 51.12,
+      "high": 137.41
+    },
+    "dcf": {
+      "low": 9.6,
+      "high": 12.98
+    },
+    "bollinger": {
+      "low": 52.9515,
+      "high": 63.0025
+    },
+    "ma_band": {
+      "low": 56.5,
+      "high": 67.58
+    },
+    "52w_range": {
+      "low": 53.41,
+      "high": 82.41
+    }
+  },
+  "inputs_used": {
+    "eps": 6.6092,
+    "bvps": 42.577,
+    "fcf_per_share": 0.72,
+    "dividend_per_share": 0.78,
+    "revenue_growth_pct": 2.2,
+    "latest_growth_pct": 25.7,
+    "revenue_cagr_pct": 2.2,
+    "current_pe": 9.1,
+    "sector_median_pe": 18.9
+  }
+}

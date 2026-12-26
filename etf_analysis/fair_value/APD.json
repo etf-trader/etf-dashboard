@@ -1,0 +1,50 @@
+{
+  "ticker": "APD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 296.16,
+  "fair_value_range": {
+    "low": 199.91,
+    "high": 257.82
+  },
+  "midpoint": 228.87,
+  "upside_to_midpoint_pct": -22.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.1 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 149.66,
+      "high": 149.66
+    },
+    "pe_multiple": {
+      "low": 197.92,
+      "high": 326.14
+    },
+    "ddm": {
+      "low": 100.88,
+      "high": 123.3
+    },
+    "bollinger": {
+      "low": 274.8291,
+      "high": 330.2119
+    },
+    "ma_band": {
+      "low": 279.4,
+      "high": 314.42
+    },
+    "52w_range": {
+      "low": 240.62,
+      "high": 323.63
+    }
+  },
+  "inputs_used": {
+    "eps": 15.523,
+    "bvps": 64.129,
+    "fcf_per_share": -1.29,
+    "dividend_per_share": 7.11,
+    "revenue_growth_pct": -1.77,
+    "latest_growth_pct": 12.3,
+    "revenue_cagr_pct": -1.77,
+    "current_pe": 19.1,
+    "sector_median_pe": 15.0
+  }
+}

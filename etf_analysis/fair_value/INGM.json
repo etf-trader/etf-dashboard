@@ -1,0 +1,50 @@
+{
+  "ticker": "INGM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 27.04,
+  "fair_value_range": {
+    "low": 29.26,
+    "high": 46.65
+  },
+  "midpoint": 37.95,
+  "upside_to_midpoint_pct": 40.35,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 49.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 40.9,
+      "high": 40.9
+    },
+    "pe_multiple": {
+      "low": 22.94,
+      "high": 75.28
+    },
+    "dcf": {
+      "low": 35.39,
+      "high": 47.89
+    },
+    "bollinger": {
+      "low": 24.9731,
+      "high": 28.4779
+    },
+    "ma_band": {
+      "low": 25.52,
+      "high": 27.91
+    },
+    "52w_range": {
+      "low": 19.97,
+      "high": 31.43
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9108,
+    "bvps": 19.01,
+    "fcf_per_share": 2.71,
+    "dividend_per_share": 0.35,
+    "revenue_growth_pct": 1.12,
+    "latest_growth_pct": 20.8,
+    "revenue_cagr_pct": 1.12,
+    "current_pe": 6.9,
+    "sector_median_pe": 17.5
+  }
+}

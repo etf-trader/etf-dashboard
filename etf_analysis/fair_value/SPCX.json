@@ -1,0 +1,50 @@
+{
+  "ticker": "SPCX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 155.15,
+  "fair_value_range": {
+    "low": 81.06,
+    "high": 132.51
+  },
+  "midpoint": 106.78,
+  "upside_to_midpoint_pct": -31.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 77.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 31.22,
+      "high": 31.22
+    },
+    "pe_multiple": {
+      "low": 53.47,
+      "high": 170.62
+    },
+    "peg": {
+      "low": 74.89,
+      "high": 91.53
+    },
+    "bollinger": {
+      "low": 126.6958,
+      "high": 159.9962
+    },
+    "ma_band": {
+      "low": 132.88,
+      "high": 158.94
+    },
+    "52w_range": {
+      "low": 108.27,
+      "high": 211.39
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3286,
+    "bvps": 13.018,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 34.08,
+    "latest_growth_pct": 161.4,
+    "revenue_cagr_pct": 34.08,
+    "current_pe": 46.6,
+    "sector_median_pe": 18.9
+  }
+}

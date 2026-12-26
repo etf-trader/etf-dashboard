@@ -1,0 +1,50 @@
+{
+  "ticker": "CRS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 329.29,
+  "fair_value_range": {
+    "low": 193.57,
+    "high": 284.83
+  },
+  "midpoint": 239.2,
+  "upside_to_midpoint_pct": -27.36,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 125.87,
+      "high": 125.87
+    },
+    "pe_multiple": {
+      "low": 256.69,
+      "high": 362.07
+    },
+    "dcf": {
+      "low": 62.15,
+      "high": 84.09
+    },
+    "bollinger": {
+      "low": 272.0683,
+      "high": 339.8977
+    },
+    "ma_band": {
+      "low": 278.54,
+      "high": 423.59
+    },
+    "52w_range": {
+      "low": 254.0,
+      "high": 618.66
+    }
+  },
+  "inputs_used": {
+    "eps": 15.9784,
+    "bvps": 44.069,
+    "fcf_per_share": 4.27,
+    "dividend_per_share": 0.66,
+    "revenue_growth_pct": 7.0,
+    "latest_growth_pct": 8.8,
+    "revenue_cagr_pct": 7.0,
+    "current_pe": 20.6,
+    "sector_median_pe": 18.9
+  }
+}

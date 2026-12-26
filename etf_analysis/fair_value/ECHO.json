@@ -1,0 +1,46 @@
+{
+  "ticker": "ECHO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 102.89,
+  "fair_value_range": {
+    "low": 100.95,
+    "high": 164.74
+  },
+  "midpoint": 132.84,
+  "upside_to_midpoint_pct": 29.11,
+  "verdict": "fair",
+  "rsi_note": "RSI 78.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 150.0,
+      "high": 150.0
+    },
+    "pe_multiple": {
+      "low": 87.53,
+      "high": 252.99
+    },
+    "bollinger": {
+      "low": 87.4181,
+      "high": 104.4959
+    },
+    "ma_band": {
+      "low": 90.01,
+      "high": 100.76
+    },
+    "52w_range": {
+      "low": 83.89,
+      "high": 141.8
+    }
+  },
+  "inputs_used": {
+    "eps": 17.1633,
+    "bvps": 58.262,
+    "fcf_per_share": -14.28,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -68.8,
+    "latest_growth_pct": -68.8,
+    "revenue_cagr_pct": -6.97,
+    "current_pe": 6.0,
+    "sector_median_pe": 13.4
+  }
+}

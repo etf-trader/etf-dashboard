@@ -1,0 +1,46 @@
+{
+  "ticker": "MTCH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 43.28,
+  "fair_value_range": {
+    "low": 40.79,
+    "high": 55.78
+  },
+  "midpoint": 48.28,
+  "upside_to_midpoint_pct": 11.56,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.9 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 36.79,
+      "high": 59.07
+    },
+    "dcf": {
+      "low": 51.25,
+      "high": 69.34
+    },
+    "bollinger": {
+      "low": 41.0774,
+      "high": 43.6316
+    },
+    "ma_band": {
+      "low": 37.08,
+      "high": 43.61
+    },
+    "52w_range": {
+      "low": 28.43,
+      "high": 46.53
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0073,
+    "bvps": -0.61,
+    "fcf_per_share": 4.2,
+    "dividend_per_share": 0.82,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": 3.03,
+    "current_pe": 10.8,
+    "sector_median_pe": 13.4
+  }
+}

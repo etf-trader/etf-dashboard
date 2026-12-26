@@ -1,0 +1,42 @@
+{
+  "ticker": "MSGK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 338.85,
+  "fair_value_range": {
+    "low": 159.2,
+    "high": 199.36
+  },
+  "midpoint": 179.28,
+  "upside_to_midpoint_pct": -47.09,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.3 — 중립",
+  "methods": {
+    "dcf": {
+      "low": 0.77,
+      "high": 1.05
+    },
+    "bollinger": {
+      "low": 311.5656,
+      "high": 339.5934
+    },
+    "ma_band": {
+      "low": 274.53,
+      "high": 328.9
+    },
+    "52w_range": {
+      "low": 190.54,
+      "high": 338.85
+    }
+  },
+  "inputs_used": {
+    "eps": -0.22,
+    "bvps": -12.746,
+    "fcf_per_share": 0.05,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.14,
+    "latest_growth_pct": 15.3,
+    "revenue_cagr_pct": 9.14,
+    "current_pe": -1540.2,
+    "sector_median_pe": 13.4
+  }
+}

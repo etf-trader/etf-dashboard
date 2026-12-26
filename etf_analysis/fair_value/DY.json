@@ -1,0 +1,54 @@
+{
+  "ticker": "DY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 179.63,
+  "fair_value_range": {
+    "low": 156.82,
+    "high": 274.92
+  },
+  "midpoint": 215.87,
+  "upside_to_midpoint_pct": 20.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 177.42,
+      "high": 177.42
+    },
+    "pe_multiple": {
+      "low": 152.68,
+      "high": 419.59
+    },
+    "peg": {
+      "low": 242.49,
+      "high": 296.37
+    },
+    "dcf": {
+      "low": 69.7,
+      "high": 94.3
+    },
+    "bollinger": {
+      "low": 165.1023,
+      "high": 194.7607
+    },
+    "ma_band": {
+      "low": 175.13,
+      "high": 330.84
+    },
+    "52w_range": {
+      "low": 169.9,
+      "high": 535.2
+    }
+  },
+  "inputs_used": {
+    "eps": 20.1821,
+    "bvps": 69.32,
+    "fcf_per_share": 4.28,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.35,
+    "latest_growth_pct": 41.6,
+    "revenue_cagr_pct": 13.35,
+    "current_pe": 8.9,
+    "sector_median_pe": 18.9
+  }
+}

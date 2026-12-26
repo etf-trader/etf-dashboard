@@ -1,0 +1,54 @@
+{
+  "ticker": "SPXC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 158.04,
+  "fair_value_range": {
+    "low": 115.83,
+    "high": 155.48
+  },
+  "midpoint": 135.65,
+  "upside_to_midpoint_pct": -14.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 103.97,
+      "high": 103.97
+    },
+    "pe_multiple": {
+      "low": 134.7,
+      "high": 204.63
+    },
+    "peg": {
+      "low": 139.43,
+      "high": 170.41
+    },
+    "dcf": {
+      "low": 53.98,
+      "high": 73.04
+    },
+    "bollinger": {
+      "low": 136.0638,
+      "high": 160.9332
+    },
+    "ma_band": {
+      "low": 144.14,
+      "high": 192.69
+    },
+    "52w_range": {
+      "low": 136.29,
+      "high": 246.41
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8426,
+    "bvps": 48.81,
+    "fcf_per_share": 3.18,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.74,
+    "latest_growth_pct": 20.5,
+    "revenue_cagr_pct": 15.74,
+    "current_pe": 16.1,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "CRDO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 94.15,
+  "fair_value_range": {
+    "low": 87.98,
+    "high": 156.55
+  },
+  "midpoint": 122.26,
+  "upside_to_midpoint_pct": 29.86,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 59.22,
+      "high": 59.22
+    },
+    "pe_multiple": {
+      "low": 79.76,
+      "high": 190.14
+    },
+    "peg": {
+      "low": 222.25,
+      "high": 271.63
+    },
+    "dcf": {
+      "low": 35.77,
+      "high": 48.39
+    },
+    "bollinger": {
+      "low": 76.833,
+      "high": 122.423
+    },
+    "ma_band": {
+      "low": 83.05,
+      "high": 201.55
+    },
+    "52w_range": {
+      "low": 83.7,
+      "high": 302.52
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8775,
+    "bvps": 15.778,
+    "fcf_per_share": 1.81,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 93.53,
+    "latest_growth_pct": 101.5,
+    "revenue_cagr_pct": 93.53,
+    "current_pe": 9.5,
+    "sector_median_pe": 17.5
+  }
+}

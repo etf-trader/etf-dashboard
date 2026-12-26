@@ -1,0 +1,50 @@
+{
+  "ticker": "CGNX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 48.78,
+  "fair_value_range": {
+    "low": 29.96,
+    "high": 43.15
+  },
+  "midpoint": 36.56,
+  "upside_to_midpoint_pct": -25.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.48,
+      "high": 21.48
+    },
+    "pe_multiple": {
+      "low": 29.82,
+      "high": 53.59
+    },
+    "dcf": {
+      "low": 16.23,
+      "high": 21.95
+    },
+    "bollinger": {
+      "low": 45.2607,
+      "high": 52.4233
+    },
+    "ma_band": {
+      "low": 45.66,
+      "high": 59.93
+    },
+    "52w_range": {
+      "low": 35.76,
+      "high": 72.19
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0049,
+    "bvps": 10.224,
+    "fcf_per_share": 1.28,
+    "dividend_per_share": 0.34,
+    "revenue_growth_pct": -0.39,
+    "latest_growth_pct": 13.2,
+    "revenue_cagr_pct": -0.39,
+    "current_pe": 24.3,
+    "sector_median_pe": 17.5
+  }
+}

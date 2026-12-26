@@ -1,0 +1,54 @@
+{
+  "ticker": "FBIN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 45.61,
+  "fair_value_range": {
+    "low": 36.08,
+    "high": 47.02
+  },
+  "midpoint": 41.55,
+  "upside_to_midpoint_pct": -8.9,
+  "verdict": "fair",
+  "rsi_note": "RSI 32.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 33.97,
+      "high": 33.97
+    },
+    "pe_multiple": {
+      "low": 38.8,
+      "high": 55.17
+    },
+    "ddm": {
+      "low": 14.89,
+      "high": 18.19
+    },
+    "dcf": {
+      "low": 42.81,
+      "high": 57.91
+    },
+    "bollinger": {
+      "low": 43.412,
+      "high": 50.833
+    },
+    "ma_band": {
+      "low": 41.7,
+      "high": 49.71
+    },
+    "52w_range": {
+      "low": 32.78,
+      "high": 62.95
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6536,
+    "bvps": 19.328,
+    "fcf_per_share": 3.55,
+    "dividend_per_share": 1.05,
+    "revenue_growth_pct": -3.1,
+    "latest_growth_pct": -3.1,
+    "revenue_cagr_pct": -1.87,
+    "current_pe": 17.2,
+    "sector_median_pe": 18.9
+  }
+}

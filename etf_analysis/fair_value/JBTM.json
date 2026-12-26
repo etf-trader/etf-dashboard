@@ -1,0 +1,50 @@
+{
+  "ticker": "JBTM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 131.49,
+  "fair_value_range": {
+    "low": 107.23,
+    "high": 143.52
+  },
+  "midpoint": 125.38,
+  "upside_to_midpoint_pct": -4.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 133.98,
+      "high": 133.98
+    },
+    "pe_multiple": {
+      "low": 111.41,
+      "high": 194.64
+    },
+    "dcf": {
+      "low": 75.96,
+      "high": 102.78
+    },
+    "bollinger": {
+      "low": 120.3397,
+      "high": 131.2243
+    },
+    "ma_band": {
+      "low": 113.5,
+      "high": 133.86
+    },
+    "52w_range": {
+      "low": 104.16,
+      "high": 168.03
+    }
+  },
+  "inputs_used": {
+    "eps": 9.3624,
+    "bvps": 85.215,
+    "fcf_per_share": 6.01,
+    "dividend_per_share": 0.39,
+    "revenue_growth_pct": -0.7,
+    "latest_growth_pct": -0.7,
+    "revenue_cagr_pct": 33.67,
+    "current_pe": 14.0,
+    "sector_median_pe": 18.9
+  }
+}

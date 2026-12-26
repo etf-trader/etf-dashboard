@@ -1,0 +1,50 @@
+{
+  "ticker": "BBUC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 29.12,
+  "fair_value_range": {
+    "low": 31.0,
+    "high": 40.91
+  },
+  "midpoint": 35.95,
+  "upside_to_midpoint_pct": 23.47,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.39,
+      "high": 35.39
+    },
+    "pe_multiple": {
+      "low": 24.69,
+      "high": 42.83
+    },
+    "dcf": {
+      "low": 41.0,
+      "high": 55.48
+    },
+    "bollinger": {
+      "low": 26.8615,
+      "high": 30.4122
+    },
+    "ma_band": {
+      "low": 26.98,
+      "high": 30.81
+    },
+    "52w_range": {
+      "low": 25.02,
+      "high": 37.32
+    }
+  },
+  "inputs_used": {
+    "eps": 2.06,
+    "bvps": 27.023,
+    "fcf_per_share": 3.88,
+    "dividend_per_share": 0.26,
+    "revenue_growth_pct": -21.79,
+    "latest_growth_pct": 1.1,
+    "revenue_cagr_pct": -21.79,
+    "current_pe": 14.1,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SWKS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 78.44,
+  "fair_value_range": {
+    "low": 56.73,
+    "high": 83.8
+  },
+  "midpoint": 70.26,
+  "upside_to_midpoint_pct": -10.42,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 80.81,
+      "high": 80.81
+    },
+    "pe_multiple": {
+      "low": 66.92,
+      "high": 145.73
+    },
+    "dcf": {
+      "low": 14.94,
+      "high": 20.22
+    },
+    "bollinger": {
+      "low": 73.3947,
+      "high": 85.6153
+    },
+    "ma_band": {
+      "low": 70.72,
+      "high": 84.15
+    },
+    "52w_range": {
+      "low": 52.05,
+      "high": 91.45
+    }
+  },
+  "inputs_used": {
+    "eps": 7.5702,
+    "bvps": 38.335,
+    "fcf_per_share": 1.31,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -6.03,
+    "latest_growth_pct": -5.0,
+    "revenue_cagr_pct": -6.03,
+    "current_pe": 10.4,
+    "sector_median_pe": 17.5
+  }
+}

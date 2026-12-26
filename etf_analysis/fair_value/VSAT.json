@@ -1,0 +1,42 @@
+{
+  "ticker": "VSAT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 60.96,
+  "fair_value_range": {
+    "low": 39.78,
+    "high": 57.88
+  },
+  "midpoint": 48.83,
+  "upside_to_midpoint_pct": -19.9,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 23.1 — 단기 과매도권",
+  "methods": {
+    "dcf": {
+      "low": 20.78,
+      "high": 28.12
+    },
+    "bollinger": {
+      "low": 57.7716,
+      "high": 77.3734
+    },
+    "ma_band": {
+      "low": 58.34,
+      "high": 72.92
+    },
+    "52w_range": {
+      "low": 34.46,
+      "high": 89.81
+    }
+  },
+  "inputs_used": {
+    "eps": -0.12,
+    "bvps": 32.379,
+    "fcf_per_share": 1.53,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.4,
+    "latest_growth_pct": 3.4,
+    "revenue_cagr_pct": 21.99,
+    "current_pe": -508.0,
+    "sector_median_pe": 17.5
+  }
+}

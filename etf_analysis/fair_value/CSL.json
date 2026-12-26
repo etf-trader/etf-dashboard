@@ -1,0 +1,50 @@
+{
+  "ticker": "CSL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 399.68,
+  "fair_value_range": {
+    "low": 271.71,
+    "high": 354.15
+  },
+  "midpoint": 312.93,
+  "upside_to_midpoint_pct": -21.7,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 142.22,
+      "high": 142.22
+    },
+    "pe_multiple": {
+      "low": 339.31,
+      "high": 502.98
+    },
+    "dcf": {
+      "low": 183.3,
+      "high": 248.0
+    },
+    "bollinger": {
+      "low": 389.3072,
+      "high": 423.1888
+    },
+    "ma_band": {
+      "low": 329.38,
+      "high": 420.4
+    },
+    "52w_range": {
+      "low": 313.11,
+      "high": 420.86
+    }
+  },
+  "inputs_used": {
+    "eps": 24.1932,
+    "bvps": 37.159,
+    "fcf_per_share": 15.07,
+    "dividend_per_share": 4.8,
+    "revenue_growth_pct": -2.7,
+    "latest_growth_pct": 8.6,
+    "revenue_cagr_pct": -2.7,
+    "current_pe": 16.5,
+    "sector_median_pe": 18.9
+  }
+}

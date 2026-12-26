@@ -1,0 +1,54 @@
+{
+  "ticker": "CVLT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 184.79,
+  "fair_value_range": {
+    "low": 96.7,
+    "high": 147.24
+  },
+  "midpoint": 121.97,
+  "upside_to_midpoint_pct": -33.99,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 6.6,
+      "high": 6.6
+    },
+    "pe_multiple": {
+      "low": 93.92,
+      "high": 203.49
+    },
+    "peg": {
+      "low": 74.44,
+      "high": 90.98
+    },
+    "dcf": {
+      "low": 127.47,
+      "high": 172.45
+    },
+    "bollinger": {
+      "low": 158.6843,
+      "high": 187.2327
+    },
+    "ma_band": {
+      "low": 134.47,
+      "high": 175.19
+    },
+    "52w_range": {
+      "low": 75.18,
+      "high": 184.79
+    }
+  },
+  "inputs_used": {
+    "eps": 6.3137,
+    "bvps": 0.307,
+    "fcf_per_share": 7.87,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.1,
+    "latest_growth_pct": 13.1,
+    "revenue_cagr_pct": 14.69,
+    "current_pe": 29.3,
+    "sector_median_pe": 17.5
+  }
+}

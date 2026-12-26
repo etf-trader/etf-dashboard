@@ -1,0 +1,54 @@
+{
+  "ticker": "PI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 202.38,
+  "fair_value_range": {
+    "low": 60.22,
+    "high": 119.87
+  },
+  "midpoint": 90.04,
+  "upside_to_midpoint_pct": -55.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 25.1,
+      "high": 25.1
+    },
+    "pe_multiple": {
+      "low": 42.5,
+      "high": 222.5
+    },
+    "peg": {
+      "low": 30.55,
+      "high": 37.33
+    },
+    "dcf": {
+      "low": 3.58,
+      "high": 4.84
+    },
+    "bollinger": {
+      "low": 162.0707,
+      "high": 220.5073
+    },
+    "ma_band": {
+      "low": 149.68,
+      "high": 197.9
+    },
+    "52w_range": {
+      "low": 91.34,
+      "high": 214.73
+    }
+  },
+  "inputs_used": {
+    "eps": 2.857,
+    "bvps": 9.797,
+    "fcf_per_share": 0.23,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.88,
+    "latest_growth_pct": 16.7,
+    "revenue_cagr_pct": 11.88,
+    "current_pe": 70.8,
+    "sector_median_pe": 17.5
+  }
+}

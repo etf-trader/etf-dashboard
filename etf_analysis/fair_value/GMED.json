@@ -1,0 +1,50 @@
+{
+  "ticker": "GMED",
+  "generated": "2026-12-26 02:33",
+  "last_close": 80.18,
+  "fair_value_range": {
+    "low": 66.44,
+    "high": 85.99
+  },
+  "midpoint": 76.22,
+  "upside_to_midpoint_pct": -4.94,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 65.81,
+      "high": 65.81
+    },
+    "pe_multiple": {
+      "low": 68.33,
+      "high": 107.17
+    },
+    "dcf": {
+      "low": 58.54,
+      "high": 79.2
+    },
+    "bollinger": {
+      "low": 71.3735,
+      "high": 81.4875
+    },
+    "ma_band": {
+      "low": 72.42,
+      "high": 82.34
+    },
+    "52w_range": {
+      "low": 66.89,
+      "high": 96.82
+    }
+  },
+  "inputs_used": {
+    "eps": 5.3239,
+    "bvps": 36.153,
+    "fcf_per_share": 4.63,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.7,
+    "latest_growth_pct": -0.7,
+    "revenue_cagr_pct": 42.17,
+    "current_pe": 15.1,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "COLB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 25.84,
+  "fair_value_range": {
+    "low": 34.15,
+    "high": 42.88
+  },
+  "midpoint": 38.52,
+  "upside_to_midpoint_pct": 49.06,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.1 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 43.9,
+      "high": 43.9
+    },
+    "pe_multiple": {
+      "low": 21.88,
+      "high": 38.61
+    },
+    "peg": {
+      "low": 75.22,
+      "high": 91.94
+    },
+    "ddm": {
+      "low": 21.64,
+      "high": 26.44
+    },
+    "bollinger": {
+      "low": 23.8895,
+      "high": 29.3515
+    },
+    "ma_band": {
+      "low": 26.08,
+      "high": 30.18
+    },
+    "52w_range": {
+      "low": 24.86,
+      "high": 32.78
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3431,
+    "bvps": 25.618,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.52,
+    "revenue_growth_pct": 29.3,
+    "latest_growth_pct": 29.3,
+    "revenue_cagr_pct": null,
+    "current_pe": 7.7,
+    "sector_median_pe": 10.5
+  }
+}

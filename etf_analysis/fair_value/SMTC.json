@@ -1,0 +1,54 @@
+{
+  "ticker": "SMTC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 112.11,
+  "fair_value_range": {
+    "low": 65.55,
+    "high": 97.75
+  },
+  "midpoint": 81.65,
+  "upside_to_midpoint_pct": -27.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.51,
+      "high": 37.51
+    },
+    "pe_multiple": {
+      "low": 95.04,
+      "high": 132.05
+    },
+    "peg": {
+      "low": 71.31,
+      "high": 87.15
+    },
+    "dcf": {
+      "low": 20.83,
+      "high": 28.19
+    },
+    "bollinger": {
+      "low": 92.6591,
+      "high": 126.2679
+    },
+    "ma_band": {
+      "low": 89.14,
+      "high": 151.76
+    },
+    "52w_range": {
+      "low": 70.61,
+      "high": 197.2
+    }
+  },
+  "inputs_used": {
+    "eps": 6.8595,
+    "bvps": 9.114,
+    "fcf_per_share": 1.32,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.55,
+    "latest_growth_pct": 58.4,
+    "revenue_cagr_pct": 11.55,
+    "current_pe": 16.3,
+    "sector_median_pe": 17.5
+  }
+}

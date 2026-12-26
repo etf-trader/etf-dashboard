@@ -1,0 +1,50 @@
+{
+  "ticker": "LTH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 43.95,
+  "fair_value_range": {
+    "low": 29.76,
+    "high": 41.94
+  },
+  "midpoint": 35.85,
+  "upside_to_midpoint_pct": -18.44,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 20.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 26.57,
+      "high": 26.57
+    },
+    "pe_multiple": {
+      "low": 25.86,
+      "high": 48.28
+    },
+    "peg": {
+      "low": 26.09,
+      "high": 31.89
+    },
+    "bollinger": {
+      "low": 40.8991,
+      "high": 50.7309
+    },
+    "ma_band": {
+      "low": 36.84,
+      "high": 47.84
+    },
+    "52w_range": {
+      "low": 25.37,
+      "high": 49.62
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0415,
+    "bvps": 15.373,
+    "fcf_per_share": -1.71,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 14.2,
+    "latest_growth_pct": 14.2,
+    "revenue_cagr_pct": 18.01,
+    "current_pe": 21.5,
+    "sector_median_pe": 14.9
+  }
+}

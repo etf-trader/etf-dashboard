@@ -1,0 +1,50 @@
+{
+  "ticker": "TMO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 728.27,
+  "fair_value_range": {
+    "low": 412.59,
+    "high": 571.31
+  },
+  "midpoint": 491.95,
+  "upside_to_midpoint_pct": -32.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 303.98,
+      "high": 303.98
+    },
+    "pe_multiple": {
+      "low": 432.22,
+      "high": 800.81
+    },
+    "dcf": {
+      "low": 221.37,
+      "high": 299.51
+    },
+    "bollinger": {
+      "low": 658.6178,
+      "high": 736.9589
+    },
+    "ma_band": {
+      "low": 594.0,
+      "high": 707.65
+    },
+    "52w_range": {
+      "low": 437.26,
+      "high": 728.27
+    }
+  },
+  "inputs_used": {
+    "eps": 27.7865,
+    "bvps": 147.797,
+    "fcf_per_share": 17.39,
+    "dividend_per_share": 2.18,
+    "revenue_growth_pct": -0.27,
+    "latest_growth_pct": 9.1,
+    "revenue_cagr_pct": -0.27,
+    "current_pe": 26.2,
+    "sector_median_pe": 18.3
+  }
+}

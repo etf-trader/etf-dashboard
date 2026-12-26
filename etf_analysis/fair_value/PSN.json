@@ -1,0 +1,50 @@
+{
+  "ticker": "PSN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 55.94,
+  "fair_value_range": {
+    "low": 46.02,
+    "high": 59.33
+  },
+  "midpoint": 52.67,
+  "upside_to_midpoint_pct": -5.84,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.69,
+      "high": 43.69
+    },
+    "pe_multiple": {
+      "low": 47.61,
+      "high": 65.34
+    },
+    "dcf": {
+      "low": 42.98,
+      "high": 58.16
+    },
+    "bollinger": {
+      "low": 53.5816,
+      "high": 61.1394
+    },
+    "ma_band": {
+      "low": 48.06,
+      "high": 59.72
+    },
+    "52w_range": {
+      "low": 40.32,
+      "high": 72.73
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3944,
+    "bvps": 24.994,
+    "fcf_per_share": 3.25,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.8,
+    "latest_growth_pct": 1.8,
+    "revenue_cagr_pct": 14.9,
+    "current_pe": 16.5,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "LEVI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 21.77,
+  "fair_value_range": {
+    "low": 24.61,
+    "high": 32.4
+  },
+  "midpoint": 28.51,
+  "upside_to_midpoint_pct": 30.96,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 26.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 15.4,
+      "high": 15.4
+    },
+    "pe_multiple": {
+      "low": 18.49,
+      "high": 27.43
+    },
+    "dcf": {
+      "low": 44.29,
+      "high": 59.93
+    },
+    "bollinger": {
+      "low": 20.2464,
+      "high": 25.2036
+    },
+    "ma_band": {
+      "low": 20.09,
+      "high": 24.16
+    },
+    "52w_range": {
+      "low": 17.55,
+      "high": 25.33
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6733,
+    "bvps": 6.298,
+    "fcf_per_share": 3.42,
+    "dividend_per_share": 0.63,
+    "revenue_growth_pct": 0.61,
+    "latest_growth_pct": 4.3,
+    "revenue_cagr_pct": 0.61,
+    "current_pe": 13.0,
+    "sector_median_pe": 14.9
+  }
+}

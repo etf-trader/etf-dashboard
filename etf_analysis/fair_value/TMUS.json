@@ -1,0 +1,50 @@
+{
+  "ticker": "TMUS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 172.89,
+  "fair_value_range": {
+    "low": 161.97,
+    "high": 208.67
+  },
+  "midpoint": 185.32,
+  "upside_to_midpoint_pct": 7.19,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 130.89,
+      "high": 130.89
+    },
+    "pe_multiple": {
+      "low": 146.61,
+      "high": 211.87
+    },
+    "dcf": {
+      "low": 210.98,
+      "high": 285.44
+    },
+    "bollinger": {
+      "low": 153.3001,
+      "high": 177.3199
+    },
+    "ma_band": {
+      "low": 156.87,
+      "high": 183.98
+    },
+    "52w_range": {
+      "low": 145.52,
+      "high": 217.58
+    }
+  },
+  "inputs_used": {
+    "eps": 14.3735,
+    "bvps": 52.978,
+    "fcf_per_share": 15.45,
+    "dividend_per_share": 4.67,
+    "revenue_growth_pct": 3.53,
+    "latest_growth_pct": 7.4,
+    "revenue_cagr_pct": 3.53,
+    "current_pe": 12.0,
+    "sector_median_pe": 13.4
+  }
+}

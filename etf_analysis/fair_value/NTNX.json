@@ -1,0 +1,54 @@
+{
+  "ticker": "NTNX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 50.28,
+  "fair_value_range": {
+    "low": 37.97,
+    "high": 52.53
+  },
+  "midpoint": 45.25,
+  "upside_to_midpoint_pct": -10.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.52,
+      "high": 12.52
+    },
+    "pe_multiple": {
+      "low": 39.95,
+      "high": 55.25
+    },
+    "peg": {
+      "low": 36.75,
+      "high": 44.91
+    },
+    "dcf": {
+      "low": 47.81,
+      "high": 64.69
+    },
+    "bollinger": {
+      "low": 44.007,
+      "high": 51.415
+    },
+    "ma_band": {
+      "low": 44.45,
+      "high": 67.59
+    },
+    "52w_range": {
+      "low": 34.41,
+      "high": 74.63
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6859,
+    "bvps": 2.594,
+    "fcf_per_share": 2.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.2,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 15.27,
+    "current_pe": 18.7,
+    "sector_median_pe": 17.5
+  }
+}

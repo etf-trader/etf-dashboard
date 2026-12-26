@@ -1,0 +1,42 @@
+{
+  "ticker": "LINE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 31.54,
+  "fair_value_range": {
+    "low": 29.99,
+    "high": 39.33
+  },
+  "midpoint": 34.66,
+  "upside_to_midpoint_pct": 9.89,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.0 — 중립",
+  "methods": {
+    "dcf": {
+      "low": 30.24,
+      "high": 40.92
+    },
+    "bollinger": {
+      "low": 28.8933,
+      "high": 33.2717
+    },
+    "ma_band": {
+      "low": 30.51,
+      "high": 38.9
+    },
+    "52w_range": {
+      "low": 29.73,
+      "high": 43.91
+    }
+  },
+  "inputs_used": {
+    "eps": -0.865,
+    "bvps": 33.644,
+    "fcf_per_share": 2.42,
+    "dividend_per_share": 2.14,
+    "revenue_growth_pct": -1.2,
+    "latest_growth_pct": -1.2,
+    "revenue_cagr_pct": 2.81,
+    "current_pe": -36.5,
+    "sector_median_pe": 31.5
+  }
+}

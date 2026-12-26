@@ -1,0 +1,50 @@
+{
+  "ticker": "PNW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 99.77,
+  "fair_value_range": {
+    "low": 82.5,
+    "high": 96.48
+  },
+  "midpoint": 89.49,
+  "upside_to_midpoint_pct": -10.3,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 88.29,
+      "high": 88.29
+    },
+    "pe_multiple": {
+      "low": 83.51,
+      "high": 109.93
+    },
+    "ddm": {
+      "low": 52.39,
+      "high": 64.03
+    },
+    "bollinger": {
+      "low": 95.4454,
+      "high": 106.0496
+    },
+    "ma_band": {
+      "low": 95.38,
+      "high": 104.51
+    },
+    "52w_range": {
+      "low": 84.28,
+      "high": 107.91
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6142,
+    "bvps": 61.71,
+    "fcf_per_share": -8.23,
+    "dividend_per_share": 3.69,
+    "revenue_growth_pct": 7.28,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": 7.28,
+    "current_pe": 17.8,
+    "sector_median_pe": 17.5
+  }
+}

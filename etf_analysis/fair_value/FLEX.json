@@ -1,0 +1,50 @@
+{
+  "ticker": "FLEX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 85.31,
+  "fair_value_range": {
+    "low": 54.1,
+    "high": 93.81
+  },
+  "midpoint": 73.95,
+  "upside_to_midpoint_pct": -13.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 64.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.15,
+      "high": 53.15
+    },
+    "pe_multiple": {
+      "low": 72.65,
+      "high": 153.77
+    },
+    "dcf": {
+      "low": 21.22,
+      "high": 28.7
+    },
+    "bollinger": {
+      "low": 63.4554,
+      "high": 91.9636
+    },
+    "ma_band": {
+      "low": 67.64,
+      "high": 109.33
+    },
+    "52w_range": {
+      "low": 58.83,
+      "high": 162.07
+    }
+  },
+  "inputs_used": {
+    "eps": 7.9878,
+    "bvps": 15.718,
+    "fcf_per_share": 1.68,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.69,
+    "latest_growth_pct": 24.8,
+    "revenue_cagr_pct": -0.69,
+    "current_pe": 10.7,
+    "sector_median_pe": 17.5
+  }
+}

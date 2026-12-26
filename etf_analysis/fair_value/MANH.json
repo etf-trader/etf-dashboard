@@ -1,0 +1,54 @@
+{
+  "ticker": "MANH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 231.27,
+  "fair_value_range": {
+    "low": 104.97,
+    "high": 170.92
+  },
+  "midpoint": 137.94,
+  "upside_to_midpoint_pct": -40.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.91,
+      "high": 21.91
+    },
+    "pe_multiple": {
+      "low": 91.83,
+      "high": 254.67
+    },
+    "peg": {
+      "low": 61.12,
+      "high": 74.7
+    },
+    "dcf": {
+      "low": 87.34,
+      "high": 118.16
+    },
+    "bollinger": {
+      "low": 222.4489,
+      "high": 267.7891
+    },
+    "ma_band": {
+      "low": 187.83,
+      "high": 255.9
+    },
+    "52w_range": {
+      "low": 120.88,
+      "high": 262.81
+    }
+  },
+  "inputs_used": {
+    "eps": 6.1737,
+    "bvps": 3.457,
+    "fcf_per_share": 5.59,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.0,
+    "latest_growth_pct": 11.0,
+    "revenue_cagr_pct": 12.13,
+    "current_pe": 37.5,
+    "sector_median_pe": 17.5
+  }
+}

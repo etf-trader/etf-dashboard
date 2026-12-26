@@ -1,0 +1,50 @@
+{
+  "ticker": "ARW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 175.06,
+  "fair_value_range": {
+    "low": 167.4,
+    "high": 288.17
+  },
+  "midpoint": 227.78,
+  "upside_to_midpoint_pct": 30.12,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 293.68,
+      "high": 293.68
+    },
+    "pe_multiple": {
+      "low": 148.95,
+      "high": 518.98
+    },
+    "dcf": {
+      "low": 123.68,
+      "high": 167.34
+    },
+    "bollinger": {
+      "low": 164.9946,
+      "high": 186.1504
+    },
+    "ma_band": {
+      "low": 164.66,
+      "high": 212.18
+    },
+    "52w_range": {
+      "low": 110.18,
+      "high": 242.01
+    }
+  },
+  "inputs_used": {
+    "eps": 26.96,
+    "bvps": 142.185,
+    "fcf_per_share": 10.82,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -5.98,
+    "latest_growth_pct": 39.0,
+    "revenue_cagr_pct": -5.98,
+    "current_pe": 6.5,
+    "sector_median_pe": 17.5
+  }
+}

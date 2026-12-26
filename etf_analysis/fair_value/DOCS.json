@@ -1,0 +1,50 @@
+{
+  "ticker": "DOCS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 30.6,
+  "fair_value_range": {
+    "low": 24.7,
+    "high": 32.97
+  },
+  "midpoint": 28.84,
+  "upside_to_midpoint_pct": -5.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.48,
+      "high": 13.48
+    },
+    "pe_multiple": {
+      "low": 24.12,
+      "high": 33.6
+    },
+    "dcf": {
+      "low": 31.33,
+      "high": 42.39
+    },
+    "bollinger": {
+      "low": 27.9154,
+      "high": 31.0246
+    },
+    "ma_band": {
+      "low": 27.95,
+      "high": 32.0
+    },
+    "52w_range": {
+      "low": 18.01,
+      "high": 46.49
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5504,
+    "bvps": 5.207,
+    "fcf_per_share": 2.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.6,
+    "latest_growth_pct": 3.6,
+    "revenue_cagr_pct": 15.45,
+    "current_pe": 19.7,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "LVS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 36.61,
+  "fair_value_range": {
+    "low": 32.79,
+    "high": 46.29
+  },
+  "midpoint": 39.54,
+  "upside_to_midpoint_pct": 8.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.3 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 31.01,
+      "high": 50.25
+    },
+    "ddm": {
+      "low": 17.14,
+      "high": 20.96
+    },
+    "dcf": {
+      "low": 42.04,
+      "high": 56.88
+    },
+    "bollinger": {
+      "low": 33.5689,
+      "high": 39.7561
+    },
+    "ma_band": {
+      "low": 35.99,
+      "high": 45.23
+    },
+    "52w_range": {
+      "low": 34.24,
+      "high": 64.53
+    }
+  },
+  "inputs_used": {
+    "eps": 3.066,
+    "bvps": -0.549,
+    "fcf_per_share": 3.51,
+    "dividend_per_share": 1.21,
+    "revenue_growth_pct": -3.5,
+    "latest_growth_pct": -3.5,
+    "revenue_cagr_pct": 46.86,
+    "current_pe": 11.9,
+    "sector_median_pe": 14.9
+  }
+}

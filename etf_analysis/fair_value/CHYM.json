@@ -1,0 +1,54 @@
+{
+  "ticker": "CHYM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 34.01,
+  "fair_value_range": {
+    "low": 27.57,
+    "high": 35.98
+  },
+  "midpoint": 31.78,
+  "upside_to_midpoint_pct": -6.57,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.39,
+      "high": 13.39
+    },
+    "pe_multiple": {
+      "low": 28.95,
+      "high": 38.12
+    },
+    "peg": {
+      "low": 44.55,
+      "high": 54.45
+    },
+    "dcf": {
+      "low": 27.12,
+      "high": 36.7
+    },
+    "bollinger": {
+      "low": 32.2341,
+      "high": 36.4649
+    },
+    "ma_band": {
+      "low": 25.68,
+      "high": 35.1
+    },
+    "52w_range": {
+      "low": 16.44,
+      "high": 36.74
+    }
+  },
+  "inputs_used": {
+    "eps": 1.98,
+    "bvps": 4.023,
+    "fcf_per_share": 1.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 29.42,
+    "latest_growth_pct": 32.1,
+    "revenue_cagr_pct": 29.42,
+    "current_pe": 17.2,
+    "sector_median_pe": 17.5
+  }
+}

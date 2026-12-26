@@ -1,0 +1,50 @@
+{
+  "ticker": "GOOGL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 292.91,
+  "fair_value_range": {
+    "low": 202.56,
+    "high": 278.73
+  },
+  "midpoint": 240.65,
+  "upside_to_midpoint_pct": -17.84,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 136.63,
+      "high": 136.63
+    },
+    "pe_multiple": {
+      "low": 176.16,
+      "high": 321.55
+    },
+    "peg": {
+      "low": 174.13,
+      "high": 212.83
+    },
+    "bollinger": {
+      "low": 261.1025,
+      "high": 304.2115
+    },
+    "ma_band": {
+      "low": 265.56,
+      "high": 343.15
+    },
+    "52w_range": {
+      "low": 262.57,
+      "high": 401.81
+    }
+  },
+  "inputs_used": {
+    "eps": 15.4664,
+    "bvps": 53.646,
+    "fcf_per_share": -0.2,
+    "dividend_per_share": 0.88,
+    "revenue_growth_pct": 12.51,
+    "latest_growth_pct": 24.7,
+    "revenue_cagr_pct": 12.51,
+    "current_pe": 18.9,
+    "sector_median_pe": 13.4
+  }
+}

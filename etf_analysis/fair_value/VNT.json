@@ -1,0 +1,50 @@
+{
+  "ticker": "VNT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 44.19,
+  "fair_value_range": {
+    "low": 34.89,
+    "high": 52.06
+  },
+  "midpoint": 43.48,
+  "upside_to_midpoint_pct": -1.62,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.26,
+      "high": 28.26
+    },
+    "pe_multiple": {
+      "low": 37.4,
+      "high": 75.63
+    },
+    "dcf": {
+      "low": 38.56,
+      "high": 52.18
+    },
+    "bollinger": {
+      "low": 41.2088,
+      "high": 47.3532
+    },
+    "ma_band": {
+      "low": 31.42,
+      "high": 46.5
+    },
+    "52w_range": {
+      "low": 27.74,
+      "high": 46.29
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9286,
+    "bvps": 9.033,
+    "fcf_per_share": 3.13,
+    "dividend_per_share": 0.09,
+    "revenue_growth_pct": -2.1,
+    "latest_growth_pct": -2.1,
+    "revenue_cagr_pct": -1.15,
+    "current_pe": 11.2,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ULS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 81.12,
+  "fair_value_range": {
+    "low": 59.86,
+    "high": 84.01
+  },
+  "midpoint": 71.94,
+  "upside_to_midpoint_pct": -11.32,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.43,
+      "high": 22.43
+    },
+    "pe_multiple": {
+      "low": 42.59,
+      "high": 89.24
+    },
+    "dcf": {
+      "low": 83.93,
+      "high": 113.55
+    },
+    "bollinger": {
+      "low": 76.4627,
+      "high": 83.9598
+    },
+    "ma_band": {
+      "low": 73.47,
+      "high": 83.3
+    },
+    "52w_range": {
+      "low": 63.91,
+      "high": 104.34
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6511,
+    "bvps": 8.435,
+    "fcf_per_share": 5.97,
+    "dividend_per_share": 0.57,
+    "revenue_growth_pct": 5.1,
+    "latest_growth_pct": 5.1,
+    "revenue_cagr_pct": 6.6,
+    "current_pe": 30.6,
+    "sector_median_pe": 18.9
+  }
+}

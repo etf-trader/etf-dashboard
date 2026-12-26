@@ -1,0 +1,50 @@
+{
+  "ticker": "VSNT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 42.74,
+  "fair_value_range": {
+    "low": 72.91,
+    "high": 108.28
+  },
+  "midpoint": 90.59,
+  "upside_to_midpoint_pct": 111.97,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 79.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 101.28,
+      "high": 101.28
+    },
+    "pe_multiple": {
+      "low": 36.23,
+      "high": 114.23
+    },
+    "dcf": {
+      "low": 151.49,
+      "high": 204.95
+    },
+    "bollinger": {
+      "low": 32.5603,
+      "high": 41.6872
+    },
+    "ma_band": {
+      "low": 33.12,
+      "high": 39.35
+    },
+    "52w_range": {
+      "low": 26.54,
+      "high": 45.49
+    }
+  },
+  "inputs_used": {
+    "eps": 7.7497,
+    "bvps": 58.825,
+    "fcf_per_share": 13.05,
+    "dividend_per_share": 1.5,
+    "revenue_growth_pct": -5.14,
+    "latest_growth_pct": -4.1,
+    "revenue_cagr_pct": -5.14,
+    "current_pe": 5.5,
+    "sector_median_pe": 13.4
+  }
+}

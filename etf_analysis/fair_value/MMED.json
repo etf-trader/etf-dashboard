@@ -1,0 +1,50 @@
+{
+  "ticker": "MMED",
+  "generated": "2026-12-26 02:33",
+  "last_close": 20.68,
+  "fair_value_range": {
+    "low": 15.18,
+    "high": 19.44
+  },
+  "midpoint": 17.31,
+  "upside_to_midpoint_pct": -16.3,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 17.84,
+      "high": 17.84
+    },
+    "pe_multiple": {
+      "low": 16.91,
+      "high": 22.72
+    },
+    "dcf": {
+      "low": 10.55,
+      "high": 14.27
+    },
+    "bollinger": {
+      "low": 18.0681,
+      "high": 21.2999
+    },
+    "ma_band": {
+      "low": 17.04,
+      "high": 20.36
+    },
+    "52w_range": {
+      "low": 10.8,
+      "high": 23.84
+    }
+  },
+  "inputs_used": {
+    "eps": 1.087,
+    "bvps": 13.009,
+    "fcf_per_share": 0.7,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.3,
+    "latest_growth_pct": 9.3,
+    "revenue_cagr_pct": 11.38,
+    "current_pe": 19.0,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "GFS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 37.66,
+  "fair_value_range": {
+    "low": 25.23,
+    "high": 36.45
+  },
+  "midpoint": 30.84,
+  "upside_to_midpoint_pct": -18.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.31,
+      "high": 35.31
+    },
+    "pe_multiple": {
+      "low": 31.92,
+      "high": 49.86
+    },
+    "ddm": {
+      "low": 6.95,
+      "high": 8.49
+    },
+    "dcf": {
+      "low": 9.06,
+      "high": 12.26
+    },
+    "bollinger": {
+      "low": 34.9458,
+      "high": 41.2715
+    },
+    "ma_band": {
+      "low": 36.1,
+      "high": 51.89
+    },
+    "52w_range": {
+      "low": 34.68,
+      "high": 89.33
+    }
+  },
+  "inputs_used": {
+    "eps": 2.5902,
+    "bvps": 21.399,
+    "fcf_per_share": 0.79,
+    "dividend_per_share": 0.49,
+    "revenue_growth_pct": -5.74,
+    "latest_growth_pct": 12.5,
+    "revenue_cagr_pct": -5.74,
+    "current_pe": 14.5,
+    "sector_median_pe": 17.5
+  }
+}

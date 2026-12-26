@@ -1,0 +1,50 @@
+{
+  "ticker": "ROP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 452.13,
+  "fair_value_range": {
+    "low": 362.54,
+    "high": 468.08
+  },
+  "midpoint": 415.31,
+  "upside_to_midpoint_pct": -8.14,
+  "verdict": "fair",
+  "rsi_note": "RSI 23.3 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 327.22,
+      "high": 327.22
+    },
+    "pe_multiple": {
+      "low": 365.53,
+      "high": 497.36
+    },
+    "dcf": {
+      "low": 361.52,
+      "high": 489.12
+    },
+    "bollinger": {
+      "low": 432.5569,
+      "high": 504.2281
+    },
+    "ma_band": {
+      "low": 370.56,
+      "high": 495.94
+    },
+    "52w_range": {
+      "low": 313.15,
+      "high": 492.57
+    }
+  },
+  "inputs_used": {
+    "eps": 24.5732,
+    "bvps": 193.663,
+    "fcf_per_share": 24.59,
+    "dividend_per_share": 4.07,
+    "revenue_growth_pct": 7.6,
+    "latest_growth_pct": 7.6,
+    "revenue_cagr_pct": 13.73,
+    "current_pe": 18.4,
+    "sector_median_pe": 17.5
+  }
+}

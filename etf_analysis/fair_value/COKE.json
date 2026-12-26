@@ -1,0 +1,46 @@
+{
+  "ticker": "COKE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 226.66,
+  "fair_value_range": {
+    "low": 158.66,
+    "high": 321.27
+  },
+  "midpoint": 239.96,
+  "upside_to_midpoint_pct": 5.87,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.7 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 191.97,
+      "high": 659.64
+    },
+    "dcf": {
+      "low": 91.83,
+      "high": 124.23
+    },
+    "bollinger": {
+      "low": 205.4991,
+      "high": 229.7079
+    },
+    "ma_band": {
+      "low": 183.07,
+      "high": 220.68
+    },
+    "52w_range": {
+      "low": 144.78,
+      "high": 226.66
+    }
+  },
+  "inputs_used": {
+    "eps": 38.94,
+    "bvps": -5.104,
+    "fcf_per_share": 6.52,
+    "dividend_per_share": 2.04,
+    "revenue_growth_pct": 5.24,
+    "latest_growth_pct": 5.4,
+    "revenue_cagr_pct": 5.24,
+    "current_pe": 5.8,
+    "sector_median_pe": 15.4
+  }
+}

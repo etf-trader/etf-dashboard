@@ -1,0 +1,50 @@
+{
+  "ticker": "SEIC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 100.71,
+  "fair_value_range": {
+    "low": 68.31,
+    "high": 90.42
+  },
+  "midpoint": 79.36,
+  "upside_to_midpoint_pct": -21.2,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 34.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 57.94,
+      "high": 57.94
+    },
+    "pe_multiple": {
+      "low": 63.03,
+      "high": 111.09
+    },
+    "dcf": {
+      "low": 48.25,
+      "high": 65.27
+    },
+    "bollinger": {
+      "low": 95.1183,
+      "high": 109.5365
+    },
+    "ma_band": {
+      "low": 94.93,
+      "high": 105.93
+    },
+    "52w_range": {
+      "low": 74.32,
+      "high": 111.0
+    }
+  },
+  "inputs_used": {
+    "eps": 7.062,
+    "bvps": 21.124,
+    "fcf_per_share": 3.45,
+    "dividend_per_share": 1.01,
+    "revenue_growth_pct": 4.89,
+    "latest_growth_pct": 14.4,
+    "revenue_cagr_pct": 4.89,
+    "current_pe": 14.3,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "RBA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 91.19,
+  "fair_value_range": {
+    "low": 66.5,
+    "high": 82.01
+  },
+  "midpoint": 74.26,
+  "upside_to_midpoint_pct": -18.57,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 56.29,
+      "high": 56.29
+    },
+    "pe_multiple": {
+      "low": 77.42,
+      "high": 100.19
+    },
+    "peg": {
+      "low": 72.0,
+      "high": 88.0
+    },
+    "ddm": {
+      "low": 18.12,
+      "high": 22.14
+    },
+    "dcf": {
+      "low": 63.15,
+      "high": 85.43
+    },
+    "bollinger": {
+      "low": 88.4098,
+      "high": 97.9772
+    },
+    "ma_band": {
+      "low": 86.41,
+      "high": 100.06
+    },
+    "52w_range": {
+      "low": 79.54,
+      "high": 117.92
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8191,
+    "bvps": 29.225,
+    "fcf_per_share": 3.67,
+    "dividend_per_share": 1.28,
+    "revenue_growth_pct": 16.6,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": 38.34,
+    "current_pe": 18.9,
+    "sector_median_pe": 18.9
+  }
+}

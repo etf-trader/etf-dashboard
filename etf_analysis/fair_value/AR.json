@@ -1,0 +1,50 @@
+{
+  "ticker": "AR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 34.22,
+  "fair_value_range": {
+    "low": 29.01,
+    "high": 37.93
+  },
+  "midpoint": 33.47,
+  "upside_to_midpoint_pct": -2.18,
+  "verdict": "fair",
+  "rsi_note": "RSI 34.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.86,
+      "high": 51.86
+    },
+    "pe_multiple": {
+      "low": 29.25,
+      "high": 50.47
+    },
+    "dcf": {
+      "low": 9.09,
+      "high": 12.3
+    },
+    "bollinger": {
+      "low": 30.5936,
+      "high": 39.6354
+    },
+    "ma_band": {
+      "low": 33.39,
+      "high": 38.86
+    },
+    "52w_range": {
+      "low": 31.38,
+      "high": 45.15
+    }
+  },
+  "inputs_used": {
+    "eps": 4.2487,
+    "bvps": 28.136,
+    "fcf_per_share": 0.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -9.59,
+    "latest_growth_pct": 17.1,
+    "revenue_cagr_pct": -9.59,
+    "current_pe": 8.1,
+    "sector_median_pe": 10.8
+  }
+}

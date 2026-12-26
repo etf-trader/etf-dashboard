@@ -1,0 +1,54 @@
+{
+  "ticker": "SBRA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 22.65,
+  "fair_value_range": {
+    "low": 16.93,
+    "high": 21.42
+  },
+  "midpoint": 19.18,
+  "upside_to_midpoint_pct": -15.33,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.44,
+      "high": 12.44
+    },
+    "pe_multiple": {
+      "low": 17.0,
+      "high": 24.94
+    },
+    "ddm": {
+      "low": 17.04,
+      "high": 20.82
+    },
+    "dcf": {
+      "low": 16.77,
+      "high": 22.69
+    },
+    "bollinger": {
+      "low": 20.933,
+      "high": 22.727
+    },
+    "ma_band": {
+      "low": 18.55,
+      "high": 22.31
+    },
+    "52w_range": {
+      "low": 17.15,
+      "high": 22.65
+    }
+  },
+  "inputs_used": {
+    "eps": 0.635,
+    "bvps": 10.84,
+    "fcf_per_share": 1.14,
+    "dividend_per_share": 1.2,
+    "revenue_growth_pct": 7.43,
+    "latest_growth_pct": 31.6,
+    "revenue_cagr_pct": 7.43,
+    "current_pe": 35.7,
+    "sector_median_pe": 31.5
+  }
+}

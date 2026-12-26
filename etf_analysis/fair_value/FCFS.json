@@ -1,0 +1,54 @@
+{
+  "ticker": "FCFS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 178.61,
+  "fair_value_range": {
+    "low": 151.02,
+    "high": 199.96
+  },
+  "midpoint": 175.49,
+  "upside_to_midpoint_pct": -1.75,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 120.91,
+      "high": 120.91
+    },
+    "pe_multiple": {
+      "low": 112.57,
+      "high": 197.02
+    },
+    "peg": {
+      "low": 116.81,
+      "high": 142.77
+    },
+    "dcf": {
+      "low": 209.87,
+      "high": 283.94
+    },
+    "bollinger": {
+      "low": 171.6363,
+      "high": 181.9047
+    },
+    "ma_band": {
+      "low": 168.07,
+      "high": 209.32
+    },
+    "52w_range": {
+      "low": 155.43,
+      "high": 235.83
+    }
+  },
+  "inputs_used": {
+    "eps": 12.6133,
+    "bvps": 51.51,
+    "fcf_per_share": 13.61,
+    "dividend_per_share": 1.79,
+    "revenue_growth_pct": 10.29,
+    "latest_growth_pct": 17.7,
+    "revenue_cagr_pct": 10.29,
+    "current_pe": 14.2,
+    "sector_median_pe": 10.5
+  }
+}

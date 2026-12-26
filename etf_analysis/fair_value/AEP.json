@@ -1,0 +1,50 @@
+{
+  "ticker": "AEP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 126.73,
+  "fair_value_range": {
+    "low": 99.4,
+    "high": 116.4
+  },
+  "midpoint": 107.9,
+  "upside_to_midpoint_pct": -14.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 96.7,
+      "high": 96.7
+    },
+    "pe_multiple": {
+      "low": 102.7,
+      "high": 139.73
+    },
+    "ddm": {
+      "low": 55.76,
+      "high": 68.15
+    },
+    "bollinger": {
+      "low": 119.8582,
+      "high": 131.5758
+    },
+    "ma_band": {
+      "low": 121.04,
+      "high": 128.64
+    },
+    "52w_range": {
+      "low": 110.31,
+      "high": 136.6
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9039,
+    "bvps": 60.192,
+    "fcf_per_share": -14.27,
+    "dividend_per_share": 3.93,
+    "revenue_growth_pct": 3.66,
+    "latest_growth_pct": 13.7,
+    "revenue_cagr_pct": 3.66,
+    "current_pe": 18.4,
+    "sector_median_pe": 17.5
+  }
+}

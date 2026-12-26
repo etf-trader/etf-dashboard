@@ -1,0 +1,50 @@
+{
+  "ticker": "KEX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 127.81,
+  "fair_value_range": {
+    "low": 108.79,
+    "high": 141.37
+  },
+  "midpoint": 125.08,
+  "upside_to_midpoint_pct": -2.14,
+  "verdict": "fair",
+  "rsi_note": "RSI 31.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 112.49,
+      "high": 112.49
+    },
+    "pe_multiple": {
+      "low": 108.98,
+      "high": 177.7
+    },
+    "dcf": {
+      "low": 91.51,
+      "high": 123.81
+    },
+    "bollinger": {
+      "low": 118.5094,
+      "high": 138.8246
+    },
+    "ma_band": {
+      "low": 123.25,
+      "high": 138.24
+    },
+    "52w_range": {
+      "low": 110.18,
+      "high": 152.59
+    }
+  },
+  "inputs_used": {
+    "eps": 8.5472,
+    "bvps": 65.804,
+    "fcf_per_share": 6.35,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 6.5,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 6.5,
+    "current_pe": 15.0,
+    "sector_median_pe": 18.9
+  }
+}

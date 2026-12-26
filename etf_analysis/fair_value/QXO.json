@@ -1,0 +1,50 @@
+{
+  "ticker": "QXO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 10.81,
+  "fair_value_range": {
+    "low": 9.34,
+    "high": 13.75
+  },
+  "midpoint": 11.54,
+  "upside_to_midpoint_pct": 6.79,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.37,
+      "high": 11.37
+    },
+    "pe_multiple": {
+      "low": 6.57,
+      "high": 11.91
+    },
+    "peg": {
+      "low": 9.2,
+      "high": 11.24
+    },
+    "bollinger": {
+      "low": 10.0189,
+      "high": 12.8561
+    },
+    "ma_band": {
+      "low": 10.72,
+      "high": 15.36
+    },
+    "52w_range": {
+      "low": 10.14,
+      "high": 27.07
+    }
+  },
+  "inputs_used": {
+    "eps": 0.4087,
+    "bvps": 14.064,
+    "fcf_per_share": -0.49,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 79.4,
+    "latest_growth_pct": 79.4,
+    "revenue_cagr_pct": 433.8,
+    "current_pe": 26.5,
+    "sector_median_pe": 18.9
+  }
+}

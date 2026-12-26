@@ -1,0 +1,50 @@
+{
+  "ticker": "MATX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 197.43,
+  "fair_value_range": {
+    "low": 149.64,
+    "high": 227.1
+  },
+  "midpoint": 188.37,
+  "upside_to_midpoint_pct": -4.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 203.95,
+      "high": 203.95
+    },
+    "pe_multiple": {
+      "low": 168.58,
+      "high": 388.99
+    },
+    "dcf": {
+      "low": 66.9,
+      "high": 90.52
+    },
+    "bollinger": {
+      "low": 184.056,
+      "high": 207.741
+    },
+    "ma_band": {
+      "low": 180.48,
+      "high": 220.31
+    },
+    "52w_range": {
+      "low": 122.59,
+      "high": 238.17
+    }
+  },
+  "inputs_used": {
+    "eps": 18.7105,
+    "bvps": 98.808,
+    "fcf_per_share": 6.13,
+    "dividend_per_share": 1.58,
+    "revenue_growth_pct": -8.34,
+    "latest_growth_pct": 26.5,
+    "revenue_cagr_pct": -8.34,
+    "current_pe": 10.6,
+    "sector_median_pe": 18.9
+  }
+}

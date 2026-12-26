@@ -1,0 +1,50 @@
+{
+  "ticker": "NNN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 41.67,
+  "fair_value_range": {
+    "low": 36.64,
+    "high": 49.42
+  },
+  "midpoint": 43.03,
+  "upside_to_midpoint_pct": 3.27,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 33.27,
+      "high": 33.27
+    },
+    "pe_multiple": {
+      "low": 35.46,
+      "high": 72.65
+    },
+    "ddm": {
+      "low": 35.49,
+      "high": 43.37
+    },
+    "bollinger": {
+      "low": 39.7317,
+      "high": 41.9473
+    },
+    "ma_band": {
+      "low": 40.42,
+      "high": 42.63
+    },
+    "52w_range": {
+      "low": 37.35,
+      "high": 48.22
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0966,
+    "bvps": 23.467,
+    "fcf_per_share": -6.94,
+    "dividend_per_share": 2.5,
+    "revenue_growth_pct": 6.21,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 6.21,
+    "current_pe": 19.9,
+    "sector_median_pe": 31.5
+  }
+}

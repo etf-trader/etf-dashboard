@@ -1,0 +1,54 @@
+{
+  "ticker": "BWXT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 141.05,
+  "fair_value_range": {
+    "low": 75.95,
+    "high": 113.06
+  },
+  "midpoint": 94.51,
+  "upside_to_midpoint_pct": -33.0,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.61,
+      "high": 42.61
+    },
+    "pe_multiple": {
+      "low": 83.75,
+      "high": 155.41
+    },
+    "peg": {
+      "low": 46.92,
+      "high": 57.34
+    },
+    "dcf": {
+      "low": 48.41,
+      "high": 65.49
+    },
+    "bollinger": {
+      "low": 117.0576,
+      "high": 143.6784
+    },
+    "ma_band": {
+      "low": 122.89,
+      "high": 163.59
+    },
+    "52w_range": {
+      "low": 108.54,
+      "high": 237.18
+    }
+  },
+  "inputs_used": {
+    "eps": 5.2135,
+    "bvps": 15.48,
+    "fcf_per_share": 3.15,
+    "dividend_per_share": 1.13,
+    "revenue_growth_pct": 10.0,
+    "latest_growth_pct": 10.0,
+    "revenue_cagr_pct": 12.73,
+    "current_pe": 27.1,
+    "sector_median_pe": 18.9
+  }
+}

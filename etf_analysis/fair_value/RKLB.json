@@ -1,0 +1,50 @@
+{
+  "ticker": "RKLB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 56.44,
+  "fair_value_range": {
+    "low": 20.59,
+    "high": 51.02
+  },
+  "midpoint": 35.81,
+  "upside_to_midpoint_pct": -36.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 3.82,
+      "high": 3.82
+    },
+    "pe_multiple": {
+      "low": 1.15,
+      "high": 62.1
+    },
+    "peg": {
+      "low": 1.61,
+      "high": 1.97
+    },
+    "bollinger": {
+      "low": 52.0938,
+      "high": 61.4827
+    },
+    "ma_band": {
+      "low": 51.06,
+      "high": 73.7
+    },
+    "52w_range": {
+      "low": 45.42,
+      "high": 150.23
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0716,
+    "bvps": 9.078,
+    "fcf_per_share": -0.35,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 41.82,
+    "latest_growth_pct": 72.7,
+    "revenue_cagr_pct": 41.82,
+    "current_pe": 788.5,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "MBGL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 25.52,
+  "fair_value_range": {
+    "low": 23.63,
+    "high": 29.9
+  },
+  "midpoint": 26.77,
+  "upside_to_midpoint_pct": 4.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 62.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.54,
+      "high": 35.54
+    },
+    "pe_multiple": {
+      "low": 21.76,
+      "high": 32.42
+    },
+    "bollinger": {
+      "low": 23.0,
+      "high": 25.85
+    },
+    "ma_band": {
+      "low": 18.22,
+      "high": 25.52
+    },
+    "52w_range": {
+      "low": 17.11,
+      "high": 25.52
+    }
+  },
+  "inputs_used": {
+    "eps": 1.684,
+    "bvps": 33.33,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.23,
+    "revenue_growth_pct": 7.4,
+    "latest_growth_pct": 7.4,
+    "revenue_cagr_pct": 8.56,
+    "current_pe": 15.2,
+    "sector_median_pe": 17.5
+  }
+}

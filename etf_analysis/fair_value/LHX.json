@@ -1,0 +1,54 @@
+{
+  "ticker": "LHX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 274.75,
+  "fair_value_range": {
+    "low": 212.38,
+    "high": 268.72
+  },
+  "midpoint": 240.55,
+  "upside_to_midpoint_pct": -12.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 182.54,
+      "high": 182.54
+    },
+    "pe_multiple": {
+      "low": 218.81,
+      "high": 302.64
+    },
+    "ddm": {
+      "low": 70.19,
+      "high": 85.79
+    },
+    "dcf": {
+      "low": 268.65,
+      "high": 363.47
+    },
+    "bollinger": {
+      "low": 256.0963,
+      "high": 276.423
+    },
+    "ma_band": {
+      "low": 249.68,
+      "high": 287.71
+    },
+    "52w_range": {
+      "low": 232.55,
+      "high": 372.12
+    }
+  },
+  "inputs_used": {
+    "eps": 13.62,
+    "bvps": 108.733,
+    "fcf_per_share": 18.44,
+    "dividend_per_share": 4.95,
+    "revenue_growth_pct": 7.1,
+    "latest_growth_pct": 7.1,
+    "revenue_cagr_pct": 8.62,
+    "current_pe": 20.2,
+    "sector_median_pe": 18.9
+  }
+}

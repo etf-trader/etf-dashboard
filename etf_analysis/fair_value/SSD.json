@@ -1,0 +1,50 @@
+{
+  "ticker": "SSD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 182.37,
+  "fair_value_range": {
+    "low": 145.37,
+    "high": 188.13
+  },
+  "midpoint": 166.75,
+  "upside_to_midpoint_pct": -8.57,
+  "verdict": "fair",
+  "rsi_note": "RSI 20.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 107.6,
+      "high": 107.6
+    },
+    "pe_multiple": {
+      "low": 123.74,
+      "high": 200.7
+    },
+    "dcf": {
+      "low": 153.41,
+      "high": 207.55
+    },
+    "bollinger": {
+      "low": 175.1333,
+      "high": 204.0567
+    },
+    "ma_band": {
+      "low": 175.15,
+      "high": 198.89
+    },
+    "52w_range": {
+      "low": 160.39,
+      "high": 209.38
+    }
+  },
+  "inputs_used": {
+    "eps": 9.705,
+    "bvps": 53.016,
+    "fcf_per_share": 11.49,
+    "dividend_per_share": 1.28,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 3.3,
+    "current_pe": 18.8,
+    "sector_median_pe": 15.0
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "DRS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 37.75,
+  "fair_value_range": {
+    "low": 24.07,
+    "high": 31.86
+  },
+  "midpoint": 27.97,
+  "upside_to_midpoint_pct": -25.92,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.54,
+      "high": 19.54
+    },
+    "pe_multiple": {
+      "low": 25.17,
+      "high": 41.53
+    },
+    "peg": {
+      "low": 15.01,
+      "high": 18.35
+    },
+    "dcf": {
+      "low": 18.22,
+      "high": 24.66
+    },
+    "bollinger": {
+      "low": 33.6175,
+      "high": 38.7435
+    },
+    "ma_band": {
+      "low": 34.51,
+      "high": 40.36
+    },
+    "52w_range": {
+      "low": 31.27,
+      "high": 49.47
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5665,
+    "bvps": 10.836,
+    "fcf_per_share": 1.17,
+    "dividend_per_share": 0.34,
+    "revenue_growth_pct": 10.65,
+    "latest_growth_pct": 11.0,
+    "revenue_cagr_pct": 10.65,
+    "current_pe": 24.1,
+    "sector_median_pe": 18.9
+  }
+}

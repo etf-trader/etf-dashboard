@@ -1,0 +1,54 @@
+{
+  "ticker": "AMT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 204.29,
+  "fair_value_range": {
+    "low": 125.37,
+    "high": 158.56
+  },
+  "midpoint": 141.97,
+  "upside_to_midpoint_pct": -30.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 81.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 34.53,
+      "high": 34.53
+    },
+    "pe_multiple": {
+      "low": 173.66,
+      "high": 242.43
+    },
+    "ddm": {
+      "low": 101.48,
+      "high": 124.03
+    },
+    "dcf": {
+      "low": 87.2,
+      "high": 117.98
+    },
+    "bollinger": {
+      "low": 177.4807,
+      "high": 204.9023
+    },
+    "ma_band": {
+      "low": 170.93,
+      "high": 196.89
+    },
+    "52w_range": {
+      "low": 160.38,
+      "high": 204.29
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9966,
+    "bvps": 7.576,
+    "fcf_per_share": 6.51,
+    "dividend_per_share": 7.15,
+    "revenue_growth_pct": 2.5,
+    "latest_growth_pct": 2.5,
+    "revenue_cagr_pct": 3.34,
+    "current_pe": 29.2,
+    "sector_median_pe": 31.5
+  }
+}

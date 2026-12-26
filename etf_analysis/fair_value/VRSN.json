@@ -1,0 +1,46 @@
+{
+  "ticker": "VRSN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 342.37,
+  "fair_value_range": {
+    "low": 199.46,
+    "high": 300.16
+  },
+  "midpoint": 249.81,
+  "upside_to_midpoint_pct": -27.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.1 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 163.07,
+      "high": 376.24
+    },
+    "dcf": {
+      "low": 125.54,
+      "high": 169.84
+    },
+    "bollinger": {
+      "low": 317.1964,
+      "high": 341.4856
+    },
+    "ma_band": {
+      "low": 277.35,
+      "high": 331.49
+    },
+    "52w_range": {
+      "low": 209.76,
+      "high": 342.37
+    }
+  },
+  "inputs_used": {
+    "eps": 10.9628,
+    "bvps": -25.442,
+    "fcf_per_share": 8.92,
+    "dividend_per_share": 3.08,
+    "revenue_growth_pct": 5.15,
+    "latest_growth_pct": 5.7,
+    "revenue_cagr_pct": 5.15,
+    "current_pe": 31.2,
+    "sector_median_pe": 17.5
+  }
+}

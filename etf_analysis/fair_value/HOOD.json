@@ -1,0 +1,50 @@
+{
+  "ticker": "HOOD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 76.64,
+  "fair_value_range": {
+    "low": 42.62,
+    "high": 73.53
+  },
+  "midpoint": 58.07,
+  "upside_to_midpoint_pct": -24.23,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.1,
+      "high": 28.1
+    },
+    "pe_multiple": {
+      "low": 28.22,
+      "high": 84.18
+    },
+    "peg": {
+      "low": 33.58,
+      "high": 41.04
+    },
+    "bollinger": {
+      "low": 63.3054,
+      "high": 78.8645
+    },
+    "ma_band": {
+      "low": 63.5,
+      "high": 106.13
+    },
+    "52w_range": {
+      "low": 62.17,
+      "high": 124.72
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1621,
+    "bvps": 11.1,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.8,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 48.79,
+    "current_pe": 24.2,
+    "sector_median_pe": 10.5
+  }
+}

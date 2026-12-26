@@ -1,0 +1,50 @@
+{
+  "ticker": "ACM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 81.31,
+  "fair_value_range": {
+    "low": 60.12,
+    "high": 90.51
+  },
+  "midpoint": 75.31,
+  "upside_to_midpoint_pct": -7.37,
+  "verdict": "fair",
+  "rsi_note": "RSI 32.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.3,
+      "high": 53.3
+    },
+    "pe_multiple": {
+      "low": 69.19,
+      "high": 147.15
+    },
+    "dcf": {
+      "low": 43.53,
+      "high": 58.89
+    },
+    "bollinger": {
+      "low": 79.492,
+      "high": 86.681
+    },
+    "ma_band": {
+      "low": 65.74,
+      "high": 86.87
+    },
+    "52w_range": {
+      "low": 57.98,
+      "high": 102.48
+    }
+  },
+  "inputs_used": {
+    "eps": 7.0779,
+    "bvps": 17.842,
+    "fcf_per_share": 3.89,
+    "dividend_per_share": 1.38,
+    "revenue_growth_pct": -7.1,
+    "latest_growth_pct": -7.1,
+    "revenue_cagr_pct": 1.64,
+    "current_pe": 11.5,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "EPAM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 156.64,
+  "fair_value_range": {
+    "low": 137.05,
+    "high": 208.39
+  },
+  "midpoint": 172.72,
+  "upside_to_midpoint_pct": 10.26,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 150.82,
+      "high": 150.82
+    },
+    "pe_multiple": {
+      "low": 132.6,
+      "high": 275.51
+    },
+    "dcf": {
+      "low": 162.7,
+      "high": 220.12
+    },
+    "bollinger": {
+      "low": 145.666,
+      "high": 170.791
+    },
+    "ma_band": {
+      "low": 115.96,
+      "high": 167.47
+    },
+    "52w_range": {
+      "low": 76.04,
+      "high": 221.4
+    }
+  },
+  "inputs_used": {
+    "eps": 14.312,
+    "bvps": 70.636,
+    "fcf_per_share": 12.18,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 4.19,
+    "current_pe": 10.9,
+    "sector_median_pe": 17.5
+  }
+}

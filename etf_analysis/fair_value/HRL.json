@@ -1,0 +1,54 @@
+{
+  "ticker": "HRL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 18.73,
+  "fair_value_range": {
+    "low": 17.17,
+    "high": 22.7
+  },
+  "midpoint": 19.93,
+  "upside_to_midpoint_pct": 6.43,
+  "verdict": "fair",
+  "rsi_note": "RSI 28.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 22.46,
+      "high": 22.46
+    },
+    "pe_multiple": {
+      "low": 15.91,
+      "high": 26.65
+    },
+    "ddm": {
+      "low": 16.75,
+      "high": 20.47
+    },
+    "dcf": {
+      "low": 14.01,
+      "high": 18.95
+    },
+    "bollinger": {
+      "low": 16.5834,
+      "high": 22.6016
+    },
+    "ma_band": {
+      "low": 18.83,
+      "high": 23.38
+    },
+    "52w_range": {
+      "low": 18.2,
+      "high": 25.8
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5733,
+    "bvps": 14.252,
+    "fcf_per_share": 1.15,
+    "dividend_per_share": 1.18,
+    "revenue_growth_pct": -2.6,
+    "latest_growth_pct": -2.6,
+    "revenue_cagr_pct": -0.13,
+    "current_pe": 11.9,
+    "sector_median_pe": 15.4
+  }
+}

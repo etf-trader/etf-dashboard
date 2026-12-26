@@ -1,0 +1,50 @@
+{
+  "ticker": "LECO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 264.42,
+  "fair_value_range": {
+    "low": 176.62,
+    "high": 217.15
+  },
+  "midpoint": 196.88,
+  "upside_to_midpoint_pct": -25.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 90.99,
+      "high": 90.99
+    },
+    "pe_multiple": {
+      "low": 205.9,
+      "high": 290.42
+    },
+    "dcf": {
+      "low": 101.69,
+      "high": 137.57
+    },
+    "bollinger": {
+      "low": 247.6072,
+      "high": 272.5578
+    },
+    "ma_band": {
+      "low": 250.99,
+      "high": 274.46
+    },
+    "52w_range": {
+      "low": 236.65,
+      "high": 296.16
+    }
+  },
+  "inputs_used": {
+    "eps": 12.8164,
+    "bvps": 28.708,
+    "fcf_per_share": 7.38,
+    "dividend_per_share": 3.44,
+    "revenue_growth_pct": 4.02,
+    "latest_growth_pct": 15.1,
+    "revenue_cagr_pct": 4.02,
+    "current_pe": 20.6,
+    "sector_median_pe": 18.9
+  }
+}

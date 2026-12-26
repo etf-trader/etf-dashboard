@@ -1,0 +1,50 @@
+{
+  "ticker": "RLI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 61.79,
+  "fair_value_range": {
+    "low": 39.09,
+    "high": 57.98
+  },
+  "midpoint": 48.53,
+  "upside_to_midpoint_pct": -21.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 21.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 33.92,
+      "high": 33.92
+    },
+    "pe_multiple": {
+      "low": 24.69,
+      "high": 67.85
+    },
+    "dcf": {
+      "low": 36.04,
+      "high": 48.76
+    },
+    "bollinger": {
+      "low": 58.7092,
+      "high": 69.4238
+    },
+    "ma_band": {
+      "low": 54.43,
+      "high": 67.84
+    },
+    "52w_range": {
+      "low": 43.59,
+      "high": 68.43
+    }
+  },
+  "inputs_used": {
+    "eps": 2.7662,
+    "bvps": 18.491,
+    "fcf_per_share": 3.17,
+    "dividend_per_share": 0.74,
+    "revenue_growth_pct": -6.3,
+    "latest_growth_pct": -6.3,
+    "revenue_cagr_pct": 3.5,
+    "current_pe": 22.3,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "UDR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 38.71,
+  "fair_value_range": {
+    "low": 25.22,
+    "high": 35.28
+  },
+  "midpoint": 30.25,
+  "upside_to_midpoint_pct": -21.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 69.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.0,
+      "high": 11.0
+    },
+    "pe_multiple": {
+      "low": 14.99,
+      "high": 42.57
+    },
+    "ddm": {
+      "low": 24.72,
+      "high": 30.22
+    },
+    "dcf": {
+      "low": 31.7,
+      "high": 42.89
+    },
+    "bollinger": {
+      "low": 35.6577,
+      "high": 38.2
+    },
+    "ma_band": {
+      "low": 34.64,
+      "high": 37.72
+    },
+    "52w_range": {
+      "low": 32.39,
+      "high": 40.28
+    }
+  },
+  "inputs_used": {
+    "eps": 0.56,
+    "bvps": 9.603,
+    "fcf_per_share": 2.65,
+    "dividend_per_share": 1.74,
+    "revenue_growth_pct": -3.6,
+    "latest_growth_pct": -3.6,
+    "revenue_cagr_pct": 4.11,
+    "current_pe": 69.1,
+    "sector_median_pe": 31.5
+  }
+}

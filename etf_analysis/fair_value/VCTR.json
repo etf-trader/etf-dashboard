@@ -1,0 +1,50 @@
+{
+  "ticker": "VCTR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 108.39,
+  "fair_value_range": {
+    "low": 102.29,
+    "high": 135.72
+  },
+  "midpoint": 119.0,
+  "upside_to_midpoint_pct": 9.79,
+  "verdict": "fair",
+  "rsi_note": "RSI 28.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 91.79,
+      "high": 91.79
+    },
+    "pe_multiple": {
+      "low": 85.4,
+      "high": 118.94
+    },
+    "dcf": {
+      "low": 144.9,
+      "high": 196.04
+    },
+    "bollinger": {
+      "low": 102.9318,
+      "high": 131.7575
+    },
+    "ma_band": {
+      "low": 94.02,
+      "high": 121.1
+    },
+    "52w_range": {
+      "low": 61.76,
+      "high": 127.7
+    }
+  },
+  "inputs_used": {
+    "eps": 9.5684,
+    "bvps": 39.134,
+    "fcf_per_share": 9.48,
+    "dividend_per_share": 2.06,
+    "revenue_growth_pct": 9.8,
+    "latest_growth_pct": 9.8,
+    "revenue_cagr_pct": 15.18,
+    "current_pe": 11.3,
+    "sector_median_pe": 10.5
+  }
+}

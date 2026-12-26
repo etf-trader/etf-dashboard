@@ -1,0 +1,54 @@
+{
+  "ticker": "AMH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 34.26,
+  "fair_value_range": {
+    "low": 25.38,
+    "high": 33.2
+  },
+  "midpoint": 29.29,
+  "upside_to_midpoint_pct": -14.5,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.75,
+      "high": 17.75
+    },
+    "pe_multiple": {
+      "low": 19.99,
+      "high": 37.69
+    },
+    "ddm": {
+      "low": 18.96,
+      "high": 23.18
+    },
+    "dcf": {
+      "low": 33.11,
+      "high": 44.79
+    },
+    "bollinger": {
+      "low": 32.1082,
+      "high": 33.8939
+    },
+    "ma_band": {
+      "low": 30.65,
+      "high": 33.55
+    },
+    "52w_range": {
+      "low": 26.56,
+      "high": 34.26
+    }
+  },
+  "inputs_used": {
+    "eps": 0.7465,
+    "bvps": 18.748,
+    "fcf_per_share": 2.4,
+    "dividend_per_share": 1.34,
+    "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 4.1,
+    "revenue_cagr_pct": 7.47,
+    "current_pe": 45.9,
+    "sector_median_pe": 31.5
+  }
+}

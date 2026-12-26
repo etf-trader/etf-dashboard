@@ -1,0 +1,54 @@
+{
+  "ticker": "FWONK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 112.65,
+  "fair_value_range": {
+    "low": 51.73,
+    "high": 83.47
+  },
+  "midpoint": 67.6,
+  "upside_to_midpoint_pct": -39.99,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 36.87,
+      "high": 36.87
+    },
+    "pe_multiple": {
+      "low": 21.91,
+      "high": 123.98
+    },
+    "peg": {
+      "low": 22.5,
+      "high": 27.5
+    },
+    "dcf": {
+      "low": 49.48,
+      "high": 66.94
+    },
+    "bollinger": {
+      "low": 107.555,
+      "high": 113.509
+    },
+    "ma_band": {
+      "low": 90.02,
+      "high": 114.45
+    },
+    "52w_range": {
+      "low": 81.42,
+      "high": 112.65
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9234,
+    "bvps": 31.412,
+    "fcf_per_share": 3.06,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.0,
+    "latest_growth_pct": 13.0,
+    "revenue_cagr_pct": 20.32,
+    "current_pe": 58.6,
+    "sector_median_pe": 13.4
+  }
+}

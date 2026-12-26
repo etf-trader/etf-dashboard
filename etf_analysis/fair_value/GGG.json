@@ -1,0 +1,50 @@
+{
+  "ticker": "GGG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 71.12,
+  "fair_value_range": {
+    "low": 51.43,
+    "high": 64.88
+  },
+  "midpoint": 58.16,
+  "upside_to_midpoint_pct": -18.23,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.61,
+      "high": 34.61
+    },
+    "pe_multiple": {
+      "low": 55.53,
+      "high": 78.33
+    },
+    "dcf": {
+      "low": 35.13,
+      "high": 47.53
+    },
+    "bollinger": {
+      "low": 68.2404,
+      "high": 73.3576
+    },
+    "ma_band": {
+      "low": 67.47,
+      "high": 80.62
+    },
+    "52w_range": {
+      "low": 66.07,
+      "high": 93.79
+    }
+  },
+  "inputs_used": {
+    "eps": 3.4567,
+    "bvps": 15.401,
+    "fcf_per_share": 2.67,
+    "dividend_per_share": 1.21,
+    "revenue_growth_pct": 1.43,
+    "latest_growth_pct": 7.9,
+    "revenue_cagr_pct": 1.43,
+    "current_pe": 20.6,
+    "sector_median_pe": 18.9
+  }
+}

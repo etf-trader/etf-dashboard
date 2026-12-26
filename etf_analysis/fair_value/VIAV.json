@@ -1,0 +1,54 @@
+{
+  "ticker": "VIAV",
+  "generated": "2026-12-26 02:33",
+  "last_close": 33.46,
+  "fair_value_range": {
+    "low": 22.0,
+    "high": 32.37
+  },
+  "midpoint": 27.18,
+  "upside_to_midpoint_pct": -18.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.79,
+      "high": 16.79
+    },
+    "pe_multiple": {
+      "low": 28.47,
+      "high": 44.78
+    },
+    "peg": {
+      "low": 23.32,
+      "high": 28.5
+    },
+    "dcf": {
+      "low": 13.25,
+      "high": 17.93
+    },
+    "bollinger": {
+      "low": 27.9467,
+      "high": 37.0783
+    },
+    "ma_band": {
+      "low": 27.6,
+      "high": 40.06
+    },
+    "52w_range": {
+      "low": 17.11,
+      "high": 55.33
+    }
+  },
+  "inputs_used": {
+    "eps": 2.3263,
+    "bvps": 5.386,
+    "fcf_per_share": 0.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.14,
+    "latest_growth_pct": 56.9,
+    "revenue_cagr_pct": 11.14,
+    "current_pe": 14.4,
+    "sector_median_pe": 17.5
+  }
+}

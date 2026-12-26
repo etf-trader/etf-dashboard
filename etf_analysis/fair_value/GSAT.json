@@ -1,0 +1,46 @@
+{
+  "ticker": "GSAT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 87.77,
+  "fair_value_range": {
+    "low": 38.11,
+    "high": 73.0
+  },
+  "midpoint": 55.55,
+  "upside_to_midpoint_pct": -36.71,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 5.34,
+      "high": 5.34
+    },
+    "pe_multiple": {
+      "low": 6.75,
+      "high": 96.54
+    },
+    "bollinger": {
+      "low": 85.8296,
+      "high": 87.9464
+    },
+    "ma_band": {
+      "low": 76.5,
+      "high": 87.48
+    },
+    "52w_range": {
+      "low": 54.13,
+      "high": 87.77
+    }
+  },
+  "inputs_used": {
+    "eps": 0.5926,
+    "bvps": 2.139,
+    "fcf_per_share": -2.92,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.0,
+    "latest_growth_pct": -4.0,
+    "revenue_cagr_pct": 22.5,
+    "current_pe": 148.1,
+    "sector_median_pe": 13.4
+  }
+}

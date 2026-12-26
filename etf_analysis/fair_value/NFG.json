@@ -1,0 +1,46 @@
+{
+  "ticker": "NFG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 71.05,
+  "fair_value_range": {
+    "low": 68.42,
+    "high": 82.86
+  },
+  "midpoint": 75.64,
+  "upside_to_midpoint_pct": 6.46,
+  "verdict": "fair",
+  "rsi_note": "RSI 40.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 81.24,
+      "high": 81.24
+    },
+    "pe_multiple": {
+      "low": 60.63,
+      "high": 83.07
+    },
+    "bollinger": {
+      "low": 65.6859,
+      "high": 77.4301
+    },
+    "ma_band": {
+      "low": 70.08,
+      "high": 82.07
+    },
+    "52w_range": {
+      "low": 66.67,
+      "high": 94.62
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9928,
+    "bvps": 41.952,
+    "fcf_per_share": -15.33,
+    "dividend_per_share": 2.2,
+    "revenue_growth_pct": 0.3,
+    "latest_growth_pct": 0.3,
+    "revenue_cagr_pct": 1.38,
+    "current_pe": 10.2,
+    "sector_median_pe": 10.8
+  }
+}

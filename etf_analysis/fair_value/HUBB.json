@@ -1,0 +1,50 @@
+{
+  "ticker": "HUBB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 444.82,
+  "fair_value_range": {
+    "low": 304.81,
+    "high": 372.53
+  },
+  "midpoint": 338.67,
+  "upside_to_midpoint_pct": -23.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 200.8,
+      "high": 200.8
+    },
+    "pe_multiple": {
+      "low": 370.49,
+      "high": 489.61
+    },
+    "dcf": {
+      "low": 148.7,
+      "high": 201.18
+    },
+    "bollinger": {
+      "low": 413.1094,
+      "high": 457.6286
+    },
+    "ma_band": {
+      "low": 419.95,
+      "high": 476.12
+    },
+    "52w_range": {
+      "low": 402.25,
+      "high": 552.52
+    }
+  },
+  "inputs_used": {
+    "eps": 23.0621,
+    "bvps": 77.706,
+    "fcf_per_share": 10.46,
+    "dividend_per_share": 6.23,
+    "revenue_growth_pct": 5.71,
+    "latest_growth_pct": 24.6,
+    "revenue_cagr_pct": 5.71,
+    "current_pe": 19.3,
+    "sector_median_pe": 18.9
+  }
+}

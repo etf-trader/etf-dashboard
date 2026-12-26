@@ -1,0 +1,54 @@
+{
+  "ticker": "WLK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 56.43,
+  "fair_value_range": {
+    "low": 39.33,
+    "high": 59.94
+  },
+  "midpoint": 49.64,
+  "upside_to_midpoint_pct": -12.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 47.62,
+      "high": 47.62
+    },
+    "pe_multiple": {
+      "low": 18.98,
+      "high": 62.06
+    },
+    "ddm": {
+      "low": 30.43,
+      "high": 37.19
+    },
+    "dcf": {
+      "low": 35.91,
+      "high": 48.59
+    },
+    "bollinger": {
+      "low": 53.5259,
+      "high": 63.8141
+    },
+    "ma_band": {
+      "low": 57.75,
+      "high": 75.77
+    },
+    "52w_range": {
+      "low": 55.21,
+      "high": 120.69
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4886,
+    "bvps": 67.695,
+    "fcf_per_share": 3.4,
+    "dividend_per_share": 2.14,
+    "revenue_growth_pct": -10.9,
+    "latest_growth_pct": 5.0,
+    "revenue_cagr_pct": -10.9,
+    "current_pe": 37.9,
+    "sector_median_pe": 15.0
+  }
+}

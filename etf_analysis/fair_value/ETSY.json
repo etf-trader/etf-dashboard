@@ -1,0 +1,46 @@
+{
+  "ticker": "ETSY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 74.37,
+  "fair_value_range": {
+    "low": 73.23,
+    "high": 107.99
+  },
+  "midpoint": 90.61,
+  "upside_to_midpoint_pct": 21.84,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.2 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 63.4,
+      "high": 113.19
+    },
+    "dcf": {
+      "low": 97.87,
+      "high": 132.41
+    },
+    "bollinger": {
+      "low": 69.943,
+      "high": 84.394
+    },
+    "ma_band": {
+      "low": 67.88,
+      "high": 85.97
+    },
+    "52w_range": {
+      "low": 44.05,
+      "high": 96.24
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9061,
+    "bvps": -7.71,
+    "fcf_per_share": 7.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.96,
+    "latest_growth_pct": 10.9,
+    "revenue_cagr_pct": 3.96,
+    "current_pe": 10.8,
+    "sector_median_pe": 14.9
+  }
+}

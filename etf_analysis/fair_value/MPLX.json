@@ -1,0 +1,58 @@
+{
+  "ticker": "MPLX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 59.34,
+  "fair_value_range": {
+    "low": 47.11,
+    "high": 57.65
+  },
+  "midpoint": 52.38,
+  "upside_to_midpoint_pct": -11.73,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.7,
+      "high": 38.7
+    },
+    "pe_multiple": {
+      "low": 44.01,
+      "high": 65.38
+    },
+    "peg": {
+      "low": 54.79,
+      "high": 66.97
+    },
+    "ddm": {
+      "low": 69.06,
+      "high": 84.4
+    },
+    "dcf": {
+      "low": 27.13,
+      "high": 36.71
+    },
+    "bollinger": {
+      "low": 55.2262,
+      "high": 59.5618
+    },
+    "ma_band": {
+      "low": 54.21,
+      "high": 58.15
+    },
+    "52w_range": {
+      "low": 48.28,
+      "high": 59.34
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7936,
+    "bvps": 13.884,
+    "fcf_per_share": 1.69,
+    "dividend_per_share": 4.87,
+    "revenue_growth_pct": 12.7,
+    "latest_growth_pct": 12.7,
+    "revenue_cagr_pct": null,
+    "current_pe": 12.4,
+    "sector_median_pe": 10.8
+  }
+}

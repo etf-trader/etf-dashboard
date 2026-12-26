@@ -1,0 +1,50 @@
+{
+  "ticker": "URBN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 67.35,
+  "fair_value_range": {
+    "low": 53.73,
+    "high": 74.59
+  },
+  "midpoint": 64.16,
+  "upside_to_midpoint_pct": -4.74,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 72.81,
+      "high": 72.81
+    },
+    "pe_multiple": {
+      "low": 57.32,
+      "high": 110.53
+    },
+    "dcf": {
+      "low": 19.94,
+      "high": 26.98
+    },
+    "bollinger": {
+      "low": 65.6486,
+      "high": 76.0624
+    },
+    "ma_band": {
+      "low": 67.99,
+      "high": 84.06
+    },
+    "52w_range": {
+      "low": 60.93,
+      "high": 92.19
+    }
+  },
+  "inputs_used": {
+    "eps": 6.744,
+    "bvps": 34.935,
+    "fcf_per_share": 1.33,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.74,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": 8.74,
+    "current_pe": 10.0,
+    "sector_median_pe": 14.9
+  }
+}

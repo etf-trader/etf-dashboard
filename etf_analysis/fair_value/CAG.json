@@ -1,0 +1,54 @@
+{
+  "ticker": "CAG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 13.53,
+  "fair_value_range": {
+    "low": 12.85,
+    "high": 17.84
+  },
+  "midpoint": 15.35,
+  "upside_to_midpoint_pct": 13.42,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 21.13,
+      "high": 21.13
+    },
+    "pe_multiple": {
+      "low": 11.56,
+      "high": 25.05
+    },
+    "ddm": {
+      "low": 9.98,
+      "high": 12.2
+    },
+    "dcf": {
+      "low": 10.68,
+      "high": 14.44
+    },
+    "bollinger": {
+      "low": 12.2331,
+      "high": 15.4489
+    },
+    "ma_band": {
+      "low": 13.32,
+      "high": 15.55
+    },
+    "52w_range": {
+      "low": 12.3,
+      "high": 19.09
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4786,
+    "bvps": 13.416,
+    "fcf_per_share": 0.88,
+    "dividend_per_share": 0.7,
+    "revenue_growth_pct": -2.78,
+    "latest_growth_pct": -1.4,
+    "revenue_cagr_pct": -2.78,
+    "current_pe": 9.2,
+    "sector_median_pe": 15.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "PDI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 13.51,
+  "fair_value_range": {
+    "low": 17.36,
+    "high": 21.29
+  },
+  "midpoint": 19.33,
+  "upside_to_midpoint_pct": 43.05,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 31.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 11.48,
+      "high": 16.17
+    },
+    "peg": {
+      "low": 15.02,
+      "high": 18.36
+    },
+    "ddm": {
+      "low": 37.58,
+      "high": 45.94
+    },
+    "bollinger": {
+      "low": 13.0132,
+      "high": 14.2952
+    },
+    "ma_band": {
+      "low": 13.43,
+      "high": 14.67
+    },
+    "52w_range": {
+      "low": 13.17,
+      "high": 16.29
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4,
+    "bvps": null,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.65,
+    "revenue_growth_pct": 11.92,
+    "latest_growth_pct": null,
+    "revenue_cagr_pct": 11.92,
+    "current_pe": 9.65,
+    "sector_median_pe": 10.5
+  }
+}

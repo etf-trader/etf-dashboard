@@ -1,0 +1,54 @@
+{
+  "ticker": "OHI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 49.27,
+  "fair_value_range": {
+    "low": 38.21,
+    "high": 49.71
+  },
+  "midpoint": 43.96,
+  "upside_to_midpoint_pct": -10.77,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.11,
+      "high": 29.11
+    },
+    "pe_multiple": {
+      "low": 41.86,
+      "high": 72.0
+    },
+    "ddm": {
+      "low": 38.46,
+      "high": 47.0
+    },
+    "dcf": {
+      "low": 32.04,
+      "high": 43.34
+    },
+    "bollinger": {
+      "low": 46.3586,
+      "high": 49.5914
+    },
+    "ma_band": {
+      "low": 43.97,
+      "high": 48.93
+    },
+    "52w_range": {
+      "low": 40.56,
+      "high": 50.32
+    }
+  },
+  "inputs_used": {
+    "eps": 2.078,
+    "bvps": 18.121,
+    "fcf_per_share": 2.53,
+    "dividend_per_share": 2.71,
+    "revenue_growth_pct": -0.6,
+    "latest_growth_pct": -0.6,
+    "revenue_cagr_pct": 10.66,
+    "current_pe": 23.7,
+    "sector_median_pe": 31.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "ZS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 289.42,
+  "fair_value_range": {
+    "low": 119.5,
+    "high": 213.81
+  },
+  "midpoint": 166.65,
+  "upside_to_midpoint_pct": -42.42,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.67,
+      "high": 46.67
+    },
+    "pe_multiple": {
+      "low": 84.62,
+      "high": 318.5
+    },
+    "peg": {
+      "low": 104.95,
+      "high": 128.27
+    },
+    "dcf": {
+      "low": 120.64,
+      "high": 163.22
+    },
+    "bollinger": {
+      "low": 239.6292,
+      "high": 305.6059
+    },
+    "ma_band": {
+      "low": 174.11,
+      "high": 276.61
+    },
+    "52w_range": {
+      "low": 118.05,
+      "high": 302.75
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6885,
+    "bvps": 17.02,
+    "fcf_per_share": 6.56,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.5,
+    "latest_growth_pct": 20.5,
+    "revenue_cagr_pct": 27.51,
+    "current_pe": 50.9,
+    "sector_median_pe": 17.5
+  }
+}

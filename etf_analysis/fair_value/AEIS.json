@@ -1,0 +1,46 @@
+{
+  "ticker": "AEIS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 218.76,
+  "fair_value_range": {
+    "low": 178.01,
+    "high": 284.34
+  },
+  "midpoint": 231.17,
+  "upside_to_midpoint_pct": 5.67,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 126.66,
+      "high": 126.66
+    },
+    "pe_multiple": {
+      "low": 185.92,
+      "high": 372.73
+    },
+    "bollinger": {
+      "low": 199.0144,
+      "high": 239.5016
+    },
+    "ma_band": {
+      "low": 199.01,
+      "high": 288.7
+    },
+    "52w_range": {
+      "low": 185.56,
+      "high": 388.59
+    }
+  },
+  "inputs_used": {
+    "eps": 17.9285,
+    "bvps": 39.768,
+    "fcf_per_share": -0.25,
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": -0.85,
+    "latest_growth_pct": 50.3,
+    "revenue_cagr_pct": -0.85,
+    "current_pe": 12.2,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "AMTM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 24.93,
+  "fair_value_range": {
+    "low": 23.42,
+    "high": 37.75
+  },
+  "midpoint": 30.59,
+  "upside_to_midpoint_pct": 22.69,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 36.83,
+      "high": 36.83
+    },
+    "pe_multiple": {
+      "low": 21.32,
+      "high": 62.81
+    },
+    "dcf": {
+      "low": 20.02,
+      "high": 27.08
+    },
+    "bollinger": {
+      "low": 23.8088,
+      "high": 25.7782
+    },
+    "ma_band": {
+      "low": 20.66,
+      "high": 25.56
+    },
+    "52w_range": {
+      "low": 18.12,
+      "high": 37.53
+    }
+  },
+  "inputs_used": {
+    "eps": 3.0214,
+    "bvps": 19.953,
+    "fcf_per_share": 1.82,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -7.8,
+    "latest_growth_pct": -7.8,
+    "revenue_cagr_pct": 20.69,
+    "current_pe": 8.3,
+    "sector_median_pe": 18.9
+  }
+}

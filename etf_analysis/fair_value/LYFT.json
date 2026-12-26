@@ -1,0 +1,50 @@
+{
+  "ticker": "LYFT",
+  "generated": "2026-12-26 02:33",
+  "last_close": 16.22,
+  "fair_value_range": {
+    "low": 20.6,
+    "high": 31.06
+  },
+  "midpoint": 25.83,
+  "upside_to_midpoint_pct": 59.23,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 44.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 18.6,
+      "high": 18.6
+    },
+    "pe_multiple": {
+      "low": 13.8,
+      "high": 37.67
+    },
+    "dcf": {
+      "low": 38.34,
+      "high": 51.88
+    },
+    "bollinger": {
+      "low": 13.5796,
+      "high": 18.1369
+    },
+    "ma_band": {
+      "low": 15.07,
+      "high": 17.0
+    },
+    "52w_range": {
+      "low": 12.65,
+      "high": 19.86
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9567,
+    "bvps": 7.861,
+    "fcf_per_share": 2.58,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.1,
+    "latest_growth_pct": 8.1,
+    "revenue_cagr_pct": 15.54,
+    "current_pe": 8.3,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SNAP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 5.85,
+  "fair_value_range": {
+    "low": 5.82,
+    "high": 8.88
+  },
+  "midpoint": 7.35,
+  "upside_to_midpoint_pct": 25.71,
+  "verdict": "fair",
+  "rsi_note": "RSI 69.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 4.79,
+      "high": 4.79
+    },
+    "pe_multiple": {
+      "low": 4.95,
+      "high": 11.59
+    },
+    "dcf": {
+      "low": 8.92,
+      "high": 12.07
+    },
+    "bollinger": {
+      "low": 5.0175,
+      "high": 6.0145
+    },
+    "ma_band": {
+      "low": 5.04,
+      "high": 6.19
+    },
+    "52w_range": {
+      "low": 3.93,
+      "high": 8.79
+    }
+  },
+  "inputs_used": {
+    "eps": 0.7866,
+    "bvps": 1.299,
+    "fcf_per_share": 0.59,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.83,
+    "latest_growth_pct": 14.3,
+    "revenue_cagr_pct": 8.83,
+    "current_pe": 7.4,
+    "sector_median_pe": 13.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "LNTH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 102.45,
+  "fair_value_range": {
+    "low": 81.66,
+    "high": 105.05
+  },
+  "midpoint": 93.36,
+  "upside_to_midpoint_pct": -8.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 55.72,
+      "high": 55.72
+    },
+    "pe_multiple": {
+      "low": 87.1,
+      "high": 133.94
+    },
+    "dcf": {
+      "low": 81.23,
+      "high": 109.89
+    },
+    "bollinger": {
+      "low": 101.7736,
+      "high": 102.5624
+    },
+    "ma_band": {
+      "low": 94.71,
+      "high": 102.61
+    },
+    "52w_range": {
+      "low": 64.25,
+      "high": 110.94
+    }
+  },
+  "inputs_used": {
+    "eps": 6.6537,
+    "bvps": 20.738,
+    "fcf_per_share": 6.17,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.5,
+    "latest_growth_pct": 1.5,
+    "revenue_cagr_pct": 18.13,
+    "current_pe": 15.4,
+    "sector_median_pe": 18.3
+  }
+}

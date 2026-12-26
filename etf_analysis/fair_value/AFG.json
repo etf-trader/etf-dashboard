@@ -1,0 +1,50 @@
+{
+  "ticker": "AFG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 146.98,
+  "fair_value_range": {
+    "low": 115.94,
+    "high": 146.62
+  },
+  "midpoint": 131.28,
+  "upside_to_midpoint_pct": -10.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 24.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 125.3,
+      "high": 125.3
+    },
+    "pe_multiple": {
+      "low": 109.01,
+      "high": 161.23
+    },
+    "dcf": {
+      "low": 94.21,
+      "high": 127.47
+    },
+    "bollinger": {
+      "low": 138.2702,
+      "high": 162.1638
+    },
+    "ma_band": {
+      "low": 132.33,
+      "high": 156.58
+    },
+    "52w_range": {
+      "low": 119.11,
+      "high": 161.19
+    }
+  },
+  "inputs_used": {
+    "eps": 12.2143,
+    "bvps": 57.124,
+    "fcf_per_share": 6.7,
+    "dividend_per_share": 3.82,
+    "revenue_growth_pct": 5.1,
+    "latest_growth_pct": 10.9,
+    "revenue_cagr_pct": 5.1,
+    "current_pe": 12.0,
+    "sector_median_pe": 10.5
+  }
+}

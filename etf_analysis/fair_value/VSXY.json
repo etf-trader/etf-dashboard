@@ -1,0 +1,50 @@
+{
+  "ticker": "VSXY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 77.17,
+  "fair_value_range": {
+    "low": 55.44,
+    "high": 81.03
+  },
+  "midpoint": 68.24,
+  "upside_to_midpoint_pct": -11.58,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.96,
+      "high": 39.96
+    },
+    "pe_multiple": {
+      "low": 65.37,
+      "high": 94.06
+    },
+    "dcf": {
+      "low": 47.97,
+      "high": 64.91
+    },
+    "bollinger": {
+      "low": 64.7715,
+      "high": 99.7635
+    },
+    "ma_band": {
+      "low": 67.21,
+      "high": 97.35
+    },
+    "52w_range": {
+      "low": 42.47,
+      "high": 113.52
+    }
+  },
+  "inputs_used": {
+    "eps": 5.739,
+    "bvps": 12.363,
+    "fcf_per_share": 3.67,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.09,
+    "latest_growth_pct": 11.2,
+    "revenue_cagr_pct": 1.09,
+    "current_pe": 13.4,
+    "sector_median_pe": 14.9
+  }
+}

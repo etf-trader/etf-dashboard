@@ -1,0 +1,50 @@
+{
+  "ticker": "BMRN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 63.65,
+  "fair_value_range": {
+    "low": 63.22,
+    "high": 90.37
+  },
+  "midpoint": 76.8,
+  "upside_to_midpoint_pct": 20.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.64,
+      "high": 67.64
+    },
+    "pe_multiple": {
+      "low": 54.04,
+      "high": 126.71
+    },
+    "peg": {
+      "low": 87.25,
+      "high": 106.63
+    },
+    "bollinger": {
+      "low": 62.8006,
+      "high": 68.7714
+    },
+    "ma_band": {
+      "low": 55.61,
+      "high": 67.53
+    },
+    "52w_range": {
+      "low": 49.67,
+      "high": 70.24
+    }
+  },
+  "inputs_used": {
+    "eps": 6.2946,
+    "bvps": 32.301,
+    "fcf_per_share": -0.08,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.4,
+    "latest_growth_pct": 32.0,
+    "revenue_cagr_pct": 15.4,
+    "current_pe": 10.1,
+    "sector_median_pe": 18.3
+  }
+}

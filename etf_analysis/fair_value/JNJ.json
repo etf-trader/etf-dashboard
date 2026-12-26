@@ -1,0 +1,54 @@
+{
+  "ticker": "JNJ",
+  "generated": "2026-12-26 02:33",
+  "last_close": 257.76,
+  "fair_value_range": {
+    "low": 154.01,
+    "high": 200.07
+  },
+  "midpoint": 177.04,
+  "upside_to_midpoint_pct": -31.31,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 92.57,
+      "high": 92.57
+    },
+    "pe_multiple": {
+      "low": 174.92,
+      "high": 283.26
+    },
+    "ddm": {
+      "low": 76.82,
+      "high": 93.9
+    },
+    "dcf": {
+      "low": 109.0,
+      "high": 147.48
+    },
+    "bollinger": {
+      "low": 247.6666,
+      "high": 275.2334
+    },
+    "ma_band": {
+      "low": 240.21,
+      "high": 273.12
+    },
+    "52w_range": {
+      "low": 200.08,
+      "high": 284.33
+    }
+  },
+  "inputs_used": {
+    "eps": 11.2451,
+    "bvps": 33.87,
+    "fcf_per_share": 7.69,
+    "dividend_per_share": 5.41,
+    "revenue_growth_pct": 5.6,
+    "latest_growth_pct": 5.9,
+    "revenue_cagr_pct": 5.6,
+    "current_pe": 22.9,
+    "sector_median_pe": 18.3
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "FLR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 51.79,
+  "fair_value_range": {
+    "low": 43.28,
+    "high": 54.57
+  },
+  "midpoint": 48.93,
+  "upside_to_midpoint_pct": -5.53,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.96,
+      "high": 37.96
+    },
+    "pe_multiple": {
+      "low": 44.16,
+      "high": 67.09
+    },
+    "bollinger": {
+      "low": 46.6149,
+      "high": 53.4821
+    },
+    "ma_band": {
+      "low": 46.79,
+      "high": 51.7
+    },
+    "52w_range": {
+      "low": 39.63,
+      "high": 57.5
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2268,
+    "bvps": 19.848,
+    "fcf_per_share": -2.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 10.5,
+    "revenue_cagr_pct": 4.1,
+    "current_pe": 16.1,
+    "sector_median_pe": 18.9
+  }
+}

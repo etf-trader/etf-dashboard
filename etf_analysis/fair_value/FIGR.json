@@ -1,0 +1,50 @@
+{
+  "ticker": "FIGR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 26.9,
+  "fair_value_range": {
+    "low": 23.47,
+    "high": 35.07
+  },
+  "midpoint": 29.27,
+  "upside_to_midpoint_pct": 8.8,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.6,
+      "high": 16.6
+    },
+    "pe_multiple": {
+      "low": 16.21,
+      "high": 29.58
+    },
+    "peg": {
+      "low": 40.88,
+      "high": 49.96
+    },
+    "bollinger": {
+      "low": 24.3994,
+      "high": 28.1646
+    },
+    "ma_band": {
+      "low": 24.43,
+      "high": 32.3
+    },
+    "52w_range": {
+      "low": 20.9,
+      "high": 73.91
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8167,
+    "bvps": 6.745,
+    "fcf_per_share": -2.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 55.53,
+    "latest_growth_pct": 85.6,
+    "revenue_cagr_pct": 55.53,
+    "current_pe": 14.8,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MWH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 29.45,
+  "fair_value_range": {
+    "low": 23.9,
+    "high": 33.26
+  },
+  "midpoint": 28.58,
+  "upside_to_midpoint_pct": -2.95,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 14.32,
+      "high": 14.32
+    },
+    "pe_multiple": {
+      "low": 25.0,
+      "high": 37.74
+    },
+    "dcf": {
+      "low": 29.92,
+      "high": 40.48
+    },
+    "bollinger": {
+      "low": 24.2716,
+      "high": 31.2496
+    },
+    "ma_band": {
+      "low": 24.2,
+      "high": 30.1
+    },
+    "52w_range": {
+      "low": 20.63,
+      "high": 45.14
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9604,
+    "bvps": 4.65,
+    "fcf_per_share": 2.24,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.42,
+    "latest_growth_pct": 64.9,
+    "revenue_cagr_pct": 2.42,
+    "current_pe": 15.0,
+    "sector_median_pe": 17.5
+  }
+}

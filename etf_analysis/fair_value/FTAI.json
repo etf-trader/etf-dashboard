@@ -1,0 +1,50 @@
+{
+  "ticker": "FTAI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 200.11,
+  "fair_value_range": {
+    "low": 162.75,
+    "high": 222.87
+  },
+  "midpoint": 192.81,
+  "upside_to_midpoint_pct": -3.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 63.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.47,
+      "high": 34.47
+    },
+    "pe_multiple": {
+      "low": 169.77,
+      "high": 259.53
+    },
+    "peg": {
+      "low": 280.87,
+      "high": 343.29
+    },
+    "bollinger": {
+      "low": 163.7711,
+      "high": 200.7399
+    },
+    "ma_band": {
+      "low": 168.02,
+      "high": 209.0
+    },
+    "52w_range": {
+      "low": 150.02,
+      "high": 307.53
+    }
+  },
+  "inputs_used": {
+    "eps": 12.4833,
+    "bvps": 4.23,
+    "fcf_per_share": -5.73,
+    "dividend_per_share": 2.0,
+    "revenue_growth_pct": 46.6,
+    "latest_growth_pct": 46.6,
+    "revenue_cagr_pct": 52.4,
+    "current_pe": 16.0,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "TPR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 129.87,
+  "fair_value_range": {
+    "low": 94.68,
+    "high": 122.37
+  },
+  "midpoint": 108.53,
+  "upside_to_midpoint_pct": -16.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.03,
+      "high": 19.03
+    },
+    "pe_multiple": {
+      "low": 110.14,
+      "high": 151.69
+    },
+    "dcf": {
+      "low": 100.03,
+      "high": 135.33
+    },
+    "bollinger": {
+      "low": 115.2524,
+      "high": 133.9719
+    },
+    "ma_band": {
+      "low": 117.08,
+      "high": 133.57
+    },
+    "52w_range": {
+      "low": 109.98,
+      "high": 163.58
+    }
+  },
+  "inputs_used": {
+    "eps": 9.2553,
+    "bvps": 1.739,
+    "fcf_per_share": 6.96,
+    "dividend_per_share": 1.82,
+    "revenue_growth_pct": 6.32,
+    "latest_growth_pct": 11.1,
+    "revenue_cagr_pct": 6.32,
+    "current_pe": 14.0,
+    "sector_median_pe": 14.9
+  }
+}

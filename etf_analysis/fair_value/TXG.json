@@ -1,0 +1,50 @@
+{
+  "ticker": "TXG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 70.82,
+  "fair_value_range": {
+    "low": 18.14,
+    "high": 52.17
+  },
+  "midpoint": 35.15,
+  "upside_to_midpoint_pct": -50.36,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 65.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 3.53,
+      "high": 3.53
+    },
+    "pe_multiple": {
+      "low": 1.35,
+      "high": 77.93
+    },
+    "dcf": {
+      "low": 13.21,
+      "high": 17.87
+    },
+    "bollinger": {
+      "low": 52.4647,
+      "high": 75.1283
+    },
+    "ma_band": {
+      "low": 42.27,
+      "high": 74.78
+    },
+    "52w_range": {
+      "low": 16.15,
+      "high": 97.74
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0867,
+    "bvps": 6.373,
+    "fcf_per_share": 1.01,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.1,
+    "latest_growth_pct": 1.1,
+    "revenue_cagr_pct": 7.57,
+    "current_pe": 817.1,
+    "sector_median_pe": 18.3
+  }
+}

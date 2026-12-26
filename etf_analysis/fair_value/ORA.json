@@ -1,0 +1,50 @@
+{
+  "ticker": "ORA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 88.97,
+  "fair_value_range": {
+    "low": 55.25,
+    "high": 82.04
+  },
+  "midpoint": 68.64,
+  "upside_to_midpoint_pct": -22.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.17,
+      "high": 50.17
+    },
+    "pe_multiple": {
+      "low": 38.86,
+      "high": 98.0
+    },
+    "peg": {
+      "low": 23.98,
+      "high": 29.32
+    },
+    "bollinger": {
+      "low": 80.0728,
+      "high": 94.4423
+    },
+    "ma_band": {
+      "low": 86.14,
+      "high": 102.64
+    },
+    "52w_range": {
+      "low": 80.54,
+      "high": 144.75
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6126,
+    "bvps": 42.817,
+    "fcf_per_share": -5.06,
+    "dividend_per_share": 0.44,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 10.46,
+    "current_pe": 34.1,
+    "sector_median_pe": 17.5
+  }
+}

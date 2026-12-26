@@ -1,0 +1,50 @@
+{
+  "ticker": "DCI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 87.94,
+  "fair_value_range": {
+    "low": 64.01,
+    "high": 77.94
+  },
+  "midpoint": 70.98,
+  "upside_to_midpoint_pct": -19.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.95,
+      "high": 41.95
+    },
+    "pe_multiple": {
+      "low": 74.61,
+      "high": 101.38
+    },
+    "dcf": {
+      "low": 40.11,
+      "high": 54.27
+    },
+    "bollinger": {
+      "low": 82.9404,
+      "high": 91.5047
+    },
+    "ma_band": {
+      "low": 84.49,
+      "high": 89.23
+    },
+    "52w_range": {
+      "low": 80.56,
+      "high": 109.1
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8762,
+    "bvps": 16.043,
+    "fcf_per_share": 2.9,
+    "dividend_per_share": 1.32,
+    "revenue_growth_pct": 4.24,
+    "latest_growth_pct": 10.0,
+    "revenue_cagr_pct": 4.24,
+    "current_pe": 18.0,
+    "sector_median_pe": 18.9
+  }
+}

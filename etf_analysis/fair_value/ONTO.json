@@ -1,0 +1,50 @@
+{
+  "ticker": "ONTO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 168.72,
+  "fair_value_range": {
+    "low": 118.06,
+    "high": 189.13
+  },
+  "midpoint": 153.59,
+  "upside_to_midpoint_pct": -8.97,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 108.21,
+      "high": 108.21
+    },
+    "pe_multiple": {
+      "low": 143.7,
+      "high": 248.43
+    },
+    "dcf": {
+      "low": 42.66,
+      "high": 57.72
+    },
+    "bollinger": {
+      "low": 157.6887,
+      "high": 203.5093
+    },
+    "ma_band": {
+      "low": 155.82,
+      "high": 273.49
+    },
+    "52w_range": {
+      "low": 155.99,
+      "high": 378.45
+    }
+  },
+  "inputs_used": {
+    "eps": 12.9053,
+    "bvps": 40.325,
+    "fcf_per_share": 3.33,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.0,
+    "latest_growth_pct": 87.8,
+    "revenue_cagr_pct": 0.0,
+    "current_pe": 13.1,
+    "sector_median_pe": 17.5
+  }
+}

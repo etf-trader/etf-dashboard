@@ -1,0 +1,50 @@
+{
+  "ticker": "EXPE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 235.88,
+  "fair_value_range": {
+    "low": 215.51,
+    "high": 315.87
+  },
+  "midpoint": 265.69,
+  "upside_to_midpoint_pct": 12.64,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 88.31,
+      "high": 88.31
+    },
+    "pe_multiple": {
+      "low": 200.99,
+      "high": 407.96
+    },
+    "dcf": {
+      "low": 307.84,
+      "high": 416.5
+    },
+    "bollinger": {
+      "low": 224.6302,
+      "high": 264.6618
+    },
+    "ma_band": {
+      "low": 233.84,
+      "high": 279.13
+    },
+    "52w_range": {
+      "low": 187.06,
+      "high": 337.97
+    }
+  },
+  "inputs_used": {
+    "eps": 24.8909,
+    "bvps": 13.924,
+    "fcf_per_share": 20.76,
+    "dividend_per_share": 1.89,
+    "revenue_growth_pct": 8.09,
+    "latest_growth_pct": 11.9,
+    "revenue_cagr_pct": 8.09,
+    "current_pe": 9.5,
+    "sector_median_pe": 14.9
+  }
+}

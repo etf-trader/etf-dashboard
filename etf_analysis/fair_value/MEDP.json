@@ -1,0 +1,50 @@
+{
+  "ticker": "MEDP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 650.9,
+  "fair_value_range": {
+    "low": 342.13,
+    "high": 510.77
+  },
+  "midpoint": 426.45,
+  "upside_to_midpoint_pct": -34.48,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 96.58,
+      "high": 96.58
+    },
+    "pe_multiple": {
+      "low": 308.31,
+      "high": 715.13
+    },
+    "dcf": {
+      "low": 265.87,
+      "high": 359.71
+    },
+    "bollinger": {
+      "low": 591.7444,
+      "high": 655.7626
+    },
+    "ma_band": {
+      "low": 552.44,
+      "high": 652.55
+    },
+    "52w_range": {
+      "low": 393.42,
+      "high": 692.68
+    }
+  },
+  "inputs_used": {
+    "eps": 19.8206,
+    "bvps": 20.916,
+    "fcf_per_share": 17.8,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.5,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 20.12,
+    "current_pe": 32.8,
+    "sector_median_pe": 18.3
+  }
+}

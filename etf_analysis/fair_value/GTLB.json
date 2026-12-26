@@ -1,0 +1,54 @@
+{
+  "ticker": "GTLB",
+  "generated": "2026-12-26 02:33",
+  "last_close": 53.01,
+  "fair_value_range": {
+    "low": 26.0,
+    "high": 44.12
+  },
+  "midpoint": 35.06,
+  "upside_to_midpoint_pct": -33.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 11.37,
+      "high": 11.37
+    },
+    "pe_multiple": {
+      "low": 15.45,
+      "high": 58.37
+    },
+    "peg": {
+      "low": 18.88,
+      "high": 23.08
+    },
+    "dcf": {
+      "low": 35.73,
+      "high": 48.35
+    },
+    "bollinger": {
+      "low": 44.7177,
+      "high": 57.5833
+    },
+    "ma_band": {
+      "low": 39.15,
+      "high": 53.87
+    },
+    "52w_range": {
+      "low": 19.42,
+      "high": 57.97
+    }
+  },
+  "inputs_used": {
+    "eps": 1.0384,
+    "bvps": 5.533,
+    "fcf_per_share": 1.95,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.2,
+    "latest_growth_pct": 20.2,
+    "revenue_cagr_pct": 31.06,
+    "current_pe": 51.1,
+    "sector_median_pe": 17.5
+  }
+}

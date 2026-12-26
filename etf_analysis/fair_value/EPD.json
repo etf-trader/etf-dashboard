@@ -1,0 +1,54 @@
+{
+  "ticker": "EPD",
+  "generated": "2026-12-26 02:33",
+  "last_close": 38.17,
+  "fair_value_range": {
+    "low": 27.94,
+    "high": 33.72
+  },
+  "midpoint": 30.83,
+  "upside_to_midpoint_pct": -19.24,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.7,
+      "high": 31.7
+    },
+    "pe_multiple": {
+      "low": 29.1,
+      "high": 41.84
+    },
+    "ddm": {
+      "low": 31.96,
+      "high": 39.06
+    },
+    "dcf": {
+      "low": 12.56,
+      "high": 17.0
+    },
+    "bollinger": {
+      "low": 35.4618,
+      "high": 38.2172
+    },
+    "ma_band": {
+      "low": 35.23,
+      "high": 37.61
+    },
+    "52w_range": {
+      "low": 29.86,
+      "high": 38.8
+    }
+  },
+  "inputs_used": {
+    "eps": 3.17,
+    "bvps": 14.086,
+    "fcf_per_share": 1.04,
+    "dividend_per_share": 2.25,
+    "revenue_growth_pct": -3.31,
+    "latest_growth_pct": 49.3,
+    "revenue_cagr_pct": -3.31,
+    "current_pe": 12.0,
+    "sector_median_pe": 10.8
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "HON",
+  "generated": "2026-12-26 02:33",
+  "last_close": 234.48,
+  "fair_value_range": {
+    "low": 204.03,
+    "high": 262.87
+  },
+  "midpoint": 233.45,
+  "upside_to_midpoint_pct": -0.44,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 125.27,
+      "high": 125.27
+    },
+    "pe_multiple": {
+      "low": 158.63,
+      "high": 257.43
+    },
+    "dcf": {
+      "low": 290.09,
+      "high": 392.47
+    },
+    "bollinger": {
+      "low": 217.2831,
+      "high": 240.7739
+    },
+    "ma_band": {
+      "low": 214.19,
+      "high": 232.54
+    },
+    "52w_range": {
+      "low": 200.75,
+      "high": 257.13
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8745,
+    "bvps": 70.636,
+    "fcf_per_share": 22.13,
+    "dividend_per_share": 2.81,
+    "revenue_growth_pct": 1.3,
+    "latest_growth_pct": 1.3,
+    "revenue_cagr_pct": 1.82,
+    "current_pe": 23.7,
+    "sector_median_pe": 18.9
+  }
+}

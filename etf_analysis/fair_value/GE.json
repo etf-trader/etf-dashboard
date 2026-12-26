@@ -1,0 +1,54 @@
+{
+  "ticker": "GE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 360.12,
+  "fair_value_range": {
+    "low": 172.14,
+    "high": 252.44
+  },
+  "midpoint": 212.29,
+  "upside_to_midpoint_pct": -41.05,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 59.71,
+      "high": 59.71
+    },
+    "pe_multiple": {
+      "low": 150.12,
+      "high": 395.73
+    },
+    "peg": {
+      "low": 133.71,
+      "high": 163.43
+    },
+    "dcf": {
+      "low": 104.18,
+      "high": 140.96
+    },
+    "bollinger": {
+      "low": 318.7652,
+      "high": 358.6508
+    },
+    "ma_band": {
+      "low": 305.17,
+      "high": 348.04
+    },
+    "52w_range": {
+      "low": 272.5,
+      "high": 380.64
+    }
+  },
+  "inputs_used": {
+    "eps": 9.3443,
+    "bvps": 16.956,
+    "fcf_per_share": 6.13,
+    "dividend_per_share": 1.8,
+    "revenue_growth_pct": 15.9,
+    "latest_growth_pct": 15.9,
+    "revenue_cagr_pct": 16.32,
+    "current_pe": 38.5,
+    "sector_median_pe": 18.9
+  }
+}

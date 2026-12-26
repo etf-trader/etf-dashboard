@@ -1,0 +1,50 @@
+{
+  "ticker": "ATI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 224.32,
+  "fair_value_range": {
+    "low": 95.43,
+    "high": 153.34
+  },
+  "midpoint": 124.39,
+  "upside_to_midpoint_pct": -44.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 47.07,
+      "high": 47.07
+    },
+    "pe_multiple": {
+      "low": 107.14,
+      "high": 246.5
+    },
+    "dcf": {
+      "low": 24.2,
+      "high": 32.74
+    },
+    "bollinger": {
+      "low": 183.1501,
+      "high": 225.8359
+    },
+    "ma_band": {
+      "low": 162.03,
+      "high": 210.83
+    },
+    "52w_range": {
+      "low": 114.76,
+      "high": 231.78
+    }
+  },
+  "inputs_used": {
+    "eps": 6.6693,
+    "bvps": 14.763,
+    "fcf_per_share": 1.69,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 6.14,
+    "latest_growth_pct": 26.5,
+    "revenue_cagr_pct": 6.14,
+    "current_pe": 33.6,
+    "sector_median_pe": 18.9
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "SWK",
+  "generated": "2026-12-26 02:33",
+  "last_close": 102.17,
+  "fair_value_range": {
+    "low": 95.35,
+    "high": 128.22
+  },
+  "midpoint": 111.78,
+  "upside_to_midpoint_pct": 9.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 93.59,
+      "high": 93.59
+    },
+    "pe_multiple": {
+      "low": 86.82,
+      "high": 136.12
+    },
+    "ddm": {
+      "low": 47.85,
+      "high": 58.49
+    },
+    "dcf": {
+      "low": 155.88,
+      "high": 210.9
+    },
+    "bollinger": {
+      "low": 92.8507,
+      "high": 115.0037
+    },
+    "ma_band": {
+      "low": 83.31,
+      "high": 111.34
+    },
+    "52w_range": {
+      "low": 65.39,
+      "high": 117.43
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5472,
+    "bvps": 59.465,
+    "fcf_per_share": 13.06,
+    "dividend_per_share": 3.37,
+    "revenue_growth_pct": -3.71,
+    "latest_growth_pct": -0.7,
+    "revenue_cagr_pct": -3.71,
+    "current_pe": 15.6,
+    "sector_median_pe": 18.9
+  }
+}

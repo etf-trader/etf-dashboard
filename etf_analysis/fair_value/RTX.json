@@ -1,0 +1,54 @@
+{
+  "ticker": "RTX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 211.38,
+  "fair_value_range": {
+    "low": 122.34,
+    "high": 160.51
+  },
+  "midpoint": 141.43,
+  "upside_to_midpoint_pct": -33.09,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 96.61,
+      "high": 96.61
+    },
+    "pe_multiple": {
+      "low": 129.85,
+      "high": 232.94
+    },
+    "ddm": {
+      "low": 42.0,
+      "high": 51.34
+    },
+    "dcf": {
+      "low": 93.92,
+      "high": 127.07
+    },
+    "bollinger": {
+      "low": 195.4029,
+      "high": 211.5021
+    },
+    "ma_band": {
+      "low": 185.19,
+      "high": 207.37
+    },
+    "52w_range": {
+      "low": 169.26,
+      "high": 224.64
+    }
+  },
+  "inputs_used": {
+    "eps": 8.0827,
+    "bvps": 51.318,
+    "fcf_per_share": 6.15,
+    "dividend_per_share": 2.96,
+    "revenue_growth_pct": 9.72,
+    "latest_growth_pct": 11.1,
+    "revenue_cagr_pct": 9.72,
+    "current_pe": 26.2,
+    "sector_median_pe": 18.9
+  }
+}

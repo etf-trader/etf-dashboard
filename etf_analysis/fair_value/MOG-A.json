@@ -1,0 +1,50 @@
+{
+  "ticker": "MOG-A",
+  "generated": "2026-12-26 02:33",
+  "last_close": 340.94,
+  "fair_value_range": {
+    "low": 224.0,
+    "high": 293.0
+  },
+  "midpoint": 258.5,
+  "upside_to_midpoint_pct": -24.18,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 156.74,
+      "high": 156.74
+    },
+    "pe_multiple": {
+      "low": 241.98,
+      "high": 374.45
+    },
+    "dcf": {
+      "low": 131.89,
+      "high": 178.45
+    },
+    "bollinger": {
+      "low": 321.8136,
+      "high": 352.3555
+    },
+    "ma_band": {
+      "low": 324.6,
+      "high": 361.37
+    },
+    "52w_range": {
+      "low": 242.71,
+      "high": 444.99
+    }
+  },
+  "inputs_used": {
+    "eps": 15.0625,
+    "bvps": 72.489,
+    "fcf_per_share": 8.85,
+    "dividend_per_share": 1.02,
+    "revenue_growth_pct": 8.34,
+    "latest_growth_pct": 19.5,
+    "revenue_cagr_pct": 8.34,
+    "current_pe": 22.6,
+    "sector_median_pe": 18.9
+  }
+}

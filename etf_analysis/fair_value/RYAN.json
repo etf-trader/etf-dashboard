@@ -1,0 +1,54 @@
+{
+  "ticker": "RYAN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 46.91,
+  "fair_value_range": {
+    "low": 32.57,
+    "high": 47.44
+  },
+  "midpoint": 40.0,
+  "upside_to_midpoint_pct": -14.72,
+  "verdict": "fair",
+  "rsi_note": "RSI 31.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 14.25,
+      "high": 14.25
+    },
+    "pe_multiple": {
+      "low": 21.71,
+      "high": 51.63
+    },
+    "ddm": {
+      "low": 7.33,
+      "high": 8.95
+    },
+    "dcf": {
+      "low": 63.61,
+      "high": 86.07
+    },
+    "bollinger": {
+      "low": 44.1131,
+      "high": 51.2259
+    },
+    "ma_band": {
+      "low": 39.5,
+      "high": 49.85
+    },
+    "52w_range": {
+      "low": 29.1,
+      "high": 52.24
+    }
+  },
+  "inputs_used": {
+    "eps": 2.4321,
+    "bvps": 3.711,
+    "fcf_per_share": 4.55,
+    "dividend_per_share": 0.52,
+    "revenue_growth_pct": 4.8,
+    "latest_growth_pct": 4.8,
+    "revenue_cagr_pct": 20.93,
+    "current_pe": 19.3,
+    "sector_median_pe": 10.5
+  }
+}

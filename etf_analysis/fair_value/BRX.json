@@ -1,0 +1,54 @@
+{
+  "ticker": "BRX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 29.75,
+  "fair_value_range": {
+    "low": 24.46,
+    "high": 30.92
+  },
+  "midpoint": 27.69,
+  "upside_to_midpoint_pct": -6.92,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 15.51,
+      "high": 15.51
+    },
+    "pe_multiple": {
+      "low": 25.31,
+      "high": 37.65
+    },
+    "ddm": {
+      "low": 18.58,
+      "high": 22.7
+    },
+    "dcf": {
+      "low": 29.12,
+      "high": 39.4
+    },
+    "bollinger": {
+      "low": 28.9549,
+      "high": 31.0821
+    },
+    "ma_band": {
+      "low": 27.7,
+      "high": 30.94
+    },
+    "52w_range": {
+      "low": 24.85,
+      "high": 32.32
+    }
+  },
+  "inputs_used": {
+    "eps": 1.0867,
+    "bvps": 9.84,
+    "fcf_per_share": 2.11,
+    "dividend_per_share": 1.31,
+    "revenue_growth_pct": 4.04,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 4.04,
+    "current_pe": 27.4,
+    "sector_median_pe": 31.5
+  }
+}

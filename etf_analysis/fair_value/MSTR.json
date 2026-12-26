@@ -1,0 +1,46 @@
+{
+  "ticker": "MSTR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 65.9,
+  "fair_value_range": {
+    "low": 89.89,
+    "high": 223.09
+  },
+  "midpoint": 156.49,
+  "upside_to_midpoint_pct": 137.47,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 52.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 225.75,
+      "high": 225.75
+    },
+    "pe_multiple": {
+      "low": 55.69,
+      "high": 331.87
+    },
+    "bollinger": {
+      "low": 47.2837,
+      "high": 85.1303
+    },
+    "ma_band": {
+      "low": 53.28,
+      "high": 167.42
+    },
+    "52w_range": {
+      "low": 53.63,
+      "high": 195.94
+    }
+  },
+  "inputs_used": {
+    "eps": 17.24,
+    "bvps": 131.384,
+    "fcf_per_share": -7.79,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": -1.49,
+    "current_pe": 3.8,
+    "sector_median_pe": 17.5
+  }
+}

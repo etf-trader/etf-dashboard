@@ -1,0 +1,58 @@
+{
+  "ticker": "OKE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 94.9,
+  "fair_value_range": {
+    "low": 61.52,
+    "high": 79.2
+  },
+  "midpoint": 70.36,
+  "upside_to_midpoint_pct": -25.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 71.37,
+      "high": 71.37
+    },
+    "pe_multiple": {
+      "low": 56.19,
+      "high": 104.36
+    },
+    "peg": {
+      "low": 80.05,
+      "high": 97.83
+    },
+    "ddm": {
+      "low": 60.61,
+      "high": 74.07
+    },
+    "dcf": {
+      "low": 20.42,
+      "high": 27.62
+    },
+    "bollinger": {
+      "low": 85.0337,
+      "high": 95.7153
+    },
+    "ma_band": {
+      "low": 84.31,
+      "high": 93.02
+    },
+    "52w_range": {
+      "low": 67.38,
+      "high": 96.44
+    }
+  },
+  "inputs_used": {
+    "eps": 6.1209,
+    "bvps": 36.983,
+    "fcf_per_share": 1.23,
+    "dividend_per_share": 4.27,
+    "revenue_growth_pct": 14.53,
+    "latest_growth_pct": 44.3,
+    "revenue_cagr_pct": 14.53,
+    "current_pe": 15.5,
+    "sector_median_pe": 10.8
+  }
+}

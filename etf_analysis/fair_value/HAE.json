@@ -1,0 +1,50 @@
+{
+  "ticker": "HAE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 134.65,
+  "fair_value_range": {
+    "low": 86.47,
+    "high": 121.44
+  },
+  "midpoint": 103.96,
+  "upside_to_midpoint_pct": -22.8,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 52.76,
+      "high": 52.76
+    },
+    "pe_multiple": {
+      "low": 97.5,
+      "high": 148.24
+    },
+    "dcf": {
+      "low": 90.83,
+      "high": 122.89
+    },
+    "bollinger": {
+      "low": 118.3651,
+      "high": 137.4528
+    },
+    "ma_band": {
+      "low": 91.91,
+      "high": 129.91
+    },
+    "52w_range": {
+      "low": 52.24,
+      "high": 134.65
+    }
+  },
+  "inputs_used": {
+    "eps": 6.2679,
+    "bvps": 19.737,
+    "fcf_per_share": 6.53,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.51,
+    "latest_growth_pct": 9.3,
+    "revenue_cagr_pct": 4.51,
+    "current_pe": 21.5,
+    "sector_median_pe": 18.3
+  }
+}

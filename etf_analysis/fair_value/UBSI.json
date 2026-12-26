@@ -1,0 +1,50 @@
+{
+  "ticker": "UBSI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 41.68,
+  "fair_value_range": {
+    "low": 38.93,
+    "high": 45.53
+  },
+  "midpoint": 42.23,
+  "upside_to_midpoint_pct": 1.32,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 60.17,
+      "high": 60.17
+    },
+    "pe_multiple": {
+      "low": 35.36,
+      "high": 46.2
+    },
+    "ddm": {
+      "low": 21.29,
+      "high": 26.03
+    },
+    "bollinger": {
+      "low": 38.8631,
+      "high": 46.7187
+    },
+    "ma_band": {
+      "low": 41.68,
+      "high": 46.87
+    },
+    "52w_range": {
+      "low": 37.06,
+      "high": 48.87
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0,
+    "bvps": 40.231,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.5,
+    "revenue_growth_pct": 2.5,
+    "latest_growth_pct": 2.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 10.4,
+    "sector_median_pe": 10.5
+  }
+}

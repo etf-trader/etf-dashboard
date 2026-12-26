@@ -1,0 +1,54 @@
+{
+  "ticker": "SNOW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 298.45,
+  "fair_value_range": {
+    "low": 110.21,
+    "high": 209.26
+  },
+  "midpoint": 159.74,
+  "upside_to_midpoint_pct": -46.48,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.64,
+      "high": 16.64
+    },
+    "pe_multiple": {
+      "low": 46.89,
+      "high": 328.39
+    },
+    "peg": {
+      "low": 70.93,
+      "high": 86.69
+    },
+    "dcf": {
+      "low": 93.57,
+      "high": 126.59
+    },
+    "bollinger": {
+      "low": 269.2704,
+      "high": 307.1216
+    },
+    "ma_band": {
+      "low": 246.22,
+      "high": 321.45
+    },
+    "52w_range": {
+      "low": 121.11,
+      "high": 368.89
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1524,
+    "bvps": 3.905,
+    "fcf_per_share": 4.73,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 31.38,
+    "latest_growth_pct": 43.1,
+    "revenue_cagr_pct": 31.38,
+    "current_pe": 94.7,
+    "sector_median_pe": 17.5
+  }
+}

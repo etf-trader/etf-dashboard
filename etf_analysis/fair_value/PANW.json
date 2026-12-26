@@ -1,0 +1,54 @@
+{
+  "ticker": "PANW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 500.95,
+  "fair_value_range": {
+    "low": 140.81,
+    "high": 315.01
+  },
+  "midpoint": 227.91,
+  "upside_to_midpoint_pct": -54.5,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.3,
+      "high": 62.3
+    },
+    "pe_multiple": {
+      "low": 73.31,
+      "high": 550.78
+    },
+    "peg": {
+      "low": 82.23,
+      "high": 100.51
+    },
+    "dcf": {
+      "low": 97.04,
+      "high": 131.28
+    },
+    "bollinger": {
+      "low": 377.7576,
+      "high": 524.7044
+    },
+    "ma_band": {
+      "low": 278.52,
+      "high": 464.42
+    },
+    "52w_range": {
+      "low": 141.67,
+      "high": 500.95
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9282,
+    "bvps": 35.0,
+    "fcf_per_share": 5.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.54,
+    "latest_growth_pct": 39.2,
+    "revenue_cagr_pct": 18.54,
+    "current_pe": 101.6,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "Q",
+  "generated": "2026-12-26 02:33",
+  "last_close": 107.67,
+  "fair_value_range": {
+    "low": 78.71,
+    "high": 102.66
+  },
+  "midpoint": 90.68,
+  "upside_to_midpoint_pct": -15.78,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.33,
+      "high": 70.33
+    },
+    "pe_multiple": {
+      "low": 90.13,
+      "high": 118.64
+    },
+    "dcf": {
+      "low": 42.61,
+      "high": 57.65
+    },
+    "bollinger": {
+      "low": 100.6188,
+      "high": 122.2632
+    },
+    "ma_band": {
+      "low": 107.4,
+      "high": 128.42
+    },
+    "52w_range": {
+      "low": 81.44,
+      "high": 175.4
+    }
+  },
+  "inputs_used": {
+    "eps": 6.0591,
+    "bvps": 36.282,
+    "fcf_per_share": 3.33,
+    "dividend_per_share": 0.32,
+    "revenue_growth_pct": -0.01,
+    "latest_growth_pct": 21.9,
+    "revenue_cagr_pct": -0.01,
+    "current_pe": 17.8,
+    "sector_median_pe": 17.5
+  }
+}

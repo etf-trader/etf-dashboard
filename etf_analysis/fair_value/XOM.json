@@ -1,0 +1,54 @@
+{
+  "ticker": "XOM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 160.16,
+  "fair_value_range": {
+    "low": 109.07,
+    "high": 140.61
+  },
+  "midpoint": 124.84,
+  "upside_to_midpoint_pct": -22.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 133.64,
+      "high": 133.64
+    },
+    "pe_multiple": {
+      "low": 111.83,
+      "high": 175.54
+    },
+    "ddm": {
+      "low": 61.37,
+      "high": 75.01
+    },
+    "dcf": {
+      "low": 78.24,
+      "high": 105.86
+    },
+    "bollinger": {
+      "low": 146.7205,
+      "high": 168.8175
+    },
+    "ma_band": {
+      "low": 144.75,
+      "high": 170.4
+    },
+    "52w_range": {
+      "low": 115.43,
+      "high": 186.08
+    }
+  },
+  "inputs_used": {
+    "eps": 12.1821,
+    "bvps": 65.157,
+    "fcf_per_share": 6.94,
+    "dividend_per_share": 4.32,
+    "revenue_growth_pct": -6.69,
+    "latest_growth_pct": 32.6,
+    "revenue_cagr_pct": -6.69,
+    "current_pe": 13.1,
+    "sector_median_pe": 10.8
+  }
+}

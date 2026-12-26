@@ -1,0 +1,50 @@
+{
+  "ticker": "DINO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 88.26,
+  "fair_value_range": {
+    "low": 111.32,
+    "high": 166.2
+  },
+  "midpoint": 138.76,
+  "upside_to_midpoint_pct": 57.22,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 42.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 150.62,
+      "high": 150.62
+    },
+    "pe_multiple": {
+      "low": 74.56,
+      "high": 176.63
+    },
+    "dcf": {
+      "low": 185.32,
+      "high": 250.72
+    },
+    "bollinger": {
+      "low": 80.1959,
+      "high": 94.1821
+    },
+    "ma_band": {
+      "low": 71.31,
+      "high": 109.09
+    },
+    "52w_range": {
+      "low": 44.6,
+      "high": 127.57
+    }
+  },
+  "inputs_used": {
+    "eps": 14.8681,
+    "bvps": 67.814,
+    "fcf_per_share": 17.54,
+    "dividend_per_share": 2.12,
+    "revenue_growth_pct": -11.07,
+    "latest_growth_pct": 49.7,
+    "revenue_cagr_pct": -11.07,
+    "current_pe": 5.9,
+    "sector_median_pe": 10.8
+  }
+}

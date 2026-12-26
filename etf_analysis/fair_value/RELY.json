@@ -1,0 +1,54 @@
+{
+  "ticker": "RELY",
+  "generated": "2026-12-26 02:33",
+  "last_close": 27.39,
+  "fair_value_range": {
+    "low": 20.77,
+    "high": 27.23
+  },
+  "midpoint": 24.0,
+  "upside_to_midpoint_pct": -12.38,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 14.56,
+      "high": 14.56
+    },
+    "pe_multiple": {
+      "low": 23.34,
+      "high": 31.65
+    },
+    "peg": {
+      "low": 31.82,
+      "high": 38.89
+    },
+    "dcf": {
+      "low": 17.61,
+      "high": 23.83
+    },
+    "bollinger": {
+      "low": 21.5649,
+      "high": 28.1251
+    },
+    "ma_band": {
+      "low": 20.43,
+      "high": 25.95
+    },
+    "52w_range": {
+      "low": 12.37,
+      "high": 27.49
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6442,
+    "bvps": 5.731,
+    "fcf_per_share": 0.94,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 21.5,
+    "latest_growth_pct": 21.5,
+    "revenue_cagr_pct": 35.76,
+    "current_pe": 16.7,
+    "sector_median_pe": 17.5
+  }
+}

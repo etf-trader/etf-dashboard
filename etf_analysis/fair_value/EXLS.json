@@ -1,0 +1,54 @@
+{
+  "ticker": "EXLS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 45.45,
+  "fair_value_range": {
+    "low": 33.17,
+    "high": 42.7
+  },
+  "midpoint": 37.93,
+  "upside_to_midpoint_pct": -16.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.2,
+      "high": 19.2
+    },
+    "pe_multiple": {
+      "low": 38.52,
+      "high": 51.32
+    },
+    "peg": {
+      "low": 33.4,
+      "high": 40.82
+    },
+    "dcf": {
+      "low": 34.09,
+      "high": 46.11
+    },
+    "bollinger": {
+      "low": 42.632,
+      "high": 46.616
+    },
+    "ma_band": {
+      "low": 34.84,
+      "high": 45.65
+    },
+    "52w_range": {
+      "low": 25.22,
+      "high": 45.97
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6658,
+    "bvps": 6.145,
+    "fcf_per_share": 2.07,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.92,
+    "latest_growth_pct": 19.7,
+    "revenue_cagr_pct": 13.92,
+    "current_pe": 17.0,
+    "sector_median_pe": 17.5
+  }
+}

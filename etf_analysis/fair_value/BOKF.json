@@ -1,0 +1,46 @@
+{
+  "ticker": "BOKF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 113.42,
+  "fair_value_range": {
+    "low": 114.07,
+    "high": 134.91
+  },
+  "midpoint": 124.49,
+  "upside_to_midpoint_pct": 9.76,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 153.42,
+      "high": 153.42
+    },
+    "pe_multiple": {
+      "low": 95.91,
+      "high": 125.3
+    },
+    "bollinger": {
+      "low": 103.4464,
+      "high": 124.7336
+    },
+    "ma_band": {
+      "low": 113.11,
+      "high": 133.09
+    },
+    "52w_range": {
+      "low": 106.61,
+      "high": 144.56
+    }
+  },
+  "inputs_used": {
+    "eps": 10.7461,
+    "bvps": 97.344,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.18,
+    "revenue_growth_pct": 2.8,
+    "latest_growth_pct": 2.8,
+    "revenue_cagr_pct": null,
+    "current_pe": 10.6,
+    "sector_median_pe": 10.5
+  }
+}

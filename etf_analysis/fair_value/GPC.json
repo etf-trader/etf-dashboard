@@ -1,0 +1,54 @@
+{
+  "ticker": "GPC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 119.51,
+  "fair_value_range": {
+    "low": 92.73,
+    "high": 114.38
+  },
+  "midpoint": 103.55,
+  "upside_to_midpoint_pct": -13.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 78.57,
+      "high": 78.57
+    },
+    "pe_multiple": {
+      "low": 101.67,
+      "high": 133.37
+    },
+    "ddm": {
+      "low": 61.06,
+      "high": 74.62
+    },
+    "dcf": {
+      "low": 90.17,
+      "high": 121.99
+    },
+    "bollinger": {
+      "low": 112.0342,
+      "high": 128.2801
+    },
+    "ma_band": {
+      "low": 116.84,
+      "high": 125.56
+    },
+    "52w_range": {
+      "low": 89.98,
+      "high": 143.92
+    }
+  },
+  "inputs_used": {
+    "eps": 8.1372,
+    "bvps": 33.721,
+    "fcf_per_share": 6.64,
+    "dividend_per_share": 4.3,
+    "revenue_growth_pct": 3.22,
+    "latest_growth_pct": 4.2,
+    "revenue_cagr_pct": 3.22,
+    "current_pe": 14.7,
+    "sector_median_pe": 14.9
+  }
+}

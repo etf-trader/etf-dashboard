@@ -1,0 +1,50 @@
+{
+  "ticker": "MOH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 228.87,
+  "fair_value_range": {
+    "low": 144.04,
+    "high": 194.35
+  },
+  "midpoint": 169.2,
+  "upside_to_midpoint_pct": -26.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 131.78,
+      "high": 131.78
+    },
+    "pe_multiple": {
+      "low": 150.26,
+      "high": 251.83
+    },
+    "dcf": {
+      "low": 95.57,
+      "high": 129.31
+    },
+    "bollinger": {
+      "low": 199.6556,
+      "high": 227.9344
+    },
+    "ma_band": {
+      "low": 191.45,
+      "high": 220.5
+    },
+    "52w_range": {
+      "low": 122.65,
+      "high": 242.88
+    }
+  },
+  "inputs_used": {
+    "eps": 9.6596,
+    "bvps": 79.904,
+    "fcf_per_share": 7.98,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -3.5,
+    "latest_growth_pct": -3.5,
+    "revenue_cagr_pct": 12.42,
+    "current_pe": 23.7,
+    "sector_median_pe": 18.3
+  }
+}

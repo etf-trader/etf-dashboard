@@ -1,0 +1,50 @@
+{
+  "ticker": "HAL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 31.01,
+  "fair_value_range": {
+    "low": 27.44,
+    "high": 34.66
+  },
+  "midpoint": 31.05,
+  "upside_to_midpoint_pct": 0.13,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.81,
+      "high": 29.81
+    },
+    "pe_multiple": {
+      "low": 26.47,
+      "high": 34.9
+    },
+    "dcf": {
+      "low": 26.12,
+      "high": 35.34
+    },
+    "bollinger": {
+      "low": 26.6133,
+      "high": 34.0402
+    },
+    "ma_band": {
+      "low": 29.41,
+      "high": 34.7
+    },
+    "52w_range": {
+      "low": 26.79,
+      "high": 42.38
+    }
+  },
+  "inputs_used": {
+    "eps": 2.9376,
+    "bvps": 13.444,
+    "fcf_per_share": 1.97,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": 1.8,
+    "latest_growth_pct": 1.8,
+    "revenue_cagr_pct": 3.01,
+    "current_pe": 10.6,
+    "sector_median_pe": 10.8
+  }
+}

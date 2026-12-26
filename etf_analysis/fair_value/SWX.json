@@ -1,0 +1,50 @@
+{
+  "ticker": "SWX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 82.61,
+  "fair_value_range": {
+    "low": 69.69,
+    "high": 82.59
+  },
+  "midpoint": 76.14,
+  "upside_to_midpoint_pct": -7.83,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 23.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 79.93,
+      "high": 79.93
+    },
+    "pe_multiple": {
+      "low": 70.35,
+      "high": 96.56
+    },
+    "ddm": {
+      "low": 36.34,
+      "high": 44.42
+    },
+    "bollinger": {
+      "low": 77.9743,
+      "high": 92.2277
+    },
+    "ma_band": {
+      "low": 82.21,
+      "high": 90.47
+    },
+    "52w_range": {
+      "low": 77.31,
+      "high": 93.08
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0159,
+    "bvps": 56.605,
+    "fcf_per_share": -9.63,
+    "dividend_per_share": 2.56,
+    "revenue_growth_pct": -26.86,
+    "latest_growth_pct": -5.9,
+    "revenue_cagr_pct": -26.86,
+    "current_pe": 16.5,
+    "sector_median_pe": 17.5
+  }
+}

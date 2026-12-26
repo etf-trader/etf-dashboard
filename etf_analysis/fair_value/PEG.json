@@ -1,0 +1,50 @@
+{
+  "ticker": "PEG",
+  "generated": "2026-12-26 02:33",
+  "last_close": 75.58,
+  "fair_value_range": {
+    "low": 61.07,
+    "high": 72.32
+  },
+  "midpoint": 66.69,
+  "upside_to_midpoint_pct": -11.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.23,
+      "high": 60.23
+    },
+    "pe_multiple": {
+      "low": 64.07,
+      "high": 89.02
+    },
+    "ddm": {
+      "low": 37.54,
+      "high": 45.88
+    },
+    "bollinger": {
+      "low": 71.3077,
+      "high": 77.0136
+    },
+    "ma_band": {
+      "low": 71.31,
+      "high": 76.68
+    },
+    "52w_range": {
+      "low": 65.97,
+      "high": 83.99
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6246,
+    "bvps": 34.863,
+    "fcf_per_share": -0.65,
+    "dividend_per_share": 2.65,
+    "revenue_growth_pct": -6.4,
+    "latest_growth_pct": -6.4,
+    "revenue_cagr_pct": 7.48,
+    "current_pe": 16.3,
+    "sector_median_pe": 17.5
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "GWRE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 133.02,
+  "fair_value_range": {
+    "low": 81.29,
+    "high": 119.88
+  },
+  "midpoint": 100.59,
+  "upside_to_midpoint_pct": -24.38,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.26,
+      "high": 41.26
+    },
+    "pe_multiple": {
+      "low": 72.91,
+      "high": 146.12
+    },
+    "peg": {
+      "low": 64.85,
+      "high": 79.27
+    },
+    "dcf": {
+      "low": 68.51,
+      "high": 92.69
+    },
+    "bollinger": {
+      "low": 121.945,
+      "high": 155.294
+    },
+    "ma_band": {
+      "low": 130.37,
+      "high": 172.75
+    },
+    "52w_range": {
+      "low": 102.69,
+      "high": 205.85
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9018,
+    "bvps": 15.433,
+    "fcf_per_share": 4.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 14.7,
+    "latest_growth_pct": 14.7,
+    "revenue_cagr_pct": 17.68,
+    "current_pe": 27.1,
+    "sector_median_pe": 17.5
+  }
+}

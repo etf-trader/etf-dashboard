@@ -1,0 +1,50 @@
+{
+  "ticker": "LNC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 39.6,
+  "fair_value_range": {
+    "low": 107.97,
+    "high": 152.16
+  },
+  "midpoint": 130.07,
+  "upside_to_midpoint_pct": 228.45,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 46.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 95.21,
+      "high": 95.21
+    },
+    "pe_multiple": {
+      "low": 33.82,
+      "high": 99.91
+    },
+    "dcf": {
+      "low": 297.33,
+      "high": 402.27
+    },
+    "bollinger": {
+      "low": 34.404,
+      "high": 43.218
+    },
+    "ma_band": {
+      "low": 37.65,
+      "high": 41.45
+    },
+    "52w_range": {
+      "low": 31.45,
+      "high": 46.48
+    }
+  },
+  "inputs_used": {
+    "eps": 8.6503,
+    "bvps": 46.576,
+    "fcf_per_share": 23.7,
+    "dividend_per_share": 1.78,
+    "revenue_growth_pct": -1.07,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": -1.07,
+    "current_pe": 4.6,
+    "sector_median_pe": 10.5
+  }
+}

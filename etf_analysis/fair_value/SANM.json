@@ -1,0 +1,46 @@
+{
+  "ticker": "SANM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 175.01,
+  "fair_value_range": {
+    "low": 143.37,
+    "high": 253.49
+  },
+  "midpoint": 198.43,
+  "upside_to_midpoint_pct": 13.38,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.03,
+      "high": 147.03
+    },
+    "pe_multiple": {
+      "low": 148.45,
+      "high": 377.74
+    },
+    "bollinger": {
+      "low": 140.3144,
+      "high": 189.1806
+    },
+    "ma_band": {
+      "low": 144.48,
+      "high": 203.98
+    },
+    "52w_range": {
+      "low": 122.86,
+      "high": 282.72
+    }
+  },
+  "inputs_used": {
+    "eps": 19.6228,
+    "bvps": 48.962,
+    "fcf_per_share": -5.4,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.87,
+    "latest_growth_pct": 84.0,
+    "revenue_cagr_pct": 0.87,
+    "current_pe": 8.9,
+    "sector_median_pe": 17.5
+  }
+}

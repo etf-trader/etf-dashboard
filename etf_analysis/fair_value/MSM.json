@@ -1,0 +1,54 @@
+{
+  "ticker": "MSM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 120.01,
+  "fair_value_range": {
+    "low": 76.48,
+    "high": 96.17
+  },
+  "midpoint": 86.33,
+  "upside_to_midpoint_pct": -28.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 61.56,
+      "high": 61.56
+    },
+    "pe_multiple": {
+      "low": 102.08,
+      "high": 137.18
+    },
+    "ddm": {
+      "low": 51.09,
+      "high": 62.45
+    },
+    "dcf": {
+      "low": 42.55,
+      "high": 57.57
+    },
+    "bollinger": {
+      "low": 110.0077,
+      "high": 123.0143
+    },
+    "ma_band": {
+      "low": 104.91,
+      "high": 124.29
+    },
+    "52w_range": {
+      "low": 78.31,
+      "high": 131.83
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5986,
+    "bvps": 25.524,
+    "fcf_per_share": 3.33,
+    "dividend_per_share": 3.6,
+    "revenue_growth_pct": 0.0,
+    "latest_growth_pct": 10.3,
+    "revenue_cagr_pct": 0.0,
+    "current_pe": 18.2,
+    "sector_median_pe": 18.9
+  }
+}

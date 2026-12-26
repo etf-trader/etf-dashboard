@@ -1,0 +1,58 @@
+{
+  "ticker": "AHR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 66.31,
+  "fair_value_range": {
+    "low": 28.91,
+    "high": 44.13
+  },
+  "midpoint": 36.52,
+  "upside_to_midpoint_pct": -44.93,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 77.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 22.01,
+      "high": 22.01
+    },
+    "pe_multiple": {
+      "low": 24.1,
+      "high": 72.96
+    },
+    "peg": {
+      "low": 9.08,
+      "high": 11.1
+    },
+    "ddm": {
+      "low": 14.11,
+      "high": 17.25
+    },
+    "dcf": {
+      "low": 29.03,
+      "high": 39.27
+    },
+    "bollinger": {
+      "low": 58.0421,
+      "high": 65.9969
+    },
+    "ma_band": {
+      "low": 49.01,
+      "high": 63.79
+    },
+    "52w_range": {
+      "low": 45.01,
+      "high": 66.31
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9,
+    "bvps": 23.914,
+    "fcf_per_share": 1.85,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": 11.21,
+    "latest_growth_pct": 29.4,
+    "revenue_cagr_pct": 11.21,
+    "current_pe": 73.7,
+    "sector_median_pe": 31.5
+  }
+}

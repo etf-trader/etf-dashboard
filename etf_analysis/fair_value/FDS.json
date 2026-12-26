@@ -1,0 +1,50 @@
+{
+  "ticker": "FDS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 310.44,
+  "fair_value_range": {
+    "low": 231.6,
+    "high": 318.74
+  },
+  "midpoint": 275.17,
+  "upside_to_midpoint_pct": -11.36,
+  "verdict": "fair",
+  "rsi_note": "RSI 39.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 169.73,
+      "high": 169.73
+    },
+    "pe_multiple": {
+      "low": 194.51,
+      "high": 340.43
+    },
+    "dcf": {
+      "low": 273.98,
+      "high": 370.68
+    },
+    "bollinger": {
+      "low": 286.9892,
+      "high": 341.6698
+    },
+    "ma_band": {
+      "low": 269.15,
+      "high": 329.4
+    },
+    "52w_range": {
+      "low": 186.79,
+      "high": 342.51
+    }
+  },
+  "inputs_used": {
+    "eps": 21.7943,
+    "bvps": 58.746,
+    "fcf_per_share": 19.22,
+    "dividend_per_share": 4.66,
+    "revenue_growth_pct": 5.89,
+    "latest_growth_pct": 5.9,
+    "revenue_cagr_pct": 5.89,
+    "current_pe": 14.2,
+    "sector_median_pe": 10.5
+  }
+}

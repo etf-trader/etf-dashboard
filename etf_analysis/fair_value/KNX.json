@@ -1,0 +1,54 @@
+{
+  "ticker": "KNX",
+  "generated": "2026-12-26 02:33",
+  "last_close": 59.07,
+  "fair_value_range": {
+    "low": 50.54,
+    "high": 66.52
+  },
+  "midpoint": 58.53,
+  "upside_to_midpoint_pct": -0.91,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 63.05,
+      "high": 63.05
+    },
+    "pe_multiple": {
+      "low": 50.12,
+      "high": 84.54
+    },
+    "ddm": {
+      "low": 11.74,
+      "high": 14.34
+    },
+    "dcf": {
+      "low": 60.23,
+      "high": 81.49
+    },
+    "bollinger": {
+      "low": 55.1399,
+      "high": 65.9533
+    },
+    "ma_band": {
+      "low": 59.25,
+      "high": 65.36
+    },
+    "52w_range": {
+      "low": 51.49,
+      "high": 81.96
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0662,
+    "bvps": 43.457,
+    "fcf_per_share": 4.69,
+    "dividend_per_share": 0.83,
+    "revenue_growth_pct": 0.18,
+    "latest_growth_pct": 14.2,
+    "revenue_cagr_pct": 0.18,
+    "current_pe": 14.5,
+    "sector_median_pe": 18.9
+  }
+}

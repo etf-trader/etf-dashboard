@@ -1,0 +1,54 @@
+{
+  "ticker": "EL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 104.07,
+  "fair_value_range": {
+    "low": 67.66,
+    "high": 97.34
+  },
+  "midpoint": 82.5,
+  "upside_to_midpoint_pct": -20.73,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 32.0,
+      "high": 32.0
+    },
+    "pe_multiple": {
+      "low": 53.45,
+      "high": 114.54
+    },
+    "ddm": {
+      "low": 20.68,
+      "high": 25.28
+    },
+    "dcf": {
+      "low": 106.63,
+      "high": 144.27
+    },
+    "bollinger": {
+      "low": 100.2733,
+      "high": 119.5097
+    },
+    "ma_band": {
+      "low": 90.9,
+      "high": 112.69
+    },
+    "52w_range": {
+      "low": 66.54,
+      "high": 118.0
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0833,
+    "bvps": 11.145,
+    "fcf_per_share": 8.62,
+    "dividend_per_share": 1.46,
+    "revenue_growth_pct": -1.84,
+    "latest_growth_pct": 6.7,
+    "revenue_cagr_pct": -1.84,
+    "current_pe": 25.5,
+    "sector_median_pe": 15.4
+  }
+}

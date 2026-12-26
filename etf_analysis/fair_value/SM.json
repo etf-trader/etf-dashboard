@@ -1,0 +1,50 @@
+{
+  "ticker": "SM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 29.89,
+  "fair_value_range": {
+    "low": 52.29,
+    "high": 81.0
+  },
+  "midpoint": 66.64,
+  "upside_to_midpoint_pct": 122.96,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 52.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.07,
+      "high": 75.07
+    },
+    "pe_multiple": {
+      "low": 25.15,
+      "high": 90.14
+    },
+    "dcf": {
+      "low": 105.34,
+      "high": 142.52
+    },
+    "bollinger": {
+      "low": 26.2042,
+      "high": 32.0522
+    },
+    "ma_band": {
+      "low": 26.49,
+      "high": 35.22
+    },
+    "52w_range": {
+      "low": 17.06,
+      "high": 40.95
+    }
+  },
+  "inputs_used": {
+    "eps": 7.5875,
+    "bvps": 33.007,
+    "fcf_per_share": 8.54,
+    "dividend_per_share": 0.87,
+    "revenue_growth_pct": -1.95,
+    "latest_growth_pct": 161.1,
+    "revenue_cagr_pct": -1.95,
+    "current_pe": 3.9,
+    "sector_median_pe": 10.8
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MUSA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 485.91,
+  "fair_value_range": {
+    "low": 359.67,
+    "high": 454.97
+  },
+  "midpoint": 407.32,
+  "upside_to_midpoint_pct": -16.17,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 172.92,
+      "high": 172.92
+    },
+    "pe_multiple": {
+      "low": 383.76,
+      "high": 533.3
+    },
+    "dcf": {
+      "low": 318.77,
+      "high": 431.27
+    },
+    "bollinger": {
+      "low": 475.2973,
+      "high": 515.9307
+    },
+    "ma_band": {
+      "low": 489.81,
+      "high": 529.27
+    },
+    "52w_range": {
+      "low": 361.43,
+      "high": 621.19
+    }
+  },
+  "inputs_used": {
+    "eps": 30.3012,
+    "bvps": 43.857,
+    "fcf_per_share": 27.98,
+    "dividend_per_share": 2.92,
+    "revenue_growth_pct": -6.14,
+    "latest_growth_pct": 39.3,
+    "revenue_cagr_pct": -6.14,
+    "current_pe": 16.0,
+    "sector_median_pe": 14.9
+  }
+}

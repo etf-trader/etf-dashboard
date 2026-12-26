@@ -1,0 +1,50 @@
+{
+  "ticker": "LSCC",
+  "generated": "2026-12-26 02:33",
+  "last_close": 185.4,
+  "fair_value_range": {
+    "low": 56.84,
+    "high": 124.61
+  },
+  "midpoint": 90.73,
+  "upside_to_midpoint_pct": -51.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 79.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 31.39,
+      "high": 31.39
+    },
+    "pe_multiple": {
+      "low": 65.31,
+      "high": 203.8
+    },
+    "dcf": {
+      "low": 16.23,
+      "high": 21.95
+    },
+    "bollinger": {
+      "low": 98.9584,
+      "high": 205.8806
+    },
+    "ma_band": {
+      "low": 92.64,
+      "high": 163.44
+    },
+    "52w_range": {
+      "low": 73.58,
+      "high": 190.08
+    }
+  },
+  "inputs_used": {
+    "eps": 4.3904,
+    "bvps": 9.972,
+    "fcf_per_share": 1.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -7.46,
+    "latest_growth_pct": 118.3,
+    "revenue_cagr_pct": -7.46,
+    "current_pe": 42.2,
+    "sector_median_pe": 17.5
+  }
+}

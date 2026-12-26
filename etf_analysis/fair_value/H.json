@@ -1,0 +1,50 @@
+{
+  "ticker": "H",
+  "generated": "2026-12-26 02:33",
+  "last_close": 179.75,
+  "fair_value_range": {
+    "low": 94.79,
+    "high": 144.21
+  },
+  "midpoint": 119.5,
+  "upside_to_midpoint_pct": -33.52,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 61.87,
+      "high": 61.87
+    },
+    "pe_multiple": {
+      "low": 63.13,
+      "high": 197.93
+    },
+    "dcf": {
+      "low": 50.09,
+      "high": 67.77
+    },
+    "bollinger": {
+      "low": 176.6232,
+      "high": 198.1448
+    },
+    "ma_band": {
+      "low": 162.88,
+      "high": 194.1
+    },
+    "52w_range": {
+      "low": 138.96,
+      "high": 201.75
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9845,
+    "bvps": 34.129,
+    "fcf_per_share": 4.74,
+    "dividend_per_share": 0.54,
+    "revenue_growth_pct": -15.3,
+    "latest_growth_pct": -15.3,
+    "revenue_cagr_pct": 6.42,
+    "current_pe": 36.1,
+    "sector_median_pe": 14.9
+  }
+}

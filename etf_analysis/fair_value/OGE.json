@@ -1,0 +1,54 @@
+{
+  "ticker": "OGE",
+  "generated": "2026-12-26 02:33",
+  "last_close": 50.73,
+  "fair_value_range": {
+    "low": 30.88,
+    "high": 37.19
+  },
+  "midpoint": 34.04,
+  "upside_to_midpoint_pct": -32.91,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.68,
+      "high": 38.68
+    },
+    "pe_multiple": {
+      "low": 39.16,
+      "high": 55.89
+    },
+    "ddm": {
+      "low": 24.48,
+      "high": 29.92
+    },
+    "dcf": {
+      "low": 0.27,
+      "high": 0.37
+    },
+    "bollinger": {
+      "low": 48.5893,
+      "high": 52.7067
+    },
+    "ma_band": {
+      "low": 45.51,
+      "high": 51.83
+    },
+    "52w_range": {
+      "low": 41.04,
+      "high": 52.09
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6328,
+    "bvps": 25.251,
+    "fcf_per_share": 0.02,
+    "dividend_per_share": 1.72,
+    "revenue_growth_pct": -1.15,
+    "latest_growth_pct": 13.2,
+    "revenue_cagr_pct": -1.15,
+    "current_pe": 19.3,
+    "sector_median_pe": 17.5
+  }
+}

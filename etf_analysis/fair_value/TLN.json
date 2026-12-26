@@ -1,0 +1,54 @@
+{
+  "ticker": "TLN",
+  "generated": "2026-12-26 02:33",
+  "last_close": 439.32,
+  "fair_value_range": {
+    "low": 387.18,
+    "high": 522.73
+  },
+  "midpoint": 454.95,
+  "upside_to_midpoint_pct": 3.56,
+  "verdict": "fair",
+  "rsi_note": "RSI 72.3 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 155.49,
+      "high": 155.49
+    },
+    "pe_multiple": {
+      "low": 374.74,
+      "high": 619.47
+    },
+    "peg": {
+      "low": 724.05,
+      "high": 884.95
+    },
+    "dcf": {
+      "low": 428.6,
+      "high": 579.86
+    },
+    "bollinger": {
+      "low": 335.981,
+      "high": 438.488
+    },
+    "ma_band": {
+      "low": 326.85,
+      "high": 397.62
+    },
+    "52w_range": {
+      "low": 282.15,
+      "high": 439.32
+    }
+  },
+  "inputs_used": {
+    "eps": 32.18,
+    "bvps": 33.392,
+    "fcf_per_share": 21.64,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 40.63,
+    "latest_growth_pct": 96.1,
+    "revenue_cagr_pct": 40.63,
+    "current_pe": 13.7,
+    "sector_median_pe": 17.5
+  }
+}

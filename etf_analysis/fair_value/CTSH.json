@@ -1,0 +1,50 @@
+{
+  "ticker": "CTSH",
+  "generated": "2026-12-26 02:33",
+  "last_close": 60.64,
+  "fair_value_range": {
+    "low": 57.4,
+    "high": 85.58
+  },
+  "midpoint": 71.49,
+  "upside_to_midpoint_pct": 17.89,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.5 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 68.14,
+      "high": 68.14
+    },
+    "pe_multiple": {
+      "low": 51.76,
+      "high": 120.84
+    },
+    "dcf": {
+      "low": 62.69,
+      "high": 84.81
+    },
+    "bollinger": {
+      "low": 57.0956,
+      "high": 66.5024
+    },
+    "ma_band": {
+      "low": 56.94,
+      "high": 65.05
+    },
+    "52w_range": {
+      "low": 38.3,
+      "high": 84.72
+    }
+  },
+  "inputs_used": {
+    "eps": 6.2776,
+    "bvps": 32.871,
+    "fcf_per_share": 4.65,
+    "dividend_per_share": 1.33,
+    "revenue_growth_pct": 2.8,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": 2.8,
+    "current_pe": 9.7,
+    "sector_median_pe": 17.5
+  }
+}

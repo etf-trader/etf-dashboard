@@ -1,0 +1,54 @@
+{
+  "ticker": "PRU",
+  "generated": "2026-12-26 02:33",
+  "last_close": 111.3,
+  "fair_value_range": {
+    "low": 129.88,
+    "high": 168.86
+  },
+  "midpoint": 149.37,
+  "upside_to_midpoint_pct": 34.21,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 163.47,
+      "high": 163.47
+    },
+    "pe_multiple": {
+      "low": 95.19,
+      "high": 159.69
+    },
+    "ddm": {
+      "low": 78.98,
+      "high": 96.54
+    },
+    "dcf": {
+      "low": 219.78,
+      "high": 297.36
+    },
+    "bollinger": {
+      "low": 99.8711,
+      "high": 126.077
+    },
+    "ma_band": {
+      "low": 106.0,
+      "high": 119.41
+    },
+    "52w_range": {
+      "low": 88.68,
+      "high": 125.15
+    }
+  },
+  "inputs_used": {
+    "eps": 13.8257,
+    "bvps": 85.901,
+    "fcf_per_share": 20.81,
+    "dividend_per_share": 5.57,
+    "revenue_growth_pct": -19.2,
+    "latest_growth_pct": -19.2,
+    "revenue_cagr_pct": 2.23,
+    "current_pe": 8.1,
+    "sector_median_pe": 10.5
+  }
+}

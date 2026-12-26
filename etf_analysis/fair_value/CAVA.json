@@ -1,0 +1,50 @@
+{
+  "ticker": "CAVA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 54.37,
+  "fair_value_range": {
+    "low": 26.88,
+    "high": 48.86
+  },
+  "midpoint": 37.87,
+  "upside_to_midpoint_pct": -30.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 35.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.85,
+      "high": 10.85
+    },
+    "pe_multiple": {
+      "low": 9.02,
+      "high": 59.83
+    },
+    "peg": {
+      "low": 14.09,
+      "high": 17.23
+    },
+    "bollinger": {
+      "low": 52.2428,
+      "high": 63.5132
+    },
+    "ma_band": {
+      "low": 53.78,
+      "high": 67.55
+    },
+    "52w_range": {
+      "low": 48.84,
+      "high": 97.39
+    }
+  },
+  "inputs_used": {
+    "eps": 0.7119,
+    "bvps": 7.351,
+    "fcf_per_share": -0.08,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 22.0,
+    "latest_growth_pct": 22.0,
+    "revenue_cagr_pct": 27.88,
+    "current_pe": 76.4,
+    "sector_median_pe": 14.9
+  }
+}

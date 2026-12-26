@@ -1,0 +1,50 @@
+{
+  "ticker": "COMP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 10.48,
+  "fair_value_range": {
+    "low": 10.38,
+    "high": 15.27
+  },
+  "midpoint": 12.83,
+  "upside_to_midpoint_pct": 22.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 7.19,
+      "high": 7.19
+    },
+    "pe_multiple": {
+      "low": 8.92,
+      "high": 19.44
+    },
+    "dcf": {
+      "low": 16.07,
+      "high": 21.75
+    },
+    "bollinger": {
+      "low": 9.9929,
+      "high": 11.3661
+    },
+    "ma_band": {
+      "low": 9.34,
+      "high": 10.98
+    },
+    "52w_range": {
+      "low": 6.68,
+      "high": 13.58
+    }
+  },
+  "inputs_used": {
+    "eps": 0.561,
+    "bvps": 4.101,
+    "fcf_per_share": 1.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.97,
+    "latest_growth_pct": 111.1,
+    "revenue_cagr_pct": 4.97,
+    "current_pe": 18.7,
+    "sector_median_pe": 31.5
+  }
+}

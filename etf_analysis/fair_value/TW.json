@@ -1,0 +1,50 @@
+{
+  "ticker": "TW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 126.23,
+  "fair_value_range": {
+    "low": 74.17,
+    "high": 111.3
+  },
+  "midpoint": 92.74,
+  "upside_to_midpoint_pct": -26.53,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 35.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 58.13,
+      "high": 58.13
+    },
+    "pe_multiple": {
+      "low": 42.32,
+      "high": 138.74
+    },
+    "peg": {
+      "low": 63.59,
+      "high": 77.72
+    },
+    "bollinger": {
+      "low": 121.5317,
+      "high": 132.6098
+    },
+    "ma_band": {
+      "low": 106.88,
+      "high": 131.34
+    },
+    "52w_range": {
+      "low": 91.28,
+      "high": 132.6
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7416,
+    "bvps": 31.673,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.5,
+    "revenue_growth_pct": 14.9,
+    "latest_growth_pct": 14.9,
+    "revenue_cagr_pct": 19.97,
+    "current_pe": 26.6,
+    "sector_median_pe": 10.5
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "TRNO",
+  "generated": "2026-12-26 02:33",
+  "last_close": 65.46,
+  "fair_value_range": {
+    "low": 44.33,
+    "high": 54.58
+  },
+  "midpoint": 49.45,
+  "upside_to_midpoint_pct": -24.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.0,
+      "high": 41.0
+    },
+    "pe_multiple": {
+      "low": 48.05,
+      "high": 72.06
+    },
+    "peg": {
+      "low": 22.13,
+      "high": 27.05
+    },
+    "ddm": {
+      "low": 32.52,
+      "high": 39.74
+    },
+    "dcf": {
+      "low": 40.7,
+      "high": 55.06
+    },
+    "bollinger": {
+      "low": 61.9676,
+      "high": 66.1542
+    },
+    "ma_band": {
+      "low": 62.98,
+      "high": 65.87
+    },
+    "52w_range": {
+      "low": 56.75,
+      "high": 73.78
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7947,
+    "bvps": 41.638,
+    "fcf_per_share": 2.49,
+    "dividend_per_share": 2.29,
+    "revenue_growth_pct": 13.7,
+    "latest_growth_pct": 13.7,
+    "revenue_cagr_pct": 19.92,
+    "current_pe": 36.5,
+    "sector_median_pe": 31.5
+  }
+}

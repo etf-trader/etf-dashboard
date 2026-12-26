@@ -1,0 +1,54 @@
+{
+  "ticker": "BAM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 52.35,
+  "fair_value_range": {
+    "low": 31.57,
+    "high": 45.9
+  },
+  "midpoint": 38.74,
+  "upside_to_midpoint_pct": -26.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.97,
+      "high": 16.97
+    },
+    "pe_multiple": {
+      "low": 19.37,
+      "high": 57.53
+    },
+    "ddm": {
+      "low": 28.23,
+      "high": 34.51
+    },
+    "dcf": {
+      "low": 35.41,
+      "high": 47.91
+    },
+    "bollinger": {
+      "low": 48.1011,
+      "high": 56.2037
+    },
+    "ma_band": {
+      "low": 45.43,
+      "high": 53.82
+    },
+    "52w_range": {
+      "low": 41.63,
+      "high": 55.41
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1703,
+    "bvps": 5.899,
+    "fcf_per_share": 2.35,
+    "dividend_per_share": 1.99,
+    "revenue_growth_pct": 8.9,
+    "latest_growth_pct": 71.6,
+    "revenue_cagr_pct": 8.9,
+    "current_pe": 24.1,
+    "sector_median_pe": 10.5
+  }
+}

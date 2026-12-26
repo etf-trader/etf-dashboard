@@ -1,0 +1,46 @@
+{
+  "ticker": "MP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 41.56,
+  "fair_value_range": {
+    "low": 18.47,
+    "high": 41.37
+  },
+  "midpoint": 29.92,
+  "upside_to_midpoint_pct": -28.02,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.26,
+      "high": 8.26
+    },
+    "pe_multiple": {
+      "low": 3.53,
+      "high": 45.74
+    },
+    "bollinger": {
+      "low": 31.3613,
+      "high": 43.1277
+    },
+    "ma_band": {
+      "low": 35.02,
+      "high": 51.04
+    },
+    "52w_range": {
+      "low": 32.52,
+      "high": 72.65
+    }
+  },
+  "inputs_used": {
+    "eps": 0.277,
+    "bvps": 10.941,
+    "fcf_per_share": -2.3,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -24.79,
+    "latest_growth_pct": 190.9,
+    "revenue_cagr_pct": -24.79,
+    "current_pe": 150.1,
+    "sector_median_pe": 15.0
+  }
+}

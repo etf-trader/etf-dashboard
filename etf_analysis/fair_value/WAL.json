@@ -1,0 +1,46 @@
+{
+  "ticker": "WAL",
+  "generated": "2026-12-26 02:33",
+  "last_close": 63.94,
+  "fair_value_range": {
+    "low": 73.05,
+    "high": 104.21
+  },
+  "midpoint": 88.63,
+  "upside_to_midpoint_pct": 38.62,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 128.48,
+      "high": 128.48
+    },
+    "pe_multiple": {
+      "low": 54.2,
+      "high": 122.75
+    },
+    "bollinger": {
+      "low": 57.7967,
+      "high": 71.0173
+    },
+    "ma_band": {
+      "low": 63.35,
+      "high": 80.46
+    },
+    "52w_range": {
+      "low": 59.53,
+      "high": 94.04
+    }
+  },
+  "inputs_used": {
+    "eps": 10.6279,
+    "bvps": 69.031,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.85,
+    "revenue_growth_pct": 8.9,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": null,
+    "current_pe": 6.0,
+    "sector_median_pe": 10.5
+  }
+}

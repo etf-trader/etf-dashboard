@@ -1,0 +1,54 @@
+{
+  "ticker": "CARR",
+  "generated": "2026-12-26 02:33",
+  "last_close": 50.98,
+  "fair_value_range": {
+    "low": 37.51,
+    "high": 49.24
+  },
+  "midpoint": 43.38,
+  "upside_to_midpoint_pct": -14.91,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 26.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 29.51,
+      "high": 29.51
+    },
+    "pe_multiple": {
+      "low": 43.39,
+      "high": 65.52
+    },
+    "ddm": {
+      "low": 14.47,
+      "high": 17.69
+    },
+    "dcf": {
+      "low": 35.16,
+      "high": 47.56
+    },
+    "bollinger": {
+      "low": 46.9887,
+      "high": 57.0613
+    },
+    "ma_band": {
+      "low": 50.82,
+      "high": 60.1
+    },
+    "52w_range": {
+      "low": 49.09,
+      "high": 75.4
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1513,
+    "bvps": 12.281,
+    "fcf_per_share": 2.38,
+    "dividend_per_share": 1.02,
+    "revenue_growth_pct": 7.95,
+    "latest_growth_pct": 12.3,
+    "revenue_cagr_pct": 7.95,
+    "current_pe": 16.2,
+    "sector_median_pe": 18.9
+  }
+}

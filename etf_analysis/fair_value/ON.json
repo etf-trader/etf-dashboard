@@ -1,0 +1,50 @@
+{
+  "ticker": "ON",
+  "generated": "2026-12-26 02:33",
+  "last_close": 68.99,
+  "fair_value_range": {
+    "low": 53.34,
+    "high": 76.06
+  },
+  "midpoint": 64.7,
+  "upside_to_midpoint_pct": -6.22,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 45.49,
+      "high": 45.49
+    },
+    "pe_multiple": {
+      "low": 58.76,
+      "high": 91.14
+    },
+    "dcf": {
+      "low": 43.8,
+      "high": 59.26
+    },
+    "bollinger": {
+      "low": 59.1184,
+      "high": 74.5856
+    },
+    "ma_band": {
+      "low": 62.99,
+      "high": 81.29
+    },
+    "52w_range": {
+      "low": 54.02,
+      "high": 133.93
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7347,
+    "bvps": 19.424,
+    "fcf_per_share": 4.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -10.37,
+    "latest_growth_pct": 11.1,
+    "revenue_cagr_pct": -10.37,
+    "current_pe": 14.6,
+    "sector_median_pe": 17.5
+  }
+}

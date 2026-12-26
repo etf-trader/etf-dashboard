@@ -1,0 +1,46 @@
+{
+  "ticker": "W",
+  "generated": "2026-12-26 02:33",
+  "last_close": 96.82,
+  "fair_value_range": {
+    "low": 65.45,
+    "high": 99.3
+  },
+  "midpoint": 82.37,
+  "upside_to_midpoint_pct": -14.92,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.4 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 52.43,
+      "high": 106.56
+    },
+    "dcf": {
+      "low": 56.02,
+      "high": 75.8
+    },
+    "bollinger": {
+      "low": 88.949,
+      "high": 103.048
+    },
+    "ma_band": {
+      "low": 86.7,
+      "high": 108.9
+    },
+    "52w_range": {
+      "low": 57.4,
+      "high": 123.56
+    }
+  },
+  "inputs_used": {
+    "eps": 4.1398,
+    "bvps": -20.56,
+    "fcf_per_share": 4.33,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.65,
+    "latest_growth_pct": 9.7,
+    "revenue_cagr_pct": 0.65,
+    "current_pe": 23.4,
+    "sector_median_pe": 14.9
+  }
+}

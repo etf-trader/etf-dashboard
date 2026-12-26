@@ -1,0 +1,54 @@
+{
+  "ticker": "BXP",
+  "generated": "2026-12-26 02:33",
+  "last_close": 63.85,
+  "fair_value_range": {
+    "low": 59.66,
+    "high": 73.96
+  },
+  "midpoint": 66.81,
+  "upside_to_midpoint_pct": 4.64,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.97,
+      "high": 37.97
+    },
+    "pe_multiple": {
+      "low": 52.76,
+      "high": 70.23
+    },
+    "ddm": {
+      "low": 39.87,
+      "high": 48.73
+    },
+    "dcf": {
+      "low": 95.87,
+      "high": 129.71
+    },
+    "bollinger": {
+      "low": 61.5066,
+      "high": 64.2754
+    },
+    "ma_band": {
+      "low": 60.92,
+      "high": 64.84
+    },
+    "52w_range": {
+      "low": 49.64,
+      "high": 72.14
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9705,
+    "bvps": 32.513,
+    "fcf_per_share": 6.98,
+    "dividend_per_share": 2.81,
+    "revenue_growth_pct": 3.86,
+    "latest_growth_pct": 5.3,
+    "revenue_cagr_pct": 3.86,
+    "current_pe": 32.4,
+    "sector_median_pe": 31.5
+  }
+}

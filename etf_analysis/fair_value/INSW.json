@@ -1,0 +1,50 @@
+{
+  "ticker": "INSW",
+  "generated": "2026-12-26 02:33",
+  "last_close": 109.31,
+  "fair_value_range": {
+    "low": 76.24,
+    "high": 103.75
+  },
+  "midpoint": 89.99,
+  "upside_to_midpoint_pct": -17.67,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 110.97,
+      "high": 110.97
+    },
+    "pe_multiple": {
+      "low": 92.54,
+      "high": 136.14
+    },
+    "dcf": {
+      "low": 40.86,
+      "high": 55.28
+    },
+    "bollinger": {
+      "low": 90.5952,
+      "high": 111.5471
+    },
+    "ma_band": {
+      "low": 78.7,
+      "high": 107.4
+    },
+    "52w_range": {
+      "low": 38.95,
+      "high": 119.3
+    }
+  },
+  "inputs_used": {
+    "eps": 11.4596,
+    "bvps": 47.76,
+    "fcf_per_share": 3.24,
+    "dividend_per_share": 12.35,
+    "revenue_growth_pct": -0.83,
+    "latest_growth_pct": 147.2,
+    "revenue_cagr_pct": -0.83,
+    "current_pe": 9.5,
+    "sector_median_pe": 10.8
+  }
+}

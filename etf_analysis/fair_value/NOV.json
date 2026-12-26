@@ -1,0 +1,54 @@
+{
+  "ticker": "NOV",
+  "generated": "2026-12-26 02:33",
+  "last_close": 17.97,
+  "fair_value_range": {
+    "low": 13.62,
+    "high": 17.34
+  },
+  "midpoint": 15.48,
+  "upside_to_midpoint_pct": -13.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.22,
+      "high": 22.22
+    },
+    "pe_multiple": {
+      "low": 11.5,
+      "high": 19.7
+    },
+    "ddm": {
+      "low": 5.1,
+      "high": 6.24
+    },
+    "dcf": {
+      "low": 11.68,
+      "high": 15.8
+    },
+    "bollinger": {
+      "low": 16.3842,
+      "high": 18.6144
+    },
+    "ma_band": {
+      "low": 16.87,
+      "high": 19.36
+    },
+    "52w_range": {
+      "low": 15.27,
+      "high": 21.51
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2525,
+    "bvps": 17.523,
+    "fcf_per_share": 0.87,
+    "dividend_per_share": 0.36,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 6.51,
+    "current_pe": 14.3,
+    "sector_median_pe": 10.8
+  }
+}

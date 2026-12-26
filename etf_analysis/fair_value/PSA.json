@@ -1,0 +1,54 @@
+{
+  "ticker": "PSA",
+  "generated": "2026-12-26 02:33",
+  "last_close": 327.18,
+  "fair_value_range": {
+    "low": 221.43,
+    "high": 284.61
+  },
+  "midpoint": 253.02,
+  "upside_to_midpoint_pct": -22.67,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.93,
+      "high": 101.93
+    },
+    "pe_multiple": {
+      "low": 236.12,
+      "high": 359.9
+    },
+    "ddm": {
+      "low": 171.81,
+      "high": 209.99
+    },
+    "dcf": {
+      "low": 222.14,
+      "high": 300.54
+    },
+    "bollinger": {
+      "low": 317.0573,
+      "high": 338.1517
+    },
+    "ma_band": {
+      "low": 286.94,
+      "high": 340.11
+    },
+    "52w_range": {
+      "low": 248.59,
+      "high": 339.59
+    }
+  },
+  "inputs_used": {
+    "eps": 8.8188,
+    "bvps": 52.357,
+    "fcf_per_share": 15.87,
+    "dividend_per_share": 12.11,
+    "revenue_growth_pct": 4.88,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 4.88,
+    "current_pe": 37.1,
+    "sector_median_pe": 31.5
+  }
+}

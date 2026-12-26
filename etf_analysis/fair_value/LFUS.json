@@ -1,0 +1,54 @@
+{
+  "ticker": "LFUS",
+  "generated": "2026-12-26 02:33",
+  "last_close": 393.56,
+  "fair_value_range": {
+    "low": 256.43,
+    "high": 323.33
+  },
+  "midpoint": 289.88,
+  "upside_to_midpoint_pct": -26.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 233.71,
+      "high": 233.71
+    },
+    "pe_multiple": {
+      "low": 334.8,
+      "high": 435.76
+    },
+    "ddm": {
+      "low": 44.69,
+      "high": 54.62
+    },
+    "dcf": {
+      "low": 217.91,
+      "high": 294.81
+    },
+    "bollinger": {
+      "low": 358.6695,
+      "high": 411.3085
+    },
+    "ma_band": {
+      "low": 362.32,
+      "high": 412.33
+    },
+    "52w_range": {
+      "low": 250.94,
+      "high": 487.15
+    }
+  },
+  "inputs_used": {
+    "eps": 22.6367,
+    "bvps": 107.239,
+    "fcf_per_share": 17.58,
+    "dividend_per_share": 3.15,
+    "revenue_growth_pct": -1.72,
+    "latest_growth_pct": 22.7,
+    "revenue_cagr_pct": -1.72,
+    "current_pe": 17.4,
+    "sector_median_pe": 17.5
+  }
+}

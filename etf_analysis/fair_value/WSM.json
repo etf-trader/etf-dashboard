@@ -1,0 +1,50 @@
+{
+  "ticker": "WSM",
+  "generated": "2026-12-26 02:33",
+  "last_close": 177.08,
+  "fair_value_range": {
+    "low": 128.79,
+    "high": 176.45
+  },
+  "midpoint": 152.62,
+  "upside_to_midpoint_pct": -13.81,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 29.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 66.38,
+      "high": 66.38
+    },
+    "pe_multiple": {
+      "low": 131.87,
+      "high": 194.7
+    },
+    "dcf": {
+      "low": 102.99,
+      "high": 139.33
+    },
+    "bollinger": {
+      "low": 166.6778,
+      "high": 207.4762
+    },
+    "ma_band": {
+      "low": 179.35,
+      "high": 246.3
+    },
+    "52w_range": {
+      "low": 167.57,
+      "high": 270.08
+    }
+  },
+  "inputs_used": {
+    "eps": 10.412,
+    "bvps": 18.811,
+    "fcf_per_share": 8.59,
+    "dividend_per_share": 3.01,
+    "revenue_growth_pct": -3.45,
+    "latest_growth_pct": 5.8,
+    "revenue_cagr_pct": -3.45,
+    "current_pe": 17.0,
+    "sector_median_pe": 14.9
+  }
+}

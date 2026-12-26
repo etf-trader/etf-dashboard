@@ -1,0 +1,54 @@
+{
+  "ticker": "KMI",
+  "generated": "2026-12-26 02:33",
+  "last_close": 34.06,
+  "fair_value_range": {
+    "low": 18.99,
+    "high": 26.43
+  },
+  "midpoint": 22.71,
+  "upside_to_midpoint_pct": -33.33,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.96,
+      "high": 21.96
+    },
+    "pe_multiple": {
+      "low": 13.88,
+      "high": 37.42
+    },
+    "ddm": {
+      "low": 16.92,
+      "high": 20.68
+    },
+    "dcf": {
+      "low": 8.4,
+      "high": 11.36
+    },
+    "bollinger": {
+      "low": 30.5395,
+      "high": 34.4695
+    },
+    "ma_band": {
+      "low": 30.09,
+      "high": 33.29
+    },
+    "52w_range": {
+      "low": 25.85,
+      "high": 34.13
+    }
+  },
+  "inputs_used": {
+    "eps": 1.5118,
+    "bvps": 14.183,
+    "fcf_per_share": 0.71,
+    "dividend_per_share": 1.19,
+    "revenue_growth_pct": -4.09,
+    "latest_growth_pct": 9.3,
+    "revenue_cagr_pct": -4.09,
+    "current_pe": 22.5,
+    "sector_median_pe": 10.8
+  }
+}

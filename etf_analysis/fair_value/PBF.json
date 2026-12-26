@@ -1,0 +1,50 @@
+{
+  "ticker": "PBF",
+  "generated": "2026-12-26 02:33",
+  "last_close": 60.92,
+  "fair_value_range": {
+    "low": 89.1,
+    "high": 142.24
+  },
+  "midpoint": 115.67,
+  "upside_to_midpoint_pct": 89.87,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.14,
+      "high": 147.14
+    },
+    "pe_multiple": {
+      "low": 52.38,
+      "high": 174.32
+    },
+    "dcf": {
+      "low": 151.77,
+      "high": 205.33
+    },
+    "bollinger": {
+      "low": 54.209,
+      "high": 64.153
+    },
+    "ma_band": {
+      "low": 48.39,
+      "high": 74.98
+    },
+    "52w_range": {
+      "low": 25.45,
+      "high": 90.75
+    }
+  },
+  "inputs_used": {
+    "eps": 14.6733,
+    "bvps": 65.576,
+    "fcf_per_share": 14.37,
+    "dividend_per_share": 1.28,
+    "revenue_growth_pct": -14.44,
+    "latest_growth_pct": 58.6,
+    "revenue_cagr_pct": -14.44,
+    "current_pe": 4.2,
+    "sector_median_pe": 10.8
+  }
+}
