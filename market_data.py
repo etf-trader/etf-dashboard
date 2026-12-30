@@ -9,6 +9,7 @@ build_etf.py / build_stock.py 공용 시세 보정 + 수익률 계산
 """
 import datetime
 import time
+import zlib
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -144,3 +145,13 @@ def get_info(symbol: str) -> dict:
         if info:
             return info
     return {}
+
+
+# 천천히 바뀌는 정보(재무, ETF 운용자산)는 종목을 나눠 며칠에 한 번씩만 조회해 야후 조회 수를 줄인다
+REFRESH_DAYS = 3
+
+
+def refresh_due(symbol: str, today: datetime.date = None) -> bool:
+    """오늘이 이 종목의 조회 차례인지. 날마다 전체의 약 1/REFRESH_DAYS씩 돌아간다."""
+    today = today or datetime.date.today()
+    return zlib.crc32(symbol.encode()) % REFRESH_DAYS == today.toordinal() % REFRESH_DAYS

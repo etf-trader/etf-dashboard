@@ -18,7 +18,7 @@ import datetime
 import warnings
 import os
 
-from market_data import clean_daily, get_daily, get_info, calc_returns
+from market_data import REFRESH_DAYS, clean_daily, get_daily, get_info, calc_returns, refresh_due
 from universe import load_universe
 
 warnings.filterwarnings('ignore')
@@ -232,25 +232,49 @@ def fetch_fundamentals(info: dict) -> dict:
 VALUATION_KEYS = ['trailingEps', 'forwardEps', 'bookValue', 'freeCashflow', 'sharesOutstanding', 'trailingPE']
 MAX_FUNDAMENTALS_AGE = 7   # 조회 실패 시 재사용할 직전 재무 정보의 최대 경과일
 
-def load_fundamentals(ticker: str, info: dict) -> dict:
-    """재무 정보. 이번 조회가 실패했으면 최근 저장분을 재사용한다."""
-    today = datetime.date.today()
-    if not info:
-        try:
-            with open(os.path.join(OUT_DIR, f'{ticker}.json'), 'r', encoding='utf-8') as f:
-                old = json.load(f)
-            age = (today - datetime.date.fromisoformat(old['fundamentals_date'])).days
-            if age <= MAX_FUNDAMENTALS_AGE:
-                return {k: old[k] for k in ('sector', 'industry', 'fundamentals', 'valuation', 'fundamentals_date')}
-        except Exception:
-            pass   # 저장분이 없거나 날짜가 없는 이전 형식
+MAX_REUSE_DAYS = REFRESH_DAYS + 2   # 차례를 놓친 종목을 다시 조회하는 기준 (한두 번 실행을 건너뛰어도 조회가 몰리지 않게 여유를 둠)
+PRICE_JUMP = 0.15          # 직전 실행 이후 주가가 이만큼 움직였으면 차례가 아니어도 새로 조회 (실적 발표, 주식 분할 등)
+info_stats = {'fetched': 0, 'failed': 0, 'reused': 0}
+
+
+def saved_fundamentals(ticker: str, last_close: float) -> tuple:
+    """(저장된 재무 정보, 경과일, 주가 변동률). 쓸 수 있는 저장분이 없으면 (None, None, None)"""
+    try:
+        with open(os.path.join(OUT_DIR, f'{ticker}.json'), 'r', encoding='utf-8') as f:
+            old = json.load(f)
+        age = (datetime.date.today() - datetime.date.fromisoformat(old['fundamentals_date'])).days
+        ratio = last_close / old['last_close']
+        saved = {k: old[k] for k in ('sector', 'industry', 'fundamentals', 'valuation', 'fundamentals_date')}
+    except Exception:
+        return None, None, None   # 새 종목이거나 날짜가 없는 이전 형식
+    # 주가에 비례하는 값은 저장 당시 주가 → 현재 주가로 환산
+    scale = lambda d, key, r, digits: d.update({key: round(d[key] * r, digits)}) if d.get(key) is not None else None
+    scale(saved['fundamentals'], 'marketCap', ratio, 1)
+    scale(saved['fundamentals'], 'forwardPE', ratio, 1)
+    scale(saved['fundamentals'], 'dividendYield', 1 / ratio, 1)
+    scale(saved['valuation'], 'trailingPE', ratio, 4)
+    return saved, age, abs(ratio - 1)
+
+
+def load_fundamentals(ticker: str, last_close: float) -> dict:
+    """재무 정보. 조회 차례가 아니면 저장분을 쓰고, 조회에 실패해도 최근 저장분을 쓴다."""
+    saved, age, move = saved_fundamentals(ticker, last_close)
+    if saved and move < PRICE_JUMP and (age == 0 or (age <= MAX_REUSE_DAYS and not refresh_due(ticker))):
+        info_stats['reused'] += 1
+        return saved
+
+    info = get_info(ticker)
+    time.sleep(0.1)
+    info_stats['fetched' if info else 'failed'] += 1
+    if not info and saved and age <= MAX_FUNDAMENTALS_AGE:
+        return saved
     fundamentals = fetch_fundamentals(info)
     industry = fundamentals.pop('industry')
     sector = fundamentals.pop('sector')   # fair_value.py의 섹터 PE에 필요
     return {
         'sector': sector, 'industry': industry, 'fundamentals': fundamentals,
         'valuation': {k: safe(info.get(k)) for k in VALUATION_KEYS},
-        'fundamentals_date': today.isoformat() if info else None,
+        'fundamentals_date': datetime.date.today().isoformat() if info else None,
     }
 
 # ─────────────────────────────────────────────
@@ -266,10 +290,9 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame) -> dict:
     """단일 티커의 OHLCV로 지표 계산 + JSON 저장. 실패 시 예외를 그대로 던짐(호출부에서 사유 기록)."""
     if isinstance(ohlcv.columns, pd.MultiIndex):
         ohlcv.columns = ohlcv.columns.get_level_values(0)
-    info = get_info(ticker)
-    ohlcv = clean_daily(ohlcv, info)
+    ohlcv = clean_daily(ohlcv)
     if ohlcv.empty or ohlcv.index[-1] < spy_close.index[-1]:
-        # 인증이 필요 없는 차트 API의 시세로 마지막 거래일을 한 번 더 보정
+        # 마지막 거래일이 비어 있으면 인증이 필요 없는 차트 API의 시세로 보정
         try:
             ohlcv = get_daily(ticker, start=from_date)[['Open', 'High', 'Low', 'Close', 'Volume']]
         except Exception as e:
@@ -282,9 +305,8 @@ def process_ticker(ticker: str, ohlcv: pd.DataFrame) -> dict:
     ret_1d, ret_1w = returns['ret_1d'], returns['ret_1w']
     last_close = ohlcv['Close'].iloc[-1]
 
-    fnd = load_fundamentals(ticker, info)
+    fnd = load_fundamentals(ticker, round(float(last_close), 2))
     name, sector = names[ticker], fnd['sector']
-    time.sleep(0.1)
 
     payload = {
         'ticker': ticker,
@@ -431,6 +453,7 @@ with open(failed_path, 'w', encoding='utf-8') as f:
     }, f, ensure_ascii=False, indent=2)
 
 print(f"\n\n✓ 완료: {len(manifest)}개 저장, {len(failed_details)}개 최종 실패")
+print(f"  재무 정보: 새로 조회 {info_stats['fetched']}개, 저장분 사용 {info_stats['reused']}개, 조회 실패 {info_stats['failed']}개")
 if failed_details:
     print(f"  실패 상세: {failed_path}")
     for t, r in failed_details.items():
@@ -441,5 +464,8 @@ if len(stale) > limit:
     problems.append(f'기준일보다 오래된 시세 {len(stale)}개')
 if len(no_fnd) > limit:
     problems.append(f'재무 정보 없는 종목 {len(no_fnd)}개')
+# 저장분으로 며칠은 버티므로, 조회가 대부분 거부되면 바닥나기 전에 알림
+if info_stats['failed'] > max(info_stats['fetched'], 20):
+    problems.append(f"재무 정보 조회 실패 {info_stats['failed']}개 (저장분 사용)")
 if problems:
     raise SystemExit('✗ 데이터는 저장했지만 확인 필요: ' + ' / '.join(problems))

@@ -14,7 +14,7 @@ import financedatabase as fd
 import pandas as pd
 import warnings
 
-from market_data import get_info
+from market_data import get_info, refresh_due
 
 warnings.filterwarnings('ignore')
 
@@ -97,24 +97,27 @@ print(f"  필터 후      : {len(df):,}개")
 # ─────────────────────────────────────────────
 print("\nAUM 조회 중 (yfinance)...")
 tickers = df['symbol'].tolist()
-aum_map = {}
+try:
+    prev = pd.read_csv('etf_analysis/thematic_etfs_v2.csv').set_index('symbol')['aum'].dropna().to_dict()
+except Exception as e:
+    print(f"  직전 AUM 재사용 불가: {e}")
+    prev = {}
+
+# AUM은 천천히 바뀌므로 오늘 차례인 ETF와 저장된 값이 없는 ETF만 조회
+due = [t for t in tickers if t not in prev or refresh_due(t)]
+print(f"  조회 {len(due)}개, 저장분 사용 {len(tickers) - len(due)}개")
+aum_map = dict(prev)
 BATCH = 50
 
-for i in range(0, len(tickers), BATCH):
-    batch = tickers[i:i+BATCH]
+for i in range(0, len(due), BATCH):
+    batch = due[i:i+BATCH]
     for sym in batch:
-        aum_map[sym] = get_info(sym).get('totalAssets')
-    print(f"  {min(i+BATCH, len(tickers))}/{len(tickers)} 완료", end='\r')
+        # 조회에 실패하면 직전 값을 유지
+        aum_map[sym] = get_info(sym).get('totalAssets') or prev.get(sym)
+    print(f"  {min(i+BATCH, len(due))}/{len(due)} 완료", end='\r')
 
 print()
 df['aum'] = pd.to_numeric(df['symbol'].map(aum_map), errors='coerce')
-
-# 이번에 조회하지 못한 AUM은 직전 결과로 채움
-try:
-    prev = pd.read_csv('etf_analysis/thematic_etfs_v2.csv').set_index('symbol')['aum']
-    df['aum'] = df['aum'].fillna(df['symbol'].map(prev))
-except Exception as e:
-    print(f"  직전 AUM 재사용 불가: {e}")
 
 n_large = int((df['aum'] >= MIN_AUM).sum())
 if n_large < MIN_ETFS:

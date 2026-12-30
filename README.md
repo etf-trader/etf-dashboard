@@ -21,7 +21,7 @@
 
 ## 자동 업데이트
 
-`.github/workflows/weekly_update.yml`의 **Daily Dashboard Update**가 매일 뉴욕 시간 오후 5시 17분에 예약되어 있습니다. GitHub 사정에 따라 몇 시간 늦게 시작될 수 있습니다. 재무제표는 뉴욕 시간 토요일에 실행될 때만 갱신합니다.
+`.github/workflows/weekly_update.yml`의 **Daily Dashboard Update**가 매일 뉴욕 시간 오후 5시 17분에 예약되어 있습니다. GitHub 사정에 따라 몇 시간 늦게 시작될 수 있습니다. 시세는 매일 전부 받습니다. 재무 정보와 ETF 운용자산은 야후 조회를 줄이기 위해 종목을 나눠 3일에 한 번씩 조회하고, 연간 재무제표는 뉴욕 시간 토요일에 실행될 때만 갱신합니다.
 
 - **직접 실행:** Actions 탭 → Daily Dashboard Update → Run workflow. 재무제표도 갱신하려면 `Also update financial statements`를 체크
 - **빨간색(실패)으로 표시될 때:** 일부 데이터를 받지 못했다는 뜻입니다. 성공한 데이터는 저장되며, 원인은 실행 로그의 `✗`와 `⚠` 줄에서 볼 수 있습니다.
