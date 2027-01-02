@@ -1,0 +1,54 @@
+{
+  "ticker": "WPC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 62.21,
+  "fair_value_range": {
+    "low": 58.38,
+    "high": 77.36
+  },
+  "midpoint": 67.87,
+  "upside_to_midpoint_pct": 9.1,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.94,
+      "high": 51.94
+    },
+    "pe_multiple": {
+      "low": 52.99,
+      "high": 104.77
+    },
+    "ddm": {
+      "low": 53.86,
+      "high": 65.82
+    },
+    "dcf": {
+      "low": 65.09,
+      "high": 88.07
+    },
+    "bollinger": {
+      "low": 62.508,
+      "high": 65.754
+    },
+    "ma_band": {
+      "low": 63.39,
+      "high": 66.71
+    },
+    "52w_range": {
+      "low": 60.59,
+      "high": 74.46
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1485,
+    "bvps": 38.087,
+    "fcf_per_share": 4.63,
+    "dividend_per_share": 3.79,
+    "revenue_growth_pct": 5.09,
+    "latest_growth_pct": 8.6,
+    "revenue_cagr_pct": 5.09,
+    "current_pe": 19.8,
+    "sector_median_pe": 30.25
+  }
+}

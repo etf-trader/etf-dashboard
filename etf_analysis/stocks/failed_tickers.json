@@ -1,0 +1,7 @@
+{
+  "generated": "2027-01-02 02:48",
+  "count": 1,
+  "failures": {
+    "ANT": "insufficient_history (29행 < 60일)"
+  }
+}

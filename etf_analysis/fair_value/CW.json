@@ -1,0 +1,50 @@
+{
+  "ticker": "CW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 493.68,
+  "fair_value_range": {
+    "low": 308.23,
+    "high": 445.0
+  },
+  "midpoint": 376.61,
+  "upside_to_midpoint_pct": -23.71,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 166.54,
+      "high": 166.54
+    },
+    "pe_multiple": {
+      "low": 277.23,
+      "high": 543.94
+    },
+    "dcf": {
+      "low": 211.3,
+      "high": 285.88
+    },
+    "bollinger": {
+      "low": 458.1961,
+      "high": 519.2059
+    },
+    "ma_band": {
+      "low": 474.15,
+      "high": 588.3
+    },
+    "52w_range": {
+      "low": 433.62,
+      "high": 791.93
+    }
+  },
+  "inputs_used": {
+    "eps": 17.5352,
+    "bvps": 70.302,
+    "fcf_per_share": 13.87,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": 9.6,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": 11.01,
+    "current_pe": 28.2,
+    "sector_median_pe": 18.6
+  }
+}

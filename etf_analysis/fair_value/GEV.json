@@ -1,0 +1,50 @@
+{
+  "ticker": "GEV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 796.68,
+  "fair_value_range": {
+    "low": 673.83,
+    "high": 992.81
+  },
+  "midpoint": 833.32,
+  "upside_to_midpoint_pct": 4.6,
+  "verdict": "fair",
+  "rsi_note": "RSI 75.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 160.2,
+      "high": 160.2
+    },
+    "pe_multiple": {
+      "low": 419.35,
+      "high": 875.31
+    },
+    "dcf": {
+      "low": 1251.43,
+      "high": 1693.11
+    },
+    "bollinger": {
+      "low": 675.5441,
+      "high": 873.8929
+    },
+    "ma_band": {
+      "low": 727.79,
+      "high": 943.77
+    },
+    "52w_range": {
+      "low": 621.44,
+      "high": 1174.17
+    }
+  },
+  "inputs_used": {
+    "eps": 26.5244,
+    "bvps": 43.003,
+    "fcf_per_share": 83.49,
+    "dividend_per_share": 3.98,
+    "revenue_growth_pct": 8.68,
+    "latest_growth_pct": 26.8,
+    "revenue_cagr_pct": 8.68,
+    "current_pe": 30.0,
+    "sector_median_pe": 18.6
+  }
+}

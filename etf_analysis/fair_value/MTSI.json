@@ -1,0 +1,54 @@
+{
+  "ticker": "MTSI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 226.23,
+  "fair_value_range": {
+    "low": 151.76,
+    "high": 213.47
+  },
+  "midpoint": 182.62,
+  "upside_to_midpoint_pct": -19.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.95,
+      "high": 75.95
+    },
+    "pe_multiple": {
+      "low": 168.72,
+      "high": 248.82
+    },
+    "peg": {
+      "low": 259.66,
+      "high": 317.36
+    },
+    "dcf": {
+      "low": 43.16,
+      "high": 58.4
+    },
+    "bollinger": {
+      "low": 205.5001,
+      "high": 273.0939
+    },
+    "ma_band": {
+      "low": 211.58,
+      "high": 286.87
+    },
+    "52w_range": {
+      "low": 167.66,
+      "high": 409.68
+    }
+  },
+  "inputs_used": {
+    "eps": 11.5406,
+    "bvps": 22.215,
+    "fcf_per_share": 2.18,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 26.98,
+    "latest_growth_pct": 62.7,
+    "revenue_cagr_pct": 26.98,
+    "current_pe": 19.6,
+    "sector_median_pe": 17.2
+  }
+}

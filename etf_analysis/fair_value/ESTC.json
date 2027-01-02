@@ -1,0 +1,54 @@
+{
+  "ticker": "ESTC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 80.67,
+  "fair_value_range": {
+    "low": 62.35,
+    "high": 84.92
+  },
+  "midpoint": 73.64,
+  "upside_to_midpoint_pct": -8.72,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 33.7,
+      "high": 33.7
+    },
+    "pe_multiple": {
+      "low": 58.17,
+      "high": 88.85
+    },
+    "peg": {
+      "low": 61.24,
+      "high": 74.84
+    },
+    "dcf": {
+      "low": 81.82,
+      "high": 110.7
+    },
+    "bollinger": {
+      "low": 74.9439,
+      "high": 84.1191
+    },
+    "ma_band": {
+      "low": 69.89,
+      "high": 91.42
+    },
+    "52w_range": {
+      "low": 43.3,
+      "high": 106.58
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9788,
+    "bvps": 12.686,
+    "fcf_per_share": 4.71,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.1,
+    "latest_growth_pct": 17.1,
+    "revenue_cagr_pct": 17.62,
+    "current_pe": 20.3,
+    "sector_median_pe": 17.2
+  }
+}

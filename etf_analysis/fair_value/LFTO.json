@@ -1,0 +1,54 @@
+{
+  "ticker": "LFTO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.48,
+  "fair_value_range": {
+    "low": 19.6,
+    "high": 31.21
+  },
+  "midpoint": 25.4,
+  "upside_to_midpoint_pct": -24.13,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 86.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 4.77,
+      "high": 4.77
+    },
+    "pe_multiple": {
+      "low": 18.63,
+      "high": 36.91
+    },
+    "peg": {
+      "low": 31.32,
+      "high": 38.28
+    },
+    "dcf": {
+      "low": 24.62,
+      "high": 33.32
+    },
+    "bollinger": {
+      "low": 22.399,
+      "high": 37.801
+    },
+    "ma_band": {
+      "low": 17.42,
+      "high": 32.5
+    },
+    "52w_range": {
+      "low": 14.04,
+      "high": 34.66
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7119,
+    "bvps": 0.591,
+    "fcf_per_share": 1.34,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.33,
+    "latest_growth_pct": 32.3,
+    "revenue_cagr_pct": 20.33,
+    "current_pe": 19.6,
+    "sector_median_pe": 12.8
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "FNF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 41.98,
+  "fair_value_range": {
+    "low": 53.59,
+    "high": 69.62
+  },
+  "midpoint": 61.61,
+  "upside_to_midpoint_pct": 46.75,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 53.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 57.16,
+      "high": 57.16
+    },
+    "pe_multiple": {
+      "low": 35.91,
+      "high": 60.41
+    },
+    "ddm": {
+      "low": 30.98,
+      "high": 37.86
+    },
+    "dcf": {
+      "low": 103.88,
+      "high": 140.54
+    },
+    "bollinger": {
+      "low": 40.5773,
+      "high": 43.7998
+    },
+    "ma_band": {
+      "low": 40.57,
+      "high": 46.66
+    },
+    "52w_range": {
+      "low": 38.15,
+      "high": 54.97
+    }
+  },
+  "inputs_used": {
+    "eps": 5.2802,
+    "bvps": 27.504,
+    "fcf_per_share": 9.83,
+    "dividend_per_share": 2.18,
+    "revenue_growth_pct": -10.9,
+    "latest_growth_pct": -10.9,
+    "revenue_cagr_pct": 7.69,
+    "current_pe": 8.0,
+    "sector_median_pe": 10.4
+  }
+}

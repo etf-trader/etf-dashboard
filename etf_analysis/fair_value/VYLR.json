@@ -1,0 +1,50 @@
+{
+  "ticker": "VYLR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 65.2,
+  "fair_value_range": {
+    "low": 44.98,
+    "high": 62.42
+  },
+  "midpoint": 53.7,
+  "upside_to_midpoint_pct": -17.64,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 34.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.66,
+      "high": 46.66
+    },
+    "pe_multiple": {
+      "low": 23.31,
+      "high": 71.64
+    },
+    "dcf": {
+      "low": 35.69,
+      "high": 48.29
+    },
+    "bollinger": {
+      "low": 64.3008,
+      "high": 71.9162
+    },
+    "ma_band": {
+      "low": 66.21,
+      "high": 71.72
+    },
+    "52w_range": {
+      "low": 65.01,
+      "high": 76.8
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6368,
+    "bvps": 36.704,
+    "fcf_per_share": 3.13,
+    "dividend_per_share": 0.52,
+    "revenue_growth_pct": -6.1,
+    "latest_growth_pct": -6.1,
+    "revenue_cagr_pct": 3.09,
+    "current_pe": 24.7,
+    "sector_median_pe": 10.4
+  }
+}

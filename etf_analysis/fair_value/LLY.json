@@ -1,0 +1,54 @@
+{
+  "ticker": "LLY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1326.73,
+  "fair_value_range": {
+    "low": 736.52,
+    "high": 1024.93
+  },
+  "midpoint": 880.72,
+  "upside_to_midpoint_pct": -33.62,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 227.46,
+      "high": 227.46
+    },
+    "pe_multiple": {
+      "low": 782.94,
+      "high": 1461.04
+    },
+    "peg": {
+      "low": 1145.02,
+      "high": 1399.46
+    },
+    "dcf": {
+      "low": 207.72,
+      "high": 281.04
+    },
+    "bollinger": {
+      "low": 1283.4586,
+      "high": 1434.5384
+    },
+    "ma_band": {
+      "low": 1122.31,
+      "high": 1413.51
+    },
+    "52w_range": {
+      "low": 847.5,
+      "high": 1443.5
+    }
+  },
+  "inputs_used": {
+    "eps": 50.8896,
+    "bvps": 45.187,
+    "fcf_per_share": 10.49,
+    "dividend_per_share": 7.96,
+    "revenue_growth_pct": 31.69,
+    "latest_growth_pct": 38.6,
+    "revenue_cagr_pct": 31.69,
+    "current_pe": 26.1,
+    "sector_median_pe": 18.1
+  }
+}

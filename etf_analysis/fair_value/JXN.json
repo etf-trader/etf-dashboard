@@ -1,0 +1,50 @@
+{
+  "ticker": "JXN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 112.4,
+  "fair_value_range": {
+    "low": 132.93,
+    "high": 217.95
+  },
+  "midpoint": 175.44,
+  "upside_to_midpoint_pct": 56.08,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 295.25,
+      "high": 295.25
+    },
+    "pe_multiple": {
+      "low": 96.36,
+      "high": 370.54
+    },
+    "dcf": {
+      "low": 103.56,
+      "high": 140.12
+    },
+    "bollinger": {
+      "low": 100.1239,
+      "high": 127.1491
+    },
+    "ma_band": {
+      "low": 109.33,
+      "high": 131.18
+    },
+    "52w_range": {
+      "low": 99.21,
+      "high": 139.69
+    }
+  },
+  "inputs_used": {
+    "eps": 32.39,
+    "bvps": 119.612,
+    "fcf_per_share": 9.8,
+    "dividend_per_share": 3.6,
+    "revenue_growth_pct": -12.12,
+    "latest_growth_pct": 8.6,
+    "revenue_cagr_pct": -12.12,
+    "current_pe": 3.5,
+    "sector_median_pe": 10.4
+  }
+}

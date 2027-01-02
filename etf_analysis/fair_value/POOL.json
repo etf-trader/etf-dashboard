@@ -1,0 +1,54 @@
+{
+  "ticker": "POOL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 193.12,
+  "fair_value_range": {
+    "low": 135.84,
+    "high": 178.25
+  },
+  "midpoint": 157.05,
+  "upside_to_midpoint_pct": -18.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 14.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 94.17,
+      "high": 94.17
+    },
+    "pe_multiple": {
+      "low": 163.83,
+      "high": 234.73
+    },
+    "ddm": {
+      "low": 71.26,
+      "high": 87.1
+    },
+    "dcf": {
+      "low": 117.51,
+      "high": 158.99
+    },
+    "bollinger": {
+      "low": 187.9822,
+      "high": 223.0188
+    },
+    "ma_band": {
+      "low": 182.4,
+      "high": 223.19
+    },
+    "52w_range": {
+      "low": 153.23,
+      "high": 264.56
+    }
+  },
+  "inputs_used": {
+    "eps": 11.4727,
+    "bvps": 34.356,
+    "fcf_per_share": 10.1,
+    "dividend_per_share": 5.02,
+    "revenue_growth_pct": -5.05,
+    "latest_growth_pct": 3.7,
+    "revenue_cagr_pct": -5.05,
+    "current_pe": 16.8,
+    "sector_median_pe": 18.6
+  }
+}

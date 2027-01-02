@@ -1,0 +1,54 @@
+{
+  "ticker": "GD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 380.81,
+  "fair_value_range": {
+    "low": 272.92,
+    "high": 336.67
+  },
+  "midpoint": 304.79,
+  "upside_to_midpoint_pct": -19.96,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 207.86,
+      "high": 207.86
+    },
+    "pe_multiple": {
+      "low": 300.15,
+      "high": 419.75
+    },
+    "peg": {
+      "low": 172.05,
+      "high": 210.29
+    },
+    "dcf": {
+      "low": 258.81,
+      "high": 350.15
+    },
+    "bollinger": {
+      "low": 360.279,
+      "high": 388.732
+    },
+    "ma_band": {
+      "low": 339.62,
+      "high": 381.88
+    },
+    "52w_range": {
+      "low": 309.66,
+      "high": 394.06
+    }
+  },
+  "inputs_used": {
+    "eps": 18.9846,
+    "bvps": 101.15,
+    "fcf_per_share": 16.85,
+    "dividend_per_share": 6.47,
+    "revenue_growth_pct": 10.07,
+    "latest_growth_pct": 12.9,
+    "revenue_cagr_pct": 10.07,
+    "current_pe": 20.1,
+    "sector_median_pe": 18.6
+  }
+}

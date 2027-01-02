@@ -1,0 +1,50 @@
+{
+  "ticker": "ORCL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 111.04,
+  "fair_value_range": {
+    "low": 93.92,
+    "high": 154.33
+  },
+  "midpoint": 124.13,
+  "upside_to_midpoint_pct": 11.79,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 77.09,
+      "high": 77.09
+    },
+    "pe_multiple": {
+      "low": 94.23,
+      "high": 205.63
+    },
+    "peg": {
+      "low": 102.51,
+      "high": 125.29
+    },
+    "bollinger": {
+      "low": 89.8005,
+      "high": 128.6615
+    },
+    "ma_band": {
+      "low": 104.16,
+      "high": 155.61
+    },
+    "52w_range": {
+      "low": 94.8,
+      "high": 246.38
+    }
+  },
+  "inputs_used": {
+    "eps": 10.8684,
+    "bvps": 24.301,
+    "fcf_per_share": -17.16,
+    "dividend_per_share": 1.89,
+    "revenue_growth_pct": 10.48,
+    "latest_growth_pct": 37.6,
+    "revenue_cagr_pct": 10.48,
+    "current_pe": 10.2,
+    "sector_median_pe": 17.2
+  }
+}

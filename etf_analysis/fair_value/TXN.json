@@ -1,0 +1,54 @@
+{
+  "ticker": "TXN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 283.62,
+  "fair_value_range": {
+    "low": 143.32,
+    "high": 201.44
+  },
+  "midpoint": 172.38,
+  "upside_to_midpoint_pct": -39.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 74.4,
+      "high": 74.4
+    },
+    "pe_multiple": {
+      "low": 171.34,
+      "high": 311.98
+    },
+    "ddm": {
+      "low": 84.53,
+      "high": 103.31
+    },
+    "dcf": {
+      "low": 61.98,
+      "high": 83.86
+    },
+    "bollinger": {
+      "low": 259.8944,
+      "high": 307.9626
+    },
+    "ma_band": {
+      "low": 254.34,
+      "high": 298.8
+    },
+    "52w_range": {
+      "low": 173.39,
+      "high": 328.98
+    }
+  },
+  "inputs_used": {
+    "eps": 11.7196,
+    "bvps": 20.99,
+    "fcf_per_share": 5.23,
+    "dividend_per_share": 5.96,
+    "revenue_growth_pct": -4.07,
+    "latest_growth_pct": 27.7,
+    "revenue_cagr_pct": -4.07,
+    "current_pe": 24.2,
+    "sector_median_pe": 17.2
+  }
+}

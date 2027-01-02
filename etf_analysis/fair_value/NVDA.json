@@ -1,0 +1,54 @@
+{
+  "ticker": "NVDA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 134.85,
+  "fair_value_range": {
+    "low": 134.78,
+    "high": 218.17
+  },
+  "midpoint": 176.47,
+  "upside_to_midpoint_pct": 30.87,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 64.41,
+      "high": 64.41
+    },
+    "pe_multiple": {
+      "low": 114.57,
+      "high": 314.84
+    },
+    "peg": {
+      "low": 374.41,
+      "high": 457.61
+    },
+    "dcf": {
+      "low": 63.81,
+      "high": 86.33
+    },
+    "bollinger": {
+      "low": 118.7353,
+      "high": 150.6277
+    },
+    "ma_band": {
+      "low": 121.28,
+      "high": 222.18
+    },
+    "52w_range": {
+      "low": 119.22,
+      "high": 238.86
+    }
+  },
+  "inputs_used": {
+    "eps": 16.6406,
+    "bvps": 11.082,
+    "fcf_per_share": 3.22,
+    "dividend_per_share": 0.94,
+    "revenue_growth_pct": 100.05,
+    "latest_growth_pct": 103.2,
+    "revenue_cagr_pct": 100.05,
+    "current_pe": 8.1,
+    "sector_median_pe": 17.2
+  }
+}

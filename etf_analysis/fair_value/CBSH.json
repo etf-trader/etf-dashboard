@@ -1,0 +1,50 @@
+{
+  "ticker": "CBSH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 44.13,
+  "fair_value_range": {
+    "low": 45.74,
+    "high": 55.47
+  },
+  "midpoint": 50.6,
+  "upside_to_midpoint_pct": 14.67,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 20.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 52.46,
+      "high": 52.46
+    },
+    "pe_multiple": {
+      "low": 37.45,
+      "high": 49.9
+    },
+    "peg": {
+      "low": 54.57,
+      "high": 66.69
+    },
+    "bollinger": {
+      "low": 42.8173,
+      "high": 49.2137
+    },
+    "ma_band": {
+      "low": 45.46,
+      "high": 57.71
+    },
+    "52w_range": {
+      "low": 44.13,
+      "high": 60.05
+    }
+  },
+  "inputs_used": {
+    "eps": 4.362,
+    "bvps": 28.037,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.1,
+    "revenue_growth_pct": 13.9,
+    "latest_growth_pct": 13.9,
+    "revenue_cagr_pct": null,
+    "current_pe": 10.1,
+    "sector_median_pe": 10.4
+  }
+}

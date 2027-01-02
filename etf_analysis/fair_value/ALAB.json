@@ -1,0 +1,54 @@
+{
+  "ticker": "ALAB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 193.04,
+  "fair_value_range": {
+    "low": 101.71,
+    "high": 179.95
+  },
+  "midpoint": 140.83,
+  "upside_to_midpoint_pct": -27.05,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.24,
+      "high": 43.24
+    },
+    "pe_multiple": {
+      "low": 106.16,
+      "high": 212.46
+    },
+    "peg": {
+      "low": 163.38,
+      "high": 199.68
+    },
+    "dcf": {
+      "low": 14.88,
+      "high": 20.14
+    },
+    "bollinger": {
+      "low": 167.2203,
+      "high": 237.7807
+    },
+    "ma_band": {
+      "low": 176.95,
+      "high": 295.88
+    },
+    "52w_range": {
+      "low": 100.27,
+      "high": 483.02
+    }
+  },
+  "inputs_used": {
+    "eps": 7.261,
+    "bvps": 11.442,
+    "fcf_per_share": 0.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 120.18,
+    "latest_growth_pct": 153.7,
+    "revenue_cagr_pct": 120.18,
+    "current_pe": 26.6,
+    "sector_median_pe": 17.2
+  }
+}

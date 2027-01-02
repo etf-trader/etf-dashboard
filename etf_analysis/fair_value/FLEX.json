@@ -1,0 +1,50 @@
+{
+  "ticker": "FLEX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 85.97,
+  "fair_value_range": {
+    "low": 54.87,
+    "high": 93.03
+  },
+  "midpoint": 73.95,
+  "upside_to_midpoint_pct": -13.98,
+  "verdict": "fair",
+  "rsi_note": "RSI 81.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 53.15,
+      "high": 53.15
+    },
+    "pe_multiple": {
+      "low": 73.33,
+      "high": 151.13
+    },
+    "dcf": {
+      "low": 21.22,
+      "high": 28.7
+    },
+    "bollinger": {
+      "low": 64.5179,
+      "high": 94.8731
+    },
+    "ma_band": {
+      "low": 70.67,
+      "high": 106.45
+    },
+    "52w_range": {
+      "low": 58.83,
+      "high": 162.07
+    }
+  },
+  "inputs_used": {
+    "eps": 7.9878,
+    "bvps": 15.718,
+    "fcf_per_share": 1.68,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.69,
+    "latest_growth_pct": 24.8,
+    "revenue_cagr_pct": -0.69,
+    "current_pe": 10.8,
+    "sector_median_pe": 17.2
+  }
+}

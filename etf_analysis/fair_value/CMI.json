@@ -1,0 +1,50 @@
+{
+  "ticker": "CMI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 443.19,
+  "fair_value_range": {
+    "low": 341.47,
+    "high": 491.35
+  },
+  "midpoint": 416.41,
+  "upside_to_midpoint_pct": -6.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 271.16,
+      "high": 271.16
+    },
+    "pe_multiple": {
+      "low": 377.03,
+      "high": 687.53
+    },
+    "dcf": {
+      "low": 245.34,
+      "high": 331.94
+    },
+    "bollinger": {
+      "low": 416.0485,
+      "high": 462.7615
+    },
+    "ma_band": {
+      "low": 419.35,
+      "high": 561.53
+    },
+    "52w_range": {
+      "low": 403.61,
+      "high": 721.11
+    }
+  },
+  "inputs_used": {
+    "eps": 33.6035,
+    "bvps": 97.251,
+    "fcf_per_share": 17.1,
+    "dividend_per_share": 8.86,
+    "revenue_growth_pct": 6.25,
+    "latest_growth_pct": 13.5,
+    "revenue_cagr_pct": 6.25,
+    "current_pe": 13.2,
+    "sector_median_pe": 18.6
+  }
+}

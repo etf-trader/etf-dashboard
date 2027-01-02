@@ -1,0 +1,54 @@
+{
+  "ticker": "AFRM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 65.32,
+  "fair_value_range": {
+    "low": 59.76,
+    "high": 79.16
+  },
+  "midpoint": 69.46,
+  "upside_to_midpoint_pct": 6.34,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.18,
+      "high": 43.18
+    },
+    "pe_multiple": {
+      "low": 43.16,
+      "high": 71.97
+    },
+    "peg": {
+      "low": 109.86,
+      "high": 134.28
+    },
+    "dcf": {
+      "low": 58.29,
+      "high": 78.87
+    },
+    "bollinger": {
+      "low": 61.0637,
+      "high": 70.3723
+    },
+    "ma_band": {
+      "low": 61.04,
+      "high": 74.11
+    },
+    "52w_range": {
+      "low": 42.53,
+      "high": 85.78
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8829,
+    "bvps": 16.969,
+    "fcf_per_share": 2.94,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 35.2,
+    "latest_growth_pct": 35.2,
+    "revenue_cagr_pct": 38.96,
+    "current_pe": 13.4,
+    "sector_median_pe": 10.4
+  }
+}

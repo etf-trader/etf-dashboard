@@ -1,0 +1,54 @@
+{
+  "ticker": "EMN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 55.37,
+  "fair_value_range": {
+    "low": 54.06,
+    "high": 74.89
+  },
+  "midpoint": 64.47,
+  "upside_to_midpoint_pct": 16.44,
+  "verdict": "fair",
+  "rsi_note": "RSI 49.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 89.36,
+      "high": 89.36
+    },
+    "pe_multiple": {
+      "low": 47.26,
+      "high": 105.25
+    },
+    "ddm": {
+      "low": 47.93,
+      "high": 58.59
+    },
+    "dcf": {
+      "low": 41.47,
+      "high": 56.11
+    },
+    "bollinger": {
+      "low": 52.1737,
+      "high": 60.4423
+    },
+    "ma_band": {
+      "low": 55.62,
+      "high": 68.22
+    },
+    "52w_range": {
+      "low": 53.35,
+      "high": 77.31
+    }
+  },
+  "inputs_used": {
+    "eps": 6.4651,
+    "bvps": 54.894,
+    "fcf_per_share": 3.64,
+    "dividend_per_share": 3.38,
+    "revenue_growth_pct": -6.13,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": -6.13,
+    "current_pe": 8.6,
+    "sector_median_pe": 14.8
+  }
+}

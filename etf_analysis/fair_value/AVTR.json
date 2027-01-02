@@ -1,0 +1,50 @@
+{
+  "ticker": "AVTR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 13.9,
+  "fair_value_range": {
+    "low": 10.85,
+    "high": 14.45
+  },
+  "midpoint": 12.65,
+  "upside_to_midpoint_pct": -9.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.05,
+      "high": 13.05
+    },
+    "pe_multiple": {
+      "low": 11.8,
+      "high": 17.49
+    },
+    "dcf": {
+      "low": 7.66,
+      "high": 10.36
+    },
+    "bollinger": {
+      "low": 12.8863,
+      "high": 14.9487
+    },
+    "ma_band": {
+      "low": 12.31,
+      "high": 15.63
+    },
+    "52w_range": {
+      "low": 7.41,
+      "high": 17.29
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8784,
+    "bvps": 8.611,
+    "fcf_per_share": 0.65,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.46,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": -4.46,
+    "current_pe": 15.8,
+    "sector_median_pe": 18.1
+  }
+}

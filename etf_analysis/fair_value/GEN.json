@@ -1,0 +1,54 @@
+{
+  "ticker": "GEN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 34.59,
+  "fair_value_range": {
+    "low": 31.4,
+    "high": 46.15
+  },
+  "midpoint": 38.77,
+  "upside_to_midpoint_pct": 12.09,
+  "verdict": "fair",
+  "rsi_note": "RSI 69.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 18.62,
+      "high": 18.62
+    },
+    "pe_multiple": {
+      "low": 29.46,
+      "high": 63.06
+    },
+    "peg": {
+      "low": 36.59,
+      "high": 44.73
+    },
+    "dcf": {
+      "low": 48.69,
+      "high": 65.87
+    },
+    "bollinger": {
+      "low": 29.8284,
+      "high": 34.5476
+    },
+    "ma_band": {
+      "low": 23.93,
+      "high": 33.91
+    },
+    "52w_range": {
+      "low": 17.64,
+      "high": 34.86
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3328,
+    "bvps": 4.622,
+    "fcf_per_share": 3.05,
+    "dividend_per_share": 0.48,
+    "revenue_growth_pct": 12.2,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 14.66,
+    "current_pe": 10.4,
+    "sector_median_pe": 17.2
+  }
+}

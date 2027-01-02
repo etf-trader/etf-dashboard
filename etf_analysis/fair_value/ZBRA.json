@@ -1,0 +1,50 @@
+{
+  "ticker": "ZBRA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 323.3,
+  "fair_value_range": {
+    "low": 237.8,
+    "high": 320.68
+  },
+  "midpoint": 279.24,
+  "upside_to_midpoint_pct": -13.63,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 194.46,
+      "high": 194.46
+    },
+    "pe_multiple": {
+      "low": 273.87,
+      "high": 420.42
+    },
+    "dcf": {
+      "low": 182.16,
+      "high": 246.44
+    },
+    "bollinger": {
+      "low": 301.8109,
+      "high": 341.6521
+    },
+    "ma_band": {
+      "low": 284.96,
+      "high": 358.8
+    },
+    "52w_range": {
+      "low": 199.3,
+      "high": 391.0
+    }
+  },
+  "inputs_used": {
+    "eps": 22.221,
+    "bvps": 75.631,
+    "fcf_per_share": 14.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.27,
+    "latest_growth_pct": 22.3,
+    "revenue_cagr_pct": -2.27,
+    "current_pe": 14.5,
+    "sector_median_pe": 17.2
+  }
+}

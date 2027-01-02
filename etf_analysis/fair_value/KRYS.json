@@ -1,0 +1,54 @@
+{
+  "ticker": "KRYS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 347.34,
+  "fair_value_range": {
+    "low": 194.4,
+    "high": 282.38
+  },
+  "midpoint": 238.39,
+  "upside_to_midpoint_pct": -31.37,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 100.33,
+      "high": 100.33
+    },
+    "pe_multiple": {
+      "low": 142.08,
+      "high": 381.95
+    },
+    "peg": {
+      "low": 207.78,
+      "high": 253.96
+    },
+    "dcf": {
+      "low": 148.08,
+      "high": 200.34
+    },
+    "bollinger": {
+      "low": 340.5762,
+      "high": 365.4973
+    },
+    "ma_band": {
+      "low": 295.57,
+      "high": 360.46
+    },
+    "52w_range": {
+      "low": 244.71,
+      "high": 378.15
+    }
+  },
+  "inputs_used": {
+    "eps": 9.2347,
+    "bvps": 48.449,
+    "fcf_per_share": 7.48,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 30.2,
+    "latest_growth_pct": 30.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 37.6,
+    "sector_median_pe": 18.1
+  }
+}

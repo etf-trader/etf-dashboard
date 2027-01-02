@@ -1,0 +1,54 @@
+{
+  "ticker": "PGR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 230.18,
+  "fair_value_range": {
+    "low": 204.67,
+    "high": 263.99
+  },
+  "midpoint": 234.33,
+  "upside_to_midpoint_pct": 1.8,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 146.14,
+      "high": 146.14
+    },
+    "pe_multiple": {
+      "low": 140.88,
+      "high": 252.43
+    },
+    "ddm": {
+      "low": 196.01,
+      "high": 239.57
+    },
+    "dcf": {
+      "low": 305.05,
+      "high": 412.71
+    },
+    "bollinger": {
+      "low": 220.1057,
+      "high": 234.9463
+    },
+    "ma_band": {
+      "low": 213.43,
+      "high": 233.28
+    },
+    "52w_range": {
+      "low": 190.22,
+      "high": 239.14
+    }
+  },
+  "inputs_used": {
+    "eps": 15.9361,
+    "bvps": 59.56,
+    "fcf_per_share": 22.55,
+    "dividend_per_share": 13.81,
+    "revenue_growth_pct": 3.0,
+    "latest_growth_pct": 3.0,
+    "revenue_cagr_pct": 20.9,
+    "current_pe": 14.4,
+    "sector_median_pe": 10.4
+  }
+}

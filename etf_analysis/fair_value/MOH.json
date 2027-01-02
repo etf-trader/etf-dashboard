@@ -1,0 +1,50 @@
+{
+  "ticker": "MOH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 230.55,
+  "fair_value_range": {
+    "low": 144.0,
+    "high": 196.18
+  },
+  "midpoint": 170.09,
+  "upside_to_midpoint_pct": -26.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.2 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 131.67,
+      "high": 131.67
+    },
+    "pe_multiple": {
+      "low": 148.37,
+      "high": 253.54
+    },
+    "dcf": {
+      "low": 95.57,
+      "high": 129.31
+    },
+    "bollinger": {
+      "low": 201.8953,
+      "high": 236.0857
+    },
+    "ma_band": {
+      "low": 192.55,
+      "high": 223.67
+    },
+    "52w_range": {
+      "low": 122.65,
+      "high": 242.88
+    }
+  },
+  "inputs_used": {
+    "eps": 9.6438,
+    "bvps": 79.904,
+    "fcf_per_share": 7.98,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -3.5,
+    "latest_growth_pct": -3.5,
+    "revenue_cagr_pct": 12.42,
+    "current_pe": 23.9,
+    "sector_median_pe": 18.1
+  }
+}

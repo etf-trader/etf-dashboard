@@ -1,0 +1,50 @@
+{
+  "ticker": "CRBG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 31.88,
+  "fair_value_range": {
+    "low": 45.28,
+    "high": 64.76
+  },
+  "midpoint": 55.02,
+  "upside_to_midpoint_pct": 72.58,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 60.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.55,
+      "high": 42.55
+    },
+    "pe_multiple": {
+      "low": 27.04,
+      "high": 64.99
+    },
+    "dcf": {
+      "low": 90.8,
+      "high": 122.84
+    },
+    "bollinger": {
+      "low": 29.1719,
+      "high": 35.0592
+    },
+    "ma_band": {
+      "low": 30.09,
+      "high": 34.65
+    },
+    "52w_range": {
+      "low": 21.77,
+      "high": 36.05
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6811,
+    "bvps": 14.163,
+    "fcf_per_share": 8.46,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": -9.21,
+    "latest_growth_pct": 18.6,
+    "revenue_cagr_pct": -9.21,
+    "current_pe": 5.6,
+    "sector_median_pe": 10.4
+  }
+}

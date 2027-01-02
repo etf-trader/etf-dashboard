@@ -1,0 +1,50 @@
+{
+  "ticker": "LECO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 254.49,
+  "fair_value_range": {
+    "low": 175.52,
+    "high": 213.9
+  },
+  "midpoint": 194.71,
+  "upside_to_midpoint_pct": -23.49,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 90.99,
+      "high": 90.99
+    },
+    "pe_multiple": {
+      "low": 202.63,
+      "high": 279.14
+    },
+    "dcf": {
+      "low": 101.69,
+      "high": 137.57
+    },
+    "bollinger": {
+      "low": 246.6196,
+      "high": 270.8929
+    },
+    "ma_band": {
+      "low": 250.18,
+      "high": 272.95
+    },
+    "52w_range": {
+      "low": 235.85,
+      "high": 295.16
+    }
+  },
+  "inputs_used": {
+    "eps": 12.8164,
+    "bvps": 28.708,
+    "fcf_per_share": 7.38,
+    "dividend_per_share": 3.31,
+    "revenue_growth_pct": 4.02,
+    "latest_growth_pct": 15.1,
+    "revenue_cagr_pct": 4.02,
+    "current_pe": 19.8,
+    "sector_median_pe": 18.6
+  }
+}

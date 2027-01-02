@@ -1,0 +1,50 @@
+{
+  "ticker": "MTG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 26.06,
+  "fair_value_range": {
+    "low": 28.94,
+    "high": 37.06
+  },
+  "midpoint": 33.0,
+  "upside_to_midpoint_pct": 26.64,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 50.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.24,
+      "high": 43.24
+    },
+    "pe_multiple": {
+      "low": 22.01,
+      "high": 39.51
+    },
+    "dcf": {
+      "low": 31.66,
+      "high": 42.84
+    },
+    "bollinger": {
+      "low": 25.0741,
+      "high": 27.0269
+    },
+    "ma_band": {
+      "low": 25.87,
+      "high": 28.44
+    },
+    "52w_range": {
+      "low": 24.57,
+      "high": 31.28
+    }
+  },
+  "inputs_used": {
+    "eps": 3.4533,
+    "bvps": 24.058,
+    "fcf_per_share": 2.56,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": -1.8,
+    "latest_growth_pct": -1.8,
+    "revenue_cagr_pct": 1.15,
+    "current_pe": 7.5,
+    "sector_median_pe": 10.4
+  }
+}

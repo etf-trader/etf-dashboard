@@ -1,0 +1,54 @@
+{
+  "ticker": "EW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 103.63,
+  "fair_value_range": {
+    "low": 54.15,
+    "high": 76.4
+  },
+  "midpoint": 65.28,
+  "upside_to_midpoint_pct": -37.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.01,
+      "high": 38.01
+    },
+    "pe_multiple": {
+      "low": 52.37,
+      "high": 113.82
+    },
+    "peg": {
+      "low": 32.17,
+      "high": 39.31
+    },
+    "dcf": {
+      "low": 30.83,
+      "high": 41.71
+    },
+    "bollinger": {
+      "low": 103.6878,
+      "high": 107.8992
+    },
+    "ma_band": {
+      "low": 84.41,
+      "high": 110.0
+    },
+    "52w_range": {
+      "low": 75.87,
+      "high": 107.88
+    }
+  },
+  "inputs_used": {
+    "eps": 3.4038,
+    "bvps": 18.869,
+    "fcf_per_share": 1.99,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.5,
+    "latest_growth_pct": 10.5,
+    "revenue_cagr_pct": 10.77,
+    "current_pe": 30.4,
+    "sector_median_pe": 18.1
+  }
+}

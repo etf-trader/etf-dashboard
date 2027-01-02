@@ -1,0 +1,50 @@
+{
+  "ticker": "LOW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 212.71,
+  "fair_value_range": {
+    "low": 150.51,
+    "high": 200.92
+  },
+  "midpoint": 175.71,
+  "upside_to_midpoint_pct": -17.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 24.0 — 단기 과매도권",
+  "methods": {
+    "pe_multiple": {
+      "low": 154.82,
+      "high": 234.33
+    },
+    "ddm": {
+      "low": 69.44,
+      "high": 84.87
+    },
+    "dcf": {
+      "low": 130.59,
+      "high": 176.67
+    },
+    "bollinger": {
+      "low": 206.2136,
+      "high": 240.0364
+    },
+    "ma_band": {
+      "low": 202.08,
+      "high": 235.06
+    },
+    "52w_range": {
+      "low": 178.37,
+      "high": 282.47
+    }
+  },
+  "inputs_used": {
+    "eps": 12.605,
+    "bvps": -11.422,
+    "fcf_per_share": 10.97,
+    "dividend_per_share": 4.89,
+    "revenue_growth_pct": -3.85,
+    "latest_growth_pct": 9.3,
+    "revenue_cagr_pct": -3.85,
+    "current_pe": 16.9,
+    "sector_median_pe": 14.45
+  }
+}

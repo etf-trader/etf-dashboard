@@ -1,0 +1,54 @@
+{
+  "ticker": "WH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 73.91,
+  "fair_value_range": {
+    "low": 55.76,
+    "high": 68.97
+  },
+  "midpoint": 62.36,
+  "upside_to_midpoint_pct": -15.62,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.07,
+      "high": 28.07
+    },
+    "pe_multiple": {
+      "low": 62.67,
+      "high": 85.54
+    },
+    "ddm": {
+      "low": 24.13,
+      "high": 29.49
+    },
+    "dcf": {
+      "low": 64.74,
+      "high": 87.6
+    },
+    "bollinger": {
+      "low": 72.8728,
+      "high": 79.8932
+    },
+    "ma_band": {
+      "low": 73.76,
+      "high": 79.2
+    },
+    "52w_range": {
+      "low": 66.77,
+      "high": 88.37
+    }
+  },
+  "inputs_used": {
+    "eps": 5.3814,
+    "bvps": 6.507,
+    "fcf_per_share": 5.21,
+    "dividend_per_share": 1.7,
+    "revenue_growth_pct": -1.56,
+    "latest_growth_pct": 7.3,
+    "revenue_cagr_pct": -1.56,
+    "current_pe": 13.7,
+    "sector_median_pe": 14.45
+  }
+}

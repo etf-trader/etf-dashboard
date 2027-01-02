@@ -1,0 +1,50 @@
+{
+  "ticker": "VST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 138.68,
+  "fair_value_range": {
+    "low": 89.18,
+    "high": 123.59
+  },
+  "midpoint": 106.39,
+  "upside_to_midpoint_pct": -23.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.31,
+      "high": 50.31
+    },
+    "pe_multiple": {
+      "low": 117.87,
+      "high": 186.07
+    },
+    "dcf": {
+      "low": 40.09,
+      "high": 54.25
+    },
+    "bollinger": {
+      "low": 120.6298,
+      "high": 154.055
+    },
+    "ma_band": {
+      "low": 124.9,
+      "high": 158.07
+    },
+    "52w_range": {
+      "low": 112.71,
+      "high": 179.11
+    }
+  },
+  "inputs_used": {
+    "eps": 9.8344,
+    "bvps": 11.441,
+    "fcf_per_share": 2.66,
+    "dividend_per_share": 0.97,
+    "revenue_growth_pct": 8.92,
+    "latest_growth_pct": 27.7,
+    "revenue_cagr_pct": 8.92,
+    "current_pe": 14.1,
+    "sector_median_pe": 17.2
+  }
+}

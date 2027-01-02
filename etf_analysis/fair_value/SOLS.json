@@ -1,0 +1,50 @@
+{
+  "ticker": "SOLS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 68.08,
+  "fair_value_range": {
+    "low": 37.0,
+    "high": 51.34
+  },
+  "midpoint": 44.17,
+  "upside_to_midpoint_pct": -35.13,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 27.35,
+      "high": 27.35
+    },
+    "pe_multiple": {
+      "low": 42.02,
+      "high": 74.96
+    },
+    "dcf": {
+      "low": 4.8,
+      "high": 6.5
+    },
+    "bollinger": {
+      "low": 67.0082,
+      "high": 74.9048
+    },
+    "ma_band": {
+      "low": 60.35,
+      "high": 72.12
+    },
+    "52w_range": {
+      "low": 49.07,
+      "high": 88.38
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3406,
+    "bvps": 9.955,
+    "fcf_per_share": 0.36,
+    "dividend_per_share": 0.27,
+    "revenue_growth_pct": 2.7,
+    "latest_growth_pct": 7.9,
+    "revenue_cagr_pct": 2.7,
+    "current_pe": 20.4,
+    "sector_median_pe": 14.8
+  }
+}

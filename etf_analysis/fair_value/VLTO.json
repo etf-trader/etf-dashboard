@@ -1,0 +1,50 @@
+{
+  "ticker": "VLTO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 115.96,
+  "fair_value_range": {
+    "low": 69.9,
+    "high": 94.06
+  },
+  "midpoint": 81.98,
+  "upside_to_midpoint_pct": -29.3,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.07,
+      "high": 38.07
+    },
+    "pe_multiple": {
+      "low": 76.74,
+      "high": 127.61
+    },
+    "dcf": {
+      "low": 43.38,
+      "high": 58.7
+    },
+    "bollinger": {
+      "low": 113.1414,
+      "high": 120.2834
+    },
+    "ma_band": {
+      "low": 95.01,
+      "high": 121.34
+    },
+    "52w_range": {
+      "low": 81.89,
+      "high": 120.18
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8538,
+    "bvps": 13.274,
+    "fcf_per_share": 3.14,
+    "dividend_per_share": 0.58,
+    "revenue_growth_pct": 4.16,
+    "latest_growth_pct": 7.5,
+    "revenue_cagr_pct": 4.16,
+    "current_pe": 23.9,
+    "sector_median_pe": 18.6
+  }
+}

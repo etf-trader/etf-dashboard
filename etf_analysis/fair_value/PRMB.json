@@ -1,0 +1,54 @@
+{
+  "ticker": "PRMB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 20.88,
+  "fair_value_range": {
+    "low": 16.14,
+    "high": 20.41
+  },
+  "midpoint": 18.28,
+  "upside_to_midpoint_pct": -12.47,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 29.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 16.34,
+      "high": 16.34
+    },
+    "pe_multiple": {
+      "low": 17.71,
+      "high": 23.84
+    },
+    "ddm": {
+      "low": 6.81,
+      "high": 8.33
+    },
+    "dcf": {
+      "low": 16.29,
+      "high": 22.05
+    },
+    "bollinger": {
+      "low": 20.2553,
+      "high": 24.3737
+    },
+    "ma_band": {
+      "low": 20.02,
+      "high": 23.8
+    },
+    "52w_range": {
+      "low": 15.78,
+      "high": 25.13
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4076,
+    "bvps": 8.429,
+    "fcf_per_share": 1.2,
+    "dividend_per_share": 0.48,
+    "revenue_growth_pct": 3.1,
+    "latest_growth_pct": 3.1,
+    "revenue_cagr_pct": 14.48,
+    "current_pe": 14.8,
+    "sector_median_pe": 15.4
+  }
+}

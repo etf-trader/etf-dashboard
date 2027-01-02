@@ -1,0 +1,50 @@
+{
+  "ticker": "TRV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 383.08,
+  "fair_value_range": {
+    "low": 472.2,
+    "high": 616.93
+  },
+  "midpoint": 544.56,
+  "upside_to_midpoint_pct": 42.15,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 315.08,
+      "high": 315.08
+    },
+    "pe_multiple": {
+      "low": 275.63,
+      "high": 421.86
+    },
+    "dcf": {
+      "low": 978.67,
+      "high": 1324.09
+    },
+    "bollinger": {
+      "low": 364.0901,
+      "high": 410.9341
+    },
+    "ma_band": {
+      "low": 343.46,
+      "high": 399.3
+    },
+    "52w_range": {
+      "low": 265.59,
+      "high": 407.99
+    }
+  },
+  "inputs_used": {
+    "eps": 31.1797,
+    "bvps": 141.508,
+    "fcf_per_share": 77.19,
+    "dividend_per_share": 4.98,
+    "revenue_growth_pct": -0.5,
+    "latest_growth_pct": -0.5,
+    "revenue_cagr_pct": 9.8,
+    "current_pe": 12.3,
+    "sector_median_pe": 10.4
+  }
+}

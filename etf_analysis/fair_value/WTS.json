@@ -1,0 +1,50 @@
+{
+  "ticker": "WTS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 342.67,
+  "fair_value_range": {
+    "low": 226.02,
+    "high": 291.89
+  },
+  "midpoint": 258.96,
+  "upside_to_midpoint_pct": -24.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 150.16,
+      "high": 150.16
+    },
+    "pe_multiple": {
+      "low": 228.01,
+      "high": 377.56
+    },
+    "dcf": {
+      "low": 135.86,
+      "high": 183.8
+    },
+    "bollinger": {
+      "low": 335.7285,
+      "high": 372.3455
+    },
+    "ma_band": {
+      "low": 332.03,
+      "high": 361.46
+    },
+    "52w_range": {
+      "low": 276.61,
+      "high": 390.87
+    }
+  },
+  "inputs_used": {
+    "eps": 14.4217,
+    "bvps": 69.487,
+    "fcf_per_share": 9.31,
+    "dividend_per_share": 2.4,
+    "revenue_growth_pct": 7.2,
+    "latest_growth_pct": 19.0,
+    "revenue_cagr_pct": 7.2,
+    "current_pe": 23.8,
+    "sector_median_pe": 18.6
+  }
+}

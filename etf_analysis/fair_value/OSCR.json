@@ -1,0 +1,54 @@
+{
+  "ticker": "OSCR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 24.11,
+  "fair_value_range": {
+    "low": 47.26,
+    "high": 67.92
+  },
+  "midpoint": 57.59,
+  "upside_to_midpoint_pct": 138.87,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 51.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 20.42,
+      "high": 20.42
+    },
+    "pe_multiple": {
+      "low": 20.45,
+      "high": 51.5
+    },
+    "peg": {
+      "low": 58.2,
+      "high": 71.14
+    },
+    "dcf": {
+      "low": 124.61,
+      "high": 168.59
+    },
+    "bollinger": {
+      "low": 22.9355,
+      "high": 26.9895
+    },
+    "ma_band": {
+      "low": 22.59,
+      "high": 30.85
+    },
+    "52w_range": {
+      "low": 10.85,
+      "high": 35.19
+    }
+  },
+  "inputs_used": {
+    "eps": 2.5868,
+    "bvps": 7.163,
+    "fcf_per_share": 6.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 43.45,
+    "latest_growth_pct": 72.1,
+    "revenue_cagr_pct": 43.45,
+    "current_pe": 9.3,
+    "sector_median_pe": 18.1
+  }
+}

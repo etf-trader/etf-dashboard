@@ -1,0 +1,50 @@
+{
+  "ticker": "CZR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 29.76,
+  "fair_value_range": {
+    "low": 22.59,
+    "high": 35.98
+  },
+  "midpoint": 29.29,
+  "upside_to_midpoint_pct": -1.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 64.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 4.49,
+      "high": 4.49
+    },
+    "pe_multiple": {
+      "low": 0.68,
+      "high": 32.75
+    },
+    "dcf": {
+      "low": 51.08,
+      "high": 69.1
+    },
+    "bollinger": {
+      "low": 29.182,
+      "high": 29.867
+    },
+    "ma_band": {
+      "low": 28.46,
+      "high": 29.69
+    },
+    "52w_range": {
+      "low": 18.14,
+      "high": 30.41
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0557,
+    "bvps": 16.064,
+    "fcf_per_share": 3.84,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.01,
+    "latest_growth_pct": 2.5,
+    "revenue_cagr_pct": 2.01,
+    "current_pe": 534.5,
+    "sector_median_pe": 14.45
+  }
+}

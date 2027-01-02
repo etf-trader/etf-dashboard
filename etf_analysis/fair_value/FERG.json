@@ -1,0 +1,46 @@
+{
+  "ticker": "FERG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 235.18,
+  "fair_value_range": {
+    "low": 188.81,
+    "high": 225.57
+  },
+  "midpoint": 207.19,
+  "upside_to_midpoint_pct": -11.9,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 99.16,
+      "high": 99.16
+    },
+    "pe_multiple": {
+      "low": 199.64,
+      "high": 259.75
+    },
+    "bollinger": {
+      "low": 227.529,
+      "high": 261.941
+    },
+    "ma_band": {
+      "low": 222.75,
+      "high": 255.67
+    },
+    "52w_range": {
+      "low": 213.49,
+      "high": 264.74
+    }
+  },
+  "inputs_used": {
+    "eps": 12.6957,
+    "bvps": 34.422,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.53,
+    "revenue_growth_pct": 2.5,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 2.5,
+    "current_pe": 18.5,
+    "sector_median_pe": 18.6
+  }
+}

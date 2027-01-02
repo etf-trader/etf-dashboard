@@ -1,0 +1,50 @@
+{
+  "ticker": "ZM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 88.25,
+  "fair_value_range": {
+    "low": 82.74,
+    "high": 107.61
+  },
+  "midpoint": 95.18,
+  "upside_to_midpoint_pct": 7.85,
+  "verdict": "fair",
+  "rsi_note": "RSI 49.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.07,
+      "high": 75.07
+    },
+    "pe_multiple": {
+      "low": 75.2,
+      "high": 121.29
+    },
+    "dcf": {
+      "low": 95.53,
+      "high": 129.25
+    },
+    "bollinger": {
+      "low": 85.1417,
+      "high": 92.6213
+    },
+    "ma_band": {
+      "low": 85.98,
+      "high": 95.68
+    },
+    "52w_range": {
+      "low": 72.52,
+      "high": 111.57
+    }
+  },
+  "inputs_used": {
+    "eps": 6.4107,
+    "bvps": 39.073,
+    "fcf_per_share": 7.0,
+    "dividend_per_share": 0.97,
+    "revenue_growth_pct": 3.49,
+    "latest_growth_pct": 4.9,
+    "revenue_cagr_pct": 3.49,
+    "current_pe": 13.8,
+    "sector_median_pe": 17.2
+  }
+}

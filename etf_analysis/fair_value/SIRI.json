@@ -1,0 +1,54 @@
+{
+  "ticker": "SIRI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.1,
+  "fair_value_range": {
+    "low": 32.57,
+    "high": 42.44
+  },
+  "midpoint": 37.51,
+  "upside_to_midpoint_pct": 13.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 59.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.76,
+      "high": 50.76
+    },
+    "pe_multiple": {
+      "low": 28.08,
+      "high": 44.73
+    },
+    "ddm": {
+      "low": 15.03,
+      "high": 18.37
+    },
+    "dcf": {
+      "low": 46.5,
+      "high": 62.91
+    },
+    "bollinger": {
+      "low": 30.8108,
+      "high": 34.3002
+    },
+    "ma_band": {
+      "low": 25.66,
+      "high": 34.13
+    },
+    "52w_range": {
+      "low": 19.27,
+      "high": 33.66
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1767,
+    "bvps": 36.047,
+    "fcf_per_share": 3.75,
+    "dividend_per_share": 1.06,
+    "revenue_growth_pct": -1.68,
+    "latest_growth_pct": -0.3,
+    "revenue_cagr_pct": -1.68,
+    "current_pe": 10.4,
+    "sector_median_pe": 12.8
+  }
+}

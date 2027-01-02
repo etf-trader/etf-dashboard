@@ -1,0 +1,50 @@
+{
+  "ticker": "PRI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 258.98,
+  "fair_value_range": {
+    "low": 323.61,
+    "high": 412.09
+  },
+  "midpoint": 367.85,
+  "upside_to_midpoint_pct": 42.04,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 37.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 238.45,
+      "high": 238.45
+    },
+    "pe_multiple": {
+      "low": 220.21,
+      "high": 311.97
+    },
+    "dcf": {
+      "low": 588.79,
+      "high": 796.59
+    },
+    "bollinger": {
+      "low": 244.5558,
+      "high": 286.5532
+    },
+    "ma_band": {
+      "low": 261.97,
+      "high": 291.23
+    },
+    "52w_range": {
+      "low": 242.5,
+      "high": 323.74
+    }
+  },
+  "inputs_used": {
+    "eps": 27.27,
+    "bvps": 92.669,
+    "fcf_per_share": 40.48,
+    "dividend_per_share": 4.92,
+    "revenue_growth_pct": 7.0,
+    "latest_growth_pct": 7.0,
+    "revenue_cagr_pct": 7.4,
+    "current_pe": 9.5,
+    "sector_median_pe": 10.4
+  }
+}

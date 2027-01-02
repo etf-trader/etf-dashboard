@@ -1,0 +1,58 @@
+{
+  "ticker": "TKO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 220.12,
+  "fair_value_range": {
+    "low": 120.9,
+    "high": 185.43
+  },
+  "midpoint": 153.16,
+  "upside_to_midpoint_pct": -30.42,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.45,
+      "high": 67.45
+    },
+    "pe_multiple": {
+      "low": 47.63,
+      "high": 242.22
+    },
+    "peg": {
+      "low": 84.71,
+      "high": 103.53
+    },
+    "ddm": {
+      "low": 43.74,
+      "high": 53.46
+    },
+    "dcf": {
+      "low": 214.68,
+      "high": 290.46
+    },
+    "bollinger": {
+      "low": 202.5511,
+      "high": 231.0229
+    },
+    "ma_band": {
+      "low": 174.92,
+      "high": 221.83
+    },
+    "52w_range": {
+      "low": 170.6,
+      "high": 227.05
+    }
+  },
+  "inputs_used": {
+    "eps": 4.3778,
+    "bvps": 46.187,
+    "fcf_per_share": 11.49,
+    "dividend_per_share": 3.08,
+    "revenue_growth_pct": 21.5,
+    "latest_growth_pct": 21.5,
+    "revenue_cagr_pct": 60.74,
+    "current_pe": 50.3,
+    "sector_median_pe": 12.8
+  }
+}

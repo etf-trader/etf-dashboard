@@ -1,0 +1,54 @@
+{
+  "ticker": "EQIX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1049.22,
+  "fair_value_range": {
+    "low": 564.65,
+    "high": 789.84
+  },
+  "midpoint": 677.24,
+  "upside_to_midpoint_pct": -35.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 259.93,
+      "high": 259.93
+    },
+    "pe_multiple": {
+      "low": 525.74,
+      "high": 1153.81
+    },
+    "ddm": {
+      "low": 282.92,
+      "high": 345.8
+    },
+    "dcf": {
+      "low": 477.68,
+      "high": 646.28
+    },
+    "bollinger": {
+      "low": 967.4255,
+      "high": 1098.3205
+    },
+    "ma_band": {
+      "low": 965.88,
+      "high": 1059.58
+    },
+    "52w_range": {
+      "low": 748.88,
+      "high": 1105.1
+    }
+  },
+  "inputs_used": {
+    "eps": 20.4467,
+    "bvps": 146.856,
+    "fcf_per_share": 32.1,
+    "dividend_per_share": 19.94,
+    "revenue_growth_pct": 8.27,
+    "latest_growth_pct": 10.4,
+    "revenue_cagr_pct": 8.27,
+    "current_pe": 51.3,
+    "sector_median_pe": 30.25
+  }
+}

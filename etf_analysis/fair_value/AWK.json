@@ -1,0 +1,50 @@
+{
+  "ticker": "AWK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 151.26,
+  "fair_value_range": {
+    "low": 102.29,
+    "high": 132.27
+  },
+  "midpoint": 117.28,
+  "upside_to_midpoint_pct": -22.46,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 94.32,
+      "high": 94.32
+    },
+    "pe_multiple": {
+      "low": 96.47,
+      "high": 166.22
+    },
+    "ddm": {
+      "low": 49.37,
+      "high": 60.35
+    },
+    "bollinger": {
+      "low": 149.9323,
+      "high": 159.8357
+    },
+    "ma_band": {
+      "low": 129.91,
+      "high": 158.55
+    },
+    "52w_range": {
+      "low": 119.61,
+      "high": 159.0
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5987,
+    "bvps": 59.923,
+    "fcf_per_share": -8.19,
+    "dividend_per_share": 3.48,
+    "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 4.1,
+    "revenue_cagr_pct": 10.67,
+    "current_pe": 22.9,
+    "sector_median_pe": 17.2
+  }
+}

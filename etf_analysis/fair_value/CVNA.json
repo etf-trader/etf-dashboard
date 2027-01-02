@@ -1,0 +1,54 @@
+{
+  "ticker": "CVNA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 77.39,
+  "fair_value_range": {
+    "low": 34.42,
+    "high": 55.0
+  },
+  "midpoint": 44.71,
+  "upside_to_midpoint_pct": -42.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.08,
+      "high": 17.08
+    },
+    "pe_multiple": {
+      "low": 26.41,
+      "high": 85.14
+    },
+    "peg": {
+      "low": 27.69,
+      "high": 33.85
+    },
+    "dcf": {
+      "low": 14.93,
+      "high": 20.21
+    },
+    "bollinger": {
+      "low": 71.9517,
+      "high": 83.2493
+    },
+    "ma_band": {
+      "low": 62.58,
+      "high": 80.95
+    },
+    "52w_range": {
+      "low": 56.26,
+      "high": 95.69
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1499,
+    "bvps": 6.029,
+    "fcf_per_share": 0.9,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 14.31,
+    "latest_growth_pct": 42.4,
+    "revenue_cagr_pct": 14.31,
+    "current_pe": 36.0,
+    "sector_median_pe": 14.45
+  }
+}

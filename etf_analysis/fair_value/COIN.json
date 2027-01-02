@@ -1,0 +1,50 @@
+{
+  "ticker": "COIN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 94.46,
+  "fair_value_range": {
+    "low": 85.65,
+    "high": 154.04
+  },
+  "midpoint": 119.84,
+  "upside_to_midpoint_pct": 26.87,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.5,
+      "high": 51.5
+    },
+    "pe_multiple": {
+      "low": 19.79,
+      "high": 103.94
+    },
+    "dcf": {
+      "low": 173.85,
+      "high": 235.21
+    },
+    "bollinger": {
+      "low": 87.3249,
+      "high": 105.2381
+    },
+    "ma_band": {
+      "low": 84.64,
+      "high": 193.22
+    },
+    "52w_range": {
+      "low": 86.57,
+      "high": 255.86
+    }
+  },
+  "inputs_used": {
+    "eps": 2.2391,
+    "bvps": 52.653,
+    "fcf_per_share": 16.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -34.2,
+    "latest_growth_pct": -34.2,
+    "revenue_cagr_pct": 31.0,
+    "current_pe": 42.2,
+    "sector_median_pe": 10.4
+  }
+}

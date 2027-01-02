@@ -1,0 +1,54 @@
+{
+  "ticker": "DD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 150.28,
+  "fair_value_range": {
+    "low": 164.67,
+    "high": 214.79
+  },
+  "midpoint": 189.73,
+  "upside_to_midpoint_pct": 26.25,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 46.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 137.43,
+      "high": 137.43
+    },
+    "pe_multiple": {
+      "low": 103.18,
+      "high": 165.1
+    },
+    "ddm": {
+      "low": 34.13,
+      "high": 41.71
+    },
+    "dcf": {
+      "low": 378.5,
+      "high": 512.1
+    },
+    "bollinger": {
+      "low": 146.199,
+      "high": 160.659
+    },
+    "ma_band": {
+      "low": 128.88,
+      "high": 158.7
+    },
+    "52w_range": {
+      "low": 120.64,
+      "high": 160.72
+    }
+  },
+  "inputs_used": {
+    "eps": 8.2018,
+    "bvps": 102.352,
+    "fcf_per_share": 35.83,
+    "dividend_per_share": 2.4,
+    "revenue_growth_pct": -19.27,
+    "latest_growth_pct": 4.1,
+    "revenue_cagr_pct": -19.27,
+    "current_pe": 18.3,
+    "sector_median_pe": 14.8
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "EPRT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 27.79,
+  "fair_value_range": {
+    "low": 24.15,
+    "high": 31.94
+  },
+  "midpoint": 28.04,
+  "upside_to_midpoint_pct": 0.91,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 25.18,
+      "high": 25.18
+    },
+    "pe_multiple": {
+      "low": 23.58,
+      "high": 45.48
+    },
+    "peg": {
+      "low": 20.17,
+      "high": 24.65
+    },
+    "ddm": {
+      "low": 18.93,
+      "high": 23.13
+    },
+    "dcf": {
+      "low": 26.8,
+      "high": 36.26
+    },
+    "bollinger": {
+      "low": 27.4171,
+      "high": 28.7672
+    },
+    "ma_band": {
+      "low": 26.65,
+      "high": 29.68
+    },
+    "52w_range": {
+      "low": 24.6,
+      "high": 33.08
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3667,
+    "bvps": 20.615,
+    "fcf_per_share": 1.56,
+    "dividend_per_share": 1.33,
+    "revenue_growth_pct": 16.4,
+    "latest_growth_pct": 16.4,
+    "revenue_cagr_pct": 25.12,
+    "current_pe": 20.3,
+    "sector_median_pe": 30.25
+  }
+}

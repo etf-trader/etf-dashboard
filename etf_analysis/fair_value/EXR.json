@@ -1,0 +1,54 @@
+{
+  "ticker": "EXR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 154.52,
+  "fair_value_range": {
+    "low": 113.82,
+    "high": 140.1
+  },
+  "midpoint": 126.96,
+  "upside_to_midpoint_pct": -17.84,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 45.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 82.68,
+      "high": 82.68
+    },
+    "pe_multiple": {
+      "low": 127.02,
+      "high": 170.09
+    },
+    "ddm": {
+      "low": 92.11,
+      "high": 112.57
+    },
+    "dcf": {
+      "low": 99.99,
+      "high": 135.29
+    },
+    "bollinger": {
+      "low": 152.6379,
+      "high": 161.1823
+    },
+    "ma_band": {
+      "low": 135.29,
+      "high": 162.49
+    },
+    "52w_range": {
+      "low": 124.12,
+      "high": 160.1
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9402,
+    "bvps": 61.499,
+    "fcf_per_share": 7.66,
+    "dividend_per_share": 6.49,
+    "revenue_growth_pct": 1.1,
+    "latest_growth_pct": 1.1,
+    "revenue_cagr_pct": 20.63,
+    "current_pe": 31.3,
+    "sector_median_pe": 30.25
+  }
+}

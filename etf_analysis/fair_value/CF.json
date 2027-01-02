@@ -1,0 +1,50 @@
+{
+  "ticker": "CF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 110.03,
+  "fair_value_range": {
+    "low": 102.11,
+    "high": 145.63
+  },
+  "midpoint": 123.87,
+  "upside_to_midpoint_pct": 12.58,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 102.21,
+      "high": 102.21
+    },
+    "pe_multiple": {
+      "low": 93.18,
+      "high": 196.12
+    },
+    "dcf": {
+      "low": 114.8,
+      "high": 155.32
+    },
+    "bollinger": {
+      "low": 102.618,
+      "high": 120.991
+    },
+    "ma_band": {
+      "low": 109.06,
+      "high": 119.53
+    },
+    "52w_range": {
+      "low": 76.01,
+      "high": 138.6
+    }
+  },
+  "inputs_used": {
+    "eps": 12.0468,
+    "bvps": 38.543,
+    "fcf_per_share": 10.87,
+    "dividend_per_share": 2.31,
+    "revenue_growth_pct": -14.12,
+    "latest_growth_pct": 12.1,
+    "revenue_cagr_pct": -14.12,
+    "current_pe": 9.1,
+    "sector_median_pe": 14.8
+  }
+}

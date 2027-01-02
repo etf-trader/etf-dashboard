@@ -1,0 +1,50 @@
+{
+  "ticker": "PFG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 97.36,
+  "fair_value_range": {
+    "low": 93.79,
+    "high": 117.49
+  },
+  "midpoint": 105.64,
+  "upside_to_midpoint_pct": 8.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 111.86,
+      "high": 111.86
+    },
+    "pe_multiple": {
+      "low": 82.57,
+      "high": 114.56
+    },
+    "dcf": {
+      "low": 97.52,
+      "high": 131.94
+    },
+    "bollinger": {
+      "low": 87.2846,
+      "high": 111.2594
+    },
+    "ma_band": {
+      "low": 96.87,
+      "high": 110.14
+    },
+    "52w_range": {
+      "low": 83.11,
+      "high": 117.59
+    }
+  },
+  "inputs_used": {
+    "eps": 10.0141,
+    "bvps": 55.537,
+    "fcf_per_share": 8.18,
+    "dividend_per_share": 3.31,
+    "revenue_growth_pct": -3.77,
+    "latest_growth_pct": 25.4,
+    "revenue_cagr_pct": -3.77,
+    "current_pe": 9.7,
+    "sector_median_pe": 10.4
+  }
+}

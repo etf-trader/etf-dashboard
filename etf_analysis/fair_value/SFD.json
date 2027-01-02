@@ -1,0 +1,54 @@
+{
+  "ticker": "SFD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 18.77,
+  "fair_value_range": {
+    "low": 18.94,
+    "high": 25.13
+  },
+  "midpoint": 22.03,
+  "upside_to_midpoint_pct": 17.38,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 55.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.82,
+      "high": 26.82
+    },
+    "pe_multiple": {
+      "low": 15.87,
+      "high": 30.4
+    },
+    "ddm": {
+      "low": 17.59,
+      "high": 21.49
+    },
+    "dcf": {
+      "low": 18.75,
+      "high": 25.37
+    },
+    "bollinger": {
+      "low": 18.0102,
+      "high": 19.2718
+    },
+    "ma_band": {
+      "low": 18.46,
+      "high": 21.28
+    },
+    "52w_range": {
+      "low": 17.92,
+      "high": 28.35
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7948,
+    "bvps": 17.814,
+    "fcf_per_share": 1.72,
+    "dividend_per_share": 1.24,
+    "revenue_growth_pct": -8.3,
+    "latest_growth_pct": -8.3,
+    "revenue_cagr_pct": -1.39,
+    "current_pe": 10.4,
+    "sector_median_pe": 15.4
+  }
+}

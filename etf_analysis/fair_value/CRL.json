@@ -1,0 +1,50 @@
+{
+  "ticker": "CRL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 358.59,
+  "fair_value_range": {
+    "low": 187.68,
+    "high": 285.43
+  },
+  "midpoint": 236.56,
+  "upside_to_midpoint_pct": -34.03,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 79.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 140.35,
+      "high": 140.35
+    },
+    "pe_multiple": {
+      "low": 199.82,
+      "high": 394.32
+    },
+    "dcf": {
+      "low": 113.59,
+      "high": 153.69
+    },
+    "bollinger": {
+      "low": 318.5717,
+      "high": 374.0453
+    },
+    "ma_band": {
+      "low": 255.21,
+      "high": 357.42
+    },
+    "52w_range": {
+      "low": 149.93,
+      "high": 376.1
+    }
+  },
+  "inputs_used": {
+    "eps": 12.9883,
+    "bvps": 67.404,
+    "fcf_per_share": 9.25,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.2,
+    "latest_growth_pct": -2.2,
+    "revenue_cagr_pct": 0.33,
+    "current_pe": 27.6,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "KVYO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 19.31,
+  "fair_value_range": {
+    "low": 21.08,
+    "high": 28.36
+  },
+  "midpoint": 24.72,
+  "upside_to_midpoint_pct": 28.01,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 34.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.69,
+      "high": 8.69
+    },
+    "pe_multiple": {
+      "low": 16.0,
+      "high": 21.18
+    },
+    "peg": {
+      "low": 24.23,
+      "high": 29.61
+    },
+    "dcf": {
+      "low": 39.37,
+      "high": 53.27
+    },
+    "bollinger": {
+      "low": 16.351,
+      "high": 24.185
+    },
+    "ma_band": {
+      "low": 17.94,
+      "high": 22.4
+    },
+    "52w_range": {
+      "low": 12.86,
+      "high": 29.73
+    }
+  },
+  "inputs_used": {
+    "eps": 1.0942,
+    "bvps": 3.066,
+    "fcf_per_share": 2.0,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 24.6,
+    "latest_growth_pct": 24.6,
+    "revenue_cagr_pct": 37.69,
+    "current_pe": 17.6,
+    "sector_median_pe": 17.2
+  }
+}

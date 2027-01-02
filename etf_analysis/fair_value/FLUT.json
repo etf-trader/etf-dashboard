@@ -1,0 +1,46 @@
+{
+  "ticker": "FLUT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 71.96,
+  "fair_value_range": {
+    "low": 67.4,
+    "high": 102.68
+  },
+  "midpoint": 85.04,
+  "upside_to_midpoint_pct": 18.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 61.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.25,
+      "high": 76.25
+    },
+    "pe_multiple": {
+      "low": 61.21,
+      "high": 90.12
+    },
+    "bollinger": {
+      "low": 66.2733,
+      "high": 75.1647
+    },
+    "ma_band": {
+      "low": 69.07,
+      "high": 107.82
+    },
+    "52w_range": {
+      "low": 66.52,
+      "high": 221.42
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6699,
+    "bvps": 45.576,
+    "fcf_per_share": -6.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.1,
+    "latest_growth_pct": 2.1,
+    "revenue_cagr_pct": 20.08,
+    "current_pe": 12.7,
+    "sector_median_pe": 14.45
+  }
+}

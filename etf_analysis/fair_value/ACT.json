@@ -1,0 +1,50 @@
+{
+  "ticker": "ACT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 41.54,
+  "fair_value_range": {
+    "low": 45.6,
+    "high": 57.64
+  },
+  "midpoint": 51.62,
+  "upside_to_midpoint_pct": 24.27,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 43.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 65.88,
+      "high": 65.88
+    },
+    "pe_multiple": {
+      "low": 35.11,
+      "high": 57.62
+    },
+    "dcf": {
+      "low": 50.79,
+      "high": 68.71
+    },
+    "bollinger": {
+      "low": 39.8459,
+      "high": 44.3721
+    },
+    "ma_band": {
+      "low": 41.57,
+      "high": 46.03
+    },
+    "52w_range": {
+      "low": 37.08,
+      "high": 49.8
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0371,
+    "bvps": 38.3,
+    "fcf_per_share": 3.94,
+    "dividend_per_share": 0.96,
+    "revenue_growth_pct": 0.4,
+    "latest_growth_pct": 0.4,
+    "revenue_cagr_pct": 4.11,
+    "current_pe": 8.2,
+    "sector_median_pe": 10.4
+  }
+}

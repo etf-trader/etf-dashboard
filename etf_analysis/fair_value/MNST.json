@@ -1,0 +1,50 @@
+{
+  "ticker": "MNST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 43.85,
+  "fair_value_range": {
+    "low": 23.22,
+    "high": 33.85
+  },
+  "midpoint": 28.54,
+  "upside_to_midpoint_pct": -34.92,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.12,
+      "high": 12.12
+    },
+    "pe_multiple": {
+      "low": 17.01,
+      "high": 48.17
+    },
+    "dcf": {
+      "low": 11.28,
+      "high": 15.26
+    },
+    "bollinger": {
+      "low": 42.6335,
+      "high": 45.3165
+    },
+    "ma_band": {
+      "low": 41.75,
+      "high": 45.9
+    },
+    "52w_range": {
+      "low": 35.66,
+      "high": 49.97
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2993,
+    "bvps": 5.027,
+    "fcf_per_share": 0.74,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.54,
+    "latest_growth_pct": 16.7,
+    "revenue_cagr_pct": 9.54,
+    "current_pe": 33.7,
+    "sector_median_pe": 15.4
+  }
+}

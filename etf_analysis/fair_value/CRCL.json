@@ -1,0 +1,54 @@
+{
+  "ticker": "CRCL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 43.89,
+  "fair_value_range": {
+    "low": 23.92,
+    "high": 48.21
+  },
+  "midpoint": 36.07,
+  "upside_to_midpoint_pct": -17.82,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 20.46,
+      "high": 20.46
+    },
+    "pe_multiple": {
+      "low": 10.9,
+      "high": 48.3
+    },
+    "peg": {
+      "low": 18.77,
+      "high": 22.94
+    },
+    "dcf": {
+      "low": 19.06,
+      "high": 25.78
+    },
+    "bollinger": {
+      "low": 41.0413,
+      "high": 49.1977
+    },
+    "ma_band": {
+      "low": 39.0,
+      "high": 91.74
+    },
+    "52w_range": {
+      "low": 40.71,
+      "high": 132.84
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2335,
+    "bvps": 15.083,
+    "fcf_per_share": 1.1,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.9,
+    "latest_growth_pct": 16.9,
+    "revenue_cagr_pct": 52.66,
+    "current_pe": 35.6,
+    "sector_median_pe": 10.4
+  }
+}

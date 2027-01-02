@@ -1,0 +1,50 @@
+{
+  "ticker": "AGNC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 7.89,
+  "fair_value_range": {
+    "low": 11.02,
+    "high": 23.29
+  },
+  "midpoint": 17.15,
+  "upside_to_midpoint_pct": 117.39,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 52.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 15.73,
+      "high": 15.73
+    },
+    "pe_multiple": {
+      "low": 6.76,
+      "high": 48.14
+    },
+    "ddm": {
+      "low": 20.16,
+      "high": 24.64
+    },
+    "bollinger": {
+      "low": 7.4915,
+      "high": 8.1926
+    },
+    "ma_band": {
+      "low": 7.77,
+      "high": 9.14
+    },
+    "52w_range": {
+      "low": 7.5,
+      "high": 10.57
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4467,
+    "bvps": 7.602,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.42,
+    "revenue_growth_pct": null,
+    "latest_growth_pct": null,
+    "revenue_cagr_pct": null,
+    "current_pe": 5.5,
+    "sector_median_pe": 30.25
+  }
+}

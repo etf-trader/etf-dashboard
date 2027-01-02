@@ -1,0 +1,54 @@
+{
+  "ticker": "NFLX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 62.34,
+  "fair_value_range": {
+    "low": 55.64,
+    "high": 76.95
+  },
+  "midpoint": 66.3,
+  "upside_to_midpoint_pct": 6.35,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 24.56,
+      "high": 24.56
+    },
+    "pe_multiple": {
+      "low": 40.89,
+      "high": 68.63
+    },
+    "peg": {
+      "low": 39.91,
+      "high": 48.79
+    },
+    "dcf": {
+      "low": 98.25,
+      "high": 132.93
+    },
+    "bollinger": {
+      "low": 56.884,
+      "high": 65.763
+    },
+    "ma_band": {
+      "low": 59.27,
+      "high": 78.43
+    },
+    "52w_range": {
+      "low": 56.73,
+      "high": 107.79
+    }
+  },
+  "inputs_used": {
+    "eps": 3.7584,
+    "bvps": 7.132,
+    "fcf_per_share": 6.2,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.8,
+    "latest_growth_pct": 11.8,
+    "revenue_cagr_pct": 12.64,
+    "current_pe": 16.6,
+    "sector_median_pe": 12.8
+  }
+}

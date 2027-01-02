@@ -1,0 +1,58 @@
+{
+  "ticker": "MPWR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1383.47,
+  "fair_value_range": {
+    "low": 593.65,
+    "high": 887.24
+  },
+  "midpoint": 740.45,
+  "upside_to_midpoint_pct": -46.48,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 283.41,
+      "high": 283.41
+    },
+    "pe_multiple": {
+      "low": 682.0,
+      "high": 1524.0
+    },
+    "peg": {
+      "low": 665.86,
+      "high": 813.82
+    },
+    "ddm": {
+      "low": 117.81,
+      "high": 143.99
+    },
+    "dcf": {
+      "low": 176.41,
+      "high": 238.67
+    },
+    "bollinger": {
+      "low": 1229.0104,
+      "high": 1560.9802
+    },
+    "ma_band": {
+      "low": 1187.77,
+      "high": 1456.27
+    },
+    "52w_range": {
+      "low": 930.32,
+      "high": 1682.43
+    }
+  },
+  "inputs_used": {
+    "eps": 46.6484,
+    "bvps": 76.524,
+    "fcf_per_share": 10.38,
+    "dividend_per_share": 8.3,
+    "revenue_growth_pct": 15.86,
+    "latest_growth_pct": 63.1,
+    "revenue_cagr_pct": 15.86,
+    "current_pe": 29.7,
+    "sector_median_pe": 17.2
+  }
+}

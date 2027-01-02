@@ -1,0 +1,50 @@
+{
+  "ticker": "PHM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 108.46,
+  "fair_value_range": {
+    "low": 92.51,
+    "high": 118.96
+  },
+  "midpoint": 105.73,
+  "upside_to_midpoint_pct": -2.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 13.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 122.46,
+      "high": 122.46
+    },
+    "pe_multiple": {
+      "low": 91.97,
+      "high": 149.56
+    },
+    "dcf": {
+      "low": 48.64,
+      "high": 65.8
+    },
+    "bollinger": {
+      "low": 105.0483,
+      "high": 130.7209
+    },
+    "ma_band": {
+      "low": 112.41,
+      "high": 129.87
+    },
+    "52w_range": {
+      "low": 108.46,
+      "high": 141.33
+    }
+  },
+  "inputs_used": {
+    "eps": 9.4092,
+    "bvps": 70.835,
+    "fcf_per_share": 4.59,
+    "dividend_per_share": 1.08,
+    "revenue_growth_pct": -9.8,
+    "latest_growth_pct": -9.8,
+    "revenue_cagr_pct": 2.66,
+    "current_pe": 11.5,
+    "sector_median_pe": 14.45
+  }
+}

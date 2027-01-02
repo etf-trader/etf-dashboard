@@ -1,0 +1,54 @@
+{
+  "ticker": "WLK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 56.42,
+  "fair_value_range": {
+    "low": 38.71,
+    "high": 59.43
+  },
+  "midpoint": 49.07,
+  "upside_to_midpoint_pct": -13.03,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.02,
+      "high": 46.02
+    },
+    "pe_multiple": {
+      "low": 17.49,
+      "high": 62.1
+    },
+    "ddm": {
+      "low": 30.43,
+      "high": 37.19
+    },
+    "dcf": {
+      "low": 35.91,
+      "high": 48.59
+    },
+    "bollinger": {
+      "low": 53.7715,
+      "high": 61.3395
+    },
+    "ma_band": {
+      "low": 56.89,
+      "high": 75.34
+    },
+    "52w_range": {
+      "low": 55.21,
+      "high": 120.69
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3904,
+    "bvps": 67.695,
+    "fcf_per_share": 3.4,
+    "dividend_per_share": 2.14,
+    "revenue_growth_pct": -10.9,
+    "latest_growth_pct": 5.0,
+    "revenue_cagr_pct": -10.9,
+    "current_pe": 40.6,
+    "sector_median_pe": 14.8
+  }
+}

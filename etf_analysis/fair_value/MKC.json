@@ -1,0 +1,50 @@
+{
+  "ticker": "MKC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 46.73,
+  "fair_value_range": {
+    "low": 42.05,
+    "high": 52.44
+  },
+  "midpoint": 47.25,
+  "upside_to_midpoint_pct": 1.11,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.38,
+      "high": 43.38
+    },
+    "pe_multiple": {
+      "low": 39.61,
+      "high": 54.44
+    },
+    "dcf": {
+      "low": 39.08,
+      "high": 52.88
+    },
+    "bollinger": {
+      "low": 45.434,
+      "high": 49.3063
+    },
+    "ma_band": {
+      "low": 45.91,
+      "high": 51.83
+    },
+    "52w_range": {
+      "low": 43.21,
+      "high": 68.9
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2139,
+    "bvps": 26.028,
+    "fcf_per_share": 2.92,
+    "dividend_per_share": 2.06,
+    "revenue_growth_pct": 2.51,
+    "latest_growth_pct": 17.4,
+    "revenue_cagr_pct": 2.51,
+    "current_pe": 14.5,
+    "sector_median_pe": 15.4
+  }
+}

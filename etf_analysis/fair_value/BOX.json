@@ -1,0 +1,46 @@
+{
+  "ticker": "BOX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 46.59,
+  "fair_value_range": {
+    "low": 32.96,
+    "high": 50.93
+  },
+  "midpoint": 41.94,
+  "upside_to_midpoint_pct": -9.98,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.8 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 25.07,
+      "high": 51.11
+    },
+    "dcf": {
+      "low": 39.82,
+      "high": 53.88
+    },
+    "bollinger": {
+      "low": 43.2773,
+      "high": 49.8577
+    },
+    "ma_band": {
+      "low": 33.06,
+      "high": 47.37
+    },
+    "52w_range": {
+      "low": 21.37,
+      "high": 50.13
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7146,
+    "bvps": -2.22,
+    "fcf_per_share": 2.79,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.91,
+    "latest_growth_pct": 10.6,
+    "revenue_cagr_pct": 5.91,
+    "current_pe": 27.1,
+    "sector_median_pe": 17.2
+  }
+}

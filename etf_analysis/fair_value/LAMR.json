@@ -1,0 +1,54 @@
+{
+  "ticker": "LAMR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 149.94,
+  "fair_value_range": {
+    "low": 106.47,
+    "high": 140.86
+  },
+  "midpoint": 123.67,
+  "upside_to_midpoint_pct": -17.52,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.21,
+      "high": 38.21
+    },
+    "pe_multiple": {
+      "low": 127.23,
+      "high": 215.62
+    },
+    "ddm": {
+      "low": 91.5,
+      "high": 111.84
+    },
+    "dcf": {
+      "low": 95.72,
+      "high": 129.5
+    },
+    "bollinger": {
+      "low": 146.3195,
+      "high": 156.8165
+    },
+    "ma_band": {
+      "low": 140.85,
+      "high": 156.11
+    },
+    "52w_range": {
+      "low": 118.37,
+      "high": 161.18
+    }
+  },
+  "inputs_used": {
+    "eps": 6.48,
+    "bvps": 10.015,
+    "fcf_per_share": 6.99,
+    "dividend_per_share": 6.45,
+    "revenue_growth_pct": 3.7,
+    "latest_growth_pct": 6.6,
+    "revenue_cagr_pct": 3.7,
+    "current_pe": 23.1,
+    "sector_median_pe": 30.25
+  }
+}

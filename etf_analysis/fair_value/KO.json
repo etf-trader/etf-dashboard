@@ -1,0 +1,54 @@
+{
+  "ticker": "KO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 93.24,
+  "fair_value_range": {
+    "low": 45.34,
+    "high": 63.55
+  },
+  "midpoint": 54.44,
+  "upside_to_midpoint_pct": -41.61,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.28,
+      "high": 26.28
+    },
+    "pe_multiple": {
+      "low": 46.25,
+      "high": 102.62
+    },
+    "ddm": {
+      "low": 29.12,
+      "high": 35.59
+    },
+    "dcf": {
+      "low": 13.85,
+      "high": 18.73
+    },
+    "bollinger": {
+      "low": 91.804,
+      "high": 96.806
+    },
+    "ma_band": {
+      "low": 83.66,
+      "high": 96.4
+    },
+    "52w_range": {
+      "low": 65.89,
+      "high": 98.93
+    }
+  },
+  "inputs_used": {
+    "eps": 3.5336,
+    "bvps": 8.687,
+    "fcf_per_share": 1.01,
+    "dividend_per_share": 2.05,
+    "revenue_growth_pct": 3.69,
+    "latest_growth_pct": 7.4,
+    "revenue_cagr_pct": 3.69,
+    "current_pe": 26.4,
+    "sector_median_pe": 15.4
+  }
+}

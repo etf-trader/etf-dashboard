@@ -1,0 +1,46 @@
+{
+  "ticker": "EQH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 49.7,
+  "fair_value_range": {
+    "low": 73.93,
+    "high": 110.8
+  },
+  "midpoint": 92.36,
+  "upside_to_midpoint_pct": 85.84,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 60.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 41.91,
+      "high": 100.73
+    },
+    "dcf": {
+      "low": 150.39,
+      "high": 203.47
+    },
+    "bollinger": {
+      "low": 45.4372,
+      "high": 54.5538
+    },
+    "ma_band": {
+      "low": 46.83,
+      "high": 53.76
+    },
+    "52w_range": {
+      "low": 34.65,
+      "high": 55.79
+    }
+  },
+  "inputs_used": {
+    "eps": 8.8053,
+    "bvps": -10.693,
+    "fcf_per_share": 12.35,
+    "dividend_per_share": 1.19,
+    "revenue_growth_pct": -2.65,
+    "latest_growth_pct": 172.5,
+    "revenue_cagr_pct": -2.65,
+    "current_pe": 5.6,
+    "sector_median_pe": 10.4
+  }
+}

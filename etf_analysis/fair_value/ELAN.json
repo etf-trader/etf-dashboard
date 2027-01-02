@@ -1,0 +1,50 @@
+{
+  "ticker": "ELAN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 25.6,
+  "fair_value_range": {
+    "low": 20.5,
+    "high": 26.06
+  },
+  "midpoint": 23.28,
+  "upside_to_midpoint_pct": -9.07,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 19.69,
+      "high": 19.69
+    },
+    "pe_multiple": {
+      "low": 19.99,
+      "high": 28.15
+    },
+    "dcf": {
+      "low": 18.29,
+      "high": 24.75
+    },
+    "bollinger": {
+      "low": 25.4451,
+      "high": 28.9189
+    },
+    "ma_band": {
+      "low": 22.25,
+      "high": 27.98
+    },
+    "52w_range": {
+      "low": 19.8,
+      "high": 28.61
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2991,
+    "bvps": 13.263,
+    "fcf_per_share": 1.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.25,
+    "latest_growth_pct": 11.3,
+    "revenue_cagr_pct": 2.25,
+    "current_pe": 19.7,
+    "sector_median_pe": 18.1
+  }
+}

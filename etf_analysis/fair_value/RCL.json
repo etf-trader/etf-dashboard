@@ -1,0 +1,46 @@
+{
+  "ticker": "RCL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 297.06,
+  "fair_value_range": {
+    "low": 236.85,
+    "high": 290.8
+  },
+  "midpoint": 263.83,
+  "upside_to_midpoint_pct": -11.19,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 34.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 142.17,
+      "high": 142.17
+    },
+    "pe_multiple": {
+      "low": 251.95,
+      "high": 327.19
+    },
+    "bollinger": {
+      "low": 292.3532,
+      "high": 338.3837
+    },
+    "ma_band": {
+      "low": 273.87,
+      "high": 326.6
+    },
+    "52w_range": {
+      "low": 229.18,
+      "high": 340.71
+    }
+  },
+  "inputs_used": {
+    "eps": 20.5132,
+    "bvps": 43.792,
+    "fcf_per_share": -0.19,
+    "dividend_per_share": 5.94,
+    "revenue_growth_pct": 8.8,
+    "latest_growth_pct": 8.8,
+    "revenue_cagr_pct": 26.59,
+    "current_pe": 14.5,
+    "sector_median_pe": 14.45
+  }
+}

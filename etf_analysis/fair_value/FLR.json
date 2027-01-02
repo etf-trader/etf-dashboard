@@ -1,0 +1,46 @@
+{
+  "ticker": "FLR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 50.35,
+  "fair_value_range": {
+    "low": 43.2,
+    "high": 54.32
+  },
+  "midpoint": 48.76,
+  "upside_to_midpoint_pct": -3.16,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.96,
+      "high": 37.96
+    },
+    "pe_multiple": {
+      "low": 42.79,
+      "high": 66.02
+    },
+    "bollinger": {
+      "low": 47.4213,
+      "high": 53.6467
+    },
+    "ma_band": {
+      "low": 46.83,
+      "high": 52.03
+    },
+    "52w_range": {
+      "low": 41.7,
+      "high": 57.5
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2268,
+    "bvps": 19.848,
+    "fcf_per_share": -2.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 10.5,
+    "revenue_cagr_pct": 4.1,
+    "current_pe": 15.6,
+    "sector_median_pe": 18.6
+  }
+}

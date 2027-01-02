@@ -1,0 +1,50 @@
+{
+  "ticker": "MOS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 21.59,
+  "fair_value_range": {
+    "low": 19.06,
+    "high": 24.0
+  },
+  "midpoint": 21.53,
+  "upside_to_midpoint_pct": -0.26,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.27,
+      "high": 31.27
+    },
+    "pe_multiple": {
+      "low": 15.38,
+      "high": 23.67
+    },
+    "ddm": {
+      "low": 12.26,
+      "high": 14.98
+    },
+    "bollinger": {
+      "low": 20.0095,
+      "high": 22.7095
+    },
+    "ma_band": {
+      "low": 19.5,
+      "high": 23.94
+    },
+    "52w_range": {
+      "low": 17.1,
+      "high": 30.47
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2228,
+    "bvps": 35.541,
+    "fcf_per_share": -1.61,
+    "dividend_per_share": 0.86,
+    "revenue_growth_pct": -14.27,
+    "latest_growth_pct": -10.2,
+    "revenue_cagr_pct": -14.27,
+    "current_pe": 17.6,
+    "sector_median_pe": 14.8
+  }
+}

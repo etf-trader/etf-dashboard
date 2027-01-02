@@ -1,0 +1,54 @@
+{
+  "ticker": "ENSG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 196.63,
+  "fair_value_range": {
+    "low": 131.31,
+    "high": 169.45
+  },
+  "midpoint": 150.38,
+  "upside_to_midpoint_pct": -23.52,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 93.43,
+      "high": 93.43
+    },
+    "pe_multiple": {
+      "low": 134.94,
+      "high": 216.11
+    },
+    "peg": {
+      "low": 114.46,
+      "high": 139.9
+    },
+    "dcf": {
+      "low": 105.83,
+      "high": 143.17
+    },
+    "bollinger": {
+      "low": 187.6721,
+      "high": 203.266
+    },
+    "ma_band": {
+      "low": 171.57,
+      "high": 197.72
+    },
+    "52w_range": {
+      "low": 146.96,
+      "high": 215.52
+    }
+  },
+  "inputs_used": {
+    "eps": 8.7709,
+    "bvps": 44.235,
+    "fcf_per_share": 6.38,
+    "dividend_per_share": 0.2,
+    "revenue_growth_pct": 14.5,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": 18.68,
+    "current_pe": 22.4,
+    "sector_median_pe": 18.1
+  }
+}

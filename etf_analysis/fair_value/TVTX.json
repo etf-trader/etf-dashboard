@@ -1,0 +1,50 @@
+{
+  "ticker": "TVTX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 56.96,
+  "fair_value_range": {
+    "low": 52.43,
+    "high": 79.25
+  },
+  "midpoint": 65.84,
+  "upside_to_midpoint_pct": 15.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 59.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 5.36,
+      "high": 5.36
+    },
+    "pe_multiple": {
+      "low": 48.35,
+      "high": 107.86
+    },
+    "peg": {
+      "low": 121.9,
+      "high": 148.98
+    },
+    "bollinger": {
+      "low": 54.7328,
+      "high": 60.6962
+    },
+    "ma_band": {
+      "low": 47.38,
+      "high": 59.34
+    },
+    "52w_range": {
+      "low": 26.79,
+      "high": 67.52
+    }
+  },
+  "inputs_used": {
+    "eps": 5.4175,
+    "bvps": 0.236,
+    "fcf_per_share": -0.67,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 36.2,
+    "latest_growth_pct": 36.2,
+    "revenue_cagr_pct": 64.89,
+    "current_pe": 10.5,
+    "sector_median_pe": 18.1
+  }
+}

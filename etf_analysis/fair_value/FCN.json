@@ -1,0 +1,50 @@
+{
+  "ticker": "FCN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 203.92,
+  "fair_value_range": {
+    "low": 153.48,
+    "high": 199.8
+  },
+  "midpoint": 176.64,
+  "upside_to_midpoint_pct": -13.38,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 20.8 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 111.51,
+      "high": 111.51
+    },
+    "pe_multiple": {
+      "low": 173.28,
+      "high": 227.92
+    },
+    "dcf": {
+      "low": 150.54,
+      "high": 203.68
+    },
+    "bollinger": {
+      "low": 202.1265,
+      "high": 214.9495
+    },
+    "ma_band": {
+      "low": 147.62,
+      "high": 222.29
+    },
+    "52w_range": {
+      "low": 130.45,
+      "high": 214.24
+    }
+  },
+  "inputs_used": {
+    "eps": 11.14,
+    "bvps": 49.609,
+    "fcf_per_share": 10.56,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.9,
+    "latest_growth_pct": 5.9,
+    "revenue_cagr_pct": 7.75,
+    "current_pe": 18.3,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "AZO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 3022.56,
+  "fair_value_range": {
+    "low": 2201.74,
+    "high": 2826.38
+  },
+  "midpoint": 2514.06,
+  "upside_to_midpoint_pct": -16.82,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.7 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 2316.96,
+      "high": 3320.06
+    },
+    "dcf": {
+      "low": 1075.15,
+      "high": 1454.61
+    },
+    "bollinger": {
+      "low": 2864.9654,
+      "high": 3236.7627
+    },
+    "ma_band": {
+      "low": 2959.39,
+      "high": 3328.22
+    },
+    "52w_range": {
+      "low": 2792.03,
+      "high": 3882.47
+    }
+  },
+  "inputs_used": {
+    "eps": 188.6395,
+    "bvps": -183.789,
+    "fcf_per_share": 76.33,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.22,
+    "latest_growth_pct": 7.2,
+    "revenue_cagr_pct": 5.22,
+    "current_pe": 16.0,
+    "sector_median_pe": 14.45
+  }
+}

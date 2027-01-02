@@ -1,0 +1,50 @@
+{
+  "ticker": "FIS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 23.98,
+  "fair_value_range": {
+    "low": 37.57,
+    "high": 69.3
+  },
+  "midpoint": 53.44,
+  "upside_to_midpoint_pct": 122.84,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 62.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 61.49,
+      "high": 61.49
+    },
+    "pe_multiple": {
+      "low": 20.44,
+      "high": 101.09
+    },
+    "dcf": {
+      "low": 61.0,
+      "high": 82.52
+    },
+    "bollinger": {
+      "low": 22.307,
+      "high": 26.196
+    },
+    "ma_band": {
+      "low": 22.45,
+      "high": 42.33
+    },
+    "52w_range": {
+      "low": 22.47,
+      "high": 64.19
+    }
+  },
+  "inputs_used": {
+    "eps": 5.343,
+    "bvps": 31.45,
+    "fcf_per_share": 4.49,
+    "dividend_per_share": 1.75,
+    "revenue_growth_pct": 3.18,
+    "latest_growth_pct": 27.1,
+    "revenue_cagr_pct": 3.18,
+    "current_pe": 4.5,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "NJR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 50.55,
+  "fair_value_range": {
+    "low": 43.28,
+    "high": 54.13
+  },
+  "midpoint": 48.71,
+  "upside_to_midpoint_pct": -3.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 23.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 46.17,
+      "high": 46.17
+    },
+    "pe_multiple": {
+      "low": 42.99,
+      "high": 69.33
+    },
+    "ddm": {
+      "low": 28.7,
+      "high": 35.08
+    },
+    "bollinger": {
+      "low": 49.2651,
+      "high": 55.9436
+    },
+    "ma_band": {
+      "low": 50.83,
+      "high": 54.67
+    },
+    "52w_range": {
+      "low": 44.1,
+      "high": 58.92
+    }
+  },
+  "inputs_used": {
+    "eps": 3.6646,
+    "bvps": 25.848,
+    "fcf_per_share": -2.2,
+    "dividend_per_share": 2.02,
+    "revenue_growth_pct": -11.18,
+    "latest_growth_pct": 11.4,
+    "revenue_cagr_pct": -11.18,
+    "current_pe": 13.8,
+    "sector_median_pe": 17.2
+  }
+}

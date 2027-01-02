@@ -1,0 +1,50 @@
+{
+  "ticker": "HZN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 75.28,
+  "fair_value_range": {
+    "low": 63.65,
+    "high": 75.55
+  },
+  "midpoint": 69.6,
+  "upside_to_midpoint_pct": -7.55,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 72.88,
+      "high": 72.88
+    },
+    "pe_multiple": {
+      "low": 64.09,
+      "high": 86.46
+    },
+    "ddm": {
+      "low": 38.47,
+      "high": 47.01
+    },
+    "bollinger": {
+      "low": 73.7223,
+      "high": 80.7107
+    },
+    "ma_band": {
+      "low": 70.7,
+      "high": 81.15
+    },
+    "52w_range": {
+      "low": 66.02,
+      "high": 86.81
+    }
+  },
+  "inputs_used": {
+    "eps": 4.57,
+    "bvps": 51.654,
+    "fcf_per_share": -0.79,
+    "dividend_per_share": 2.71,
+    "revenue_growth_pct": -3.26,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": -3.26,
+    "current_pe": 16.5,
+    "sector_median_pe": 17.2
+  }
+}

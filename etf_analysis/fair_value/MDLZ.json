@@ -1,0 +1,54 @@
+{
+  "ticker": "MDLZ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 62.79,
+  "fair_value_range": {
+    "low": 42.49,
+    "high": 53.51
+  },
+  "midpoint": 48.0,
+  "upside_to_midpoint_pct": -23.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 36.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.79,
+      "high": 39.79
+    },
+    "pe_multiple": {
+      "low": 43.98,
+      "high": 69.11
+    },
+    "ddm": {
+      "low": 29.4,
+      "high": 35.94
+    },
+    "dcf": {
+      "low": 29.37,
+      "high": 39.73
+    },
+    "bollinger": {
+      "low": 60.6457,
+      "high": 66.8145
+    },
+    "ma_band": {
+      "low": 59.35,
+      "high": 65.87
+    },
+    "52w_range": {
+      "low": 49.79,
+      "high": 67.25
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3598,
+    "bvps": 20.948,
+    "fcf_per_share": 2.2,
+    "dividend_per_share": 2.07,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 6.96,
+    "current_pe": 18.7,
+    "sector_median_pe": 15.4
+  }
+}

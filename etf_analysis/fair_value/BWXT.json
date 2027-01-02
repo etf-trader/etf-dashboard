@@ -1,0 +1,54 @@
+{
+  "ticker": "BWXT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 137.6,
+  "fair_value_range": {
+    "low": 76.45,
+    "high": 112.22
+  },
+  "midpoint": 94.33,
+  "upside_to_midpoint_pct": -31.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 72.3 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 42.62,
+      "high": 42.62
+    },
+    "pe_multiple": {
+      "low": 82.47,
+      "high": 151.48
+    },
+    "peg": {
+      "low": 46.94,
+      "high": 57.38
+    },
+    "dcf": {
+      "low": 48.41,
+      "high": 65.49
+    },
+    "bollinger": {
+      "low": 123.2973,
+      "high": 144.2517
+    },
+    "ma_band": {
+      "low": 123.95,
+      "high": 162.93
+    },
+    "52w_range": {
+      "low": 108.54,
+      "high": 237.18
+    }
+  },
+  "inputs_used": {
+    "eps": 5.2161,
+    "bvps": 15.48,
+    "fcf_per_share": 3.15,
+    "dividend_per_share": 1.1,
+    "revenue_growth_pct": 10.0,
+    "latest_growth_pct": 10.0,
+    "revenue_cagr_pct": 12.73,
+    "current_pe": 26.4,
+    "sector_median_pe": 18.6
+  }
+}

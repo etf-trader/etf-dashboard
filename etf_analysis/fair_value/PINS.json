@@ -1,0 +1,54 @@
+{
+  "ticker": "PINS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 19.58,
+  "fair_value_range": {
+    "low": 22.56,
+    "high": 30.84
+  },
+  "midpoint": 26.7,
+  "upside_to_midpoint_pct": 36.36,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 41.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 16.49,
+      "high": 16.49
+    },
+    "pe_multiple": {
+      "low": 16.68,
+      "high": 31.39
+    },
+    "peg": {
+      "low": 23.88,
+      "high": 29.18
+    },
+    "dcf": {
+      "low": 38.28,
+      "high": 51.8
+    },
+    "bollinger": {
+      "low": 18.994,
+      "high": 21.335
+    },
+    "ma_band": {
+      "low": 18.6,
+      "high": 22.88
+    },
+    "52w_range": {
+      "low": 15.42,
+      "high": 27.57
+    }
+  },
+  "inputs_used": {
+    "eps": 2.2297,
+    "bvps": 5.421,
+    "fcf_per_share": 2.41,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.9,
+    "latest_growth_pct": 11.9,
+    "revenue_cagr_pct": 14.63,
+    "current_pe": 8.8,
+    "sector_median_pe": 12.8
+  }
+}

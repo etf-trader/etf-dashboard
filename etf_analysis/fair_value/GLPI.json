@@ -1,0 +1,54 @@
+{
+  "ticker": "GLPI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 36.38,
+  "fair_value_range": {
+    "low": 34.61,
+    "high": 55.67
+  },
+  "midpoint": 45.14,
+  "upside_to_midpoint_pct": 24.08,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.45,
+      "high": 35.45
+    },
+    "pe_multiple": {
+      "low": 30.93,
+      "high": 109.1
+    },
+    "ddm": {
+      "low": 46.47,
+      "high": 56.79
+    },
+    "dcf": {
+      "low": 26.94,
+      "high": 36.44
+    },
+    "bollinger": {
+      "low": 36.2352,
+      "high": 37.9248
+    },
+    "ma_band": {
+      "low": 36.94,
+      "high": 40.61
+    },
+    "52w_range": {
+      "low": 36.38,
+      "high": 46.18
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2787,
+    "bvps": 17.032,
+    "fcf_per_share": 1.86,
+    "dividend_per_share": 3.27,
+    "revenue_growth_pct": 6.73,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 6.73,
+    "current_pe": 11.1,
+    "sector_median_pe": 30.25
+  }
+}

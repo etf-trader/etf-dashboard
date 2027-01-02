@@ -1,0 +1,50 @@
+{
+  "ticker": "NEE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 82.25,
+  "fair_value_range": {
+    "low": 62.59,
+    "high": 75.03
+  },
+  "midpoint": 68.81,
+  "upside_to_midpoint_pct": -16.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.69,
+      "high": 53.69
+    },
+    "pe_multiple": {
+      "low": 63.88,
+      "high": 90.36
+    },
+    "ddm": {
+      "low": 35.02,
+      "high": 42.8
+    },
+    "bollinger": {
+      "low": 78.3585,
+      "high": 88.0645
+    },
+    "ma_band": {
+      "low": 79.94,
+      "high": 86.1
+    },
+    "52w_range": {
+      "low": 74.94,
+      "high": 95.74
+    }
+  },
+  "inputs_used": {
+    "eps": 4.3696,
+    "bvps": 29.322,
+    "fcf_per_share": -10.11,
+    "dividend_per_share": 2.47,
+    "revenue_growth_pct": 1.6,
+    "latest_growth_pct": 1.6,
+    "revenue_cagr_pct": 9.36,
+    "current_pe": 18.8,
+    "sector_median_pe": 17.2
+  }
+}

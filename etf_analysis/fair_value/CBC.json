@@ -1,0 +1,50 @@
+{
+  "ticker": "CBC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.47,
+  "fair_value_range": {
+    "low": 24.44,
+    "high": 33.26
+  },
+  "midpoint": 28.85,
+  "upside_to_midpoint_pct": -13.81,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 27.25,
+      "high": 27.25
+    },
+    "pe_multiple": {
+      "low": 18.19,
+      "high": 36.9
+    },
+    "peg": {
+      "low": 21.3,
+      "high": 26.04
+    },
+    "bollinger": {
+      "low": 32.0324,
+      "high": 35.8876
+    },
+    "ma_band": {
+      "low": 29.46,
+      "high": 36.61
+    },
+    "52w_range": {
+      "low": 23.14,
+      "high": 38.42
+    }
+  },
+  "inputs_used": {
+    "eps": 2.058,
+    "bvps": 16.036,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.57,
+    "revenue_growth_pct": 11.5,
+    "latest_growth_pct": 11.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 16.3,
+    "sector_median_pe": 10.4
+  }
+}

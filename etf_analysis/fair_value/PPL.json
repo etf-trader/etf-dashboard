@@ -1,0 +1,50 @@
+{
+  "ticker": "PPL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 32.63,
+  "fair_value_range": {
+    "low": 28.01,
+    "high": 33.48
+  },
+  "midpoint": 30.75,
+  "upside_to_midpoint_pct": -5.77,
+  "verdict": "fair",
+  "rsi_note": "RSI 34.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.04,
+      "high": 31.04
+    },
+    "pe_multiple": {
+      "low": 27.74,
+      "high": 40.09
+    },
+    "ddm": {
+      "low": 16.21,
+      "high": 19.81
+    },
+    "bollinger": {
+      "low": 31.3957,
+      "high": 35.61
+    },
+    "ma_band": {
+      "low": 32.99,
+      "high": 35.49
+    },
+    "52w_range": {
+      "low": 31.71,
+      "high": 38.85
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1189,
+    "bvps": 20.21,
+    "fcf_per_share": -2.5,
+    "dividend_per_share": 1.14,
+    "revenue_growth_pct": 4.59,
+    "latest_growth_pct": 11.5,
+    "revenue_cagr_pct": 4.59,
+    "current_pe": 15.4,
+    "sector_median_pe": 17.2
+  }
+}

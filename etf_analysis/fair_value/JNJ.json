@@ -1,0 +1,54 @@
+{
+  "ticker": "JNJ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 257.09,
+  "fair_value_range": {
+    "low": 153.8,
+    "high": 199.32
+  },
+  "midpoint": 176.56,
+  "upside_to_midpoint_pct": -31.32,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 92.57,
+      "high": 92.57
+    },
+    "pe_multiple": {
+      "low": 173.01,
+      "high": 283.26
+    },
+    "ddm": {
+      "low": 76.63,
+      "high": 93.65
+    },
+    "dcf": {
+      "low": 109.0,
+      "high": 147.48
+    },
+    "bollinger": {
+      "low": 248.9728,
+      "high": 269.3412
+    },
+    "ma_band": {
+      "low": 240.82,
+      "high": 272.07
+    },
+    "52w_range": {
+      "low": 200.08,
+      "high": 284.33
+    }
+  },
+  "inputs_used": {
+    "eps": 11.2451,
+    "bvps": 33.87,
+    "fcf_per_share": 7.69,
+    "dividend_per_share": 5.4,
+    "revenue_growth_pct": 5.6,
+    "latest_growth_pct": 5.9,
+    "revenue_cagr_pct": 5.6,
+    "current_pe": 22.9,
+    "sector_median_pe": 18.1
+  }
+}

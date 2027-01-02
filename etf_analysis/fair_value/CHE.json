@@ -1,0 +1,50 @@
+{
+  "ticker": "CHE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 501.89,
+  "fair_value_range": {
+    "low": 368.17,
+    "high": 458.13
+  },
+  "midpoint": 413.15,
+  "upside_to_midpoint_pct": -17.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 22.5 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 204.0,
+      "high": 204.0
+    },
+    "pe_multiple": {
+      "low": 428.11,
+      "high": 554.02
+    },
+    "dcf": {
+      "low": 291.73,
+      "high": 394.69
+    },
+    "bollinger": {
+      "low": 481.2475,
+      "high": 554.3485
+    },
+    "ma_band": {
+      "low": 478.46,
+      "high": 543.39
+    },
+    "52w_range": {
+      "low": 367.13,
+      "high": 563.86
+    }
+  },
+  "inputs_used": {
+    "eps": 27.8264,
+    "bvps": 66.468,
+    "fcf_per_share": 20.49,
+    "dividend_per_share": 3.01,
+    "revenue_growth_pct": 5.82,
+    "latest_growth_pct": 10.6,
+    "revenue_cagr_pct": 5.82,
+    "current_pe": 18.1,
+    "sector_median_pe": 18.1
+  }
+}

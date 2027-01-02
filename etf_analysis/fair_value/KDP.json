@@ -1,0 +1,54 @@
+{
+  "ticker": "KDP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.01,
+  "fair_value_range": {
+    "low": 30.58,
+    "high": 39.23
+  },
+  "midpoint": 34.9,
+  "upside_to_midpoint_pct": 5.73,
+  "verdict": "fair",
+  "rsi_note": "RSI 49.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 32.46,
+      "high": 32.46
+    },
+    "pe_multiple": {
+      "low": 28.12,
+      "high": 42.46
+    },
+    "ddm": {
+      "low": 13.12,
+      "high": 16.04
+    },
+    "dcf": {
+      "low": 44.94,
+      "high": 60.8
+    },
+    "bollinger": {
+      "low": 31.6985,
+      "high": 35.1395
+    },
+    "ma_band": {
+      "low": 30.31,
+      "high": 35.34
+    },
+    "52w_range": {
+      "low": 24.95,
+      "high": 38.25
+    }
+  },
+  "inputs_used": {
+    "eps": 2.5063,
+    "bvps": 18.683,
+    "fcf_per_share": 3.16,
+    "dividend_per_share": 0.92,
+    "revenue_growth_pct": 5.71,
+    "latest_growth_pct": 70.6,
+    "revenue_cagr_pct": 5.71,
+    "current_pe": 13.2,
+    "sector_median_pe": 15.4
+  }
+}

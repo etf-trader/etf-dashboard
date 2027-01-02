@@ -1,0 +1,50 @@
+{
+  "ticker": "WRB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 74.6,
+  "fair_value_range": {
+    "low": 63.32,
+    "high": 83.19
+  },
+  "midpoint": 73.25,
+  "upside_to_midpoint_pct": -1.8,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.94,
+      "high": 51.94
+    },
+    "pe_multiple": {
+      "low": 42.88,
+      "high": 82.17
+    },
+    "dcf": {
+      "low": 84.58,
+      "high": 114.44
+    },
+    "bollinger": {
+      "low": 71.1726,
+      "high": 76.9394
+    },
+    "ma_band": {
+      "low": 68.67,
+      "high": 75.98
+    },
+    "52w_range": {
+      "low": 61.94,
+      "high": 78.15
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8506,
+    "bvps": 24.716,
+    "fcf_per_share": 6.71,
+    "dividend_per_share": 0.37,
+    "revenue_growth_pct": -0.8,
+    "latest_growth_pct": -0.8,
+    "revenue_cagr_pct": 9.62,
+    "current_pe": 15.4,
+    "sector_median_pe": 10.4
+  }
+}

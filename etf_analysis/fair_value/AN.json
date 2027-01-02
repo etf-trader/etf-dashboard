@@ -1,0 +1,50 @@
+{
+  "ticker": "AN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 175.52,
+  "fair_value_range": {
+    "low": 172.47,
+    "high": 254.36
+  },
+  "midpoint": 213.41,
+  "upside_to_midpoint_pct": 21.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 191.57,
+      "high": 191.57
+    },
+    "pe_multiple": {
+      "low": 150.15,
+      "high": 369.44
+    },
+    "dcf": {
+      "low": 192.96,
+      "high": 261.06
+    },
+    "bollinger": {
+      "low": 170.1012,
+      "high": 183.7008
+    },
+    "ma_band": {
+      "low": 167.48,
+      "high": 196.11
+    },
+    "52w_range": {
+      "low": 153.01,
+      "high": 229.98
+    }
+  },
+  "inputs_used": {
+    "eps": 23.2427,
+    "bvps": 70.174,
+    "fcf_per_share": 15.19,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.4,
+    "latest_growth_pct": -0.4,
+    "revenue_cagr_pct": 0.79,
+    "current_pe": 7.6,
+    "sector_median_pe": 14.45
+  }
+}

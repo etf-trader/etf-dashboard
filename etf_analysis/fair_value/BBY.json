@@ -1,0 +1,54 @@
+{
+  "ticker": "BBY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 93.44,
+  "fair_value_range": {
+    "low": 76.19,
+    "high": 101.39
+  },
+  "midpoint": 88.79,
+  "upside_to_midpoint_pct": -4.98,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.69,
+      "high": 50.69
+    },
+    "pe_multiple": {
+      "low": 79.65,
+      "high": 117.28
+    },
+    "ddm": {
+      "low": 54.37,
+      "high": 66.45
+    },
+    "dcf": {
+      "low": 103.89,
+      "high": 140.55
+    },
+    "bollinger": {
+      "low": 87.8468,
+      "high": 104.0596
+    },
+    "ma_band": {
+      "low": 79.9,
+      "high": 100.67
+    },
+    "52w_range": {
+      "low": 53.67,
+      "high": 105.2
+    }
+  },
+  "inputs_used": {
+    "eps": 7.3786,
+    "bvps": 15.474,
+    "fcf_per_share": 8.66,
+    "dividend_per_share": 3.83,
+    "revenue_growth_pct": -3.43,
+    "latest_growth_pct": 5.8,
+    "revenue_cagr_pct": -3.43,
+    "current_pe": 12.7,
+    "sector_median_pe": 14.45
+  }
+}

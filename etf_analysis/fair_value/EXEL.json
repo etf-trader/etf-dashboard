@@ -1,0 +1,54 @@
+{
+  "ticker": "EXEL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 67.17,
+  "fair_value_range": {
+    "low": 47.89,
+    "high": 63.27
+  },
+  "midpoint": 55.58,
+  "upside_to_midpoint_pct": -17.26,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.9,
+      "high": 26.9
+    },
+    "pe_multiple": {
+      "low": 56.91,
+      "high": 85.46
+    },
+    "peg": {
+      "low": 39.4,
+      "high": 48.16
+    },
+    "dcf": {
+      "low": 47.92,
+      "high": 64.84
+    },
+    "bollinger": {
+      "low": 65.9694,
+      "high": 69.9016
+    },
+    "ma_band": {
+      "low": 54.73,
+      "high": 69.7
+    },
+    "52w_range": {
+      "low": 40.74,
+      "high": 72.75
+    }
+  },
+  "inputs_used": {
+    "eps": 4.2922,
+    "bvps": 7.495,
+    "fcf_per_share": 3.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 12.93,
+    "current_pe": 15.6,
+    "sector_median_pe": 18.1
+  }
+}

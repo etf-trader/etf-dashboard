@@ -1,0 +1,54 @@
+{
+  "ticker": "KNX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 58.47,
+  "fair_value_range": {
+    "low": 50.46,
+    "high": 65.95
+  },
+  "midpoint": 58.2,
+  "upside_to_midpoint_pct": -0.46,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.05,
+      "high": 63.05
+    },
+    "pe_multiple": {
+      "low": 49.77,
+      "high": 83.19
+    },
+    "ddm": {
+      "low": 11.62,
+      "high": 14.2
+    },
+    "dcf": {
+      "low": 60.23,
+      "high": 81.49
+    },
+    "bollinger": {
+      "low": 55.5464,
+      "high": 63.5832
+    },
+    "ma_band": {
+      "low": 58.99,
+      "high": 65.09
+    },
+    "52w_range": {
+      "low": 51.49,
+      "high": 81.96
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0662,
+    "bvps": 43.457,
+    "fcf_per_share": 4.69,
+    "dividend_per_share": 0.82,
+    "revenue_growth_pct": 0.18,
+    "latest_growth_pct": 14.2,
+    "revenue_cagr_pct": 0.18,
+    "current_pe": 14.4,
+    "sector_median_pe": 18.6
+  }
+}

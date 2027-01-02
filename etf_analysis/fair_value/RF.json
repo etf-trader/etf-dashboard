@@ -1,0 +1,50 @@
+{
+  "ticker": "RF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 24.04,
+  "fair_value_range": {
+    "low": 23.67,
+    "high": 29.54
+  },
+  "midpoint": 26.61,
+  "upside_to_midpoint_pct": 10.67,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.29,
+      "high": 35.29
+    },
+    "pe_multiple": {
+      "low": 20.38,
+      "high": 32.65
+    },
+    "ddm": {
+      "low": 17.05,
+      "high": 20.85
+    },
+    "bollinger": {
+      "low": 22.7332,
+      "high": 26.6298
+    },
+    "ma_band": {
+      "low": 24.42,
+      "high": 28.76
+    },
+    "52w_range": {
+      "low": 23.35,
+      "high": 31.73
+    }
+  },
+  "inputs_used": {
+    "eps": 2.8539,
+    "bvps": 19.392,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.2,
+    "revenue_growth_pct": 5.2,
+    "latest_growth_pct": 5.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "CQP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 61.49,
+  "fair_value_range": {
+    "low": 48.3,
+    "high": 60.24
+  },
+  "midpoint": 54.27,
+  "upside_to_midpoint_pct": -11.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 30.32,
+      "high": 30.32
+    },
+    "pe_multiple": {
+      "low": 47.15,
+      "high": 67.68
+    },
+    "ddm": {
+      "low": 47.12,
+      "high": 57.6
+    },
+    "dcf": {
+      "low": 50.09,
+      "high": 67.77
+    },
+    "bollinger": {
+      "low": 58.3816,
+      "high": 63.0754
+    },
+    "ma_band": {
+      "low": 58.58,
+      "high": 63.39
+    },
+    "52w_range": {
+      "low": 50.01,
+      "high": 70.24
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0433,
+    "bvps": 8.101,
+    "fcf_per_share": 4.74,
+    "dividend_per_share": 3.32,
+    "revenue_growth_pct": -14.49,
+    "latest_growth_pct": 7.1,
+    "revenue_cagr_pct": -14.49,
+    "current_pe": 12.2,
+    "sector_median_pe": 11.0
+  }
+}

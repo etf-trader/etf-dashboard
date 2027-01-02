@@ -1,0 +1,50 @@
+{
+  "ticker": "QCOM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 158.28,
+  "fair_value_range": {
+    "low": 120.86,
+    "high": 168.24
+  },
+  "midpoint": 144.55,
+  "upside_to_midpoint_pct": -8.68,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 88.02,
+      "high": 88.02
+    },
+    "pe_multiple": {
+      "low": 134.18,
+      "high": 229.75
+    },
+    "dcf": {
+      "low": 92.79,
+      "high": 125.53
+    },
+    "bollinger": {
+      "low": 147.3026,
+      "high": 172.9724
+    },
+    "ma_band": {
+      "low": 156.6,
+      "high": 177.37
+    },
+    "52w_range": {
+      "low": 122.27,
+      "high": 247.37
+    }
+  },
+  "inputs_used": {
+    "eps": 12.143,
+    "bvps": 28.359,
+    "fcf_per_share": 8.51,
+    "dividend_per_share": 3.64,
+    "revenue_growth_pct": -8.4,
+    "latest_growth_pct": -8.4,
+    "revenue_cagr_pct": 6.38,
+    "current_pe": 13.0,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "JBL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 286.92,
+  "fair_value_range": {
+    "low": 199.54,
+    "high": 321.88
+  },
+  "midpoint": 260.71,
+  "upside_to_midpoint_pct": -9.14,
+  "verdict": "fair",
+  "rsi_note": "RSI 74.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 88.18,
+      "high": 88.18
+    },
+    "pe_multiple": {
+      "low": 242.87,
+      "high": 524.86
+    },
+    "dcf": {
+      "low": 187.44,
+      "high": 253.6
+    },
+    "bollinger": {
+      "low": 208.2536,
+      "high": 336.5234
+    },
+    "ma_band": {
+      "low": 246.92,
+      "high": 311.49
+    },
+    "52w_range": {
+      "low": 221.57,
+      "high": 385.43
+    }
+  },
+  "inputs_used": {
+    "eps": 27.7409,
+    "bvps": 12.459,
+    "fcf_per_share": 14.33,
+    "dividend_per_share": 0.29,
+    "revenue_growth_pct": 1.19,
+    "latest_growth_pct": 51.1,
+    "revenue_cagr_pct": 1.19,
+    "current_pe": 10.3,
+    "sector_median_pe": 17.2
+  }
+}

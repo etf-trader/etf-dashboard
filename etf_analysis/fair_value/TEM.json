@@ -1,0 +1,54 @@
+{
+  "ticker": "TEM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 64.15,
+  "fair_value_range": {
+    "low": 16.74,
+    "high": 38.98
+  },
+  "midpoint": 27.86,
+  "upside_to_midpoint_pct": -56.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 69.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 0.76,
+      "high": 0.76
+    },
+    "pe_multiple": {
+      "low": 0.14,
+      "high": 70.56
+    },
+    "peg": {
+      "low": 0.19,
+      "high": 0.23
+    },
+    "dcf": {
+      "low": 4.06,
+      "high": 5.5
+    },
+    "bollinger": {
+      "low": 52.9667,
+      "high": 72.7343
+    },
+    "ma_band": {
+      "low": 55.46,
+      "high": 72.15
+    },
+    "52w_range": {
+      "low": 41.55,
+      "high": 85.08
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0093,
+    "bvps": 2.749,
+    "fcf_per_share": 0.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 23.1,
+    "latest_growth_pct": 23.1,
+    "revenue_cagr_pct": 58.29,
+    "current_pe": 6897.8,
+    "sector_median_pe": 18.1
+  }
+}

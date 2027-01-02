@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETF & Stock Trader Dashboard</title>
+<script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0f1117; color: #e0e0e0; font-family: -apple-system, 'Segoe UI', sans-serif; }
+
+  /* ── 상단 네비바 ── */
+  .navbar {
+    display: flex; align-items: center; gap: 0;
+    padding: 0 32px;
+    background: #0f1117;
+    border-bottom: 1px solid #222;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .navbar h1 {
+    font-size: 1.15rem; font-weight: 700; color: #fff;
+    margin-right: 32px; padding: 16px 0; white-space: nowrap;
+  }
+  .nav-tab {
+    padding: 18px 22px; font-size: 0.9rem; font-weight: 600;
+    color: #555; cursor: pointer; border: none; background: none;
+    border-bottom: 3px solid transparent; transition: color .15s, border-color .15s;
+  }
+  .nav-tab:hover { color: #aaa; }
+  .nav-tab.active { color: #fff; border-bottom-color: #3a6fff; }
+
+  /* ── 탭 페이지 ── */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ── ETF 탭 공통 ── */
+  header.etf-header { padding: 16px 32px 12px; }
+  header.etf-header span { font-size: 0.85rem; color: #888; }
+
+  .charts-wrap { display: flex; gap: 16px; padding: 20px 24px; }
+  .swl-wrap { display: flex; gap: 12px; }
+  @media (max-width: 768px) {
+    .charts-wrap { flex-direction: column; }
+    .swl-wrap { flex-direction: column; }
+    .chart-box h2 { font-size: 0.88rem; }
+    .navbar h1 { font-size: 1rem; }
+    .nav-tab { padding: 14px 14px; font-size: 0.82rem; }
+  }
+  .chart-box { flex: 1; background: #16181f; border-radius: 10px; padding: 16px; }
+  .chart-box h2 { font-size: 0.95rem; font-weight: 600; margin-bottom: 10px; }
+  .chart-box h2.winner { color: #00c48c; }
+  .chart-box h2.loser  { color: #ff4d6d; }
+
+  /* ── 공통 모달 ── */
+  .overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,.65); z-index: 100;
+    align-items: center; justify-content: center;
+  }
+  .overlay.open { display: flex; }
+  .modal {
+    background: #1a1d27; border-radius: 14px;
+    width: min(860px, 94vw); max-height: 88vh;
+    overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 8px 40px rgba(0,0,0,.6);
+  }
+  .modal-header {
+    padding: 18px 22px 14px; border-bottom: 1px solid #2a2d3a;
+    display: flex; justify-content: space-between; align-items: flex-start;
+  }
+  .modal-header .meta h3 { font-size: 1rem; color: #fff; }
+  .modal-header .meta p  { font-size: 0.8rem; color: #888; margin-top: 4px; }
+  .modal-header .ret {
+    font-size: 1.4rem; font-weight: 700; white-space: nowrap; margin-left: 16px;
+  }
+  .modal-header .ret.pos { color: #00c48c; }
+  .modal-header .ret.neg { color: #ff4d6d; }
+  .close-btn {
+    background: none; border: none; color: #888; font-size: 1.4rem;
+    cursor: pointer; padding: 0 4px; line-height: 1;
+  }
+  .close-btn:hover { color: #fff; }
+
+  .tabs { display: flex; gap: 4px; padding: 12px 22px 0; border-bottom: 1px solid #2a2d3a; }
+  .tab {
+    padding: 7px 18px; border-radius: 6px 6px 0 0; font-size: 0.85rem;
+    cursor: pointer; color: #888; border: 1px solid transparent;
+    border-bottom: none; background: none;
+  }
+  .tab.active { color: #fff; background: #23263a; border-color: #2a2d3a; }
+  .tab-content { display: none; flex: 1; overflow-y: auto; padding: 16px 22px; }
+  .tab-content.active { display: block; }
+
+  .holdings-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .holdings-table th {
+    text-align: left; color: #888; font-weight: 500;
+    padding: 6px 10px; border-bottom: 1px solid #2a2d3a;
+  }
+  .holdings-table td { padding: 8px 10px; border-bottom: 1px solid #1e2030; color: #ccc; }
+  .holdings-table tr:last-child td { border-bottom: none; }
+  .weight-bar {
+    display: inline-block; height: 6px; background: #3a6fff;
+    border-radius: 3px; margin-left: 8px; vertical-align: middle;
+  }
+  .no-data { color: #555; font-size: 0.85rem; padding: 20px 0; }
+
+  .chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  .chip {
+    background: #23263a; border-radius: 6px; padding: 4px 10px;
+    font-size: 0.78rem; color: #aaa;
+  }
+  .chip span { color: #ddd; font-weight: 600; }
+
+  /* ── Sector Winner/Loser 버튼 ── */
+  .sector-btn {
+    padding: 5px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 600;
+    cursor: pointer; border: 1px solid #2a2d3a; background: #23263a; color: #888;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .sector-btn:hover { color: #ccc; border-color: #444; }
+  .sector-btn.active { background: #3a6fff; color: #fff; border-color: #3a6fff; }
+
+  /* ── Sector Winner/Loser 테이블 ── */
+  .swl-table { width:100%; border-collapse:collapse; font-size:0.82rem; }
+  .swl-table th {
+    text-align:left; color:#555; font-weight:500;
+    padding:5px 10px; border-bottom:1px solid #2a2d3a;
+  }
+  .swl-table td { padding:7px 10px; border-bottom:1px solid #1e2030; color:#ccc; }
+  .swl-table tr:last-child td { border-bottom:none; }
+  .swl-ret-pos { color:#00c48c; font-weight:600; }
+  .swl-ret-neg { color:#ff4d6d; font-weight:600; }
+  .swl-empty { color:#444; font-size:0.82rem; padding:16px 0; text-align:center; }
+
+  /* ── Stock 탭 ── */
+  .stock-page { padding: 20px 24px; }
+
+  .stock-search-wrap {
+    background: #16181f; border-radius: 10px; padding: 16px 20px;
+    margin-bottom: 20px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+  }
+  .stock-search-wrap label { font-size: 0.85rem; color: #888; white-space: nowrap; }
+
+  .search-input-wrap { position: relative; flex: 1; min-width: 200px; }
+  .search-input-wrap input {
+    width: 100%; padding: 8px 14px; background: #0f1117;
+    border: 1px solid #2a2d3a; border-radius: 7px;
+    color: #e0e0e0; font-size: 0.9rem; outline: none;
+  }
+  .search-input-wrap input:focus { border-color: #3a6fff; }
+  .autocomplete-list {
+    position: absolute; top: calc(100% + 4px); left: 0; right: 0;
+    background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 7px;
+    max-height: 240px; overflow-y: auto; z-index: 200; display: none;
+  }
+  .autocomplete-list.open { display: block; }
+  .autocomplete-item {
+    padding: 8px 14px; cursor: pointer; font-size: 0.85rem;
+    display: flex; gap: 10px; align-items: baseline;
+  }
+  .autocomplete-item:hover, .autocomplete-item.selected { background: #23263a; }
+  .autocomplete-item .ac-ticker { color: #7eb3ff; font-weight: 700; min-width: 60px; }
+  .autocomplete-item .ac-name   { color: #888; font-size: 0.78rem; }
+  .autocomplete-item .ac-sector { color: #555; font-size: 0.75rem; margin-left: auto; }
+
+  .stock-info-bar {
+    display: flex; gap: 16px; flex-wrap: wrap; align-items: center;
+    margin-bottom: 16px; padding: 12px 20px;
+    background: #16181f; border-radius: 10px;
+    min-height: 52px;
+  }
+  .stock-info-bar .si-ticker { font-size: 1.1rem; font-weight: 700; color: #fff; }
+  .stock-info-bar .si-name   { font-size: 0.85rem; color: #888; }
+  .stock-info-bar .si-sector { font-size: 0.78rem; color: #555;
+    background: #23263a; padding: 2px 8px; border-radius: 4px; }
+  .stock-info-bar .si-price  { font-size: 1.05rem; font-weight: 600; color: #fff; margin-left: auto; }
+  .stock-info-bar .si-ret    { font-size: 0.9rem; font-weight: 600; }
+  .stock-info-bar .si-ret.pos { color: #00c48c; }
+  .stock-info-bar .si-ret.neg { color: #ff4d6d; }
+  .stock-empty {
+    color: #333; font-size: 0.9rem; text-align: center; padding: 40px 0;
+  }
+
+ /* Stock 펀더멘털 헤더 */
+ .stock-fundamentals {
+   background: #16181f; border-radius: 10px; padding: 12px 20px;
+   margin-bottom: 16px; text-align: center; display: none;
+ }
+ .stock-fundamentals.show { display: block; }
+ .stock-fundamentals .sf-title {
+   font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 6px;
+ }
+ .stock-fundamentals .sf-line {
+   font-size: 0.78rem; color: #888; line-height: 1.7;
+ }
+
+   /* Stock 섹션 라벨 (Technicals / Financials 구분) */
+  .stock-section-label {
+    font-size: 0.95rem; font-weight: 600; color: #a0aec0;
+    margin: 24px 4px 10px;
+  }
+  .stock-section-label:first-of-type { margin-top: 0; }
+
+  /* Stock 밸류에이션 섹션 */
+  .valuation-summary {
+    display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+    padding: 4px 4px 16px;
+  }
+  .valuation-summary .vs-range { font-size: 1rem; font-weight: 700; color: #fff; }
+  .valuation-summary .vs-mid   { font-size: 0.8rem; color: #888; }
+  .verdict-badge {
+    padding: 3px 12px; border-radius: 6px; font-size: 0.78rem; font-weight: 700;
+  }
+  .verdict-badge.undervalued { background: rgba(0,196,140,0.15); color: #00c48c; }
+  .verdict-badge.overvalued  { background: rgba(255,77,109,0.15); color: #ff4d6d; }
+  .verdict-badge.fair        { background: rgba(245,166,35,0.15); color: #f5a623; }
+  .valuation-upside { font-size: 0.85rem; font-weight: 600; }
+  .valuation-upside.pos { color: #00c48c; }
+  .valuation-upside.neg { color: #ff4d6d; }
+  .valuation-rsi-note { font-size: 0.78rem; color: #888; }
+
+  .valuation-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  .valuation-table th {
+    text-align: left; color: #555; font-weight: 500;
+    padding: 5px 10px; border-bottom: 1px solid #2a2d3a;
+  }
+  .valuation-table td { padding: 7px 10px; border-bottom: 1px solid #1e2030; color: #ccc; }
+  .valuation-table tr:last-child td { border-bottom: none; }
+
+  /* Stock 차트 영역 (실전 트레이더용 5단 레이아웃) */
+  .stock-chart-area {
+    background: #16181f; border-radius: 10px; padding: 16px;
+  }
+  .subplot-row {
+    border-bottom: 1px solid #1a1d27; margin-bottom: 4px; padding-bottom: 4px;
+  }
+  .subplot-row:last-child { border-bottom: none; }
+  .subplot-label {
+    font-size: 0.72rem; color: #555; font-weight: 600; letter-spacing: .04em;
+    text-transform: uppercase; margin-bottom: 2px; padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>📊 Dashboard</h1>
+  <button class="nav-tab active" onclick="switchPage('etf')">ETF</button>
+  <button class="nav-tab"        onclick="switchPage('stock')">Stock</button>
+</nav>
+
+<div id="page-etf" class="page active">
+
+<header class="etf-header">
+  <span id="dateRange"></span>
+  <div style="margin-top:10px;display:flex;gap:8px;">
+    <button id="btn1D" onclick="switchPeriod('1D')"
+      style="padding:5px 16px;border-radius:6px;border:1px solid #3a6fff;
+             background:#3a6fff;color:#fff;cursor:pointer;font-size:0.85rem;font-weight:600">1D</button>
+    <button id="btn1W" onclick="switchPeriod('1W')"
+      style="padding:5px 16px;border-radius:6px;border:1px solid #444;
+             background:none;color:#aaa;cursor:pointer;font-size:0.85rem;font-weight:600">1W</button>
+  </div>
+</header>
+
+<div style="padding: 0 24px 20px;">
+  <div style="background:#16181f;border-radius:10px;padding:16px;">
+    <h2 style="font-size:0.95rem;font-weight:600;color:#a0aec0;margin-bottom:10px;">
+      🗂 Sector ETF Returns
+    </h2>
+    <div id="chartSector"></div>
+  </div>
+</div>
+
+<div style="padding: 0 24px 20px;">
+  <div style="background:#16181f;border-radius:10px;padding:16px;">
+    <h2 style="font-size:0.95rem;font-weight:600;color:#a0aec0;margin-bottom:4px;">
+      🔄 Relative Rotation Graph
+    </h2>
+    <p style="font-size:0.75rem;color:#555;margin-bottom:10px;">
+      vs S&amp;P 500 &nbsp;·&nbsp;
+      <span style="color:#00c48c">■ Leading</span> &nbsp;
+      <span style="color:#3a6fff">■ Improving</span> &nbsp;
+      <span style="color:#f5a623">■ Weakening</span> &nbsp;
+      <span style="color:#ff4d6d">■ Lagging</span>
+      <span id="rrgClearBtn" onclick="clearRRGHighlight()"
+            style="display:none;cursor:pointer;color:#3a6fff;margin-left:12px;">✕ Clear highlight</span>
+    </p>
+    <div id="chartRRG"></div>
+  </div>
+</div>
+
+<div style="padding: 0 24px 32px;">
+  <div style="background:#16181f;border-radius:10px;padding:16px;">
+    <h2 style="font-size:0.95rem;font-weight:600;color:#a0aec0;margin-bottom:12px;">
+      🏆 Sector Winner / Loser
+    </h2>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;
+                flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+      <div id="sectorBtnWrap" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+      <div style="display:flex;gap:6px;">
+        <button id="swlBtn1D" class="sector-btn active" onclick="switchSWLPeriod('1D')">1D</button>
+        <button id="swlBtn1W" class="sector-btn" onclick="switchSWLPeriod('1W')">1W</button>
+      </div>
+    </div>
+
+    <div class="swl-wrap">
+      <div style="background:#1a1d27;border-radius:8px;padding:14px;flex:1;">
+        <h3 style="font-size:0.85rem;font-weight:700;color:#00c48c;margin-bottom:8px;">
+          📈 Top 10 — <span id="swlSectorLabel">-</span>
+        </h3>
+        <div id="swlWinnerBody"></div>
+      </div>
+
+      <div style="background:#1a1d27;border-radius:8px;padding:14px;flex:1;">
+        <h3 style="font-size:0.85rem;font-weight:700;color:#ff4d6d;margin-bottom:8px;">
+          📉 Bottom 10 — <span id="swlLoserLabel">-</span>
+        </h3>
+        <div id="swlLoserBody"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="charts-wrap">
+  <div class="chart-box">
+    <h2 class="winner">📈 Thematic ETF — Top 10</h2>
+    <div id="chartWinner"></div>
+  </div>
+  <div class="chart-box">
+    <h2 class="loser">📉 Thematic ETF — Bottom 10</h2>
+    <div id="chartLoser"></div>
+  </div>
+</div>
+
+<div class="overlay" id="etfOverlay" onclick="closeEtfModal(event)">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="meta">
+        <h3 id="popSymbol"></h3>
+        <p id="popName"></p>
+        <div class="chips">
+          <div class="chip">Theme <span id="popTheme"></span></div>
+          <div class="chip">AUM <span id="popAum"></span></div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="ret" id="popRet"></div>
+        <button class="close-btn" onclick="closeEtfModal()">✕</button>
+      </div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" onclick="switchEtfTab(0)">Price Chart</button>
+      <button class="tab"        onclick="switchEtfTab(1)">Top Holdings</button>
+    </div>
+    <div class="tab-content active" id="etfTab0">
+      <div style="display:flex;gap:8px;margin-bottom:10px">
+        <button onclick="renderEtfChart('daily')"  id="btnDaily"
+          style="padding:4px 14px;border-radius:5px;border:1px solid #3a6fff;
+                 background:#3a6fff;color:#fff;cursor:pointer;font-size:0.82rem">Daily</button>
+        <button onclick="renderEtfChart('weekly')" id="btnWeekly"
+          style="padding:4px 14px;border-radius:5px;border:1px solid #444;
+                 background:none;color:#aaa;cursor:pointer;font-size:0.82rem">Weekly</button>
+      </div>
+      <div id="etfPriceChart" style="height:340px"></div>
+    </div>
+    <div class="tab-content" id="etfTab1">
+      <div id="etfHoldingsWrap"></div>
+    </div>
+  </div>
+</div>
+
+</div><div id="page-stock" class="page">
+<div class="stock-page">
+
+  <div class="stock-search-wrap">
+    <label>🔍 Search Stocks</label>
+    <div class="search-input-wrap">
+      <input type="text" id="stockSearchInput" placeholder="Enter ticker or stock name (e.g. AAPL, Apple)"
+             autocomplete="off"
+             oninput="onSearchInput()" onkeydown="onSearchKeydown(event)">
+      <div class="autocomplete-list" id="autocompleteList"></div>
+    </div>
+    <div style="font-size:0.78rem;color:#444;" id="stockManifestInfo"></div>
+  </div>
+
+  <div class="stock-info-bar" id="stockInfoBar">
+    <span class="stock-empty">Search for and select a stock to display the chart.</span>
+  </div>
+
+   <!-- 펀더멘털 헤더 (이름/산업, 시가총액, 매출, 배당 등) -->
+  <div class="stock-fundamentals" id="stockFundamentals"></div>
+
+    <!-- 차트 영역 -->
+  <div class="stock-section-label">📊 Technicals</div>
+
+  <div class="stock-chart-area" id="stockChartArea">
+
+    <div class="subplot-row">
+      <div class="subplot-label">Price · EMA (5,9,20,50,200)</div>
+      <div id="sc0" style="height:300px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">Stochastic (5,5) · RSI (14)</div>
+      <div id="sc1" style="height:120px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">MACD Line &amp; Oscillator (12,26,9)</div>
+      <div id="sc2" style="height:135px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">MA50 Deviation (%)</div>
+      <div id="sc3" style="height:110px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">OBV · OBV EMA</div>
+      <div id="sc4" style="height:120px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">20D Realized Volatility (Annualized %)</div>
+      <div id="sc6" style="height:120px"></div>
+    </div>
+  </div><!-- /stock-chart-area -->
+
+    <!-- 재무제표 영역 (연간, 최근 4개년) -->
+  <div class="stock-section-label">💰 Financials (Annual · Last 4 Years)</div>
+  <div class="stock-chart-area" id="stockFinancialsArea">
+
+    <!-- 1. Revenue / Gross Profit / Operating Income -->
+    <div class="subplot-row">
+      <div class="subplot-label">Revenue · Gross Profit · Operating Income (mil)</div>
+      <div id="fc0" style="height:280px"></div>
+    </div>
+
+    <!-- 2. Diluted EPS -->
+    <div class="subplot-row">
+      <div class="subplot-label">Diluted EPS</div>
+      <div id="fc1" style="height:140px"></div>
+    </div>
+
+    <!-- 3. Margins -->
+    <div class="subplot-row">
+      <div class="subplot-label">Margin (%)</div>
+      <div id="fc2" style="height:140px"></div>
+    </div>
+
+  </div><!-- /stock-financials-area -->
+
+  <!-- 밸류에이션 영역 -->
+  <div class="stock-section-label">💰 Valuation (Fair Value)</div>
+  <div class="stock-chart-area" id="stockValuationArea">
+
+    <div class="valuation-summary" id="valuationSummary"></div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">Fair Value Range vs Current Price</div>
+      <div id="vc0" style="height:110px"></div>
+    </div>
+
+    <div class="subplot-row">
+      <div class="subplot-label">Method Breakdown</div>
+      <div id="valuationMethodsTable"></div>
+    </div>
+
+  </div><!-- /stock-valuation-area -->
+
+</div><!-- /stock-page -->
+</div><!-- /page-stock --><script>
+// ══════════════════════════════════════════════════════
+//  ETF 데이터 (Python이 embed)
+// ══════════════════════════════════════════════════════
+const ETF_DATA = __ETF_DATA_PLACEHOLDER__;
+// ══════════════════════════════════════════════════════
+//  공통 Plotly 설정
+// ══════════════════════════════════════════════════════
+const baseLayout = {
+  paper_bgcolor: 'transparent', plot_bgcolor: '#0f1117',
+  margin: { t: 4, b: 36, l: 60, r: 16 },
+  font:  { color: '#aaa', size: 11 },
+  xaxis: { gridcolor: '#1e2030', showgrid: true },
+  yaxis: { gridcolor: '#1e2030', showgrid: true },
+};
+const cfg = { displayModeBar: false, responsive: true, scrollZoom: false };
+
+const subLayout = (extra={}) => ({
+  paper_bgcolor: 'transparent', plot_bgcolor: '#0f1117',
+  margin: { t: 6, b: 28, l: 64, r: 12 },
+  font:  { color: '#888', size: 10 },
+  xaxis: { gridcolor: '#1a1d27', showgrid: true, zeroline: false },
+  yaxis: { gridcolor: '#1a1d27', showgrid: true, zeroline: false, automargin: true },
+  showlegend: false,
+  dragmode: false,
+  ...extra,
+});
+
+// ══════════════════════════════════════════════════════
+//  페이지 전환
+// ══════════════════════════════════════════════════════
+function switchPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById('page-' + name).classList.add('active');
+  event.currentTarget.classList.add('active');
+
+  if (name === 'stock' && !stockManifest) loadManifest();
+}
+
+// ══════════════════════════════════════════════════════
+//  ETF 탭 로직
+// ══════════════════════════════════════════════════════
+let currentEtfSym  = null;
+let currentEtfMode = 'daily';
+let currentPeriod  = '1D';
+let selectedRRGTicker = null;
+let rrgTraceInfo = [];
+
+document.getElementById('dateRange').textContent = ETF_DATA.date_1d;
+
+function switchPeriod(p) {
+  currentPeriod = p;
+  document.getElementById('dateRange').textContent = p === '1D' ? ETF_DATA.date_1d : ETF_DATA.date_1w;
+  ['1D','1W'].forEach(id => {
+    const btn = document.getElementById('btn' + id);
+    const on  = (id === p);
+    btn.style.background  = on ? '#3a6fff' : 'none';
+    btn.style.color       = on ? '#fff'    : '#aaa';
+    btn.style.borderColor = on ? '#3a6fff' : '#444';
+  });
+  renderBar('chartWinner', p === '1D' ? ETF_DATA.winners_1d : ETF_DATA.winners_1w);
+  renderBar('chartLoser',  p === '1D' ? ETF_DATA.losers_1d  : ETF_DATA.losers_1w);
+  renderSector(p === '1D' ? ETF_DATA.sector_1d : ETF_DATA.sector_1w);
+}
+
+function renderSector(data) {
+  const sorted = data.symbols
+    .map((s,i) => ({ sym:s, name:data.names[i], ret:data.returns[i] }))
+    .sort((a,b) => a.ret - b.ret);
+  Plotly.purge('chartSector');
+  Plotly.newPlot('chartSector', [{
+    type:'bar', orientation:'h',
+    x: sorted.map(d=>d.ret), y: sorted.map(d=>d.name+'  ('+d.sym+')'),
+    marker:{ color: sorted.map(d=>d.ret>=0?'#00c48c':'#ff4d6d') },
+    text: sorted.map(d=>(d.ret>=0?'+':'')+d.ret.toFixed(2)+'%'),
+    textposition:'inside', insidetextanchor:'middle',
+    textfont:{ color:'#ffffff', size:11 },
+    hovertemplate:'<b>%{y}</b><br>%{x:.2f}%<extra></extra>',
+    customdata: sorted.map(d=>d.sym),
+  }], { ...baseLayout, height: sorted.length*30+60, dragmode:false,
+    xaxis:{...baseLayout.xaxis, ticksuffix:'%'},
+    yaxis:{...baseLayout.yaxis, automargin:true} }, cfg);
+  document.getElementById('chartSector').on('plotly_click', e => openEtfModal(e.points[0].customdata));
+}
+
+function renderBar(divId, data) {
+  const isMobile = window.innerWidth <= 768;
+  const maxLen = isMobile ? 14 : 30;
+  const labels = data.symbols.map((s,i) => {
+    const n = data.names[i] || s;
+    return (n.length > maxLen ? n.slice(0,maxLen)+'…' : n) + '  ('+s+')';
+  });
+  Plotly.purge(divId);
+  Plotly.newPlot(divId, [{
+    type:'bar', orientation:'h',
+    x: data.returns, y: labels,
+    marker:{ color: data.returns.map(v=>v>=0?'#00c48c':'#ff4d6d') },
+    text: data.returns.map(v=>(v>=0?'+':'')+v.toFixed(2)+'%'),
+    textposition:'inside', insidetextanchor:'middle',
+    textfont:{ color:'#ffffff', size:11 },
+    hovertemplate:'<b>%{y}</b><br>%{x:.2f}%<extra></extra>',
+    customdata: data.symbols,
+  }], { ...baseLayout, height: 10*30+60, dragmode:false,
+    xaxis:{...baseLayout.xaxis, ticksuffix:'%'},
+    yaxis:{...baseLayout.yaxis, automargin:true} }, cfg);
+  document.getElementById(divId).on('plotly_click', e => openEtfModal(e.points[0].customdata));
+}
+
+renderBar('chartWinner', ETF_DATA.winners_1d);
+renderBar('chartLoser',  ETF_DATA.losers_1d);
+renderSector(ETF_DATA.sector_1d);
+
+function openEtfModal(sym) {
+  currentEtfSym  = sym;
+  currentEtfMode = 'daily';
+  const d = ETF_DATA.detail[sym];
+  if (!d) return;
+  document.getElementById('popSymbol').textContent = sym;
+  document.getElementById('popName').textContent   = d.name || '';
+  document.getElementById('popTheme').textContent  = d.theme || '-';
+  document.getElementById('popAum').textContent    = d.aum ? '$'+(d.aum/1e9).toFixed(1)+'B' : '-';
+  const ret = currentPeriod==='1D' ? d.ret_1d : d.ret_1w;
+  const el  = document.getElementById('popRet');
+  el.textContent = (ret>=0?'+':'')+ret+'%';
+  el.className   = 'ret '+(ret>=0?'pos':'neg');
+  switchEtfTab(0);
+  document.getElementById('etfOverlay').classList.add('open');
+  setTimeout(() => renderEtfChart('daily'), 50);
+}
+function closeEtfModal(e) {
+  if (!e || e.target===document.getElementById('etfOverlay'))
+    document.getElementById('etfOverlay').classList.remove('open');
+}
+function switchEtfTab(idx) {
+  document.querySelectorAll('#etfOverlay .tab').forEach((t,i) => t.classList.toggle('active', i===idx));
+  document.querySelectorAll('#etfOverlay .tab-content').forEach((c,i) => c.classList.toggle('active', i===idx));
+  if (idx===1) renderEtfHoldings();
+}
+function renderEtfChart(mode) {
+  currentEtfMode = mode;
+  const d = ETF_DATA.detail[currentEtfSym];
+  const src = mode==='daily' ? d.daily : d.weekly;
+  ['Daily','Weekly'].forEach(m => {
+    const btn = document.getElementById('btn'+m);
+    const on  = (m.toLowerCase()===mode);
+    btn.style.background  = on ? '#3a6fff' : 'none';
+    btn.style.color       = on ? '#fff'    : '#aaa';
+    btn.style.borderColor = on ? '#3a6fff' : '#444';
+  });
+  if (!src||!src.dates||!src.dates.length) {
+    document.getElementById('etfPriceChart').innerHTML='<p class="no-data">No data</p>'; return;
+  }
+  Plotly.newPlot('etfPriceChart', [{
+    type:'scatter', mode:'lines', x:src.dates, y:src.close,
+    line:{color:'#3a6fff',width:2}, fill:'tozeroy', fillcolor:'rgba(58,111,255,0.08)',
+    hovertemplate:'%{x}<br><b>$%{y:.2f}</b><extra></extra>',
+  }], { ...baseLayout, height:340, yaxis:{...baseLayout.yaxis, tickprefix:'$'} }, cfg);
+}
+function renderEtfHoldings() {
+  const holdings = ETF_DATA.detail[currentEtfSym]?.holdings || [];
+  const wrap = document.getElementById('etfHoldingsWrap');
+  if (!holdings.length) { wrap.innerHTML='<p class="no-data">Holdings data not available.</p>'; return; }
+  const maxW = Math.max(...holdings.map(h=>h.weight));
+  wrap.innerHTML = `<table class="holdings-table"><thead><tr>
+    <th>#</th><th>Symbol</th><th>Name</th><th style="text-align:right">Weight</th>
+  </tr></thead><tbody>${holdings.map((h,i)=>`
+    <tr>
+      <td style="color:#555">${i+1}</td>
+      <td style="color:#7eb3ff;font-weight:600">${h.symbol}</td>
+      <td>${h.name}</td>
+      <td style="text-align:right">${h.weight.toFixed(2)}%
+        <span class="weight-bar" style="width:${(h.weight/maxW*60).toFixed(0)}px"></span>
+      </td>
+    </tr>`).join('')}</tbody></table>`;
+}
+
+// RRG
+function renderRRG() {
+  const traces = ETF_DATA.rrg;
+  if (!traces||!traces.length) return;
+  const plotTraces = [];
+  rrgTraceInfo = [];
+
+  traces.forEach(t => {
+    plotTraces.push({ type:'scatter', mode:'lines', x:t.x, y:t.y,
+      line:{color:t.color,width:1.5}, showlegend:false, hoverinfo:'none',
+      customdata: t.x.map(()=>t.ticker) });
+    rrgTraceInfo.push({ ticker:t.ticker, type:'line' });
+
+    if (t.x.length>2) {
+      plotTraces.push({ type:'scatter', mode:'markers',
+        x:t.x.slice(1,-1), y:t.y.slice(1,-1),
+        marker:{color:t.color,size:5,symbol:'circle'}, showlegend:false, hoverinfo:'none',
+        customdata: t.x.slice(1,-1).map(()=>t.ticker) });
+      rrgTraceInfo.push({ ticker:t.ticker, type:'mid' });
+    }
+
+    plotTraces.push({ type:'scatter', mode:'markers+text',
+      x:[t.x[t.x.length-1]], y:[t.y[t.y.length-1]],
+      marker:{color:t.color,size:12,symbol:'square'},
+      text:[t.name+' ('+t.ticker+')'], textposition:'top center',
+      textfont:{color:'#ffffff',size:10}, name:t.name, showlegend:false,
+      customdata:[t.ticker],
+      hovertemplate:'<b>'+t.name+' ('+t.ticker+')</b><br>RSR:%{x:.2f}<br>RSM:%{y:.2f}<extra></extra>' });
+    rrgTraceInfo.push({ ticker:t.ticker, type:'end' });
+  });
+
+  const allX=traces.flatMap(t=>t.x), allY=traces.flatMap(t=>t.y);
+  const xPad=(Math.max(...allX)-Math.min(...allX))*0.1||2;
+  const yPad=(Math.max(...allY)-Math.min(...allY))*0.1||2;
+  const xMin=Math.min(...allX)-xPad, xMax=Math.max(...allX)+xPad;
+  const yMin=Math.min(...allY)-yPad, yMax=Math.max(...allY)+yPad;
+  const shapes=[
+    {type:'rect',x0:xMin,x1:100,y0:100,y1:yMax,fillcolor:'rgba(58,111,255,0.08)',line:{width:0}},
+    {type:'rect',x0:100,x1:xMax,y0:100,y1:yMax,fillcolor:'rgba(0,196,140,0.08)',line:{width:0}},
+    {type:'rect',x0:100,x1:xMax,y0:yMin,y1:100,fillcolor:'rgba(245,166,35,0.08)',line:{width:0}},
+    {type:'rect',x0:xMin,x1:100,y0:yMin,y1:100,fillcolor:'rgba(255,77,109,0.08)',line:{width:0}},
+    {type:'line',x0:100,x1:100,y0:yMin,y1:yMax,line:{color:'#444',width:1,dash:'dash'}},
+    {type:'line',x0:xMin,x1:xMax,y0:100,y1:100,line:{color:'#444',width:1,dash:'dash'}},
+  ];
+  const annotations=[
+    {x:(xMin+100)/2,y:yMax-yPad*0.3,text:'Improving',showarrow:false,font:{color:'#3a6fff',size:11}},
+    {x:(100+xMax)/2,y:yMax-yPad*0.3,text:'Leading',  showarrow:false,font:{color:'#00c48c',size:11}},
+    {x:(100+xMax)/2,y:yMin+yPad*0.3,text:'Weakening',showarrow:false,font:{color:'#f5a623',size:11}},
+    {x:(xMin+100)/2,y:yMin+yPad*0.3,text:'Lagging',  showarrow:false,font:{color:'#ff4d6d',size:11}},
+  ];
+  Plotly.purge('chartRRG');
+  Plotly.newPlot('chartRRG', plotTraces, {
+    paper_bgcolor:'transparent', plot_bgcolor:'#0f1117', height:520,
+    margin:{t:10,b:50,l:60,r:20}, font:{color:'#aaa',size:11},
+    xaxis:{title:'Relative Strength Ratio',   gridcolor:'#1e2030',zeroline:false,range:[xMin,xMax]},
+    yaxis:{title:'Relative Strength Momentum',gridcolor:'#1e2030',zeroline:false,range:[yMin,yMax]},
+    shapes, annotations, dragmode:false,
+  }, cfg);
+
+  const rrgDiv = document.getElementById('chartRRG');
+  rrgDiv.on('plotly_click', function(ev) {
+    if (!ev.points || !ev.points.length) return;
+    const ticker = ev.points[0].customdata;
+    if (!ticker) return;
+    selectedRRGTicker = (selectedRRGTicker === ticker) ? null : ticker;
+    applyRRGHighlight();
+    const clearBtn = document.getElementById('rrgClearBtn');
+    if (clearBtn) clearBtn.style.display = selectedRRGTicker ? 'inline' : 'none';
+  });
+
+  applyRRGHighlight();
+}
+
+function applyRRGHighlight() {
+  const chart = document.getElementById('chartRRG');
+  if (!chart || !chart.data || !chart.data.length) return;
+  const allIdx = rrgTraceInfo.map((_, i) => i);
+
+  const opacities = allIdx.map(i => {
+    const info = rrgTraceInfo[i];
+    const isSel = !selectedRRGTicker || info.ticker === selectedRRGTicker;
+    return (selectedRRGTicker && !isSel) ? 0.1 : 1;
+  });
+  Plotly.restyle(chart, { opacity: opacities }, allIdx);
+
+  const lineIdx = allIdx.filter(i => rrgTraceInfo[i].type === 'line');
+  if (lineIdx.length) {
+    const widths = lineIdx.map(i =>
+      (selectedRRGTicker && rrgTraceInfo[i].ticker === selectedRRGTicker) ? 3 : 1.5);
+    Plotly.restyle(chart, { 'line.width': widths }, lineIdx);
+  }
+
+  const endIdx = allIdx.filter(i => rrgTraceInfo[i].type === 'end');
+  if (endIdx.length) {
+    const sizes = endIdx.map(i =>
+      (selectedRRGTicker && rrgTraceInfo[i].ticker === selectedRRGTicker) ? 16 : 12);
+    Plotly.restyle(chart, { 'marker.size': sizes }, endIdx);
+  }
+}
+
+function clearRRGHighlight() {
+  selectedRRGTicker = null;
+  applyRRGHighlight();
+  const clearBtn = document.getElementById('rrgClearBtn');
+  if (clearBtn) clearBtn.style.display = 'none';
+}
+renderRRG();
+
+document.addEventListener('keydown', e => {
+  if (e.key==='Escape') {
+    document.getElementById('etfOverlay').classList.remove('open');
+  }
+});
+
+// Sector Winner / Loser
+(function() {
+  const ss = ETF_DATA.sector_stocks;
+  if (!ss) return;
+
+  const sectors = Object.keys(ss);
+  const wrap    = document.getElementById('sectorBtnWrap');
+  let currentSector    = sectors[0];
+  let currentSWLPeriod = '1D';
+
+  sectors.forEach((etf, i) => {
+    const btn = document.createElement('button');
+    btn.className   = 'sector-btn' + (i === 0 ? ' active' : '');
+    btn.textContent = etf;
+    btn.onclick     = () => selectSectorWL(etf);
+    wrap.appendChild(btn);
+  });
+
+  if (sectors.length) selectSectorWL(sectors[0]);
+
+  window.switchSWLPeriod = function(p) {
+    currentSWLPeriod = p;
+    ['1D','1W'].forEach(id => {
+      const btn = document.getElementById('swlBtn'+id);
+      btn.classList.toggle('active', id === p);
+    });
+    renderCurrentSWL();
+  };
+
+  function selectSectorWL(etf) {
+    currentSector = etf;
+    wrap.querySelectorAll('.sector-btn').forEach(b =>
+      b.classList.toggle('active', b.textContent === etf));
+    renderCurrentSWL();
+  }
+
+  function renderCurrentSWL() {
+    const data   = ss[currentSector];
+    const suffix = currentSWLPeriod === '1D' ? '_1d' : '_1w';
+
+    document.getElementById('swlSectorLabel').textContent = `${currentSector} (${currentSWLPeriod})`;
+    document.getElementById('swlLoserLabel').textContent  = `${currentSector} (${currentSWLPeriod})`;
+
+    renderSWLTable('swlWinnerBody', data['top' + suffix]);
+    renderSWLTable('swlLoserBody',  data['bottom' + suffix]);
+  }
+
+  function renderSWLTable(divId, rows) {
+    const div = document.getElementById(divId);
+    if (!rows || !rows.length) {
+      div.innerHTML = '<p class="swl-empty">데이터 없음</p>';
+      return;
+    }
+    div.innerHTML = `
+      <table class="swl-table">
+        <thead><tr>
+          <th style="width:32px">#</th>
+          <th style="width:72px">Ticker</th>
+          <th>Name</th>
+          <th style="text-align:right;width:80px">Return</th>
+        </tr></thead>
+        <tbody>
+          ${rows.map((r, i) => `
+            <tr>
+              <td style="color:#555">${i+1}</td>
+              <td style="color:#7eb3ff;font-weight:700">${r.ticker}</td>
+              <td>${r.name}</td>
+              <td style="text-align:right" class="${r.ret >= 0 ? 'swl-ret-pos' : 'swl-ret-neg'}">
+                ${r.ret >= 0 ? '+' : ''}${r.ret.toFixed(2)}%
+              </td>
+            </tr>`).join('')}
+        </tbody>
+      </table>`;
+  }
+})();
+
+
+// ══════════════════════════════════════════════════════
+//  Stock 탭 로직 (트레이더 핵심 최적화 완료)
+// ══════════════════════════════════════════════════════
+let stockManifest  = null;
+let stockAsOf      = null;
+let currentStock   = null;
+let acIndex        = -1;
+let acItems        = [];
+
+async function loadManifest() {
+  try {
+    const res = await fetch('stocks/manifest.json');
+    if (!res.ok) throw new Error('manifest.json 없음');
+    const json = await res.json();
+    stockManifest = json.stocks;
+    document.getElementById('stockManifestInfo').textContent =
+      `${json.count} stocks · as of ${json.as_of || json.generated}`;
+    stockAsOf = json.as_of || null;
+  } catch(e) {
+    document.getElementById('stockManifestInfo').textContent = '⚠ 데이터 없음 (build_stock.py 실행 필요)';
+  }
+}
+
+function onSearchInput() {
+  const q = document.getElementById('stockSearchInput').value.trim().toUpperCase();
+  const list = document.getElementById('autocompleteList');
+  if (!stockManifest || q.length < 1) { list.classList.remove('open'); return; }
+
+  // 티커 일치 → 티커 시작 → 이름 시작 → 나머지 순 (같으면 시가총액 순)
+  const rank = s => s.ticker === q ? 0 : s.ticker.startsWith(q) ? 1
+    : s.name.toUpperCase().startsWith(q) ? 2 : 3;
+  acItems = stockManifest.filter(s =>
+    s.ticker.includes(q) || s.name.toUpperCase().includes(q)
+  ).sort((a, b) => rank(a) - rank(b)).slice(0, 20);
+
+  if (!acItems.length) { list.classList.remove('open'); return; }
+
+  acIndex = -1;
+  list.innerHTML = acItems.map((s,i) => `
+    <div class="autocomplete-item" data-i="${i}" onclick="selectStock(${i})">
+      <span class="ac-ticker">${s.ticker}</span>
+      <span class="ac-name">${s.name}</span>
+      <span class="ac-sector">${s.sector||''}</span>
+    </div>`).join('');
+  list.classList.add('open');
+}
+
+function onSearchKeydown(e) {
+  const list = document.getElementById('autocompleteList');
+  if (!list.classList.contains('open')) return;
+  if (e.key === 'ArrowDown') {
+    acIndex = Math.min(acIndex+1, acItems.length-1);
+    updateAcHighlight();
+  } else if (e.key === 'ArrowUp') {
+    acIndex = Math.max(acIndex-1, 0);
+    updateAcHighlight();
+  } else if (e.key === 'Enter') {
+    if (acIndex >= 0) selectStock(acIndex);
+    else if (acItems.length) selectStock(0);
+  } else if (e.key === 'Escape') {
+    list.classList.remove('open');
+  }
+}
+function updateAcHighlight() {
+  document.querySelectorAll('.autocomplete-item').forEach((el,i) =>
+    el.classList.toggle('selected', i===acIndex));
+}
+
+async function selectStock(idx) {
+  const s = acItems[idx];
+  document.getElementById('stockSearchInput').value = s.ticker;
+  document.getElementById('autocompleteList').classList.remove('open');
+
+  updateInfoBar(s, null);
+
+  try {
+    const res = await fetch(`stocks/${s.ticker}.json`);
+    if (!res.ok) throw new Error(`${s.ticker}.json 없음`);
+    const payload = await res.json();
+    currentStock = payload;
+    updateInfoBar(s, payload);
+    updateFundamentals(payload);
+    renderStockCharts(payload);
+    loadFinancials(s.ticker);
+    loadValuation(s.ticker);
+  } catch(e) {
+    document.getElementById('stockInfoBar').innerHTML =
+      `<span style="color:#ff4d6d">⚠ ${s.ticker} 데이터를 불러올 수 없습니다</span>`;
+    document.getElementById('stockFundamentals').classList.remove('show');
+  }
+}
+
+function updateInfoBar(s, payload) {
+  const bar = document.getElementById('stockInfoBar');
+  if (!payload) {
+    bar.innerHTML = `
+      <span class="si-ticker">${s.ticker}</span>
+      <span class="si-name">${s.name}</span>
+      <span style="color:#555;font-size:0.82rem">로딩 중...</span>`;
+    return;
+  }
+  const ret1d = payload.ret_1d;
+  const ret1w = payload.ret_1w;
+  const stale = stockAsOf && payload.last_date && payload.last_date < stockAsOf;
+  bar.innerHTML = `
+    <span class="si-ticker">${payload.ticker}</span>
+    <span class="si-name">${payload.name}</span>
+    ${payload.sector ? `<span class="si-sector">${payload.sector}</span>` : ''}
+    <span class="si-price">$${payload.last_close.toFixed(2)}</span>
+    <span class="si-ret ${ret1d>=0?'pos':'neg'}">1D ${ret1d>=0?'+':''}${ret1d}%</span>
+    <span class="si-ret ${ret1w>=0?'pos':'neg'}">1W ${ret1w>=0?'+':''}${ret1w}%</span>
+    ${stale ? `<span style="font-size:0.78rem;color:#f5a623">⚠ ${payload.last_date} close</span>` : ''}`;
+}
+
+ // ── 펀더멘털 헤더 렌더링 ──────────────────────────
+function fmtVal(v, suffix='') {
+  return (v === null || v === undefined) ? '-' : v + suffix;
+}
+function updateFundamentals(payload) {
+  const box = document.getElementById('stockFundamentals');
+  const f = payload.fundamentals || {};
+  const title = payload.name + ' (' + payload.ticker + ')' +
+    (payload.industry ? ' / ' + payload.industry : '');
+
+  box.innerHTML = `
+    <div class="sf-title">${title}</div>
+    <div class="sf-line">Market cap: ${fmtVal(f.marketCap)}bil, Forward PE: ${fmtVal(f.forwardPE)}, ROE: ${fmtVal(f.returnOnEquity,'%')}</div>
+    <div class="sf-line">Revenue: ${fmtVal(f.totalRevenue)}bil, Revenue Growth: ${fmtVal(f.revenueGrowth,'%')}, Gross Margin: ${fmtVal(f.grossMargins,'%')}, Profit Margin: ${fmtVal(f.profitMargins,'%')}</div>
+    <div class="sf-line">Dividend Yield: ${fmtVal(f.dividendYield,'%')} &nbsp; Payout Ratio: ${fmtVal(f.payoutRatio,'%')}</div>
+  `;
+  box.classList.add('show');
+}
+
+// ── Stock 차트 렌더링 (트레이더 전용 5단 레이아웃 및 가이드선 무한 동기화) ──────────────────────────────
+function renderStockCharts(payload) {
+  const d = payload.data;
+  const x = d.dates;
+
+  // 공통 x축 틱 간소화 설정
+  const isMob = window.innerWidth <= 768;
+  const seen = new Set();
+  const tickvals = [], ticktext = [];
+  x.forEach((v) => {
+    if (!seen.has(v)) { seen.add(v); tickvals.push(v); ticktext.push(v); }
+  });
+  const maxTicks = isMob ? 6 : 12;
+  const stride = Math.max(1, Math.floor(tickvals.length / maxTicks));
+  const finalVals = tickvals.filter((_, i) => i % stride === 0);
+  const finalText = ticktext.filter((_, i) => i % stride === 0);
+
+  const xax = {
+    gridcolor:'#1a1d27', showgrid:true, zeroline:false,
+    tickmode: 'array', tickvals: finalVals, ticktext: finalText, tickangle: -45,
+    tickfont: { size: isMob ? 9 : 10 },
+    // ── 실시간 마우스 오버 세로 가이드라인(Spikeline) 핵심 장착 ──
+    showspikes: true, spikemode: 'cursor+across', spikethickness: 1, spikedash: 'dash', spikecolor: '#a0aec0'
+  };
+  const yax = { gridcolor:'#1a1d27', showgrid:true, zeroline:false, automargin:true };
+
+  // ── 1. Candlestick + Trader EMA(5,9,20,50,200) + Bollinger Band(20,2) ──
+  Plotly.purge('sc0');
+  const hasBB = Array.isArray(d.bb_upper) && Array.isArray(d.bb_mid) && Array.isArray(d.bb_lower);
+
+  // 캔들스틱을 trace 0으로 배치 → 차트 간 호버 동기화 시 크로스헤어가 실제 가격(캔들)을 추적
+  const priceTraces = [
+    { x, open:d.open, high:d.high, low:d.low, close:d.close, name:'Price', type:'candlestick',
+      increasing:{ line:{color:'#00c48c'}, fillcolor:'#00c48c' },
+      decreasing:{ line:{color:'#ff4d6d'}, fillcolor:'#ff4d6d' },
+      hovertemplate:'%{x}<br>O:%{open:.2f} H:%{high:.2f} L:%{low:.2f} C:%{close:.2f}<extra>Price</extra>' },
+    { x, y:d.ma5,   name:'EMA5',   type:'scatter', mode:'lines', line:{width:1.2, color:'#f0c040'} },
+  ];
+  if (Array.isArray(d.ma9)) {
+    priceTraces.push({ x, y:d.ma9, name:'EMA9', type:'scatter', mode:'lines', line:{width:1.3, color:'#22d3ee'} });
+  }
+  priceTraces.push(
+    { x, y:d.ma20,  name:'EMA20',  type:'scatter', mode:'lines', line:{width:1.5, color:'#f08040'} },
+    { x, y:d.ma50,  name:'EMA50',  type:'scatter', mode:'lines', line:{width:1.5, color:'#40a0f0'} },
+    { x, y:d.ma200, name:'EMA200', type:'scatter', mode:'lines', line:{width:2.0, color:'#ff4d6d'} },
+  );
+
+  // Bollinger Band 상/하단 밴드 (얇은 점선, 맨 뒤/맨 위 레이어로 추가)
+  if (hasBB) {
+    priceTraces.push(
+      { x, y:d.bb_upper, name:'BB Upper', type:'scatter', mode:'lines',
+        line:{width:1, color:'rgba(160,174,192,0.55)', dash:'dot'}, hoverinfo:'skip' },
+      { x, y:d.bb_lower, name:'BB Lower', type:'scatter', mode:'lines',
+        line:{width:1, color:'rgba(160,174,192,0.55)', dash:'dot'},
+        fill:'tonexty', fillcolor:'rgba(160,174,192,0.05)', hoverinfo:'skip' },
+      { x, y:d.bb_mid, name:'BB Mid(20)', type:'scatter', mode:'lines',
+        line:{width:1, color:'rgba(160,174,192,0.35)', dash:'dash'}, hoverinfo:'skip' }
+    );
+  }
+  Plotly.newPlot('sc0', priceTraces, { ...subLayout(), height:300, xaxis:{...xax, rangeslider:{visible:false}}, yaxis:{...yax, tickprefix:'$'}, showlegend:true, legend:{orientation:'h',y:1.08,font:{size:9},bgcolor:'rgba(0,0,0,0)'} }, cfg);
+
+  // ── 2. Stochastic & RSI 복합 레이아웃 ──
+  Plotly.purge('sc1');
+  Plotly.newPlot('sc1', [
+    { x, y:d.slow_k, name:'%K', type:'scatter', mode:'lines', line:{color:'#3a6fff',width:1.5} },
+    { x, y:d.slow_d, name:'%D', type:'scatter', mode:'lines', line:{color:'#f5a623',width:1.5} },
+    { x, y:d.rsi,    name:'RSI(14)', type:'scatter', mode:'lines', line:{color:'#c084fc',width:1.2, dash:'dot'} },
+  ], { ...subLayout(), height:120, xaxis:xax, yaxis:{...yax, range:[0,100]}, showlegend:true, legend:{orientation:'h',y:1.15,font:{size:9},bgcolor:'rgba(0,0,0,0)'},
+    shapes:[
+      {type:'line',x0:x[0],x1:x[x.length-1],y0:80,y1:80,line:{color:'rgba(255,77,109,0.3)',width:1,dash:'dash'}},
+      {type:'line',x0:x[0],x1:x[x.length-1],y0:20,y1:20,line:{color:'rgba(0,196,140,0.3)',width:1,dash:'dash'}},
+    ]
+  }, cfg);
+
+  // ── 3. MACD Line & Oscillator 통합형 (스크롤 낭비 차단) ──
+  const oscColors = d.macd_oscill.map(v => v >= 0 ? '#00c48c' : '#ff4d6d');
+  Plotly.purge('sc2');
+  Plotly.newPlot('sc2', [
+    { x, y:d.macd_oscill, name:'Osc', type:'bar', marker:{color:oscColors}, opacity:0.35, hovertemplate:'Osc: %{y:.4f}<extra></extra>' },
+    { x, y:d.macd_spread, name:'MACD', type:'scatter', mode:'lines', line:{color:'#f97316',width:1.5} },
+    { x, y:d.macd_signal, name:'Signal', type:'scatter', mode:'lines', line:{color:'#a855f7',width:1.5} },
+  ], { ...subLayout(), height:135, xaxis:xax, yaxis:yax, showlegend:true, legend:{orientation:'h',y:1.15,font:{size:9},bgcolor:'rgba(0,0,0,0)'}, bargap:0.1 }, cfg);
+
+  Plotly.purge('sc3');
+  Plotly.newPlot('sc3', [
+    { x, y:d.ma50_dev, name:'MA50 Dev%', type:'scatter', mode:'lines', line:{color:'#fb7185',width:1.5}, fill:'tozeroy', fillcolor:'rgba(251,113,133,0.06)', hovertemplate:'%{x}<br>%{y:.2f}%<extra></extra>' },
+  ], { ...subLayout(), height:110, xaxis:xax, yaxis:{...yax, ticksuffix:'%'}, shapes:[{type:'line',x0:x[0],x1:x[x.length-1],y0:0,y1:0,line:{color:'#444',width:1,dash:'dash'}}] }, cfg);
+
+  // ── 5. OBV & OBV EMA ──
+  Plotly.purge('sc4');
+  Plotly.newPlot('sc4', [
+    { x, y:d.obv,     name:'OBV',     type:'scatter', mode:'lines', line:{color:'#a16207',width:1.5} },
+    { x, y:d.obv_ema, name:'OBV EMA', type:'scatter', mode:'lines', line:{color:'#f5a623',width:1.5} },
+  ], { ...subLayout(), height:120, xaxis:xax, yaxis:yax, showlegend:true, legend:{orientation:'h',y:1.15,font:{size:9},bgcolor:'rgba(0,0,0,0)'} }, cfg);
+
+  // ── 6. 20D Realized Volatility (Close-to-Close & Parkinson) ──
+  Plotly.purge('sc6');
+  Plotly.newPlot('sc6', [
+    { x, y:d.vol20,      name:'Vol20 (C-C)',      type:'scatter', mode:'lines', line:{color:'#fb923c',width:1.5} },
+    { x, y:d.vol20_ma,   name:'Vol20 MA20',       type:'scatter', mode:'lines', line:{color:'#38bdf8',width:1.5, dash:'dot'} },
+    { x, y:d.park_vol20, name:'Vol20 (Parkinson)', type:'scatter', mode:'lines', line:{color:'#a78bfa',width:1.5} },
+  ], { ...subLayout(), height:120, xaxis:xax, yaxis:{...yax, ticksuffix:'%'}, showlegend:true, legend:{orientation:'h',y:1.15,font:{size:9},bgcolor:'rgba(0,0,0,0)'} }, cfg);
+
+  // ── 🔗 분할 차트 전용 실시간 마우스 가이드 & 호버 연동 스크립트 ──
+  const chartIds = ['sc0', 'sc1', 'sc2', 'sc3', 'sc4', 'sc6'];
+  chartIds.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+
+    el.on('plotly_hover', function(eventData) {
+      if (!eventData || !eventData.points || eventData.points.length === 0) return;
+      const pointIndex = eventData.points[0].pointIndex;
+
+      chartIds.forEach(targetId => {
+        if (targetId === id) return;
+        const targetEl = document.getElementById(targetId);
+        if (targetEl && targetEl.data && targetEl.data.length > 0) {
+          Plotly.Fx.hover(targetEl, [{ curveNumber: 0, pointNumber: pointIndex }]);
+        }
+      });
+    });
+
+    el.on('plotly_unhover', function() {
+      chartIds.forEach(targetId => {
+        if (targetId === id) return;
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) { Plotly.Fx.hover(targetEl, []); }
+      });
+    });
+  });
+}
+
+// ── Financials (연간, 최근 4개년) 로드 + 렌더 ──────────
+function clearFinancialsNoData() {
+  document.querySelectorAll('#stockFinancialsArea .no-data').forEach(el => el.remove());
+}
+
+async function loadFinancials(ticker) {
+  clearFinancialsNoData();
+  try {
+    const res = await fetch(`financials/${ticker}.json`);
+    if (!res.ok) throw new Error(`financials/${ticker}.json 없음`);
+    const payload = await res.json();
+    renderFinancialsCharts(payload);
+  } catch(e) {
+    ['fc0','fc1','fc2'].forEach(id => Plotly.purge(id));
+    document.getElementById('stockFinancialsArea')
+      .insertAdjacentHTML('beforeend', '<p class="no-data">재무 데이터가 없습니다 (build_financials.py 실행 필요).</p>');
+  }
+}
+
+function hasData(arr) {
+  return Array.isArray(arr) && arr.some(v => v !== null && v !== undefined);
+}
+
+function renderFinancialsCharts(payload) {
+  clearFinancialsNoData();
+  const dates = payload.dates;
+
+  if (!dates || !dates.length) {
+    ['fc0','fc1','fc2'].forEach(id => Plotly.purge(id));
+    document.getElementById('stockFinancialsArea')
+      .insertAdjacentHTML('beforeend', '<p class="no-data">재무 데이터가 없습니다.</p>');
+    return;
+  }
+
+  const fxax = { type:'category', gridcolor:'#1a1d27', showgrid:false, zeroline:false };
+  const fyax = { gridcolor:'#1a1d27', showgrid:true, zeroline:false, automargin:true };
+
+  // ── 0. Revenue / Gross Profit / Operating Income (grouped bar) ──
+  const barTraces = [];
+  if (hasData(payload.revenue))
+    barTraces.push({ x:dates, y:payload.revenue, name:'Revenue', type:'bar',
+      marker:{color:'#3a6fff'}, hovertemplate:'%{x}<br>$%{y:,.0f}M<extra>Revenue</extra>' });
+  if (hasData(payload.gross_profit))
+    barTraces.push({ x:dates, y:payload.gross_profit, name:'Gross Profit', type:'bar',
+      marker:{color:'#a855f7'}, hovertemplate:'%{x}<br>$%{y:,.0f}M<extra>Gross Profit</extra>' });
+  if (hasData(payload.operating_income))
+    barTraces.push({ x:dates, y:payload.operating_income, name:'Operating Income', type:'bar',
+      marker:{color:'#00c48c'}, hovertemplate:'%{x}<br>$%{y:,.0f}M<extra>Operating Income</extra>' });
+
+  Plotly.purge('fc0');
+  if (barTraces.length) {
+    Plotly.newPlot('fc0', barTraces, { ...subLayout(), height:280,
+      xaxis:fxax, yaxis:{...fyax, tickprefix:'$', ticksuffix:'M'},
+      barmode:'group',
+      legend:{ orientation:'h', y:1.12, font:{size:9}, bgcolor:'rgba(0,0,0,0)' },
+      showlegend:true,
+    }, cfg);
+  } else {
+    document.getElementById('fc0').innerHTML = '<p class="no-data">데이터 없음</p>';
+  }
+
+  // ── 1. Diluted EPS ──
+  Plotly.purge('fc1');
+  if (hasData(payload.diluted_eps)) {
+    Plotly.newPlot('fc1', [
+      { x:dates, y:payload.diluted_eps, name:'Diluted EPS', type:'bar',
+        marker:{color:'#f5a623'}, hovertemplate:'%{x}<br>$%{y:.2f}<extra>EPS</extra>' },
+    ], { ...subLayout(), height:140, xaxis:fxax, yaxis:{...fyax, tickprefix:'$'} }, cfg);
+  } else {
+    document.getElementById('fc1').innerHTML = '<p class="no-data">데이터 없음</p>';
+  }
+
+  // ── 2. Margins ──
+  const marginTraces = [];
+  if (hasData(payload.gross_margin))
+    marginTraces.push({ x:dates, y:payload.gross_margin, name:'Gross Margin',
+      type:'scatter', mode:'lines+markers', line:{color:'#a855f7',width:1.5} });
+  if (hasData(payload.operating_margin))
+    marginTraces.push({ x:dates, y:payload.operating_margin, name:'Operating Margin',
+      type:'scatter', mode:'lines+markers', line:{color:'#00c48c',width:1.5} });
+  if (hasData(payload.net_margin))
+    marginTraces.push({ x:dates, y:payload.net_margin, name:'Net Margin',
+      type:'scatter', mode:'lines+markers', line:{color:'#f5a623',width:1.5} });
+
+  Plotly.purge('fc2');
+  if (marginTraces.length) {
+    Plotly.newPlot('fc2', marginTraces, { ...subLayout(), height:140,
+      xaxis:fxax, yaxis:{...fyax, ticksuffix:'%'},
+      legend:{ orientation:'h', y:1.18, font:{size:9}, bgcolor:'rgba(0,0,0,0)' },
+      showlegend:true,
+    }, cfg);
+  } else {
+    document.getElementById('fc2').innerHTML = '<p class="no-data">데이터 없음</p>';
+  }
+}
+
+// ── Valuation (Fair Value) 로드 + 렌더 ──────────
+async function loadValuation(ticker) {
+  document.getElementById('valuationSummary').innerHTML = '';
+  document.getElementById('valuationMethodsTable').innerHTML = '';
+  Plotly.purge('vc0');
+  try {
+    const res = await fetch(`fair_value/${ticker}.json`);
+    if (!res.ok) throw new Error(`fair_value/${ticker}.json 없음`);
+    const payload = await res.json();
+    renderValuation(payload);
+  } catch (e) {
+    document.getElementById('valuationSummary').innerHTML =
+      '<p class="no-data">적정가치를 계산할 재무 정보가 없습니다.</p>';
+  }
+}
+
+function renderValuation(payload) {
+  const range = payload.fair_value_range;
+  const verdictLabel = { undervalued: 'Undervalued', overvalued: 'Overvalued', fair: 'Fair Value' }[payload.verdict] || payload.verdict;
+  const upside = payload.upside_to_midpoint_pct;
+
+  document.getElementById('valuationSummary').innerHTML = `
+    <span class="vs-range">$${range.low.toFixed(2)} – $${range.high.toFixed(2)}</span>
+    <span class="vs-mid">mid $${payload.midpoint.toFixed(2)}</span>
+    <span class="verdict-badge ${payload.verdict}">${verdictLabel}</span>
+    <span class="valuation-upside ${upside >= 0 ? 'pos' : 'neg'}">${upside >= 0 ? '+' : ''}${upside}% to mid</span>
+    ${payload.rsi_note ? `<span class="valuation-rsi-note">${payload.rsi_note}</span>` : ''}
+  `;
+
+  const lo = Math.min(range.low, payload.last_close) * 0.95;
+  const hi = Math.max(range.high, payload.last_close) * 1.05;
+
+  Plotly.purge('vc0');
+  Plotly.newPlot('vc0', [
+    { type: 'bar', orientation: 'h', x: [range.high - range.low], base: [range.low], y: ['Fair Value'],
+      marker: { color: 'rgba(58,111,255,0.25)' }, hoverinfo: 'skip', width: 0.5 },
+  ], {
+    ...subLayout(), height: 110,
+    xaxis: { ...subLayout().xaxis, tickprefix: '$', range: [lo, hi] },
+    yaxis: { ...subLayout().yaxis, showticklabels: false },
+    shapes: [
+      { type: 'line', x0: payload.last_close, x1: payload.last_close, y0: -0.5, y1: 0.5,
+        line: { color: '#fff', width: 2 } },
+      { type: 'line', x0: payload.midpoint, x1: payload.midpoint, y0: -0.5, y1: 0.5,
+        line: { color: '#f5a623', width: 1, dash: 'dot' } },
+    ],
+    annotations: [
+      { x: payload.last_close, y: 0.7, text: `Current $${payload.last_close.toFixed(2)}`,
+        showarrow: false, font: { color: '#fff', size: 10 } },
+    ],
+  }, cfg);
+
+  const methods = payload.methods || {};
+  const rows = Object.entries(methods).map(([name, band]) => `
+    <tr>
+      <td style="color:#7eb3ff;font-weight:600">${name}</td>
+      <td style="text-align:right">$${band.low.toFixed(2)}</td>
+      <td style="text-align:right">$${band.high.toFixed(2)}</td>
+    </tr>`).join('');
+  document.getElementById('valuationMethodsTable').innerHTML = rows ? `
+    <table class="valuation-table">
+      <thead><tr><th>Method</th><th style="text-align:right">Low</th><th style="text-align:right">High</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>` : '<p class="no-data">방법론 데이터 없음</p>';
+}
+
+// 외부 클릭 피드백
+document.addEventListener('click', e => {
+  if (!e.target.closest('.search-input-wrap'))
+    document.getElementById('autocompleteList').classList.remove('open');
+});
+</script>
+</body>
+</html>

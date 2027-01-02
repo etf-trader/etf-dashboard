@@ -1,0 +1,50 @@
+{
+  "ticker": "Z",
+  "generated": "2027-01-02 02:48",
+  "last_close": 26.44,
+  "fair_value_range": {
+    "low": 29.57,
+    "high": 41.13
+  },
+  "midpoint": 35.35,
+  "upside_to_midpoint_pct": 33.7,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 37.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 30.93,
+      "high": 30.93
+    },
+    "pe_multiple": {
+      "low": 22.56,
+      "high": 31.95
+    },
+    "dcf": {
+      "low": 40.26,
+      "high": 54.46
+    },
+    "bollinger": {
+      "low": 25.6686,
+      "high": 30.5079
+    },
+    "ma_band": {
+      "low": 27.09,
+      "high": 38.11
+    },
+    "52w_range": {
+      "low": 26.29,
+      "high": 69.95
+    }
+  },
+  "inputs_used": {
+    "eps": 2.2689,
+    "bvps": 18.745,
+    "fcf_per_share": 2.76,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.1,
+    "latest_growth_pct": 7.1,
+    "revenue_cagr_pct": 9.67,
+    "current_pe": 11.7,
+    "sector_median_pe": 12.8
+  }
+}

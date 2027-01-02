@@ -1,0 +1,54 @@
+{
+  "ticker": "RYN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 18.48,
+  "fair_value_range": {
+    "low": 14.24,
+    "high": 17.55
+  },
+  "midpoint": 15.89,
+  "upside_to_midpoint_pct": -14.0,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 29.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 14.95,
+      "high": 14.95
+    },
+    "pe_multiple": {
+      "low": 14.45,
+      "high": 20.34
+    },
+    "ddm": {
+      "low": 14.43,
+      "high": 17.63
+    },
+    "dcf": {
+      "low": 7.76,
+      "high": 10.5
+    },
+    "bollinger": {
+      "low": 17.7482,
+      "high": 20.9327
+    },
+    "ma_band": {
+      "low": 18.51,
+      "high": 21.15
+    },
+    "52w_range": {
+      "low": 17.75,
+      "high": 23.41
+    }
+  },
+  "inputs_used": {
+    "eps": 0.5619,
+    "bvps": 17.686,
+    "fcf_per_share": 0.73,
+    "dividend_per_share": 1.02,
+    "revenue_growth_pct": -18.92,
+    "latest_growth_pct": 218.6,
+    "revenue_cagr_pct": -18.92,
+    "current_pe": 32.9,
+    "sector_median_pe": 30.25
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MRCY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 86.4,
+  "fair_value_range": {
+    "low": 44.17,
+    "high": 66.65
+  },
+  "midpoint": 55.41,
+  "upside_to_midpoint_pct": -35.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.0,
+      "high": 37.0
+    },
+    "pe_multiple": {
+      "low": 37.73,
+      "high": 95.03
+    },
+    "dcf": {
+      "low": 7.03,
+      "high": 9.51
+    },
+    "bollinger": {
+      "low": 83.684,
+      "high": 92.066
+    },
+    "ma_band": {
+      "low": 78.37,
+      "high": 91.85
+    },
+    "52w_range": {
+      "low": 65.55,
+      "high": 126.21
+    }
+  },
+  "inputs_used": {
+    "eps": 2.3865,
+    "bvps": 25.498,
+    "fcf_per_share": 0.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.33,
+    "latest_growth_pct": 12.4,
+    "revenue_cagr_pct": 0.33,
+    "current_pe": 36.2,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "WAT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 477.26,
+  "fair_value_range": {
+    "low": 315.35,
+    "high": 447.2
+  },
+  "midpoint": 381.28,
+  "upside_to_midpoint_pct": -20.11,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 69.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 240.39,
+      "high": 240.39
+    },
+    "pe_multiple": {
+      "low": 253.94,
+      "high": 524.72
+    },
+    "bollinger": {
+      "low": 457.9404,
+      "high": 497.8546
+    },
+    "ma_band": {
+      "low": 398.63,
+      "high": 482.37
+    },
+    "52w_range": {
+      "low": 283.32,
+      "high": 487.0
+    }
+  },
+  "inputs_used": {
+    "eps": 16.5058,
+    "bvps": 155.599,
+    "fcf_per_share": -1.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.12,
+    "latest_growth_pct": 120.9,
+    "revenue_cagr_pct": 2.12,
+    "current_pe": 28.9,
+    "sector_median_pe": 18.1
+  }
+}

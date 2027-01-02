@@ -1,0 +1,50 @@
+{
+  "ticker": "ST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 36.48,
+  "fair_value_range": {
+    "low": 37.9,
+    "high": 55.79
+  },
+  "midpoint": 46.84,
+  "upside_to_midpoint_pct": 28.41,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 43.78,
+      "high": 43.78
+    },
+    "pe_multiple": {
+      "low": 30.94,
+      "high": 76.53
+    },
+    "dcf": {
+      "low": 44.74,
+      "high": 60.52
+    },
+    "bollinger": {
+      "low": 35.2963,
+      "high": 39.8067
+    },
+    "ma_band": {
+      "low": 36.63,
+      "high": 42.04
+    },
+    "52w_range": {
+      "low": 32.71,
+      "high": 53.25
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0448,
+    "bvps": 21.063,
+    "fcf_per_share": 3.68,
+    "dividend_per_share": 0.47,
+    "revenue_growth_pct": -2.76,
+    "latest_growth_pct": 7.7,
+    "revenue_cagr_pct": -2.76,
+    "current_pe": 9.0,
+    "sector_median_pe": 17.2
+  }
+}

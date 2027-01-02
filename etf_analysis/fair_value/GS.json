@@ -1,0 +1,46 @@
+{
+  "ticker": "GS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 797.02,
+  "fair_value_range": {
+    "low": 742.84,
+    "high": 893.22
+  },
+  "midpoint": 818.03,
+  "upside_to_midpoint_pct": 2.64,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 782.11,
+      "high": 782.11
+    },
+    "pe_multiple": {
+      "low": 654.98,
+      "high": 880.22
+    },
+    "bollinger": {
+      "low": 774.5965,
+      "high": 840.3875
+    },
+    "ma_band": {
+      "low": 799.35,
+      "high": 937.57
+    },
+    "52w_range": {
+      "low": 770.42,
+      "high": 1139.7
+    }
+  },
+  "inputs_used": {
+    "eps": 74.0924,
+    "bvps": 366.927,
+    "fcf_per_share": null,
+    "dividend_per_share": 19.93,
+    "revenue_growth_pct": 7.16,
+    "latest_growth_pct": 23.3,
+    "revenue_cagr_pct": 7.16,
+    "current_pe": 10.8,
+    "sector_median_pe": 10.4
+  }
+}

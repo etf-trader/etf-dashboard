@@ -1,0 +1,50 @@
+{
+  "ticker": "SOLV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 88.35,
+  "fair_value_range": {
+    "low": 59.89,
+    "high": 83.65
+  },
+  "midpoint": 71.77,
+  "upside_to_midpoint_pct": -18.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.42,
+      "high": 69.42
+    },
+    "pe_multiple": {
+      "low": 75.34,
+      "high": 150.83
+    },
+    "dcf": {
+      "low": 11.87,
+      "high": 16.07
+    },
+    "bollinger": {
+      "low": 83.9036,
+      "high": 90.7365
+    },
+    "ma_band": {
+      "low": 81.11,
+      "high": 89.15
+    },
+    "52w_range": {
+      "low": 62.49,
+      "high": 92.44
+    }
+  },
+  "inputs_used": {
+    "eps": 7.5755,
+    "bvps": 28.272,
+    "fcf_per_share": 1.06,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -7.0,
+    "latest_growth_pct": -7.0,
+    "revenue_cagr_pct": 0.79,
+    "current_pe": 11.7,
+    "sector_median_pe": 18.1
+  }
+}

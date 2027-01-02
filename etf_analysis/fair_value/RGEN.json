@@ -1,0 +1,50 @@
+{
+  "ticker": "RGEN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 176.98,
+  "fair_value_range": {
+    "low": 74.73,
+    "high": 127.39
+  },
+  "midpoint": 101.06,
+  "upside_to_midpoint_pct": -42.9,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.85,
+      "high": 46.85
+    },
+    "pe_multiple": {
+      "low": 40.67,
+      "high": 194.56
+    },
+    "dcf": {
+      "low": 21.23,
+      "high": 28.73
+    },
+    "bollinger": {
+      "low": 167.3381,
+      "high": 185.8769
+    },
+    "ma_band": {
+      "low": 155.03,
+      "high": 180.62
+    },
+    "52w_range": {
+      "low": 102.87,
+      "high": 194.57
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6438,
+    "bvps": 36.896,
+    "fcf_per_share": 1.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.7,
+    "latest_growth_pct": 10.9,
+    "revenue_cagr_pct": -2.7,
+    "current_pe": 66.9,
+    "sector_median_pe": 18.1
+  }
+}

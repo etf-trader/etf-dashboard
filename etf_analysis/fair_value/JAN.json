@@ -1,0 +1,50 @@
+{
+  "ticker": "JAN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 35.69,
+  "fair_value_range": {
+    "low": 12.9,
+    "high": 25.96
+  },
+  "midpoint": 19.43,
+  "upside_to_midpoint_pct": -45.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 65.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 5.51,
+      "high": 5.51
+    },
+    "pe_multiple": {
+      "low": 2.61,
+      "high": 39.27
+    },
+    "peg": {
+      "low": 2.29,
+      "high": 2.79
+    },
+    "bollinger": {
+      "low": 34.2158,
+      "high": 36.8989
+    },
+    "ma_band": {
+      "low": 26.62,
+      "high": 36.58
+    },
+    "52w_range": {
+      "low": 22.53,
+      "high": 36.66
+    }
+  },
+  "inputs_used": {
+    "eps": 0.1015,
+    "bvps": 13.282,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.57,
+    "revenue_growth_pct": 78.3,
+    "latest_growth_pct": 78.3,
+    "revenue_cagr_pct": null,
+    "current_pe": 351.7,
+    "sector_median_pe": 30.25
+  }
+}

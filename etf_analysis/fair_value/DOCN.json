@@ -1,0 +1,54 @@
+{
+  "ticker": "DOCN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 77.68,
+  "fair_value_range": {
+    "low": 36.16,
+    "high": 66.39
+  },
+  "midpoint": 51.27,
+  "upside_to_midpoint_pct": -33.99,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.07,
+      "high": 23.07
+    },
+    "pe_multiple": {
+      "low": 28.8,
+      "high": 85.36
+    },
+    "peg": {
+      "low": 28.5,
+      "high": 34.84
+    },
+    "dcf": {
+      "low": 12.72,
+      "high": 17.2
+    },
+    "bollinger": {
+      "low": 72.7822,
+      "high": 86.9848
+    },
+    "ma_band": {
+      "low": 71.05,
+      "high": 114.72
+    },
+    "52w_range": {
+      "low": 48.97,
+      "high": 181.29
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9696,
+    "bvps": 12.012,
+    "fcf_per_share": 0.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.08,
+    "latest_growth_pct": 39.9,
+    "revenue_cagr_pct": 16.08,
+    "current_pe": 39.4,
+    "sector_median_pe": 17.2
+  }
+}

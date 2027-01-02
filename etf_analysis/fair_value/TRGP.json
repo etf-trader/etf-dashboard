@@ -1,0 +1,50 @@
+{
+  "ticker": "TRGP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 311.31,
+  "fair_value_range": {
+    "low": 128.23,
+    "high": 209.73
+  },
+  "midpoint": 168.98,
+  "upside_to_midpoint_pct": -45.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.1,
+      "high": 69.1
+    },
+    "pe_multiple": {
+      "low": 111.53,
+      "high": 342.47
+    },
+    "dcf": {
+      "low": 8.53,
+      "high": 11.53
+    },
+    "bollinger": {
+      "low": 288.414,
+      "high": 326.107
+    },
+    "ma_band": {
+      "low": 258.27,
+      "high": 311.91
+    },
+    "52w_range": {
+      "low": 171.32,
+      "high": 320.14
+    }
+  },
+  "inputs_used": {
+    "eps": 11.9285,
+    "bvps": 17.79,
+    "fcf_per_share": 0.76,
+    "dividend_per_share": 4.98,
+    "revenue_growth_pct": -6.65,
+    "latest_growth_pct": 34.9,
+    "revenue_cagr_pct": -6.65,
+    "current_pe": 26.1,
+    "sector_median_pe": 11.0
+  }
+}

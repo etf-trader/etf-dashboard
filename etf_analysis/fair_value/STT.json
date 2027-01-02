@@ -1,0 +1,46 @@
+{
+  "ticker": "STT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 153.56,
+  "fair_value_range": {
+    "low": 146.69,
+    "high": 175.34
+  },
+  "midpoint": 161.02,
+  "upside_to_midpoint_pct": 4.85,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 177.29,
+      "high": 177.29
+    },
+    "pe_multiple": {
+      "low": 130.08,
+      "high": 176.84
+    },
+    "bollinger": {
+      "low": 149.0023,
+      "high": 164.7007
+    },
+    "ma_band": {
+      "low": 153.63,
+      "high": 169.64
+    },
+    "52w_range": {
+      "low": 118.2,
+      "high": 193.24
+    }
+  },
+  "inputs_used": {
+    "eps": 15.4583,
+    "bvps": 90.368,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.69,
+    "revenue_growth_pct": 4.7,
+    "latest_growth_pct": 13.3,
+    "revenue_cagr_pct": 4.7,
+    "current_pe": 9.9,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "WDC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 346.05,
+  "fair_value_range": {
+    "low": 318.93,
+    "high": 515.98
+  },
+  "midpoint": 417.45,
+  "upside_to_midpoint_pct": 20.63,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 149.41,
+      "high": 149.41
+    },
+    "pe_multiple": {
+      "low": 293.55,
+      "high": 751.03
+    },
+    "peg": {
+      "low": 893.14,
+      "high": 1091.62
+    },
+    "dcf": {
+      "low": 144.4,
+      "high": 195.36
+    },
+    "bollinger": {
+      "low": 282.7697,
+      "high": 390.0648
+    },
+    "ma_band": {
+      "low": 305.16,
+      "high": 408.63
+    },
+    "52w_range": {
+      "low": 187.38,
+      "high": 745.59
+    }
+  },
+  "inputs_used": {
+    "eps": 39.6951,
+    "bvps": 24.995,
+    "fcf_per_share": 7.29,
+    "dividend_per_share": 0.69,
+    "revenue_growth_pct": 27.35,
+    "latest_growth_pct": 55.5,
+    "revenue_cagr_pct": 27.35,
+    "current_pe": 8.7,
+    "sector_median_pe": 17.2
+  }
+}

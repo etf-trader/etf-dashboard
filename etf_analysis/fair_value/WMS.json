@@ -1,0 +1,50 @@
+{
+  "ticker": "WMS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 109.61,
+  "fair_value_range": {
+    "low": 86.16,
+    "high": 114.85
+  },
+  "midpoint": 100.51,
+  "upside_to_midpoint_pct": -8.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 33.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.17,
+      "high": 63.17
+    },
+    "pe_multiple": {
+      "low": 93.17,
+      "high": 145.63
+    },
+    "dcf": {
+      "low": 58.42,
+      "high": 79.04
+    },
+    "bollinger": {
+      "low": 109.1938,
+      "high": 122.0012
+    },
+    "ma_band": {
+      "low": 112.42,
+      "high": 139.28
+    },
+    "52w_range": {
+      "low": 109.61,
+      "high": 174.39
+    }
+  },
+  "inputs_used": {
+    "eps": 7.118,
+    "bvps": 24.914,
+    "fcf_per_share": 4.58,
+    "dividend_per_share": 0.77,
+    "revenue_growth_pct": -0.23,
+    "latest_growth_pct": 4.6,
+    "revenue_cagr_pct": -0.23,
+    "current_pe": 15.4,
+    "sector_median_pe": 18.6
+  }
+}

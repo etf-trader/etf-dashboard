@@ -1,0 +1,46 @@
+{
+  "ticker": "VRSN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 349.98,
+  "fair_value_range": {
+    "low": 198.59,
+    "high": 306.03
+  },
+  "midpoint": 252.31,
+  "upside_to_midpoint_pct": -27.91,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 80.2 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 160.28,
+      "high": 384.68
+    },
+    "dcf": {
+      "low": 125.54,
+      "high": 169.84
+    },
+    "bollinger": {
+      "low": 315.0324,
+      "high": 352.5046
+    },
+    "ma_band": {
+      "low": 278.53,
+      "high": 337.08
+    },
+    "52w_range": {
+      "low": 209.76,
+      "high": 351.45
+    }
+  },
+  "inputs_used": {
+    "eps": 10.9628,
+    "bvps": -25.442,
+    "fcf_per_share": 8.92,
+    "dividend_per_share": 3.15,
+    "revenue_growth_pct": 5.15,
+    "latest_growth_pct": 5.7,
+    "revenue_cagr_pct": 5.15,
+    "current_pe": 31.9,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "TDY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 653.41,
+  "fair_value_range": {
+    "low": 440.89,
+    "high": 570.51
+  },
+  "midpoint": 505.7,
+  "upside_to_midpoint_pct": -22.61,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 387.66,
+      "high": 387.66
+    },
+    "pe_multiple": {
+      "low": 405.29,
+      "high": 716.6
+    },
+    "dcf": {
+      "low": 284.73,
+      "high": 385.23
+    },
+    "bollinger": {
+      "low": 637.6804,
+      "high": 685.0137
+    },
+    "ma_band": {
+      "low": 605.07,
+      "high": 671.59
+    },
+    "52w_range": {
+      "low": 518.77,
+      "high": 691.3
+    }
+  },
+  "inputs_used": {
+    "eps": 27.7213,
+    "bvps": 240.936,
+    "fcf_per_share": 20.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.86,
+    "latest_growth_pct": 9.4,
+    "revenue_cagr_pct": 3.86,
+    "current_pe": 23.5,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MSA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 185.99,
+  "fair_value_range": {
+    "low": 140.46,
+    "high": 169.21
+  },
+  "midpoint": 154.83,
+  "upside_to_midpoint_pct": -16.75,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 91.57,
+      "high": 91.57
+    },
+    "pe_multiple": {
+      "low": 157.88,
+      "high": 205.42
+    },
+    "dcf": {
+      "low": 111.4,
+      "high": 150.72
+    },
+    "bollinger": {
+      "low": 179.4628,
+      "high": 192.6622
+    },
+    "ma_band": {
+      "low": 172.04,
+      "high": 188.11
+    },
+    "52w_range": {
+      "low": 155.35,
+      "high": 200.73
+    }
+  },
+  "inputs_used": {
+    "eps": 10.0402,
+    "bvps": 37.116,
+    "fcf_per_share": 7.65,
+    "dividend_per_share": 2.05,
+    "revenue_growth_pct": 7.06,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": 7.06,
+    "current_pe": 18.5,
+    "sector_median_pe": 18.6
+  }
+}

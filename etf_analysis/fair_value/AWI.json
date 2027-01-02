@@ -1,0 +1,50 @@
+{
+  "ticker": "AWI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 172.35,
+  "fair_value_range": {
+    "low": 122.99,
+    "high": 149.53
+  },
+  "midpoint": 136.26,
+  "upside_to_midpoint_pct": -20.94,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.48,
+      "high": 67.48
+    },
+    "pe_multiple": {
+      "low": 146.77,
+      "high": 194.11
+    },
+    "dcf": {
+      "low": 77.12,
+      "high": 104.34
+    },
+    "bollinger": {
+      "low": 171.3178,
+      "high": 184.5292
+    },
+    "ma_band": {
+      "low": 163.91,
+      "high": 182.01
+    },
+    "52w_range": {
+      "low": 150.83,
+      "high": 201.52
+    }
+  },
+  "inputs_used": {
+    "eps": 9.4875,
+    "bvps": 21.332,
+    "fcf_per_share": 5.07,
+    "dividend_per_share": 1.38,
+    "revenue_growth_pct": 9.54,
+    "latest_growth_pct": 11.9,
+    "revenue_cagr_pct": 9.54,
+    "current_pe": 18.2,
+    "sector_median_pe": 18.6
+  }
+}

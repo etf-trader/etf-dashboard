@@ -1,0 +1,54 @@
+{
+  "ticker": "GPN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 86.5,
+  "fair_value_range": {
+    "low": 133.87,
+    "high": 218.23
+  },
+  "midpoint": 176.05,
+  "upside_to_midpoint_pct": 103.52,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 50.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 178.48,
+      "high": 178.48
+    },
+    "pe_multiple": {
+      "low": 74.31,
+      "high": 331.22
+    },
+    "ddm": {
+      "low": 13.5,
+      "high": 16.5
+    },
+    "dcf": {
+      "low": 328.81,
+      "high": 444.85
+    },
+    "bollinger": {
+      "low": 82.7302,
+      "high": 95.3758
+    },
+    "ma_band": {
+      "low": 78.34,
+      "high": 94.72
+    },
+    "52w_range": {
+      "low": 61.89,
+      "high": 101.32
+    }
+  },
+  "inputs_used": {
+    "eps": 16.1887,
+    "bvps": 87.452,
+    "fcf_per_share": 28.22,
+    "dividend_per_share": 0.95,
+    "revenue_growth_pct": -4.96,
+    "latest_growth_pct": 63.7,
+    "revenue_cagr_pct": -4.96,
+    "current_pe": 5.4,
+    "sector_median_pe": 18.6
+  }
+}

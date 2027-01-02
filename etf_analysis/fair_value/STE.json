@@ -1,0 +1,50 @@
+{
+  "ticker": "STE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 245.59,
+  "fair_value_range": {
+    "low": 179.21,
+    "high": 223.37
+  },
+  "midpoint": 201.29,
+  "upside_to_midpoint_pct": -18.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 145.03,
+      "high": 145.03
+    },
+    "pe_multiple": {
+      "low": 192.43,
+      "high": 269.66
+    },
+    "dcf": {
+      "low": 127.19,
+      "high": 172.09
+    },
+    "bollinger": {
+      "low": 242.4615,
+      "high": 260.5965
+    },
+    "ma_band": {
+      "low": 217.79,
+      "high": 262.01
+    },
+    "52w_range": {
+      "low": 198.27,
+      "high": 265.66
+    }
+  },
+  "inputs_used": {
+    "eps": 12.5075,
+    "bvps": 74.74,
+    "fcf_per_share": 8.47,
+    "dividend_per_share": 2.7,
+    "revenue_growth_pct": 8.8,
+    "latest_growth_pct": 8.8,
+    "revenue_cagr_pct": 9.38,
+    "current_pe": 19.6,
+    "sector_median_pe": 18.1
+  }
+}

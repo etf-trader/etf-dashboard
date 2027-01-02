@@ -1,0 +1,54 @@
+{
+  "ticker": "ISRG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 430.44,
+  "fair_value_range": {
+    "low": 236.81,
+    "high": 342.75
+  },
+  "midpoint": 289.78,
+  "upside_to_midpoint_pct": -32.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 75.2 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 113.79,
+      "high": 113.79
+    },
+    "pe_multiple": {
+      "low": 191.94,
+      "high": 473.47
+    },
+    "peg": {
+      "low": 195.26,
+      "high": 238.66
+    },
+    "dcf": {
+      "low": 172.81,
+      "high": 233.79
+    },
+    "bollinger": {
+      "low": 394.7311,
+      "high": 445.8769
+    },
+    "ma_band": {
+      "low": 406.56,
+      "high": 445.89
+    },
+    "52w_range": {
+      "low": 332.02,
+      "high": 592.85
+    }
+  },
+  "inputs_used": {
+    "eps": 12.4761,
+    "bvps": 46.123,
+    "fcf_per_share": 9.91,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.39,
+    "latest_growth_pct": 21.7,
+    "revenue_cagr_pct": 17.39,
+    "current_pe": 34.5,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SARO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 27.68,
+  "fair_value_range": {
+    "low": 18.44,
+    "high": 24.69
+  },
+  "midpoint": 21.56,
+  "upside_to_midpoint_pct": -22.09,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 18.84,
+      "high": 18.84
+    },
+    "pe_multiple": {
+      "low": 23.48,
+      "high": 37.18
+    },
+    "dcf": {
+      "low": 5.04,
+      "high": 6.82
+    },
+    "bollinger": {
+      "low": 27.9475,
+      "high": 29.9965
+    },
+    "ma_band": {
+      "low": 23.24,
+      "high": 30.7
+    },
+    "52w_range": {
+      "low": 19.76,
+      "high": 33.12
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8174,
+    "bvps": 8.676,
+    "fcf_per_share": 0.37,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.0,
+    "latest_growth_pct": 4.0,
+    "revenue_cagr_pct": 13.46,
+    "current_pe": 15.2,
+    "sector_median_pe": 18.6
+  }
+}

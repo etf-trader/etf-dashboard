@@ -1,0 +1,50 @@
+{
+  "ticker": "OMF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 53.26,
+  "fair_value_range": {
+    "low": 55.23,
+    "high": 73.33
+  },
+  "midpoint": 64.28,
+  "upside_to_midpoint_pct": 20.69,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 53.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 74.0,
+      "high": 74.0
+    },
+    "pe_multiple": {
+      "low": 45.44,
+      "high": 94.09
+    },
+    "ddm": {
+      "low": 59.71,
+      "high": 72.98
+    },
+    "bollinger": {
+      "low": 51.4553,
+      "high": 56.1467
+    },
+    "ma_band": {
+      "low": 53.59,
+      "high": 57.38
+    },
+    "52w_range": {
+      "low": 46.67,
+      "high": 66.36
+    }
+  },
+  "inputs_used": {
+    "eps": 8.2244,
+    "bvps": 29.596,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.21,
+    "revenue_growth_pct": -5.5,
+    "latest_growth_pct": -5.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 6.5,
+    "sector_median_pe": 10.4
+  }
+}

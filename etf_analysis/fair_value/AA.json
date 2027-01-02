@@ -1,0 +1,50 @@
+{
+  "ticker": "AA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 35.08,
+  "fair_value_range": {
+    "low": 39.92,
+    "high": 61.9
+  },
+  "midpoint": 50.91,
+  "upside_to_midpoint_pct": 45.12,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 50.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 57.85,
+      "high": 57.85
+    },
+    "pe_multiple": {
+      "low": 29.96,
+      "high": 77.54
+    },
+    "dcf": {
+      "low": 46.21,
+      "high": 62.53
+    },
+    "bollinger": {
+      "low": 33.7206,
+      "high": 37.5784
+    },
+    "ma_band": {
+      "low": 35.06,
+      "high": 47.83
+    },
+    "52w_range": {
+      "low": 33.42,
+      "high": 83.41
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7627,
+    "bvps": 31.235,
+    "fcf_per_share": 3.54,
+    "dividend_per_share": 0.39,
+    "revenue_growth_pct": 1.01,
+    "latest_growth_pct": 23.7,
+    "revenue_cagr_pct": 1.01,
+    "current_pe": 7.4,
+    "sector_median_pe": 14.8
+  }
+}

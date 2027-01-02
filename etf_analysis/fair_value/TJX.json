@@ -1,0 +1,50 @@
+{
+  "ticker": "TJX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 138.42,
+  "fair_value_range": {
+    "low": 83.47,
+    "high": 114.7
+  },
+  "midpoint": 99.09,
+  "upside_to_midpoint_pct": -28.42,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.46,
+      "high": 35.46
+    },
+    "pe_multiple": {
+      "low": 69.99,
+      "high": 152.32
+    },
+    "dcf": {
+      "low": 58.01,
+      "high": 78.49
+    },
+    "bollinger": {
+      "low": 134.1451,
+      "high": 142.0729
+    },
+    "ma_band": {
+      "low": 134.97,
+      "high": 146.36
+    },
+    "52w_range": {
+      "low": 122.41,
+      "high": 167.29
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6983,
+    "bvps": 9.806,
+    "fcf_per_share": 4.1,
+    "dividend_per_share": 1.94,
+    "revenue_growth_pct": 5.5,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 6.53,
+    "current_pe": 24.3,
+    "sector_median_pe": 14.45
+  }
+}

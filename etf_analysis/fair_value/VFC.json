@@ -1,0 +1,50 @@
+{
+  "ticker": "VFC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 17.13,
+  "fair_value_range": {
+    "low": 14.51,
+    "high": 19.43
+  },
+  "midpoint": 16.97,
+  "upside_to_midpoint_pct": -0.93,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.73,
+      "high": 12.73
+    },
+    "pe_multiple": {
+      "low": 14.58,
+      "high": 22.17
+    },
+    "dcf": {
+      "low": 14.77,
+      "high": 19.99
+    },
+    "bollinger": {
+      "low": 16.7175,
+      "high": 19.3231
+    },
+    "ma_band": {
+      "low": 15.24,
+      "high": 19.9
+    },
+    "52w_range": {
+      "low": 12.56,
+      "high": 22.14
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3948,
+    "bvps": 5.166,
+    "fcf_per_share": 1.26,
+    "dividend_per_share": 0.36,
+    "revenue_growth_pct": -4.68,
+    "latest_growth_pct": -3.8,
+    "revenue_cagr_pct": -4.68,
+    "current_pe": 12.3,
+    "sector_median_pe": 14.45
+  }
+}

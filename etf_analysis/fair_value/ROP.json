@@ -1,0 +1,50 @@
+{
+  "ticker": "ROP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 452.36,
+  "fair_value_range": {
+    "low": 361.94,
+    "high": 466.85
+  },
+  "midpoint": 414.4,
+  "upside_to_midpoint_pct": -8.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 327.22,
+      "high": 327.22
+    },
+    "pe_multiple": {
+      "low": 359.26,
+      "high": 500.06
+    },
+    "dcf": {
+      "low": 361.52,
+      "high": 489.12
+    },
+    "bollinger": {
+      "low": 429.9552,
+      "high": 495.2198
+    },
+    "ma_band": {
+      "low": 378.09,
+      "high": 490.57
+    },
+    "52w_range": {
+      "low": 313.15,
+      "high": 492.57
+    }
+  },
+  "inputs_used": {
+    "eps": 24.5732,
+    "bvps": 193.663,
+    "fcf_per_share": 24.59,
+    "dividend_per_share": 4.07,
+    "revenue_growth_pct": 7.6,
+    "latest_growth_pct": 7.6,
+    "revenue_cagr_pct": 13.73,
+    "current_pe": 18.5,
+    "sector_median_pe": 17.2
+  }
+}

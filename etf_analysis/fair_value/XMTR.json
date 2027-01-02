@@ -1,0 +1,50 @@
+{
+  "ticker": "XMTR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 114.67,
+  "fair_value_range": {
+    "low": 43.34,
+    "high": 89.78
+  },
+  "midpoint": 66.56,
+  "upside_to_midpoint_pct": -41.96,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 18.17,
+      "high": 18.17
+    },
+    "pe_multiple": {
+      "low": 21.68,
+      "high": 126.1
+    },
+    "peg": {
+      "low": 26.78,
+      "high": 32.74
+    },
+    "bollinger": {
+      "low": 99.6905,
+      "high": 127.3945
+    },
+    "ma_band": {
+      "low": 81.74,
+      "high": 120.73
+    },
+    "52w_range": {
+      "low": 36.1,
+      "high": 123.55
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3712,
+    "bvps": 10.697,
+    "fcf_per_share": -0.39,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 21.7,
+    "latest_growth_pct": 39.7,
+    "revenue_cagr_pct": 21.7,
+    "current_pe": 83.6,
+    "sector_median_pe": 18.6
+  }
+}

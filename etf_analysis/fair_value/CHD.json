@@ -1,0 +1,50 @@
+{
+  "ticker": "CHD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 107.3,
+  "fair_value_range": {
+    "low": 64.27,
+    "high": 89.78
+  },
+  "midpoint": 77.02,
+  "upside_to_midpoint_pct": -28.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 27.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 41.53,
+      "high": 41.53
+    },
+    "pe_multiple": {
+      "low": 53.09,
+      "high": 118.23
+    },
+    "dcf": {
+      "low": 42.93,
+      "high": 58.09
+    },
+    "bollinger": {
+      "low": 106.7043,
+      "high": 114.5107
+    },
+    "ma_band": {
+      "low": 97.37,
+      "high": 113.08
+    },
+    "52w_range": {
+      "low": 81.64,
+      "high": 114.74
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0558,
+    "bvps": 18.901,
+    "fcf_per_share": 3.29,
+    "dividend_per_share": 1.18,
+    "revenue_growth_pct": 1.0,
+    "latest_growth_pct": 1.0,
+    "revenue_cagr_pct": 4.89,
+    "current_pe": 26.5,
+    "sector_median_pe": 15.4
+  }
+}

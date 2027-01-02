@@ -1,0 +1,50 @@
+{
+  "ticker": "VSNT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 41.28,
+  "fair_value_range": {
+    "low": 72.62,
+    "high": 107.44
+  },
+  "midpoint": 90.03,
+  "upside_to_midpoint_pct": 118.1,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 65.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.28,
+      "high": 101.28
+    },
+    "pe_multiple": {
+      "low": 34.91,
+      "high": 109.12
+    },
+    "dcf": {
+      "low": 151.49,
+      "high": 204.95
+    },
+    "bollinger": {
+      "low": 32.5408,
+      "high": 44.1777
+    },
+    "ma_band": {
+      "low": 33.32,
+      "high": 40.26
+    },
+    "52w_range": {
+      "low": 26.54,
+      "high": 45.16
+    }
+  },
+  "inputs_used": {
+    "eps": 7.7497,
+    "bvps": 58.825,
+    "fcf_per_share": 13.05,
+    "dividend_per_share": 1.49,
+    "revenue_growth_pct": -5.14,
+    "latest_growth_pct": -4.1,
+    "revenue_cagr_pct": -5.14,
+    "current_pe": 5.3,
+    "sector_median_pe": 12.8
+  }
+}

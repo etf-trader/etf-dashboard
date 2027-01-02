@@ -1,0 +1,50 @@
+{
+  "ticker": "SXT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 122.05,
+  "fair_value_range": {
+    "low": 72.39,
+    "high": 101.18
+  },
+  "midpoint": 86.79,
+  "upside_to_midpoint_pct": -28.89,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 42.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 58.07,
+      "high": 58.07
+    },
+    "pe_multiple": {
+      "low": 62.07,
+      "high": 134.05
+    },
+    "ddm": {
+      "low": 22.52,
+      "high": 27.52
+    },
+    "bollinger": {
+      "low": 121.1285,
+      "high": 130.4835
+    },
+    "ma_band": {
+      "low": 113.1,
+      "high": 130.24
+    },
+    "52w_range": {
+      "low": 82.11,
+      "high": 136.98
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9338,
+    "bvps": 30.379,
+    "fcf_per_share": -0.81,
+    "dividend_per_share": 1.59,
+    "revenue_growth_pct": 3.91,
+    "latest_growth_pct": 10.6,
+    "revenue_cagr_pct": 3.91,
+    "current_pe": 24.7,
+    "sector_median_pe": 14.8
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "NTSK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 43.72,
+  "fair_value_range": {
+    "low": 8.12,
+    "high": 26.21
+  },
+  "midpoint": 17.16,
+  "upside_to_midpoint_pct": -60.75,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 79.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 0.42,
+      "high": 0.42
+    },
+    "pe_multiple": {
+      "low": 0.59,
+      "high": 48.03
+    },
+    "peg": {
+      "low": 0.91,
+      "high": 1.11
+    },
+    "dcf": {
+      "low": 11.36,
+      "high": 15.36
+    },
+    "bollinger": {
+      "low": 30.9595,
+      "high": 44.3785
+    },
+    "ma_band": {
+      "low": 13.64,
+      "high": 38.58
+    },
+    "52w_range": {
+      "low": 7.73,
+      "high": 44.88
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0406,
+    "bvps": 0.191,
+    "fcf_per_share": 0.57,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 26.7,
+    "latest_growth_pct": 26.7,
+    "revenue_cagr_pct": 32.0,
+    "current_pe": 1075.5,
+    "sector_median_pe": 17.2
+  }
+}

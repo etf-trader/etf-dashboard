@@ -1,0 +1,50 @@
+{
+  "ticker": "ON",
+  "generated": "2027-01-02 02:48",
+  "last_close": 65.46,
+  "fair_value_range": {
+    "low": 52.92,
+    "high": 75.33
+  },
+  "midpoint": 64.12,
+  "upside_to_midpoint_pct": -2.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 45.47,
+      "high": 45.47
+    },
+    "pe_multiple": {
+      "low": 55.9,
+      "high": 89.52
+    },
+    "dcf": {
+      "low": 43.8,
+      "high": 59.26
+    },
+    "bollinger": {
+      "low": 59.2414,
+      "high": 73.6636
+    },
+    "ma_band": {
+      "low": 63.8,
+      "high": 79.86
+    },
+    "52w_range": {
+      "low": 55.66,
+      "high": 133.93
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7313,
+    "bvps": 19.424,
+    "fcf_per_share": 4.15,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -10.37,
+    "latest_growth_pct": 11.1,
+    "revenue_cagr_pct": -10.37,
+    "current_pe": 13.9,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "CHEF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 116.28,
+  "fair_value_range": {
+    "low": 56.24,
+    "high": 89.06
+  },
+  "midpoint": 72.65,
+  "upside_to_midpoint_pct": -37.52,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 80.6 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 34.01,
+      "high": 34.01
+    },
+    "pe_multiple": {
+      "low": 39.99,
+      "high": 128.03
+    },
+    "peg": {
+      "low": 30.79,
+      "high": 37.63
+    },
+    "dcf": {
+      "low": 57.31,
+      "high": 77.53
+    },
+    "bollinger": {
+      "low": 103.9843,
+      "high": 123.0047
+    },
+    "ma_band": {
+      "low": 92.57,
+      "high": 115.84
+    },
+    "52w_range": {
+      "low": 57.59,
+      "high": 118.66
+    }
+  },
+  "inputs_used": {
+    "eps": 3.0549,
+    "bvps": 16.831,
+    "fcf_per_share": 3.66,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.2,
+    "latest_growth_pct": 11.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 38.1,
+    "sector_median_pe": 15.4
+  }
+}

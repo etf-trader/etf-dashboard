@@ -1,0 +1,54 @@
+{
+  "ticker": "RRX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 163.37,
+  "fair_value_range": {
+    "low": 121.74,
+    "high": 164.57
+  },
+  "midpoint": 143.16,
+  "upside_to_midpoint_pct": -12.37,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 170.49,
+      "high": 170.49
+    },
+    "pe_multiple": {
+      "low": 138.43,
+      "high": 256.31
+    },
+    "ddm": {
+      "low": 18.55,
+      "high": 22.67
+    },
+    "dcf": {
+      "low": 91.06,
+      "high": 123.2
+    },
+    "bollinger": {
+      "low": 159.7357,
+      "high": 176.012
+    },
+    "ma_band": {
+      "low": 158.94,
+      "high": 180.72
+    },
+    "52w_range": {
+      "low": 144.95,
+      "high": 237.16
+    }
+  },
+  "inputs_used": {
+    "eps": 12.5276,
+    "bvps": 103.125,
+    "fcf_per_share": 6.56,
+    "dividend_per_share": 1.31,
+    "revenue_growth_pct": 4.38,
+    "latest_growth_pct": 6.1,
+    "revenue_cagr_pct": 4.38,
+    "current_pe": 13.0,
+    "sector_median_pe": 18.6
+  }
+}

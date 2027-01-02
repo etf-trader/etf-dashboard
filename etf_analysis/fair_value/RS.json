@@ -1,0 +1,50 @@
+{
+  "ticker": "RS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 407.01,
+  "fair_value_range": {
+    "low": 274.5,
+    "high": 337.27
+  },
+  "midpoint": 305.88,
+  "upside_to_midpoint_pct": -24.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 315.27,
+      "high": 315.27
+    },
+    "pe_multiple": {
+      "low": 346.72,
+      "high": 474.34
+    },
+    "dcf": {
+      "low": 56.98,
+      "high": 77.08
+    },
+    "bollinger": {
+      "low": 380.0916,
+      "high": 430.7814
+    },
+    "ma_band": {
+      "low": 371.07,
+      "high": 423.75
+    },
+    "52w_range": {
+      "low": 287.84,
+      "high": 446.73
+    }
+  },
+  "inputs_used": {
+    "eps": 29.1361,
+    "bvps": 151.618,
+    "fcf_per_share": 4.96,
+    "dividend_per_share": 4.88,
+    "revenue_growth_pct": -5.66,
+    "latest_growth_pct": 42.8,
+    "revenue_cagr_pct": -5.66,
+    "current_pe": 14.0,
+    "sector_median_pe": 14.8
+  }
+}

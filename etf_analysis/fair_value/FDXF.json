@@ -1,0 +1,42 @@
+{
+  "ticker": "FDXF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 119.76,
+  "fair_value_range": {
+    "low": 100.16,
+    "high": 141.82
+  },
+  "midpoint": 120.99,
+  "upside_to_midpoint_pct": 1.03,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 81.42,
+      "high": 131.99
+    },
+    "bollinger": {
+      "low": 113.7895,
+      "high": 130.3585
+    },
+    "ma_band": {
+      "low": 114.82,
+      "high": 141.28
+    },
+    "52w_range": {
+      "low": 107.95,
+      "high": 188.46
+    }
+  },
+  "inputs_used": {
+    "eps": 5.15,
+    "bvps": -1.68,
+    "fcf_per_share": -3.42,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -4.46,
+    "latest_growth_pct": 8.1,
+    "revenue_cagr_pct": -4.46,
+    "current_pe": 23.3,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "VLO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 378.55,
+  "fair_value_range": {
+    "low": 339.21,
+    "high": 480.97
+  },
+  "midpoint": 410.09,
+  "upside_to_midpoint_pct": 8.33,
+  "verdict": "fair",
+  "rsi_note": "RSI 71.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 315.61,
+      "high": 315.61
+    },
+    "pe_multiple": {
+      "low": 322.63,
+      "high": 534.04
+    },
+    "dcf": {
+      "low": 476.5,
+      "high": 644.68
+    },
+    "bollinger": {
+      "low": 323.2098,
+      "high": 385.6902
+    },
+    "ma_band": {
+      "low": 281.37,
+      "high": 399.3
+    },
+    "52w_range": {
+      "low": 162.31,
+      "high": 458.11
+    }
+  },
+  "inputs_used": {
+    "eps": 44.1352,
+    "bvps": 100.306,
+    "fcf_per_share": 45.11,
+    "dividend_per_share": 4.92,
+    "revenue_growth_pct": -11.4,
+    "latest_growth_pct": 46.5,
+    "revenue_cagr_pct": -11.4,
+    "current_pe": 8.6,
+    "sector_median_pe": 11.0
+  }
+}

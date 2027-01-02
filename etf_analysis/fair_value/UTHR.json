@@ -1,0 +1,50 @@
+{
+  "ticker": "UTHR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 552.56,
+  "fair_value_range": {
+    "low": 383.35,
+    "high": 460.94
+  },
+  "midpoint": 422.15,
+  "upside_to_midpoint_pct": -23.6,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 325.52,
+      "high": 325.52
+    },
+    "pe_multiple": {
+      "low": 470.36,
+      "high": 633.2
+    },
+    "dcf": {
+      "low": 147.34,
+      "high": 199.34
+    },
+    "bollinger": {
+      "low": 540.7246,
+      "high": 571.8604
+    },
+    "ma_band": {
+      "low": 513.73,
+      "high": 578.95
+    },
+    "52w_range": {
+      "low": 464.93,
+      "high": 608.49
+    }
+  },
+  "inputs_used": {
+    "eps": 31.8029,
+    "bvps": 148.081,
+    "fcf_per_share": 10.67,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.1,
+    "latest_growth_pct": 4.1,
+    "revenue_cagr_pct": 18.02,
+    "current_pe": 17.4,
+    "sector_median_pe": 18.1
+  }
+}

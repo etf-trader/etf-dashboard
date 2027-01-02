@@ -1,0 +1,46 @@
+{
+  "ticker": "SUPN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 32.63,
+  "fair_value_range": {
+    "low": 23.08,
+    "high": 41.53
+  },
+  "midpoint": 32.3,
+  "upside_to_midpoint_pct": -1.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 69.9 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 27.74,
+      "high": 74.69
+    },
+    "dcf": {
+      "low": 14.66,
+      "high": 19.84
+    },
+    "bollinger": {
+      "low": 27.7176,
+      "high": 35.1754
+    },
+    "ma_band": {
+      "low": 25.83,
+      "high": 32.55
+    },
+    "52w_range": {
+      "low": 22.33,
+      "high": 33.99
+    }
+  },
+  "inputs_used": {
+    "eps": 3.7515,
+    "bvps": -0.508,
+    "fcf_per_share": 1.09,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.52,
+    "latest_growth_pct": 13.4,
+    "revenue_cagr_pct": 2.52,
+    "current_pe": 8.7,
+    "sector_median_pe": 18.1
+  }
+}

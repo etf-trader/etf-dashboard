@@ -1,0 +1,50 @@
+{
+  "ticker": "AMG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 370.61,
+  "fair_value_range": {
+    "low": 280.07,
+    "high": 369.45
+  },
+  "midpoint": 324.76,
+  "upside_to_midpoint_pct": -12.37,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 33.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 327.52,
+      "high": 327.52
+    },
+    "pe_multiple": {
+      "low": 315.98,
+      "high": 525.02
+    },
+    "dcf": {
+      "low": 140.62,
+      "high": 190.24
+    },
+    "bollinger": {
+      "low": 360.5154,
+      "high": 413.6036
+    },
+    "ma_band": {
+      "low": 338.89,
+      "high": 393.85
+    },
+    "52w_range": {
+      "low": 265.49,
+      "high": 413.65
+    }
+  },
+  "inputs_used": {
+    "eps": 45.8933,
+    "bvps": 103.881,
+    "fcf_per_share": 11.8,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -3.79,
+    "latest_growth_pct": 12.7,
+    "revenue_cagr_pct": -3.79,
+    "current_pe": 8.1,
+    "sector_median_pe": 10.4
+  }
+}

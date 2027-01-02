@@ -1,0 +1,54 @@
+{
+  "ticker": "CDE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 11.57,
+  "fair_value_range": {
+    "low": 15.72,
+    "high": 22.72
+  },
+  "midpoint": 19.22,
+  "upside_to_midpoint_pct": 66.1,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 34.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.86,
+      "high": 17.86
+    },
+    "pe_multiple": {
+      "low": 9.81,
+      "high": 22.64
+    },
+    "peg": {
+      "low": 31.29,
+      "high": 38.25
+    },
+    "dcf": {
+      "low": 16.2,
+      "high": 21.92
+    },
+    "bollinger": {
+      "low": 11.2392,
+      "high": 13.7818
+    },
+    "ma_band": {
+      "low": 11.82,
+      "high": 17.42
+    },
+    "52w_range": {
+      "low": 10.66,
+      "high": 27.08
+    }
+  },
+  "inputs_used": {
+    "eps": 1.3909,
+    "bvps": 10.187,
+    "fcf_per_share": 0.82,
+    "dividend_per_share": 0.05,
+    "revenue_growth_pct": 38.12,
+    "latest_growth_pct": 77.4,
+    "revenue_cagr_pct": 38.12,
+    "current_pe": 8.3,
+    "sector_median_pe": 14.8
+  }
+}

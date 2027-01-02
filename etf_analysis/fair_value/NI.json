@@ -1,0 +1,50 @@
+{
+  "ticker": "NI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 42.63,
+  "fair_value_range": {
+    "low": 33.04,
+    "high": 39.21
+  },
+  "midpoint": 36.13,
+  "upside_to_midpoint_pct": -15.26,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.85,
+      "high": 31.85
+    },
+    "pe_multiple": {
+      "low": 33.02,
+      "high": 46.71
+    },
+    "ddm": {
+      "low": 16.94,
+      "high": 20.7
+    },
+    "bollinger": {
+      "low": 41.2607,
+      "high": 45.3463
+    },
+    "ma_band": {
+      "low": 41.75,
+      "high": 44.95
+    },
+    "52w_range": {
+      "low": 38.74,
+      "high": 48.43
+    }
+  },
+  "inputs_used": {
+    "eps": 2.2588,
+    "bvps": 19.957,
+    "fcf_per_share": -4.64,
+    "dividend_per_share": 1.19,
+    "revenue_growth_pct": 4.32,
+    "latest_growth_pct": 6.0,
+    "revenue_cagr_pct": 4.32,
+    "current_pe": 18.8,
+    "sector_median_pe": 17.2
+  }
+}

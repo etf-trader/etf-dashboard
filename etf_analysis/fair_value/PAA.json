@@ -1,0 +1,54 @@
+{
+  "ticker": "PAA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 24.38,
+  "fair_value_range": {
+    "low": 21.55,
+    "high": 26.98
+  },
+  "midpoint": 24.27,
+  "upside_to_midpoint_pct": -0.47,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.39,
+      "high": 23.39
+    },
+    "pe_multiple": {
+      "low": 18.56,
+      "high": 26.86
+    },
+    "ddm": {
+      "low": 23.53,
+      "high": 28.75
+    },
+    "dcf": {
+      "low": 22.64,
+      "high": 30.62
+    },
+    "bollinger": {
+      "low": 22.9785,
+      "high": 25.1045
+    },
+    "ma_band": {
+      "low": 22.0,
+      "high": 25.07
+    },
+    "52w_range": {
+      "low": 16.75,
+      "high": 26.51
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9851,
+    "bvps": 12.254,
+    "fcf_per_share": 2.07,
+    "dividend_per_share": 1.66,
+    "revenue_growth_pct": -8.27,
+    "latest_growth_pct": 31.1,
+    "revenue_cagr_pct": -8.27,
+    "current_pe": 12.3,
+    "sector_median_pe": 11.0
+  }
+}

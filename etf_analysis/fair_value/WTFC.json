@@ -1,0 +1,46 @@
+{
+  "ticker": "WTFC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 129.05,
+  "fair_value_range": {
+    "low": 133.07,
+    "high": 162.04
+  },
+  "midpoint": 147.55,
+  "upside_to_midpoint_pct": 14.34,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 32.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 180.29,
+      "high": 180.29
+    },
+    "pe_multiple": {
+      "low": 109.83,
+      "high": 162.44
+    },
+    "bollinger": {
+      "low": 122.4092,
+      "high": 143.9948
+    },
+    "ma_band": {
+      "low": 131.31,
+      "high": 153.95
+    },
+    "52w_range": {
+      "low": 126.81,
+      "high": 165.75
+    }
+  },
+  "inputs_used": {
+    "eps": 14.1991,
+    "bvps": 101.738,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.19,
+    "revenue_growth_pct": 8.2,
+    "latest_growth_pct": 8.2,
+    "revenue_cagr_pct": null,
+    "current_pe": 9.1,
+    "sector_median_pe": 10.4
+  }
+}

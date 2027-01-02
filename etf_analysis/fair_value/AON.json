@@ -1,0 +1,50 @@
+{
+  "ticker": "AON",
+  "generated": "2027-01-02 02:48",
+  "last_close": 324.77,
+  "fair_value_range": {
+    "low": 239.8,
+    "high": 326.36
+  },
+  "midpoint": 283.08,
+  "upside_to_midpoint_pct": -12.84,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.0,
+      "high": 147.0
+    },
+    "pe_multiple": {
+      "low": 178.35,
+      "high": 357.32
+    },
+    "dcf": {
+      "low": 278.32,
+      "high": 376.56
+    },
+    "bollinger": {
+      "low": 310.5795,
+      "high": 340.1275
+    },
+    "ma_band": {
+      "low": 303.0,
+      "high": 347.82
+    },
+    "52w_range": {
+      "low": 268.76,
+      "high": 379.42
+    }
+  },
+  "inputs_used": {
+    "eps": 20.1759,
+    "bvps": 47.601,
+    "fcf_per_share": 20.73,
+    "dividend_per_share": 3.25,
+    "revenue_growth_pct": 2.6,
+    "latest_growth_pct": 2.6,
+    "revenue_cagr_pct": 11.25,
+    "current_pe": 16.1,
+    "sector_median_pe": 10.4
+  }
+}

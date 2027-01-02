@@ -1,0 +1,54 @@
+{
+  "ticker": "UPS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 114.05,
+  "fair_value_range": {
+    "low": 91.34,
+    "high": 122.01
+  },
+  "midpoint": 106.67,
+  "upside_to_midpoint_pct": -6.47,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 56.6,
+      "high": 56.6
+    },
+    "pe_multiple": {
+      "low": 96.84,
+      "high": 165.32
+    },
+    "ddm": {
+      "low": 92.26,
+      "high": 112.76
+    },
+    "dcf": {
+      "low": 98.76,
+      "high": 133.62
+    },
+    "bollinger": {
+      "low": 105.7864,
+      "high": 120.0546
+    },
+    "ma_band": {
+      "low": 96.11,
+      "high": 117.09
+    },
+    "52w_range": {
+      "low": 90.43,
+      "high": 119.13
+    }
+  },
+  "inputs_used": {
+    "eps": 8.0804,
+    "bvps": 17.619,
+    "fcf_per_share": 8.33,
+    "dividend_per_share": 6.5,
+    "revenue_growth_pct": -4.04,
+    "latest_growth_pct": 6.7,
+    "revenue_cagr_pct": -4.04,
+    "current_pe": 14.1,
+    "sector_median_pe": 18.6
+  }
+}

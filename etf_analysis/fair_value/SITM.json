@@ -1,0 +1,46 @@
+{
+  "ticker": "SITM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 147.95,
+  "fair_value_range": {
+    "low": 102.29,
+    "high": 166.11
+  },
+  "midpoint": 134.2,
+  "upside_to_midpoint_pct": -9.29,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 72.43,
+      "high": 72.43
+    },
+    "pe_multiple": {
+      "low": 88.44,
+      "high": 163.03
+    },
+    "bollinger": {
+      "low": 124.7055,
+      "high": 179.0862
+    },
+    "ma_band": {
+      "low": 136.5,
+      "high": 188.15
+    },
+    "52w_range": {
+      "low": 103.74,
+      "high": 300.49
+    }
+  },
+  "inputs_used": {
+    "eps": 6.0494,
+    "bvps": 38.545,
+    "fcf_per_share": -0.05,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.82,
+    "latest_growth_pct": 257.4,
+    "revenue_cagr_pct": 4.82,
+    "current_pe": 24.5,
+    "sector_median_pe": 17.2
+  }
+}

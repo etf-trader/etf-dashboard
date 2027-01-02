@@ -1,0 +1,54 @@
+{
+  "ticker": "TPC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 99.72,
+  "fair_value_range": {
+    "low": 99.47,
+    "high": 132.97
+  },
+  "midpoint": 116.22,
+  "upside_to_midpoint_pct": 16.54,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.24,
+      "high": 60.24
+    },
+    "pe_multiple": {
+      "low": 84.74,
+      "high": 133.32
+    },
+    "peg": {
+      "low": 79.17,
+      "high": 96.77
+    },
+    "dcf": {
+      "low": 182.94,
+      "high": 247.5
+    },
+    "bollinger": {
+      "low": 93.3981,
+      "high": 105.1229
+    },
+    "ma_band": {
+      "low": 76.05,
+      "high": 103.55
+    },
+    "52w_range": {
+      "low": 67.58,
+      "high": 104.04
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5163,
+    "bvps": 24.754,
+    "fcf_per_share": 11.21,
+    "dividend_per_share": 0.3,
+    "revenue_growth_pct": 13.5,
+    "latest_growth_pct": 21.5,
+    "revenue_cagr_pct": 13.5,
+    "current_pe": 15.3,
+    "sector_median_pe": 18.6
+  }
+}

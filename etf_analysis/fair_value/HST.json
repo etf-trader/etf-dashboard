@@ -1,0 +1,54 @@
+{
+  "ticker": "HST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 23.48,
+  "fair_value_range": {
+    "low": 19.61,
+    "high": 27.29
+  },
+  "midpoint": 23.45,
+  "upside_to_midpoint_pct": -0.13,
+  "verdict": "fair",
+  "rsi_note": "RSI 30.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 15.61,
+      "high": 15.61
+    },
+    "pe_multiple": {
+      "low": 20.0,
+      "high": 38.96
+    },
+    "ddm": {
+      "low": 11.0,
+      "high": 13.44
+    },
+    "dcf": {
+      "low": 26.15,
+      "high": 35.39
+    },
+    "bollinger": {
+      "low": 22.6246,
+      "high": 25.7853
+    },
+    "ma_band": {
+      "low": 21.28,
+      "high": 24.99
+    },
+    "52w_range": {
+      "low": 16.52,
+      "high": 25.68
+    }
+  },
+  "inputs_used": {
+    "eps": 1.1707,
+    "bvps": 9.256,
+    "fcf_per_share": 1.99,
+    "dividend_per_share": 0.77,
+    "revenue_growth_pct": 1.4,
+    "latest_growth_pct": 1.4,
+    "revenue_cagr_pct": 7.61,
+    "current_pe": 20.1,
+    "sector_median_pe": 30.25
+  }
+}

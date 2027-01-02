@@ -1,0 +1,50 @@
+{
+  "ticker": "CI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 264.13,
+  "fair_value_range": {
+    "low": 306.31,
+    "high": 465.12
+  },
+  "midpoint": 385.71,
+  "upside_to_midpoint_pct": 46.03,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 350.8,
+      "high": 350.8
+    },
+    "pe_multiple": {
+      "low": 223.32,
+      "high": 662.15
+    },
+    "dcf": {
+      "low": 440.78,
+      "high": 596.36
+    },
+    "bollinger": {
+      "low": 248.2332,
+      "high": 276.1118
+    },
+    "ma_band": {
+      "low": 254.68,
+      "high": 294.88
+    },
+    "52w_range": {
+      "low": 247.4,
+      "high": 314.05
+    }
+  },
+  "inputs_used": {
+    "eps": 33.257,
+    "bvps": 164.454,
+    "fcf_per_share": 31.08,
+    "dividend_per_share": 6.07,
+    "revenue_growth_pct": 5.6,
+    "latest_growth_pct": 5.6,
+    "revenue_cagr_pct": 15.05,
+    "current_pe": 7.9,
+    "sector_median_pe": 18.1
+  }
+}

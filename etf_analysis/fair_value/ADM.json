@@ -1,0 +1,50 @@
+{
+  "ticker": "ADM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 62.85,
+  "fair_value_range": {
+    "low": 56.11,
+    "high": 75.44
+  },
+  "midpoint": 65.77,
+  "upside_to_midpoint_pct": 4.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 80.07,
+      "high": 80.07
+    },
+    "pe_multiple": {
+      "low": 53.4,
+      "high": 96.74
+    },
+    "ddm": {
+      "low": 29.44,
+      "high": 35.98
+    },
+    "bollinger": {
+      "low": 59.2284,
+      "high": 66.1556
+    },
+    "ma_band": {
+      "low": 60.29,
+      "high": 78.83
+    },
+    "52w_range": {
+      "low": 56.91,
+      "high": 87.43
+    }
+  },
+  "inputs_used": {
+    "eps": 5.7108,
+    "bvps": 49.897,
+    "fcf_per_share": -2.37,
+    "dividend_per_share": 2.07,
+    "revenue_growth_pct": -7.54,
+    "latest_growth_pct": 9.6,
+    "revenue_cagr_pct": -7.54,
+    "current_pe": 11.0,
+    "sector_median_pe": 15.4
+  }
+}

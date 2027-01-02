@@ -1,0 +1,54 @@
+{
+  "ticker": "WAY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 27.3,
+  "fair_value_range": {
+    "low": 26.56,
+    "high": 34.45
+  },
+  "midpoint": 30.51,
+  "upside_to_midpoint_pct": 11.74,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 29.87,
+      "high": 29.87
+    },
+    "pe_multiple": {
+      "low": 23.27,
+      "high": 37.59
+    },
+    "peg": {
+      "low": 27.13,
+      "high": 33.16
+    },
+    "dcf": {
+      "low": 31.04,
+      "high": 42.0
+    },
+    "bollinger": {
+      "low": 26.3914,
+      "high": 28.7731
+    },
+    "ma_band": {
+      "low": 25.63,
+      "high": 28.26
+    },
+    "52w_range": {
+      "low": 17.31,
+      "high": 34.5
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8882,
+    "bvps": 20.995,
+    "fcf_per_share": 1.82,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.97,
+    "latest_growth_pct": 21.2,
+    "revenue_cagr_pct": 15.97,
+    "current_pe": 14.5,
+    "sector_median_pe": 18.1
+  }
+}

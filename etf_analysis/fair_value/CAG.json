@@ -1,0 +1,54 @@
+{
+  "ticker": "CAG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 13.45,
+  "fair_value_range": {
+    "low": 12.85,
+    "high": 17.79
+  },
+  "midpoint": 15.32,
+  "upside_to_midpoint_pct": 13.91,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.13,
+      "high": 21.13
+    },
+    "pe_multiple": {
+      "low": 11.44,
+      "high": 25.05
+    },
+    "ddm": {
+      "low": 10.12,
+      "high": 12.36
+    },
+    "dcf": {
+      "low": 10.68,
+      "high": 14.44
+    },
+    "bollinger": {
+      "low": 12.4194,
+      "high": 14.7396
+    },
+    "ma_band": {
+      "low": 13.27,
+      "high": 15.48
+    },
+    "52w_range": {
+      "low": 12.3,
+      "high": 19.09
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4786,
+    "bvps": 13.416,
+    "fcf_per_share": 0.88,
+    "dividend_per_share": 0.71,
+    "revenue_growth_pct": -2.78,
+    "latest_growth_pct": -1.4,
+    "revenue_cagr_pct": -2.78,
+    "current_pe": 9.1,
+    "sector_median_pe": 15.4
+  }
+}

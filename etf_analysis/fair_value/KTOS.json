@@ -1,0 +1,50 @@
+{
+  "ticker": "KTOS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 31.8,
+  "fair_value_range": {
+    "low": 22.31,
+    "high": 41.09
+  },
+  "midpoint": 31.7,
+  "upside_to_midpoint_pct": -0.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.47,
+      "high": 21.47
+    },
+    "pe_multiple": {
+      "low": 17.62,
+      "high": 34.94
+    },
+    "peg": {
+      "low": 14.5,
+      "high": 17.72
+    },
+    "bollinger": {
+      "low": 29.9752,
+      "high": 35.0078
+    },
+    "ma_band": {
+      "low": 30.34,
+      "high": 52.75
+    },
+    "52w_range": {
+      "low": 26.89,
+      "high": 130.72
+    }
+  },
+  "inputs_used": {
+    "eps": 1.1146,
+    "bvps": 18.385,
+    "fcf_per_share": -0.59,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 14.45,
+    "latest_growth_pct": 35.7,
+    "revenue_cagr_pct": 14.45,
+    "current_pe": 28.5,
+    "sector_median_pe": 18.6
+  }
+}

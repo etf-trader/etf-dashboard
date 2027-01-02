@@ -1,0 +1,58 @@
+{
+  "ticker": "RBA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 89.68,
+  "fair_value_range": {
+    "low": 66.43,
+    "high": 81.61
+  },
+  "midpoint": 74.02,
+  "upside_to_midpoint_pct": -17.46,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 56.29,
+      "high": 56.29
+    },
+    "pe_multiple": {
+      "low": 76.19,
+      "high": 98.6
+    },
+    "peg": {
+      "low": 72.0,
+      "high": 88.0
+    },
+    "ddm": {
+      "low": 19.09,
+      "high": 23.33
+    },
+    "dcf": {
+      "low": 63.15,
+      "high": 85.43
+    },
+    "bollinger": {
+      "low": 88.1492,
+      "high": 96.0838
+    },
+    "ma_band": {
+      "low": 86.83,
+      "high": 99.35
+    },
+    "52w_range": {
+      "low": 79.54,
+      "high": 117.92
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8191,
+    "bvps": 29.225,
+    "fcf_per_share": 3.67,
+    "dividend_per_share": 1.35,
+    "revenue_growth_pct": 16.6,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": 38.34,
+    "current_pe": 18.6,
+    "sector_median_pe": 18.6
+  }
+}

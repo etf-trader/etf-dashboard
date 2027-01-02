@@ -1,0 +1,54 @@
+{
+  "ticker": "WMG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.68,
+  "fair_value_range": {
+    "low": 21.11,
+    "high": 28.31
+  },
+  "midpoint": 24.71,
+  "upside_to_midpoint_pct": -26.63,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.51,
+      "high": 8.51
+    },
+    "pe_multiple": {
+      "low": 21.46,
+      "high": 37.1
+    },
+    "ddm": {
+      "low": 11.47,
+      "high": 14.03
+    },
+    "dcf": {
+      "low": 24.82,
+      "high": 33.58
+    },
+    "bollinger": {
+      "low": 32.4112,
+      "high": 34.5043
+    },
+    "ma_band": {
+      "low": 28.32,
+      "high": 33.89
+    },
+    "52w_range": {
+      "low": 23.21,
+      "high": 34.46
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9721,
+    "bvps": 1.633,
+    "fcf_per_share": 1.7,
+    "dividend_per_share": 0.81,
+    "revenue_growth_pct": 7.1,
+    "latest_growth_pct": 7.1,
+    "revenue_cagr_pct": 7.2,
+    "current_pe": 17.1,
+    "sector_median_pe": 12.8
+  }
+}

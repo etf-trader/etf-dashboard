@@ -1,0 +1,54 @@
+{
+  "ticker": "RRC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 46.28,
+  "fair_value_range": {
+    "low": 41.97,
+    "high": 53.44
+  },
+  "midpoint": 47.71,
+  "upside_to_midpoint_pct": 3.08,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.98,
+      "high": 42.98
+    },
+    "pe_multiple": {
+      "low": 36.83,
+      "high": 51.12
+    },
+    "peg": {
+      "low": 69.83,
+      "high": 85.35
+    },
+    "dcf": {
+      "low": 31.85,
+      "high": 43.09
+    },
+    "bollinger": {
+      "low": 43.8411,
+      "high": 51.051
+    },
+    "ma_band": {
+      "low": 39.11,
+      "high": 51.29
+    },
+    "52w_range": {
+      "low": 33.12,
+      "high": 56.26
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9386,
+    "bvps": 20.849,
+    "fcf_per_share": 1.76,
+    "dividend_per_share": 0.37,
+    "revenue_growth_pct": 19.7,
+    "latest_growth_pct": 19.7,
+    "revenue_cagr_pct": null,
+    "current_pe": 11.8,
+    "sector_median_pe": 11.0
+  }
+}

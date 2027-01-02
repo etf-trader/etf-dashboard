@@ -1,0 +1,46 @@
+{
+  "ticker": "ARE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 37.94,
+  "fair_value_range": {
+    "low": 51.2,
+    "high": 66.68
+  },
+  "midpoint": 58.94,
+  "upside_to_midpoint_pct": 55.34,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 57.2 — 중립",
+  "methods": {
+    "ddm": {
+      "low": 40.92,
+      "high": 50.02
+    },
+    "dcf": {
+      "low": 78.23,
+      "high": 105.83
+    },
+    "bollinger": {
+      "low": 36.6313,
+      "high": 40.0071
+    },
+    "ma_band": {
+      "low": 38.34,
+      "high": 48.55
+    },
+    "52w_range": {
+      "low": 36.77,
+      "high": 56.11
+    }
+  },
+  "inputs_used": {
+    "eps": -1.09,
+    "bvps": 86.669,
+    "fcf_per_share": 7.4,
+    "dividend_per_share": 2.88,
+    "revenue_growth_pct": -10.8,
+    "latest_growth_pct": -10.8,
+    "revenue_cagr_pct": 5.34,
+    "current_pe": -34.8,
+    "sector_median_pe": 30.25
+  }
+}

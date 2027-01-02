@@ -1,0 +1,54 @@
+{
+  "ticker": "ETN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 324.49,
+  "fair_value_range": {
+    "low": 201.54,
+    "high": 260.23
+  },
+  "midpoint": 230.88,
+  "upside_to_midpoint_pct": -28.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 140.97,
+      "high": 140.97
+    },
+    "pe_multiple": {
+      "low": 258.63,
+      "high": 356.29
+    },
+    "ddm": {
+      "low": 59.87,
+      "high": 73.17
+    },
+    "dcf": {
+      "low": 119.37,
+      "high": 161.49
+    },
+    "bollinger": {
+      "low": 308.3633,
+      "high": 351.7807
+    },
+    "ma_band": {
+      "low": 314.21,
+      "high": 407.29
+    },
+    "52w_range": {
+      "low": 306.34,
+      "high": 458.55
+    }
+  },
+  "inputs_used": {
+    "eps": 16.3585,
+    "bvps": 53.992,
+    "fcf_per_share": 7.81,
+    "dividend_per_share": 4.22,
+    "revenue_growth_pct": 9.77,
+    "latest_growth_pct": 28.0,
+    "revenue_cagr_pct": 9.77,
+    "current_pe": 19.8,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "HXL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 80.8,
+  "fair_value_range": {
+    "low": 53.47,
+    "high": 72.38
+  },
+  "midpoint": 62.92,
+  "upside_to_midpoint_pct": -22.13,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.91,
+      "high": 34.91
+    },
+    "pe_multiple": {
+      "low": 48.95,
+      "high": 88.89
+    },
+    "dcf": {
+      "low": 38.7,
+      "high": 52.36
+    },
+    "bollinger": {
+      "low": 74.8587,
+      "high": 83.3313
+    },
+    "ma_band": {
+      "low": 76.26,
+      "high": 88.7
+    },
+    "52w_range": {
+      "low": 72.92,
+      "high": 109.83
+    }
+  },
+  "inputs_used": {
+    "eps": 3.0962,
+    "bvps": 17.495,
+    "fcf_per_share": 2.7,
+    "dividend_per_share": 0.73,
+    "revenue_growth_pct": 6.28,
+    "latest_growth_pct": 8.8,
+    "revenue_cagr_pct": 6.28,
+    "current_pe": 26.1,
+    "sector_median_pe": 18.6
+  }
+}

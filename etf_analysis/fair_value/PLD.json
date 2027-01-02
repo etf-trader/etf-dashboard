@@ -1,0 +1,58 @@
+{
+  "ticker": "PLD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 127.84,
+  "fair_value_range": {
+    "low": 86.51,
+    "high": 107.09
+  },
+  "midpoint": 96.8,
+  "upside_to_midpoint_pct": -24.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 68.99,
+      "high": 68.99
+    },
+    "pe_multiple": {
+      "low": 92.56,
+      "high": 140.58
+    },
+    "peg": {
+      "low": 33.05,
+      "high": 40.39
+    },
+    "ddm": {
+      "low": 58.06,
+      "high": 70.96
+    },
+    "dcf": {
+      "low": 92.03,
+      "high": 124.51
+    },
+    "bollinger": {
+      "low": 122.6702,
+      "high": 133.6291
+    },
+    "ma_band": {
+      "low": 125.82,
+      "high": 132.8
+    },
+    "52w_range": {
+      "low": 121.47,
+      "high": 147.63
+    }
+  },
+  "inputs_used": {
+    "eps": 3.6,
+    "bvps": 58.76,
+    "fcf_per_share": 5.98,
+    "dividend_per_share": 4.09,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 13.74,
+    "current_pe": 35.5,
+    "sector_median_pe": 30.25
+  }
+}

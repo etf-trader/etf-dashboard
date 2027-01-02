@@ -1,0 +1,50 @@
+{
+  "ticker": "IFF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 77.19,
+  "fair_value_range": {
+    "low": 56.67,
+    "high": 72.86
+  },
+  "midpoint": 64.76,
+  "upside_to_midpoint_pct": -16.1,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.79,
+      "high": 67.79
+    },
+    "pe_multiple": {
+      "low": 48.52,
+      "high": 84.86
+    },
+    "ddm": {
+      "low": 21.91,
+      "high": 26.77
+    },
+    "bollinger": {
+      "low": 75.4287,
+      "high": 85.0093
+    },
+    "ma_band": {
+      "low": 74.96,
+      "high": 86.86
+    },
+    "52w_range": {
+      "low": 65.57,
+      "high": 94.15
+    }
+  },
+  "inputs_used": {
+    "eps": 3.8572,
+    "bvps": 52.951,
+    "fcf_per_share": -8.8,
+    "dividend_per_share": 1.54,
+    "revenue_growth_pct": -4.34,
+    "latest_growth_pct": 3.9,
+    "revenue_cagr_pct": -4.34,
+    "current_pe": 20.0,
+    "sector_median_pe": 14.8
+  }
+}

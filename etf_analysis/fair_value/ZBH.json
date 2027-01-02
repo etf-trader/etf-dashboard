@@ -1,0 +1,50 @@
+{
+  "ticker": "ZBH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 103.13,
+  "fair_value_range": {
+    "low": 97.48,
+    "high": 134.49
+  },
+  "midpoint": 115.98,
+  "upside_to_midpoint_pct": 12.46,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 116.17,
+      "high": 116.17
+    },
+    "pe_multiple": {
+      "low": 87.66,
+      "high": 178.54
+    },
+    "dcf": {
+      "low": 103.27,
+      "high": 139.71
+    },
+    "bollinger": {
+      "low": 101.7896,
+      "high": 108.9167
+    },
+    "ma_band": {
+      "low": 91.04,
+      "high": 108.97
+    },
+    "52w_range": {
+      "low": 78.98,
+      "high": 110.18
+    }
+  },
+  "inputs_used": {
+    "eps": 8.9676,
+    "bvps": 66.889,
+    "fcf_per_share": 7.62,
+    "dividend_per_share": 0.93,
+    "revenue_growth_pct": 3.1,
+    "latest_growth_pct": 3.1,
+    "revenue_cagr_pct": 5.85,
+    "current_pe": 11.5,
+    "sector_median_pe": 18.1
+  }
+}

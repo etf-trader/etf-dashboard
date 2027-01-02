@@ -1,0 +1,50 @@
+{
+  "ticker": "MMED",
+  "generated": "2027-01-02 02:48",
+  "last_close": 19.64,
+  "fair_value_range": {
+    "low": 15.19,
+    "high": 19.2
+  },
+  "midpoint": 17.19,
+  "upside_to_midpoint_pct": -12.46,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 17.84,
+      "high": 17.84
+    },
+    "pe_multiple": {
+      "low": 16.72,
+      "high": 21.64
+    },
+    "dcf": {
+      "low": 10.55,
+      "high": 14.27
+    },
+    "bollinger": {
+      "low": 18.4526,
+      "high": 21.3094
+    },
+    "ma_band": {
+      "low": 17.1,
+      "high": 20.48
+    },
+    "52w_range": {
+      "low": 10.8,
+      "high": 23.84
+    }
+  },
+  "inputs_used": {
+    "eps": 1.087,
+    "bvps": 13.009,
+    "fcf_per_share": 0.7,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.3,
+    "latest_growth_pct": 9.3,
+    "revenue_cagr_pct": 11.38,
+    "current_pe": 18.1,
+    "sector_median_pe": 18.1
+  }
+}

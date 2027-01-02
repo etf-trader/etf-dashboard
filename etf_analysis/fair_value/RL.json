@@ -1,0 +1,50 @@
+{
+  "ticker": "RL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 368.18,
+  "fair_value_range": {
+    "low": 318.33,
+    "high": 408.58
+  },
+  "midpoint": 363.46,
+  "upside_to_midpoint_pct": -1.28,
+  "verdict": "fair",
+  "rsi_note": "RSI 43.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 148.44,
+      "high": 148.44
+    },
+    "pe_multiple": {
+      "low": 260.4,
+      "high": 405.79
+    },
+    "dcf": {
+      "low": 441.79,
+      "high": 597.71
+    },
+    "bollinger": {
+      "low": 365.5638,
+      "high": 400.9583
+    },
+    "ma_band": {
+      "low": 356.97,
+      "high": 393.35
+    },
+    "52w_range": {
+      "low": 318.15,
+      "high": 410.97
+    }
+  },
+  "inputs_used": {
+    "eps": 21.2012,
+    "bvps": 46.19,
+    "fcf_per_share": 29.84,
+    "dividend_per_share": 4.05,
+    "revenue_growth_pct": 7.99,
+    "latest_growth_pct": 9.1,
+    "revenue_cagr_pct": 7.99,
+    "current_pe": 17.4,
+    "sector_median_pe": 14.45
+  }
+}

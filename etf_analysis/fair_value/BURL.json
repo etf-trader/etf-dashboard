@@ -1,0 +1,50 @@
+{
+  "ticker": "BURL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 215.35,
+  "fair_value_range": {
+    "low": 136.09,
+    "high": 182.49
+  },
+  "midpoint": 159.29,
+  "upside_to_midpoint_pct": -26.03,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 51.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 98.21,
+      "high": 98.21
+    },
+    "pe_multiple": {
+      "low": 160.36,
+      "high": 236.96
+    },
+    "dcf": {
+      "low": 20.31,
+      "high": 27.47
+    },
+    "bollinger": {
+      "low": 212.8413,
+      "high": 229.3137
+    },
+    "ma_band": {
+      "low": 218.73,
+      "high": 289.97
+    },
+    "52w_range": {
+      "low": 213.71,
+      "high": 372.19
+    }
+  },
+  "inputs_used": {
+    "eps": 13.0558,
+    "bvps": 32.835,
+    "fcf_per_share": 1.36,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.4,
+    "latest_growth_pct": 8.4,
+    "revenue_cagr_pct": 9.95,
+    "current_pe": 16.5,
+    "sector_median_pe": 14.45
+  }
+}

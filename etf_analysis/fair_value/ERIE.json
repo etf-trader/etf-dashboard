@@ -1,0 +1,54 @@
+{
+  "ticker": "ERIE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 251.39,
+  "fair_value_range": {
+    "low": 154.1,
+    "high": 215.2
+  },
+  "midpoint": 184.65,
+  "upside_to_midpoint_pct": -26.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 29.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 121.0,
+      "high": 121.0
+    },
+    "pe_multiple": {
+      "low": 117.84,
+      "high": 277.13
+    },
+    "ddm": {
+      "low": 89.2,
+      "high": 109.02
+    },
+    "dcf": {
+      "low": 141.88,
+      "high": 191.96
+    },
+    "bollinger": {
+      "low": 239.8668,
+      "high": 281.3712
+    },
+    "ma_band": {
+      "low": 239.47,
+      "high": 276.0
+    },
+    "52w_range": {
+      "low": 204.7,
+      "high": 285.63
+    }
+  },
+  "inputs_used": {
+    "eps": 13.33,
+    "bvps": 48.818,
+    "fcf_per_share": 11.03,
+    "dividend_per_share": 6.28,
+    "revenue_growth_pct": 0.3,
+    "latest_growth_pct": 0.3,
+    "revenue_cagr_pct": 12.72,
+    "current_pe": 18.9,
+    "sector_median_pe": 10.4
+  }
+}

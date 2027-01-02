@@ -1,0 +1,50 @@
+{
+  "ticker": "EVR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 271.4,
+  "fair_value_range": {
+    "low": 216.41,
+    "high": 278.84
+  },
+  "midpoint": 247.63,
+  "upside_to_midpoint_pct": -8.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 156.27,
+      "high": 156.27
+    },
+    "pe_multiple": {
+      "low": 187.54,
+      "high": 298.7
+    },
+    "peg": {
+      "low": 224.73,
+      "high": 274.67
+    },
+    "bollinger": {
+      "low": 260.1743,
+      "high": 299.2167
+    },
+    "ma_band": {
+      "low": 265.53,
+      "high": 311.51
+    },
+    "52w_range": {
+      "low": 247.2,
+      "high": 378.83
+    }
+  },
+  "inputs_used": {
+    "eps": 21.2148,
+    "bvps": 51.161,
+    "fcf_per_share": null,
+    "dividend_per_share": 3.53,
+    "revenue_growth_pct": 11.77,
+    "latest_growth_pct": 12.4,
+    "revenue_cagr_pct": 11.77,
+    "current_pe": 12.8,
+    "sector_median_pe": 10.4
+  }
+}

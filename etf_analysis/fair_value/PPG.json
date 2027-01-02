@@ -1,0 +1,54 @@
+{
+  "ticker": "PPG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 113.74,
+  "fair_value_range": {
+    "low": 83.47,
+    "high": 105.03
+  },
+  "midpoint": 94.25,
+  "upside_to_midpoint_pct": -17.14,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 86.56,
+      "high": 86.56
+    },
+    "pe_multiple": {
+      "low": 96.53,
+      "high": 141.13
+    },
+    "ddm": {
+      "low": 41.97,
+      "high": 51.29
+    },
+    "dcf": {
+      "low": 64.23,
+      "high": 86.89
+    },
+    "bollinger": {
+      "low": 110.2269,
+      "high": 125.8041
+    },
+    "ma_band": {
+      "low": 106.41,
+      "high": 124.06
+    },
+    "52w_range": {
+      "low": 95.43,
+      "high": 128.39
+    }
+  },
+  "inputs_used": {
+    "eps": 8.669,
+    "bvps": 38.416,
+    "fcf_per_share": 4.97,
+    "dividend_per_share": 2.96,
+    "revenue_growth_pct": 0.55,
+    "latest_growth_pct": 6.6,
+    "revenue_cagr_pct": 0.55,
+    "current_pe": 13.1,
+    "sector_median_pe": 14.8
+  }
+}

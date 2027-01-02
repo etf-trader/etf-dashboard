@@ -1,0 +1,46 @@
+{
+  "ticker": "DBX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 35.57,
+  "fair_value_range": {
+    "low": 41.49,
+    "high": 61.69
+  },
+  "midpoint": 51.59,
+  "upside_to_midpoint_pct": 45.04,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 30.8 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 30.18,
+      "high": 63.98
+    },
+    "dcf": {
+      "low": 69.5,
+      "high": 94.04
+    },
+    "bollinger": {
+      "low": 34.2755,
+      "high": 38.5925
+    },
+    "ma_band": {
+      "low": 31.2,
+      "high": 37.14
+    },
+    "52w_range": {
+      "low": 22.06,
+      "high": 39.25
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3816,
+    "bvps": -10.089,
+    "fcf_per_share": 5.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.5,
+    "latest_growth_pct": 0.5,
+    "revenue_cagr_pct": 2.74,
+    "current_pe": 10.5,
+    "sector_median_pe": 17.2
+  }
+}

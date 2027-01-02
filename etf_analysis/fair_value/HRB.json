@@ -1,0 +1,46 @@
+{
+  "ticker": "HRB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 46.77,
+  "fair_value_range": {
+    "low": 48.81,
+    "high": 81.99
+  },
+  "midpoint": 65.4,
+  "upside_to_midpoint_pct": 39.83,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 39.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 40.23,
+      "high": 112.28
+    },
+    "dcf": {
+      "low": 71.04,
+      "high": 96.12
+    },
+    "bollinger": {
+      "low": 45.1432,
+      "high": 51.5358
+    },
+    "ma_band": {
+      "low": 41.73,
+      "high": 50.23
+    },
+    "52w_range": {
+      "low": 27.13,
+      "high": 54.9
+    }
+  },
+  "inputs_used": {
+    "eps": 7.064,
+    "bvps": -1.979,
+    "fcf_per_share": 5.12,
+    "dividend_per_share": 1.82,
+    "revenue_growth_pct": 4.35,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 4.35,
+    "current_pe": 6.7,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "TOST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 33.43,
+  "fair_value_range": {
+    "low": 24.2,
+    "high": 30.87
+  },
+  "midpoint": 27.54,
+  "upside_to_midpoint_pct": -17.63,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 12.49,
+      "high": 12.49
+    },
+    "pe_multiple": {
+      "low": 25.69,
+      "high": 36.73
+    },
+    "peg": {
+      "low": 33.69,
+      "high": 41.17
+    },
+    "dcf": {
+      "low": 17.3,
+      "high": 23.4
+    },
+    "bollinger": {
+      "low": 31.103,
+      "high": 36.018
+    },
+    "ma_band": {
+      "low": 30.66,
+      "high": 34.73
+    },
+    "52w_range": {
+      "low": 22.33,
+      "high": 36.97
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7573,
+    "bvps": 3.943,
+    "fcf_per_share": 0.93,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 21.3,
+    "latest_growth_pct": 21.3,
+    "revenue_cagr_pct": 31.1,
+    "current_pe": 19.0,
+    "sector_median_pe": 17.2
+  }
+}

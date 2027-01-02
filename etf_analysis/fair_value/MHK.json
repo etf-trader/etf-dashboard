@@ -1,0 +1,50 @@
+{
+  "ticker": "MHK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 131.48,
+  "fair_value_range": {
+    "low": 148.83,
+    "high": 191.44
+  },
+  "midpoint": 170.14,
+  "upside_to_midpoint_pct": 29.4,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 176.59,
+      "high": 176.59
+    },
+    "pe_multiple": {
+      "low": 112.06,
+      "high": 155.23
+    },
+    "dcf": {
+      "low": 218.42,
+      "high": 295.52
+    },
+    "bollinger": {
+      "low": 125.4383,
+      "high": 151.7617
+    },
+    "ma_band": {
+      "low": 115.48,
+      "high": 149.69
+    },
+    "52w_range": {
+      "low": 94.33,
+      "high": 156.6
+    }
+  },
+  "inputs_used": {
+    "eps": 9.7658,
+    "bvps": 141.92,
+    "fcf_per_share": 17.98,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.78,
+    "latest_growth_pct": 1.0,
+    "revenue_cagr_pct": -2.78,
+    "current_pe": 13.5,
+    "sector_median_pe": 14.45
+  }
+}

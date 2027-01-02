@@ -1,0 +1,54 @@
+{
+  "ticker": "MCHP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 65.04,
+  "fair_value_range": {
+    "low": 43.43,
+    "high": 60.09
+  },
+  "midpoint": 51.76,
+  "upside_to_midpoint_pct": -20.42,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 34.98,
+      "high": 34.98
+    },
+    "pe_multiple": {
+      "low": 55.32,
+      "high": 84.33
+    },
+    "ddm": {
+      "low": 25.85,
+      "high": 31.59
+    },
+    "dcf": {
+      "low": 29.87,
+      "high": 40.41
+    },
+    "bollinger": {
+      "low": 55.1134,
+      "high": 70.7376
+    },
+    "ma_band": {
+      "low": 57.98,
+      "high": 78.82
+    },
+    "52w_range": {
+      "low": 54.98,
+      "high": 101.26
+    }
+  },
+  "inputs_used": {
+    "eps": 4.4574,
+    "bvps": 12.202,
+    "fcf_per_share": 2.83,
+    "dividend_per_share": 1.82,
+    "revenue_growth_pct": -17.65,
+    "latest_growth_pct": 42.2,
+    "revenue_cagr_pct": -17.65,
+    "current_pe": 14.6,
+    "sector_median_pe": 17.2
+  }
+}

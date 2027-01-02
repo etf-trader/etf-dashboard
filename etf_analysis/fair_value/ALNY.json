@@ -1,0 +1,54 @@
+{
+  "ticker": "ALNY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 170.58,
+  "fair_value_range": {
+    "low": 119.34,
+    "high": 177.93
+  },
+  "midpoint": 148.64,
+  "upside_to_midpoint_pct": -12.86,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 79.92,
+      "high": 79.92
+    },
+    "pe_multiple": {
+      "low": 145.22,
+      "high": 209.97
+    },
+    "peg": {
+      "low": 158.51,
+      "high": 193.73
+    },
+    "dcf": {
+      "low": 42.11,
+      "high": 56.97
+    },
+    "bollinger": {
+      "low": 166.3168,
+      "high": 179.7552
+    },
+    "ma_band": {
+      "low": 151.49,
+      "high": 269.97
+    },
+    "52w_range": {
+      "low": 143.82,
+      "high": 422.5
+    }
+  },
+  "inputs_used": {
+    "eps": 10.5462,
+    "bvps": 26.92,
+    "fcf_per_share": 2.44,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.7,
+    "latest_growth_pct": 16.7,
+    "revenue_cagr_pct": 52.98,
+    "current_pe": 16.2,
+    "sector_median_pe": 18.1
+  }
+}

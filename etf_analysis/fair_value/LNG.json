@@ -1,0 +1,50 @@
+{
+  "ticker": "LNG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 311.78,
+  "fair_value_range": {
+    "low": 186.58,
+    "high": 249.18
+  },
+  "midpoint": 217.88,
+  "upside_to_midpoint_pct": -30.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 128.62,
+      "high": 128.62
+    },
+    "pe_multiple": {
+      "low": 215.1,
+      "high": 341.63
+    },
+    "dcf": {
+      "low": 93.0,
+      "high": 125.82
+    },
+    "bollinger": {
+      "low": 300.1523,
+      "high": 329.0547
+    },
+    "ma_band": {
+      "low": 260.09,
+      "high": 320.0
+    },
+    "52w_range": {
+      "low": 191.64,
+      "high": 329.58
+    }
+  },
+  "inputs_used": {
+    "eps": 23.0055,
+    "bvps": 31.96,
+    "fcf_per_share": 8.8,
+    "dividend_per_share": 2.49,
+    "revenue_growth_pct": -15.77,
+    "latest_growth_pct": 39.9,
+    "revenue_cagr_pct": -15.77,
+    "current_pe": 13.5,
+    "sector_median_pe": 11.0
+  }
+}

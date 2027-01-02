@@ -1,0 +1,46 @@
+{
+  "ticker": "BRK-B",
+  "generated": "2027-01-02 02:48",
+  "last_close": 587.01,
+  "fair_value_range": {
+    "low": 431.46,
+    "high": 649.91
+  },
+  "midpoint": 540.68,
+  "upside_to_midpoint_pct": -7.89,
+  "verdict": "fair",
+  "rsi_note": "RSI 72.5 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 201.7,
+      "high": 645.03
+    },
+    "dcf": {
+      "low": 545.07,
+      "high": 737.45
+    },
+    "bollinger": {
+      "low": 552.4423,
+      "high": 599.1597
+    },
+    "ma_band": {
+      "low": 504.02,
+      "high": 589.92
+    },
+    "52w_range": {
+      "low": 465.4,
+      "high": 592.94
+    }
+  },
+  "inputs_used": {
+    "eps": 22.8166,
+    "bvps": 536413.0,
+    "fcf_per_share": 37.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.14,
+    "latest_growth_pct": 11.2,
+    "revenue_cagr_pct": 7.14,
+    "current_pe": 25.7,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "CLF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 13.21,
+  "fair_value_range": {
+    "low": 10.92,
+    "high": 19.76
+  },
+  "midpoint": 15.34,
+  "upside_to_midpoint_pct": 16.11,
+  "verdict": "fair",
+  "rsi_note": "RSI 73.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 23.32,
+      "high": 23.32
+    },
+    "pe_multiple": {
+      "low": 11.13,
+      "high": 39.49
+    },
+    "dcf": {
+      "low": 4.34,
+      "high": 5.88
+    },
+    "bollinger": {
+      "low": 9.4115,
+      "high": 14.5495
+    },
+    "ma_band": {
+      "low": 10.68,
+      "high": 13.38
+    },
+    "52w_range": {
+      "low": 7.82,
+      "high": 15.09
+    }
+  },
+  "inputs_used": {
+    "eps": 2.4259,
+    "bvps": 9.967,
+    "fcf_per_share": 0.39,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -6.8,
+    "latest_growth_pct": 18.5,
+    "revenue_cagr_pct": -6.8,
+    "current_pe": 5.4,
+    "sector_median_pe": 14.8
+  }
+}

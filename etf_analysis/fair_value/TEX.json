@@ -1,0 +1,50 @@
+{
+  "ticker": "TEX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 57.91,
+  "fair_value_range": {
+    "low": 50.99,
+    "high": 74.96
+  },
+  "midpoint": 62.97,
+  "upside_to_midpoint_pct": 8.74,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.09,
+      "high": 76.09
+    },
+    "pe_multiple": {
+      "low": 49.09,
+      "high": 119.36
+    },
+    "dcf": {
+      "low": 32.85,
+      "high": 44.45
+    },
+    "bollinger": {
+      "low": 54.3815,
+      "high": 62.7245
+    },
+    "ma_band": {
+      "low": 54.3,
+      "high": 61.93
+    },
+    "52w_range": {
+      "low": 49.53,
+      "high": 74.16
+    }
+  },
+  "inputs_used": {
+    "eps": 5.8339,
+    "bvps": 44.11,
+    "fcf_per_share": 2.26,
+    "dividend_per_share": 0.69,
+    "revenue_growth_pct": 7.06,
+    "latest_growth_pct": 58.4,
+    "revenue_cagr_pct": 7.06,
+    "current_pe": 9.9,
+    "sector_median_pe": 18.6
+  }
+}

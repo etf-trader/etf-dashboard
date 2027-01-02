@@ -1,0 +1,50 @@
+{
+  "ticker": "DECK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 72.54,
+  "fair_value_range": {
+    "low": 70.18,
+    "high": 101.98
+  },
+  "midpoint": 86.08,
+  "upside_to_midpoint_pct": 18.66,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 56.5,
+      "high": 56.5
+    },
+    "pe_multiple": {
+      "low": 61.79,
+      "high": 129.83
+    },
+    "dcf": {
+      "low": 83.43,
+      "high": 112.87
+    },
+    "bollinger": {
+      "low": 71.2963,
+      "high": 79.9527
+    },
+    "ma_band": {
+      "low": 74.58,
+      "high": 95.3
+    },
+    "52w_range": {
+      "low": 72.54,
+      "high": 120.94
+    }
+  },
+  "inputs_used": {
+    "eps": 8.1681,
+    "bvps": 17.368,
+    "fcf_per_share": 6.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.5,
+    "latest_growth_pct": 3.5,
+    "revenue_cagr_pct": 14.69,
+    "current_pe": 8.9,
+    "sector_median_pe": 14.45
+  }
+}

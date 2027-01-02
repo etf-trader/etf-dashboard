@@ -1,0 +1,54 @@
+{
+  "ticker": "ROL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 38.3,
+  "fair_value_range": {
+    "low": 19.83,
+    "high": 31.01
+  },
+  "midpoint": 25.42,
+  "upside_to_midpoint_pct": -33.63,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.98,
+      "high": 8.98
+    },
+    "pe_multiple": {
+      "low": 15.13,
+      "high": 42.14
+    },
+    "ddm": {
+      "low": 11.41,
+      "high": 13.95
+    },
+    "dcf": {
+      "low": 16.65,
+      "high": 22.53
+    },
+    "bollinger": {
+      "low": 35.9208,
+      "high": 39.3232
+    },
+    "ma_band": {
+      "low": 34.83,
+      "high": 43.53
+    },
+    "52w_range": {
+      "low": 29.54,
+      "high": 64.53
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2317,
+    "bvps": 2.909,
+    "fcf_per_share": 1.16,
+    "dividend_per_share": 0.8,
+    "revenue_growth_pct": 6.2,
+    "latest_growth_pct": 6.2,
+    "revenue_cagr_pct": 11.74,
+    "current_pe": 31.1,
+    "sector_median_pe": 14.45
+  }
+}

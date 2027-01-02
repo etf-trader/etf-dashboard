@@ -1,0 +1,42 @@
+{
+  "ticker": "LINE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 29.29,
+  "fair_value_range": {
+    "low": 29.61,
+    "high": 38.74
+  },
+  "midpoint": 34.17,
+  "upside_to_midpoint_pct": 16.67,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "dcf": {
+      "low": 30.24,
+      "high": 40.92
+    },
+    "bollinger": {
+      "low": 28.5605,
+      "high": 31.8269
+    },
+    "ma_band": {
+      "low": 29.59,
+      "high": 38.09
+    },
+    "52w_range": {
+      "low": 29.21,
+      "high": 43.15
+    }
+  },
+  "inputs_used": {
+    "eps": -0.865,
+    "bvps": 33.644,
+    "fcf_per_share": 2.42,
+    "dividend_per_share": 2.05,
+    "revenue_growth_pct": -1.2,
+    "latest_growth_pct": -1.2,
+    "revenue_cagr_pct": 2.81,
+    "current_pe": -33.9,
+    "sector_median_pe": 30.25
+  }
+}

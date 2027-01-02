@@ -1,0 +1,46 @@
+{
+  "ticker": "BAC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 46.49,
+  "fair_value_range": {
+    "low": 48.06,
+    "high": 58.73
+  },
+  "midpoint": 53.4,
+  "upside_to_midpoint_pct": 14.86,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 59.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.45,
+      "high": 67.45
+    },
+    "pe_multiple": {
+      "low": 39.41,
+      "high": 58.93
+    },
+    "bollinger": {
+      "low": 44.3303,
+      "high": 48.2137
+    },
+    "ma_band": {
+      "low": 46.2,
+      "high": 54.42
+    },
+    "52w_range": {
+      "low": 44.21,
+      "high": 64.05
+    }
+  },
+  "inputs_used": {
+    "eps": 5.1512,
+    "bvps": 39.255,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.26,
+    "revenue_growth_pct": 3.4,
+    "latest_growth_pct": 3.4,
+    "revenue_cagr_pct": 6.0,
+    "current_pe": 9.0,
+    "sector_median_pe": 10.4
+  }
+}

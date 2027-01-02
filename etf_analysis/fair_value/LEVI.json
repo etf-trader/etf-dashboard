@@ -1,0 +1,50 @@
+{
+  "ticker": "LEVI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 21.48,
+  "fair_value_range": {
+    "low": 24.62,
+    "high": 32.02
+  },
+  "midpoint": 28.32,
+  "upside_to_midpoint_pct": 31.83,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 40.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 15.4,
+      "high": 15.4
+    },
+    "pe_multiple": {
+      "low": 18.35,
+      "high": 26.6
+    },
+    "dcf": {
+      "low": 44.29,
+      "high": 59.93
+    },
+    "bollinger": {
+      "low": 20.444,
+      "high": 23.852
+    },
+    "ma_band": {
+      "low": 20.18,
+      "high": 23.95
+    },
+    "52w_range": {
+      "low": 17.55,
+      "high": 25.33
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6733,
+    "bvps": 6.298,
+    "fcf_per_share": 3.42,
+    "dividend_per_share": 0.62,
+    "revenue_growth_pct": 0.61,
+    "latest_growth_pct": 4.3,
+    "revenue_cagr_pct": 0.61,
+    "current_pe": 12.9,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "BMY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 55.3,
+  "fair_value_range": {
+    "low": 45.16,
+    "high": 70.59
+  },
+  "midpoint": 57.87,
+  "upside_to_midpoint_pct": 4.65,
+  "verdict": "fair",
+  "rsi_note": "RSI 28.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 41.48,
+      "high": 41.48
+    },
+    "pe_multiple": {
+      "low": 47.11,
+      "high": 132.95
+    },
+    "ddm": {
+      "low": 36.1,
+      "high": 44.12
+    },
+    "dcf": {
+      "low": 40.94,
+      "high": 55.38
+    },
+    "bollinger": {
+      "low": 49.8269,
+      "high": 64.7127
+    },
+    "ma_band": {
+      "low": 55.2,
+      "high": 61.51
+    },
+    "52w_range": {
+      "low": 50.82,
+      "high": 66.63
+    }
+  },
+  "inputs_used": {
+    "eps": 6.6776,
+    "bvps": 11.45,
+    "fcf_per_share": 3.11,
+    "dividend_per_share": 2.54,
+    "revenue_growth_pct": 1.45,
+    "latest_growth_pct": 6.9,
+    "revenue_cagr_pct": 1.45,
+    "current_pe": 8.3,
+    "sector_median_pe": 18.1
+  }
+}

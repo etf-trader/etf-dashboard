@@ -1,0 +1,50 @@
+{
+  "ticker": "MGY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 22.58,
+  "fair_value_range": {
+    "low": 24.11,
+    "high": 32.62
+  },
+  "midpoint": 28.36,
+  "upside_to_midpoint_pct": 25.62,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 51.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 32.99,
+      "high": 32.99
+    },
+    "pe_multiple": {
+      "low": 19.36,
+      "high": 36.74
+    },
+    "dcf": {
+      "low": 27.41,
+      "high": 37.09
+    },
+    "bollinger": {
+      "low": 20.5661,
+      "high": 23.6759
+    },
+    "ma_band": {
+      "low": 21.64,
+      "high": 26.08
+    },
+    "52w_range": {
+      "low": 20.6,
+      "high": 31.69
+    }
+  },
+  "inputs_used": {
+    "eps": 3.0363,
+    "bvps": 15.934,
+    "fcf_per_share": 2.5,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": -8.18,
+    "latest_growth_pct": 58.2,
+    "revenue_cagr_pct": -8.18,
+    "current_pe": 7.5,
+    "sector_median_pe": 11.0
+  }
+}

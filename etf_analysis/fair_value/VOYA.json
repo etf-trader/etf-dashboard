@@ -1,0 +1,50 @@
+{
+  "ticker": "VOYA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 88.15,
+  "fair_value_range": {
+    "low": 105.83,
+    "high": 141.54
+  },
+  "midpoint": 123.69,
+  "upside_to_midpoint_pct": 40.32,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 104.09,
+      "high": 104.09
+    },
+    "pe_multiple": {
+      "low": 75.15,
+      "high": 129.68
+    },
+    "dcf": {
+      "low": 176.66,
+      "high": 239.0
+    },
+    "bollinger": {
+      "low": 81.1486,
+      "high": 99.2504
+    },
+    "ma_band": {
+      "low": 85.32,
+      "high": 98.86
+    },
+    "52w_range": {
+      "low": 64.46,
+      "high": 104.26
+    }
+  },
+  "inputs_used": {
+    "eps": 11.3353,
+    "bvps": 42.482,
+    "fcf_per_share": 15.11,
+    "dividend_per_share": 2.2,
+    "revenue_growth_pct": -4.8,
+    "latest_growth_pct": -4.8,
+    "revenue_cagr_pct": 11.36,
+    "current_pe": 7.8,
+    "sector_median_pe": 10.4
+  }
+}

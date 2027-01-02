@@ -1,0 +1,50 @@
+{
+  "ticker": "NTAP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 202.35,
+  "fair_value_range": {
+    "low": 120.14,
+    "high": 172.91
+  },
+  "midpoint": 146.53,
+  "upside_to_midpoint_pct": -27.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 72.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 48.96,
+      "high": 48.96
+    },
+    "pe_multiple": {
+      "low": 171.67,
+      "high": 238.82
+    },
+    "dcf": {
+      "low": 89.84,
+      "high": 121.54
+    },
+    "bollinger": {
+      "low": 156.3245,
+      "high": 217.0265
+    },
+    "ma_band": {
+      "low": 147.63,
+      "high": 211.06
+    },
+    "52w_range": {
+      "low": 93.14,
+      "high": 239.18
+    }
+  },
+  "inputs_used": {
+    "eps": 12.6228,
+    "bvps": 8.439,
+    "fcf_per_share": 6.66,
+    "dividend_per_share": 2.02,
+    "revenue_growth_pct": 2.87,
+    "latest_growth_pct": 34.9,
+    "revenue_cagr_pct": 2.87,
+    "current_pe": 16.0,
+    "sector_median_pe": 17.2
+  }
+}

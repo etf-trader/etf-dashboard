@@ -1,0 +1,50 @@
+{
+  "ticker": "TPR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 132.15,
+  "fair_value_range": {
+    "low": 95.33,
+    "high": 121.51
+  },
+  "midpoint": 108.42,
+  "upside_to_midpoint_pct": -17.96,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 19.03,
+      "high": 19.03
+    },
+    "pe_multiple": {
+      "low": 112.5,
+      "high": 147.11
+    },
+    "dcf": {
+      "low": 100.03,
+      "high": 135.33
+    },
+    "bollinger": {
+      "low": 114.6155,
+      "high": 135.4392
+    },
+    "ma_band": {
+      "low": 118.03,
+      "high": 134.07
+    },
+    "52w_range": {
+      "low": 109.98,
+      "high": 163.58
+    }
+  },
+  "inputs_used": {
+    "eps": 9.2553,
+    "bvps": 1.739,
+    "fcf_per_share": 6.96,
+    "dividend_per_share": 1.85,
+    "revenue_growth_pct": 6.32,
+    "latest_growth_pct": 11.1,
+    "revenue_cagr_pct": 6.32,
+    "current_pe": 14.3,
+    "sector_median_pe": 14.45
+  }
+}

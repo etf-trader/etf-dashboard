@@ -1,0 +1,58 @@
+{
+  "ticker": "AJG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 282.79,
+  "fair_value_range": {
+    "low": 177.39,
+    "high": 244.79
+  },
+  "midpoint": 211.09,
+  "upside_to_midpoint_pct": -25.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 176.35,
+      "high": 176.35
+    },
+    "pe_multiple": {
+      "low": 130.32,
+      "high": 311.36
+    },
+    "peg": {
+      "low": 234.85,
+      "high": 287.03
+    },
+    "ddm": {
+      "low": 40.13,
+      "high": 49.05
+    },
+    "dcf": {
+      "low": 188.79,
+      "high": 255.43
+    },
+    "bollinger": {
+      "low": 271.2825,
+      "high": 293.7062
+    },
+    "ma_band": {
+      "low": 239.54,
+      "high": 293.16
+    },
+    "52w_range": {
+      "low": 190.39,
+      "high": 291.8
+    }
+  },
+  "inputs_used": {
+    "eps": 14.7426,
+    "bvps": 93.752,
+    "fcf_per_share": 10.77,
+    "dividend_per_share": 2.83,
+    "revenue_growth_pct": 17.7,
+    "latest_growth_pct": 20.9,
+    "revenue_cagr_pct": 17.7,
+    "current_pe": 19.2,
+    "sector_median_pe": 10.4
+  }
+}

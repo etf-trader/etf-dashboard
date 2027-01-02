@@ -1,0 +1,50 @@
+{
+  "ticker": "LH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 381.2,
+  "fair_value_range": {
+    "low": 263.06,
+    "high": 335.33
+  },
+  "midpoint": 299.19,
+  "upside_to_midpoint_pct": -21.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 219.2,
+      "high": 219.2
+    },
+    "pe_multiple": {
+      "low": 301.52,
+      "high": 420.39
+    },
+    "dcf": {
+      "low": 184.48,
+      "high": 249.6
+    },
+    "bollinger": {
+      "low": 374.2869,
+      "high": 386.7571
+    },
+    "ma_band": {
+      "low": 296.73,
+      "high": 390.92
+    },
+    "52w_range": {
+      "low": 248.07,
+      "high": 386.38
+    }
+  },
+  "inputs_used": {
+    "eps": 19.5986,
+    "bvps": 108.963,
+    "fcf_per_share": 13.02,
+    "dividend_per_share": 3.05,
+    "revenue_growth_pct": 5.55,
+    "latest_growth_pct": 6.9,
+    "revenue_cagr_pct": 5.55,
+    "current_pe": 19.5,
+    "sector_median_pe": 18.1
+  }
+}

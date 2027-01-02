@@ -1,0 +1,54 @@
+{
+  "ticker": "PANW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 514.17,
+  "fair_value_range": {
+    "low": 144.47,
+    "high": 323.29
+  },
+  "midpoint": 233.88,
+  "upside_to_midpoint_pct": -54.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 82.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 62.3,
+      "high": 62.3
+    },
+    "pe_multiple": {
+      "low": 72.05,
+      "high": 565.41
+    },
+    "peg": {
+      "low": 82.23,
+      "high": 100.51
+    },
+    "dcf": {
+      "low": 97.04,
+      "high": 131.28
+    },
+    "bollinger": {
+      "low": 419.0988,
+      "high": 530.5672
+    },
+    "ma_band": {
+      "low": 277.82,
+      "high": 487.02
+    },
+    "52w_range": {
+      "low": 141.67,
+      "high": 522.92
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9282,
+    "bvps": 35.0,
+    "fcf_per_share": 5.46,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.54,
+    "latest_growth_pct": 39.2,
+    "revenue_cagr_pct": 18.54,
+    "current_pe": 104.3,
+    "sector_median_pe": 17.2
+  }
+}

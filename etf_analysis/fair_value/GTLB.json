@@ -1,0 +1,54 @@
+{
+  "ticker": "GTLB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 54.38,
+  "fair_value_range": {
+    "low": 25.85,
+    "high": 44.24
+  },
+  "midpoint": 35.04,
+  "upside_to_midpoint_pct": -35.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.65,
+      "high": 10.65
+    },
+    "pe_multiple": {
+      "low": 14.46,
+      "high": 59.83
+    },
+    "peg": {
+      "low": 17.98,
+      "high": 21.98
+    },
+    "dcf": {
+      "low": 35.73,
+      "high": 48.35
+    },
+    "bollinger": {
+      "low": 47.0885,
+      "high": 57.3805
+    },
+    "ma_band": {
+      "low": 39.51,
+      "high": 54.48
+    },
+    "52w_range": {
+      "low": 19.42,
+      "high": 57.97
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9889,
+    "bvps": 5.1,
+    "fcf_per_share": 1.95,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.2,
+    "latest_growth_pct": 20.2,
+    "revenue_cagr_pct": 31.06,
+    "current_pe": 55.0,
+    "sector_median_pe": 17.2
+  }
+}

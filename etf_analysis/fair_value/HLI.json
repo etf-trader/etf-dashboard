@@ -1,0 +1,50 @@
+{
+  "ticker": "HLI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 124.19,
+  "fair_value_range": {
+    "low": 88.78,
+    "high": 117.93
+  },
+  "midpoint": 103.36,
+  "upside_to_midpoint_pct": -16.78,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 80.73,
+      "high": 80.73
+    },
+    "pe_multiple": {
+      "low": 77.02,
+      "high": 137.05
+    },
+    "ddm": {
+      "low": 38.77,
+      "high": 47.39
+    },
+    "bollinger": {
+      "low": 120.9792,
+      "high": 139.5018
+    },
+    "ma_band": {
+      "low": 125.26,
+      "high": 146.66
+    },
+    "52w_range": {
+      "low": 122.11,
+      "high": 188.44
+    }
+  },
+  "inputs_used": {
+    "eps": 8.7129,
+    "bvps": 33.242,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.73,
+    "revenue_growth_pct": 4.8,
+    "latest_growth_pct": 4.8,
+    "revenue_cagr_pct": 13.1,
+    "current_pe": 14.3,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "FIVE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 165.07,
+  "fair_value_range": {
+    "low": 144.46,
+    "high": 187.74
+  },
+  "midpoint": 166.1,
+  "upside_to_midpoint_pct": 0.62,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.0 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 102.38,
+      "high": 102.38
+    },
+    "pe_multiple": {
+      "low": 140.63,
+      "high": 182.62
+    },
+    "peg": {
+      "low": 162.34,
+      "high": 198.42
+    },
+    "dcf": {
+      "low": 128.48,
+      "high": 173.82
+    },
+    "bollinger": {
+      "low": 157.1389,
+      "high": 214.9801
+    },
+    "ma_band": {
+      "low": 179.18,
+      "high": 234.42
+    },
+    "52w_range": {
+      "low": 165.07,
+      "high": 262.72
+    }
+  },
+  "inputs_used": {
+    "eps": 11.489,
+    "bvps": 40.545,
+    "fcf_per_share": 7.58,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.7,
+    "latest_growth_pct": 25.4,
+    "revenue_cagr_pct": 15.7,
+    "current_pe": 14.4,
+    "sector_median_pe": 14.45
+  }
+}

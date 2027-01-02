@@ -1,0 +1,54 @@
+{
+  "ticker": "MTZ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 185.94,
+  "fair_value_range": {
+    "low": 125.94,
+    "high": 187.72
+  },
+  "midpoint": 156.83,
+  "upside_to_midpoint_pct": -15.66,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 120.23,
+      "high": 120.23
+    },
+    "pe_multiple": {
+      "low": 158.48,
+      "high": 252.63
+    },
+    "peg": {
+      "low": 150.14,
+      "high": 183.5
+    },
+    "dcf": {
+      "low": 28.53,
+      "high": 38.61
+    },
+    "bollinger": {
+      "low": 160.9787,
+      "high": 200.2623
+    },
+    "ma_band": {
+      "low": 170.82,
+      "high": 252.08
+    },
+    "52w_range": {
+      "low": 144.71,
+      "high": 437.51
+    }
+  },
+  "inputs_used": {
+    "eps": 12.3477,
+    "bvps": 52.032,
+    "fcf_per_share": 1.75,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.51,
+    "latest_growth_pct": 29.9,
+    "revenue_cagr_pct": 13.51,
+    "current_pe": 15.1,
+    "sector_median_pe": 18.6
+  }
+}

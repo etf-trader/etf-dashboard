@@ -1,0 +1,50 @@
+{
+  "ticker": "CBRS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 111.16,
+  "fair_value_range": {
+    "low": 57.22,
+    "high": 129.99
+  },
+  "midpoint": 93.6,
+  "upside_to_midpoint_pct": -15.79,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.92,
+      "high": 39.92
+    },
+    "pe_multiple": {
+      "low": 27.41,
+      "high": 122.27
+    },
+    "peg": {
+      "low": 42.17,
+      "high": 51.55
+    },
+    "bollinger": {
+      "low": 87.7134,
+      "high": 148.5106
+    },
+    "ma_band": {
+      "low": 100.72,
+      "high": 206.55
+    },
+    "52w_range": {
+      "low": 81.71,
+      "high": 311.07
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8745,
+    "bvps": 37.784,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 55.3,
+    "latest_growth_pct": 55.3,
+    "revenue_cagr_pct": 174.64,
+    "current_pe": 59.3,
+    "sector_median_pe": 17.2
+  }
+}

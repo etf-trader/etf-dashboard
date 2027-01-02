@@ -1,0 +1,50 @@
+{
+  "ticker": "CPAY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 461.87,
+  "fair_value_range": {
+    "low": 372.54,
+    "high": 501.26
+  },
+  "midpoint": 436.9,
+  "upside_to_midpoint_pct": -5.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 191.48,
+      "high": 191.48
+    },
+    "pe_multiple": {
+      "low": 392.4,
+      "high": 602.37
+    },
+    "dcf": {
+      "low": 476.23,
+      "high": 644.31
+    },
+    "bollinger": {
+      "low": 434.6915,
+      "high": 483.1295
+    },
+    "ma_band": {
+      "low": 368.84,
+      "high": 472.39
+    },
+    "52w_range": {
+      "low": 284.38,
+      "high": 471.49
+    }
+  },
+  "inputs_used": {
+    "eps": 31.8378,
+    "bvps": 51.183,
+    "fcf_per_share": 31.19,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.73,
+    "latest_growth_pct": 17.9,
+    "revenue_cagr_pct": 9.73,
+    "current_pe": 14.5,
+    "sector_median_pe": 17.2
+  }
+}

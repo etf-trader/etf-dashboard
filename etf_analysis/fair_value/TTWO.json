@@ -1,0 +1,50 @@
+{
+  "ticker": "TTWO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 204.85,
+  "fair_value_range": {
+    "low": 118.74,
+    "high": 165.77
+  },
+  "midpoint": 142.26,
+  "upside_to_midpoint_pct": -30.56,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 67.79,
+      "high": 67.79
+    },
+    "pe_multiple": {
+      "low": 113.24,
+      "high": 225.54
+    },
+    "dcf": {
+      "low": 44.44,
+      "high": 60.12
+    },
+    "bollinger": {
+      "low": 191.9882,
+      "high": 241.8508
+    },
+    "ma_band": {
+      "low": 202.62,
+      "high": 233.02
+    },
+    "52w_range": {
+      "low": 189.69,
+      "high": 258.41
+    }
+  },
+  "inputs_used": {
+    "eps": 10.408,
+    "bvps": 19.624,
+    "fcf_per_share": 4.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -15.6,
+    "latest_growth_pct": -15.6,
+    "revenue_cagr_pct": 7.56,
+    "current_pe": 19.7,
+    "sector_median_pe": 12.8
+  }
+}

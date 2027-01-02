@@ -1,0 +1,50 @@
+{
+  "ticker": "RLI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 62.19,
+  "fair_value_range": {
+    "low": 39.15,
+    "high": 57.76
+  },
+  "midpoint": 48.46,
+  "upside_to_midpoint_pct": -22.08,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 33.92,
+      "high": 33.92
+    },
+    "pe_multiple": {
+      "low": 24.45,
+      "high": 68.46
+    },
+    "dcf": {
+      "low": 36.04,
+      "high": 48.76
+    },
+    "bollinger": {
+      "low": 58.7016,
+      "high": 67.3174
+    },
+    "ma_band": {
+      "low": 55.17,
+      "high": 67.05
+    },
+    "52w_range": {
+      "low": 43.59,
+      "high": 68.43
+    }
+  },
+  "inputs_used": {
+    "eps": 2.7662,
+    "bvps": 18.491,
+    "fcf_per_share": 3.17,
+    "dividend_per_share": 0.75,
+    "revenue_growth_pct": -6.3,
+    "latest_growth_pct": -6.3,
+    "revenue_cagr_pct": 3.5,
+    "current_pe": 22.5,
+    "sector_median_pe": 10.4
+  }
+}

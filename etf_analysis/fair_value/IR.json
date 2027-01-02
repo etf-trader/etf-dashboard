@@ -1,0 +1,50 @@
+{
+  "ticker": "IR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 82.15,
+  "fair_value_range": {
+    "low": 59.2,
+    "high": 74.15
+  },
+  "midpoint": 66.67,
+  "upside_to_midpoint_pct": -18.84,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 49.27,
+      "high": 49.27
+    },
+    "pe_multiple": {
+      "low": 62.37,
+      "high": 90.26
+    },
+    "dcf": {
+      "low": 37.59,
+      "high": 50.85
+    },
+    "bollinger": {
+      "low": 80.315,
+      "high": 89.338
+    },
+    "ma_band": {
+      "low": 77.33,
+      "high": 86.93
+    },
+    "52w_range": {
+      "low": 68.51,
+      "high": 98.66
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9451,
+    "bvps": 27.35,
+    "fcf_per_share": 2.65,
+    "dividend_per_share": 0.08,
+    "revenue_growth_pct": 5.6,
+    "latest_growth_pct": 5.6,
+    "revenue_cagr_pct": 8.95,
+    "current_pe": 20.8,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "THG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 227.04,
+  "fair_value_range": {
+    "low": 250.94,
+    "high": 320.51
+  },
+  "midpoint": 285.73,
+  "upside_to_midpoint_pct": 25.85,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 212.48,
+      "high": 212.48
+    },
+    "pe_multiple": {
+      "low": 177.82,
+      "high": 250.03
+    },
+    "dcf": {
+      "low": 424.95,
+      "high": 574.93
+    },
+    "bollinger": {
+      "low": 215.9458,
+      "high": 243.2341
+    },
+    "ma_band": {
+      "low": 205.86,
+      "high": 242.02
+    },
+    "52w_range": {
+      "low": 164.38,
+      "high": 249.88
+    }
+  },
+  "inputs_used": {
+    "eps": 20.115,
+    "bvps": 99.754,
+    "fcf_per_share": 30.73,
+    "dividend_per_share": 4.09,
+    "revenue_growth_pct": 4.2,
+    "latest_growth_pct": 4.2,
+    "revenue_cagr_pct": 6.44,
+    "current_pe": 11.3,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MSI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 565.59,
+  "fair_value_range": {
+    "low": 286.43,
+    "high": 425.58
+  },
+  "midpoint": 356.01,
+  "upside_to_midpoint_pct": -37.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 90.31,
+      "high": 90.31
+    },
+    "pe_multiple": {
+      "low": 285.81,
+      "high": 621.47
+    },
+    "dcf": {
+      "low": 172.63,
+      "high": 233.56
+    },
+    "bollinger": {
+      "low": 537.7223,
+      "high": 578.982
+    },
+    "ma_band": {
+      "low": 434.77,
+      "high": 573.6
+    },
+    "52w_range": {
+      "low": 373.5,
+      "high": 573.73
+    }
+  },
+  "inputs_used": {
+    "eps": 19.5491,
+    "bvps": 18.544,
+    "fcf_per_share": 11.53,
+    "dividend_per_share": 5.09,
+    "revenue_growth_pct": 8.63,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 8.63,
+    "current_pe": 28.9,
+    "sector_median_pe": 17.2
+  }
+}

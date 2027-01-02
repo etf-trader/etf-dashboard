@@ -1,0 +1,42 @@
+{
+  "ticker": "LLYVK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 110.59,
+  "fair_value_range": {
+    "low": 65.24,
+    "high": 79.33
+  },
+  "midpoint": 72.29,
+  "upside_to_midpoint_pct": -34.64,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.1 — 중립",
+  "methods": {
+    "dcf": {
+      "low": 18.71,
+      "high": 25.31
+    },
+    "bollinger": {
+      "low": 111.0008,
+      "high": 116.6042
+    },
+    "ma_band": {
+      "low": 95.78,
+      "high": 115.62
+    },
+    "52w_range": {
+      "low": 79.68,
+      "high": 116.64
+    }
+  },
+  "inputs_used": {
+    "eps": -3.46,
+    "bvps": -3.2,
+    "fcf_per_share": 0.94,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 71.6,
+    "latest_growth_pct": 71.6,
+    "revenue_cagr_pct": null,
+    "current_pe": -32.0,
+    "sector_median_pe": 12.8
+  }
+}

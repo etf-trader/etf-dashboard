@@ -1,0 +1,54 @@
+{
+  "ticker": "BTSG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 66.95,
+  "fair_value_range": {
+    "low": 54.19,
+    "high": 75.27
+  },
+  "midpoint": 64.73,
+  "upside_to_midpoint_pct": -3.32,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.97,
+      "high": 23.97
+    },
+    "pe_multiple": {
+      "low": 37.37,
+      "high": 73.49
+    },
+    "peg": {
+      "low": 40.86,
+      "high": 49.94
+    },
+    "dcf": {
+      "low": 99.32,
+      "high": 134.38
+    },
+    "bollinger": {
+      "low": 65.9626,
+      "high": 70.6664
+    },
+    "ma_band": {
+      "low": 55.52,
+      "high": 70.28
+    },
+    "52w_range": {
+      "low": 37.28,
+      "high": 72.91
+    }
+  },
+  "inputs_used": {
+    "eps": 2.4293,
+    "bvps": 10.514,
+    "fcf_per_share": 5.57,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.69,
+    "latest_growth_pct": 26.4,
+    "revenue_cagr_pct": 18.69,
+    "current_pe": 27.5,
+    "sector_median_pe": 18.1
+  }
+}

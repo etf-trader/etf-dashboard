@@ -1,0 +1,50 @@
+{
+  "ticker": "PH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 930.84,
+  "fair_value_range": {
+    "low": 603.19,
+    "high": 756.08
+  },
+  "midpoint": 679.64,
+  "upside_to_midpoint_pct": -26.99,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 343.24,
+      "high": 343.24
+    },
+    "pe_multiple": {
+      "low": 653.73,
+      "high": 1023.4
+    },
+    "dcf": {
+      "low": 309.75,
+      "high": 419.07
+    },
+    "bollinger": {
+      "low": 911.4461,
+      "high": 973.8789
+    },
+    "ma_band": {
+      "low": 903.37,
+      "high": 964.33
+    },
+    "52w_range": {
+      "low": 819.93,
+      "high": 1069.47
+    }
+  },
+  "inputs_used": {
+    "eps": 41.3494,
+    "bvps": 126.633,
+    "fcf_per_share": 22.45,
+    "dividend_per_share": 8.38,
+    "revenue_growth_pct": 4.09,
+    "latest_growth_pct": 17.9,
+    "revenue_cagr_pct": 4.09,
+    "current_pe": 22.5,
+    "sector_median_pe": 18.6
+  }
+}

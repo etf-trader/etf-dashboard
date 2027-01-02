@@ -1,0 +1,46 @@
+{
+  "ticker": "COKE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 231.91,
+  "fair_value_range": {
+    "low": 160.51,
+    "high": 323.58
+  },
+  "midpoint": 242.04,
+  "upside_to_midpoint_pct": 4.37,
+  "verdict": "fair",
+  "rsi_note": "RSI 78.1 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 198.59,
+      "high": 659.64
+    },
+    "dcf": {
+      "low": 91.83,
+      "high": 124.23
+    },
+    "bollinger": {
+      "low": 203.464,
+      "high": 237.412
+    },
+    "ma_band": {
+      "low": 184.21,
+      "high": 224.19
+    },
+    "52w_range": {
+      "low": 144.78,
+      "high": 232.82
+    }
+  },
+  "inputs_used": {
+    "eps": 38.94,
+    "bvps": -5.104,
+    "fcf_per_share": 6.52,
+    "dividend_per_share": 2.09,
+    "revenue_growth_pct": 5.24,
+    "latest_growth_pct": 5.4,
+    "revenue_cagr_pct": 5.24,
+    "current_pe": 6.0,
+    "sector_median_pe": 15.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "COR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 363.84,
+  "fair_value_range": {
+    "low": 229.31,
+    "high": 288.97
+  },
+  "midpoint": 259.14,
+  "upside_to_midpoint_pct": -28.78,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 94.44,
+      "high": 94.44
+    },
+    "pe_multiple": {
+      "low": 309.76,
+      "high": 431.88
+    },
+    "dcf": {
+      "low": 119.98,
+      "high": 162.32
+    },
+    "bollinger": {
+      "low": 347.1312,
+      "high": 369.8018
+    },
+    "ma_band": {
+      "low": 314.07,
+      "high": 361.83
+    },
+    "52w_range": {
+      "low": 251.2,
+      "high": 370.37
+    }
+  },
+  "inputs_used": {
+    "eps": 21.6918,
+    "bvps": 18.273,
+    "fcf_per_share": 8.47,
+    "dividend_per_share": 2.55,
+    "revenue_growth_pct": 5.5,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 8.77,
+    "current_pe": 16.8,
+    "sector_median_pe": 18.1
+  }
+}

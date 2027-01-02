@@ -1,0 +1,50 @@
+{
+  "ticker": "LPLA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 245.11,
+  "fair_value_range": {
+    "low": 266.8,
+    "high": 352.35
+  },
+  "midpoint": 309.57,
+  "upside_to_midpoint_pct": 26.3,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 220.01,
+      "high": 220.01
+    },
+    "pe_multiple": {
+      "low": 206.95,
+      "high": 331.58
+    },
+    "peg": {
+      "low": 464.33,
+      "high": 567.51
+    },
+    "bollinger": {
+      "low": 231.9788,
+      "high": 275.1892
+    },
+    "ma_band": {
+      "low": 245.75,
+      "high": 334.99
+    },
+    "52w_range": {
+      "low": 235.73,
+      "high": 391.75
+    }
+  },
+  "inputs_used": {
+    "eps": 28.9845,
+    "bvps": 74.223,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.23,
+    "revenue_growth_pct": 17.8,
+    "latest_growth_pct": 17.8,
+    "revenue_cagr_pct": 25.47,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.4
+  }
+}

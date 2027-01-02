@@ -1,0 +1,50 @@
+{
+  "ticker": "GXO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 57.36,
+  "fair_value_range": {
+    "low": 47.11,
+    "high": 61.28
+  },
+  "midpoint": 54.2,
+  "upside_to_midpoint_pct": -5.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.46,
+      "high": 46.46
+    },
+    "pe_multiple": {
+      "low": 48.65,
+      "high": 74.12
+    },
+    "dcf": {
+      "low": 43.37,
+      "high": 58.67
+    },
+    "bollinger": {
+      "low": 53.832,
+      "high": 60.594
+    },
+    "ma_band": {
+      "low": 47.84,
+      "high": 59.11
+    },
+    "52w_range": {
+      "low": 44.17,
+      "high": 65.59
+    }
+  },
+  "inputs_used": {
+    "eps": 3.6225,
+    "bvps": 26.481,
+    "fcf_per_share": 3.05,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.7,
+    "latest_growth_pct": 5.7,
+    "revenue_cagr_pct": 13.58,
+    "current_pe": 15.8,
+    "sector_median_pe": 18.6
+  }
+}

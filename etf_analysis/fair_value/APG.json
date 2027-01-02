@@ -1,0 +1,50 @@
+{
+  "ticker": "APG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 45.42,
+  "fair_value_range": {
+    "low": 30.14,
+    "high": 39.0
+  },
+  "midpoint": 34.57,
+  "upside_to_midpoint_pct": -23.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 67.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.41,
+      "high": 19.41
+    },
+    "pe_multiple": {
+      "low": 32.44,
+      "high": 49.89
+    },
+    "dcf": {
+      "low": 20.82,
+      "high": 28.17
+    },
+    "bollinger": {
+      "low": 42.7392,
+      "high": 48.3218
+    },
+    "ma_band": {
+      "low": 39.29,
+      "high": 46.78
+    },
+    "52w_range": {
+      "low": 36.76,
+      "high": 49.4
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0521,
+    "bvps": 8.161,
+    "fcf_per_share": 1.45,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 6.45,
+    "latest_growth_pct": 22.5,
+    "revenue_cagr_pct": 6.45,
+    "current_pe": 22.1,
+    "sector_median_pe": 18.6
+  }
+}

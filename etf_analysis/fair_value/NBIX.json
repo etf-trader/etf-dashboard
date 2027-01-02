@@ -1,0 +1,54 @@
+{
+  "ticker": "NBIX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 160.65,
+  "fair_value_range": {
+    "low": 164.83,
+    "high": 220.17
+  },
+  "midpoint": 192.5,
+  "upside_to_midpoint_pct": 19.83,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 40.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 102.94,
+      "high": 102.94
+    },
+    "pe_multiple": {
+      "low": 136.95,
+      "high": 244.87
+    },
+    "peg": {
+      "low": 269.2,
+      "high": 329.02
+    },
+    "dcf": {
+      "low": 197.0,
+      "high": 266.52
+    },
+    "bollinger": {
+      "low": 157.0082,
+      "high": 172.6058
+    },
+    "ma_band": {
+      "low": 142.27,
+      "high": 172.64
+    },
+    "52w_range": {
+      "low": 123.1,
+      "high": 185.5
+    }
+  },
+  "inputs_used": {
+    "eps": 12.299,
+    "bvps": 38.289,
+    "fcf_per_share": 10.06,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 24.32,
+    "latest_growth_pct": 41.2,
+    "revenue_cagr_pct": 24.32,
+    "current_pe": 13.1,
+    "sector_median_pe": 18.1
+  }
+}

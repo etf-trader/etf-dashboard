@@ -1,0 +1,50 @@
+{
+  "ticker": "EVRG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 82.57,
+  "fair_value_range": {
+    "low": 66.47,
+    "high": 78.4
+  },
+  "midpoint": 72.43,
+  "upside_to_midpoint_pct": -12.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 45.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 69.53,
+      "high": 69.53
+    },
+    "pe_multiple": {
+      "low": 66.92,
+      "high": 90.63
+    },
+    "ddm": {
+      "low": 39.84,
+      "high": 48.7
+    },
+    "bollinger": {
+      "low": 79.0503,
+      "high": 88.4677
+    },
+    "ma_band": {
+      "low": 78.81,
+      "high": 86.64
+    },
+    "52w_range": {
+      "low": 69.93,
+      "high": 88.26
+    }
+  },
+  "inputs_used": {
+    "eps": 4.5772,
+    "bvps": 46.948,
+    "fcf_per_share": -6.25,
+    "dividend_per_share": 2.81,
+    "revenue_growth_pct": 0.58,
+    "latest_growth_pct": 15.8,
+    "revenue_cagr_pct": 0.58,
+    "current_pe": 18.0,
+    "sector_median_pe": 17.2
+  }
+}

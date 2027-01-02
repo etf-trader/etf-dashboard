@@ -1,0 +1,50 @@
+{
+  "ticker": "LTH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 42.78,
+  "fair_value_range": {
+    "low": 29.54,
+    "high": 41.41
+  },
+  "midpoint": 35.48,
+  "upside_to_midpoint_pct": -17.07,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.57,
+      "high": 26.57
+    },
+    "pe_multiple": {
+      "low": 25.07,
+      "high": 47.16
+    },
+    "peg": {
+      "low": 26.09,
+      "high": 31.89
+    },
+    "bollinger": {
+      "low": 40.3938,
+      "high": 49.4302
+    },
+    "ma_band": {
+      "low": 37.17,
+      "high": 47.45
+    },
+    "52w_range": {
+      "low": 25.37,
+      "high": 49.62
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0415,
+    "bvps": 15.373,
+    "fcf_per_share": -1.71,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 14.2,
+    "latest_growth_pct": 14.2,
+    "revenue_cagr_pct": 18.01,
+    "current_pe": 21.0,
+    "sector_median_pe": 14.45
+  }
+}

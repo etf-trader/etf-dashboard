@@ -1,0 +1,50 @@
+{
+  "ticker": "TXNM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 59.2,
+  "fair_value_range": {
+    "low": 47.84,
+    "high": 53.95
+  },
+  "midpoint": 50.89,
+  "upside_to_midpoint_pct": -14.03,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 49.55,
+      "high": 49.55
+    },
+    "pe_multiple": {
+      "low": 48.29,
+      "high": 65.03
+    },
+    "ddm": {
+      "low": 24.36,
+      "high": 29.78
+    },
+    "bollinger": {
+      "low": 58.9466,
+      "high": 59.4534
+    },
+    "ma_band": {
+      "low": 57.28,
+      "high": 59.3
+    },
+    "52w_range": {
+      "low": 55.58,
+      "high": 59.46
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3027,
+    "bvps": 33.034,
+    "fcf_per_share": -5.5,
+    "dividend_per_share": 1.72,
+    "revenue_growth_pct": -1.26,
+    "latest_growth_pct": 13.3,
+    "revenue_cagr_pct": -1.26,
+    "current_pe": 17.9,
+    "sector_median_pe": 17.2
+  }
+}

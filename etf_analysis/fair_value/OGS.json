@@ -1,0 +1,50 @@
+{
+  "ticker": "OGS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 83.25,
+  "fair_value_range": {
+    "low": 69.07,
+    "high": 81.5
+  },
+  "midpoint": 75.29,
+  "upside_to_midpoint_pct": -9.57,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 41.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 80.39,
+      "high": 80.39
+    },
+    "pe_multiple": {
+      "low": 70.86,
+      "high": 96.76
+    },
+    "ddm": {
+      "low": 38.99,
+      "high": 47.65
+    },
+    "bollinger": {
+      "low": 81.8692,
+      "high": 86.8958
+    },
+    "ma_band": {
+      "low": 75.19,
+      "high": 86.34
+    },
+    "52w_range": {
+      "low": 71.08,
+      "high": 88.41
+    }
+  },
+  "inputs_used": {
+    "eps": 5.1144,
+    "bvps": 56.155,
+    "fcf_per_share": -3.42,
+    "dividend_per_share": 2.75,
+    "revenue_growth_pct": -1.99,
+    "latest_growth_pct": 3.2,
+    "revenue_cagr_pct": -1.99,
+    "current_pe": 16.3,
+    "sector_median_pe": 17.2
+  }
+}

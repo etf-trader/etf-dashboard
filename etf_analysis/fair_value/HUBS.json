@@ -1,0 +1,54 @@
+{
+  "ticker": "HUBS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 159.32,
+  "fair_value_range": {
+    "low": 174.6,
+    "high": 274.03
+  },
+  "midpoint": 224.32,
+  "upside_to_midpoint_pct": 40.8,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.1 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 111.95,
+      "high": 111.95
+    },
+    "pe_multiple": {
+      "low": 134.96,
+      "high": 316.22
+    },
+    "peg": {
+      "low": 257.22,
+      "high": 314.38
+    },
+    "dcf": {
+      "low": 231.85,
+      "high": 313.69
+    },
+    "bollinger": {
+      "low": 144.5298,
+      "high": 192.7282
+    },
+    "ma_band": {
+      "low": 158.09,
+      "high": 267.83
+    },
+    "52w_range": {
+      "low": 156.91,
+      "high": 398.22
+    }
+  },
+  "inputs_used": {
+    "eps": 16.7137,
+    "bvps": 33.326,
+    "fcf_per_share": 13.36,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.1,
+    "latest_growth_pct": 17.1,
+    "revenue_cagr_pct": 21.85,
+    "current_pe": 9.5,
+    "sector_median_pe": 17.2
+  }
+}

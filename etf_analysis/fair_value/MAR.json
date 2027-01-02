@@ -1,0 +1,46 @@
+{
+  "ticker": "MAR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 399.81,
+  "fair_value_range": {
+    "low": 241.56,
+    "high": 367.3
+  },
+  "midpoint": 304.43,
+  "upside_to_midpoint_pct": -23.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 166.28,
+      "high": 439.3
+    },
+    "dcf": {
+      "low": 152.26,
+      "high": 206.0
+    },
+    "bollinger": {
+      "low": 386.9135,
+      "high": 433.2715
+    },
+    "ma_band": {
+      "low": 353.13,
+      "high": 422.65
+    },
+    "52w_range": {
+      "low": 308.66,
+      "high": 432.09
+    }
+  },
+  "inputs_used": {
+    "eps": 13.5376,
+    "bvps": -19.675,
+    "fcf_per_share": 10.28,
+    "dividend_per_share": 2.8,
+    "revenue_growth_pct": 8.02,
+    "latest_growth_pct": 11.3,
+    "revenue_cagr_pct": 8.02,
+    "current_pe": 29.5,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "ZS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 301.12,
+  "fair_value_range": {
+    "low": 120.33,
+    "high": 218.62
+  },
+  "midpoint": 169.48,
+  "upside_to_midpoint_pct": -43.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 77.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 46.68,
+      "high": 46.68
+    },
+    "pe_multiple": {
+      "low": 83.18,
+      "high": 331.08
+    },
+    "peg": {
+      "low": 104.98,
+      "high": 128.3
+    },
+    "dcf": {
+      "low": 120.64,
+      "high": 163.22
+    },
+    "bollinger": {
+      "low": 249.0469,
+      "high": 312.8171
+    },
+    "ma_band": {
+      "low": 175.64,
+      "high": 286.5
+    },
+    "52w_range": {
+      "low": 118.05,
+      "high": 304.39
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6897,
+    "bvps": 17.02,
+    "fcf_per_share": 6.56,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 20.5,
+    "latest_growth_pct": 20.5,
+    "revenue_cagr_pct": 27.51,
+    "current_pe": 52.9,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MLI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 51.06,
+  "fair_value_range": {
+    "low": 42.85,
+    "high": 61.69
+  },
+  "midpoint": 52.27,
+  "upside_to_midpoint_pct": 2.37,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.05,
+      "high": 41.05
+    },
+    "pe_multiple": {
+      "low": 43.48,
+      "high": 95.14
+    },
+    "dcf": {
+      "low": 32.45,
+      "high": 43.91
+    },
+    "bollinger": {
+      "low": 50.1378,
+      "high": 53.7247
+    },
+    "ma_band": {
+      "low": 50.78,
+      "high": 60.33
+    },
+    "52w_range": {
+      "low": 49.69,
+      "high": 69.81
+    }
+  },
+  "inputs_used": {
+    "eps": 4.65,
+    "bvps": 16.108,
+    "fcf_per_share": 2.46,
+    "dividend_per_share": 0.71,
+    "revenue_growth_pct": 1.62,
+    "latest_growth_pct": 31.6,
+    "revenue_cagr_pct": 1.62,
+    "current_pe": 11.0,
+    "sector_median_pe": 18.6
+  }
+}

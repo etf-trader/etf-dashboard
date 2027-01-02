@@ -1,0 +1,58 @@
+{
+  "ticker": "DKS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 121.95,
+  "fair_value_range": {
+    "low": 105.2,
+    "high": 148.79
+  },
+  "midpoint": 127.0,
+  "upside_to_midpoint_pct": 4.14,
+  "verdict": "fair",
+  "rsi_note": "RSI 36.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 132.63,
+      "high": 132.63
+    },
+    "pe_multiple": {
+      "low": 104.17,
+      "high": 209.46
+    },
+    "peg": {
+      "low": 138.17,
+      "high": 168.87
+    },
+    "ddm": {
+      "low": 70.97,
+      "high": 86.73
+    },
+    "dcf": {
+      "low": 62.36,
+      "high": 84.38
+    },
+    "bollinger": {
+      "low": 118.09,
+      "high": 144.1374
+    },
+    "ma_band": {
+      "low": 128.44,
+      "high": 172.89
+    },
+    "52w_range": {
+      "low": 119.99,
+      "high": 234.65
+    }
+  },
+  "inputs_used": {
+    "eps": 13.1775,
+    "bvps": 59.328,
+    "fcf_per_share": 3.95,
+    "dividend_per_share": 5.0,
+    "revenue_growth_pct": 11.65,
+    "latest_growth_pct": 23.2,
+    "revenue_cagr_pct": 11.65,
+    "current_pe": 9.3,
+    "sector_median_pe": 14.45
+  }
+}

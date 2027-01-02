@@ -1,0 +1,54 @@
+{
+  "ticker": "STAG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 36.17,
+  "fair_value_range": {
+    "low": 28.79,
+    "high": 36.58
+  },
+  "midpoint": 32.69,
+  "upside_to_midpoint_pct": -9.62,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 19.36,
+      "high": 19.36
+    },
+    "pe_multiple": {
+      "low": 22.63,
+      "high": 39.78
+    },
+    "ddm": {
+      "low": 21.56,
+      "high": 26.36
+    },
+    "dcf": {
+      "low": 36.46,
+      "high": 49.33
+    },
+    "bollinger": {
+      "low": 35.2253,
+      "high": 37.6209
+    },
+    "ma_band": {
+      "low": 35.86,
+      "high": 37.11
+    },
+    "52w_range": {
+      "low": 34.5,
+      "high": 41.16
+    }
+  },
+  "inputs_used": {
+    "eps": 0.88,
+    "bvps": 18.931,
+    "fcf_per_share": 2.43,
+    "dividend_per_share": 1.52,
+    "revenue_growth_pct": 8.74,
+    "latest_growth_pct": 9.4,
+    "revenue_cagr_pct": 8.74,
+    "current_pe": 41.1,
+    "sector_median_pe": 30.25
+  }
+}

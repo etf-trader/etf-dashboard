@@ -1,0 +1,50 @@
+{
+  "ticker": "VMI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 403.12,
+  "fair_value_range": {
+    "low": 279.49,
+    "high": 366.73
+  },
+  "midpoint": 323.11,
+  "upside_to_midpoint_pct": -19.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 233.31,
+      "high": 233.31
+    },
+    "pe_multiple": {
+      "low": 342.14,
+      "high": 538.27
+    },
+    "dcf": {
+      "low": 84.83,
+      "high": 114.77
+    },
+    "bollinger": {
+      "low": 384.2682,
+      "high": 433.0828
+    },
+    "ma_band": {
+      "low": 399.02,
+      "high": 467.34
+    },
+    "52w_range": {
+      "low": 382.17,
+      "high": 580.73
+    }
+  },
+  "inputs_used": {
+    "eps": 26.3086,
+    "bvps": 91.957,
+    "fcf_per_share": 6.87,
+    "dividend_per_share": 3.22,
+    "revenue_growth_pct": -1.89,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": -1.89,
+    "current_pe": 15.3,
+    "sector_median_pe": 18.6
+  }
+}

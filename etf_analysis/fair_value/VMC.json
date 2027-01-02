@@ -1,0 +1,50 @@
+{
+  "ticker": "VMC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 279.77,
+  "fair_value_range": {
+    "low": 158.46,
+    "high": 222.32
+  },
+  "midpoint": 190.39,
+  "upside_to_midpoint_pct": -31.95,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 121.95,
+      "high": 121.95
+    },
+    "pe_multiple": {
+      "low": 126.8,
+      "high": 308.22
+    },
+    "dcf": {
+      "low": 64.86,
+      "high": 87.76
+    },
+    "bollinger": {
+      "low": 272.7865,
+      "high": 293.1225
+    },
+    "ma_band": {
+      "low": 261.88,
+      "high": 293.33
+    },
+    "52w_range": {
+      "low": 240.39,
+      "high": 327.88
+    }
+  },
+  "inputs_used": {
+    "eps": 10.0791,
+    "bvps": 65.574,
+    "fcf_per_share": 5.54,
+    "dividend_per_share": 1.96,
+    "revenue_growth_pct": -4.7,
+    "latest_growth_pct": -4.7,
+    "revenue_cagr_pct": 2.77,
+    "current_pe": 27.8,
+    "sector_median_pe": 14.8
+  }
+}

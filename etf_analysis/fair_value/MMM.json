@@ -1,0 +1,54 @@
+{
+  "ticker": "MMM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 185.69,
+  "fair_value_range": {
+    "low": 125.87,
+    "high": 158.26
+  },
+  "midpoint": 142.07,
+  "upside_to_midpoint_pct": -23.49,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 42.2,
+      "high": 42.2
+    },
+    "pe_multiple": {
+      "low": 156.66,
+      "high": 203.83
+    },
+    "ddm": {
+      "low": 44.8,
+      "high": 54.76
+    },
+    "dcf": {
+      "low": 153.25,
+      "high": 207.33
+    },
+    "bollinger": {
+      "low": 177.9409,
+      "high": 195.2071
+    },
+    "ma_band": {
+      "low": 160.2,
+      "high": 192.59
+    },
+    "52w_range": {
+      "low": 139.28,
+      "high": 193.14
+    }
+  },
+  "inputs_used": {
+    "eps": 9.9089,
+    "bvps": 7.987,
+    "fcf_per_share": 12.33,
+    "dividend_per_share": 3.16,
+    "revenue_growth_pct": -1.57,
+    "latest_growth_pct": 1.0,
+    "revenue_cagr_pct": -1.57,
+    "current_pe": 18.7,
+    "sector_median_pe": 18.6
+  }
+}

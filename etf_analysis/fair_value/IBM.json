@@ -1,0 +1,54 @@
+{
+  "ticker": "IBM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 279.22,
+  "fair_value_range": {
+    "low": 177.39,
+    "high": 235.18
+  },
+  "midpoint": 206.29,
+  "upside_to_midpoint_pct": -26.12,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 105.91,
+      "high": 105.91
+    },
+    "pe_multiple": {
+      "low": 193.84,
+      "high": 307.74
+    },
+    "ddm": {
+      "low": 95.1,
+      "high": 116.24
+    },
+    "dcf": {
+      "low": 179.18,
+      "high": 242.42
+    },
+    "bollinger": {
+      "low": 264.2863,
+      "high": 290.3437
+    },
+    "ma_band": {
+      "low": 230.22,
+      "high": 280.36
+    },
+    "52w_range": {
+      "low": 202.9,
+      "high": 324.64
+    }
+  },
+  "inputs_used": {
+    "eps": 13.2588,
+    "bvps": 37.6,
+    "fcf_per_share": 13.07,
+    "dividend_per_share": 6.7,
+    "revenue_growth_pct": 3.72,
+    "latest_growth_pct": 4.7,
+    "revenue_cagr_pct": 3.72,
+    "current_pe": 21.1,
+    "sector_median_pe": 17.2
+  }
+}

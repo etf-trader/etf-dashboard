@@ -1,0 +1,50 @@
+{
+  "ticker": "WSM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 169.42,
+  "fair_value_range": {
+    "low": 126.68,
+    "high": 173.17
+  },
+  "midpoint": 149.93,
+  "upside_to_midpoint_pct": -11.51,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.4 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 66.38,
+      "high": 66.38
+    },
+    "pe_multiple": {
+      "low": 127.89,
+      "high": 186.69
+    },
+    "dcf": {
+      "low": 102.99,
+      "high": 139.33
+    },
+    "bollinger": {
+      "low": 167.9673,
+      "high": 194.3767
+    },
+    "ma_band": {
+      "low": 171.35,
+      "high": 247.17
+    },
+    "52w_range": {
+      "low": 167.57,
+      "high": 270.08
+    }
+  },
+  "inputs_used": {
+    "eps": 10.412,
+    "bvps": 18.811,
+    "fcf_per_share": 8.59,
+    "dividend_per_share": 3.05,
+    "revenue_growth_pct": -3.45,
+    "latest_growth_pct": 5.8,
+    "revenue_cagr_pct": -3.45,
+    "current_pe": 16.3,
+    "sector_median_pe": 14.45
+  }
+}

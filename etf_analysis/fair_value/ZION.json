@@ -1,0 +1,46 @@
+{
+  "ticker": "ZION",
+  "generated": "2027-01-02 02:48",
+  "last_close": 55.24,
+  "fair_value_range": {
+    "low": 59.44,
+    "high": 75.37
+  },
+  "midpoint": 67.41,
+  "upside_to_midpoint_pct": 22.02,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 39.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 90.69,
+      "high": 90.69
+    },
+    "pe_multiple": {
+      "low": 46.71,
+      "high": 79.57
+    },
+    "bollinger": {
+      "low": 52.5101,
+      "high": 60.4999
+    },
+    "ma_band": {
+      "low": 55.89,
+      "high": 65.69
+    },
+    "52w_range": {
+      "low": 51.97,
+      "high": 72.3
+    }
+  },
+  "inputs_used": {
+    "eps": 6.9554,
+    "bvps": 52.559,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.93,
+    "revenue_growth_pct": 9.5,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 7.9,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "SW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 37.43,
+  "fair_value_range": {
+    "low": 33.22,
+    "high": 41.43
+  },
+  "midpoint": 37.33,
+  "upside_to_midpoint_pct": -0.27,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 47.91,
+      "high": 47.91
+    },
+    "pe_multiple": {
+      "low": 31.81,
+      "high": 47.2
+    },
+    "ddm": {
+      "low": 24.97,
+      "high": 30.51
+    },
+    "dcf": {
+      "low": 24.96,
+      "high": 33.78
+    },
+    "bollinger": {
+      "low": 36.0547,
+      "high": 42.1553
+    },
+    "ma_band": {
+      "low": 38.48,
+      "high": 43.77
+    },
+    "52w_range": {
+      "low": 34.93,
+      "high": 50.26
+    }
+  },
+  "inputs_used": {
+    "eps": 2.9698,
+    "bvps": 34.35,
+    "fcf_per_share": 1.88,
+    "dividend_per_share": 1.76,
+    "revenue_growth_pct": 2.0,
+    "latest_growth_pct": 2.0,
+    "revenue_cagr_pct": 32.15,
+    "current_pe": 12.6,
+    "sector_median_pe": 14.45
+  }
+}

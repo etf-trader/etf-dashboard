@@ -1,0 +1,54 @@
+{
+  "ticker": "TXRH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 182.49,
+  "fair_value_range": {
+    "low": 95.85,
+    "high": 133.3
+  },
+  "midpoint": 114.57,
+  "upside_to_midpoint_pct": -37.22,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 63.53,
+      "high": 63.53
+    },
+    "pe_multiple": {
+      "low": 90.95,
+      "high": 200.37
+    },
+    "ddm": {
+      "low": 41.44,
+      "high": 50.64
+    },
+    "dcf": {
+      "low": 53.69,
+      "high": 72.65
+    },
+    "bollinger": {
+      "low": 173.4375,
+      "high": 196.3995
+    },
+    "ma_band": {
+      "low": 169.75,
+      "high": 192.3
+    },
+    "52w_range": {
+      "low": 154.0,
+      "high": 212.6
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4047,
+    "bvps": 24.228,
+    "fcf_per_share": 3.53,
+    "dividend_per_share": 2.92,
+    "revenue_growth_pct": 9.5,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 13.55,
+    "current_pe": 24.6,
+    "sector_median_pe": 14.45
+  }
+}

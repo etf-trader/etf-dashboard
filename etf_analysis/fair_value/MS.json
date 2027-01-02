@@ -1,0 +1,46 @@
+{
+  "ticker": "MS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 163.47,
+  "fair_value_range": {
+    "low": 144.01,
+    "high": 179.2
+  },
+  "midpoint": 161.61,
+  "upside_to_midpoint_pct": -1.14,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 144.82,
+      "high": 144.82
+    },
+    "pe_multiple": {
+      "low": 120.12,
+      "high": 179.37
+    },
+    "bollinger": {
+      "low": 158.641,
+      "high": 173.667
+    },
+    "ma_band": {
+      "low": 164.9,
+      "high": 193.86
+    },
+    "52w_range": {
+      "low": 151.78,
+      "high": 225.92
+    }
+  },
+  "inputs_used": {
+    "eps": 13.5887,
+    "bvps": 68.591,
+    "fcf_per_share": null,
+    "dividend_per_share": 4.58,
+    "revenue_growth_pct": 9.59,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 9.59,
+    "current_pe": 12.0,
+    "sector_median_pe": 10.4
+  }
+}

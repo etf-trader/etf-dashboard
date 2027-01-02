@@ -1,0 +1,50 @@
+{
+  "ticker": "CG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 35.62,
+  "fair_value_range": {
+    "low": 31.99,
+    "high": 44.03
+  },
+  "midpoint": 38.01,
+  "upside_to_midpoint_pct": 6.71,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.08,
+      "high": 39.08
+    },
+    "pe_multiple": {
+      "low": 30.2,
+      "high": 54.92
+    },
+    "ddm": {
+      "low": 19.72,
+      "high": 24.1
+    },
+    "bollinger": {
+      "low": 34.1673,
+      "high": 40.8017
+    },
+    "ma_band": {
+      "low": 36.65,
+      "high": 44.78
+    },
+    "52w_range": {
+      "low": 35.32,
+      "high": 64.18
+    }
+  },
+  "inputs_used": {
+    "eps": 4.8008,
+    "bvps": 14.141,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.39,
+    "revenue_growth_pct": -18.5,
+    "latest_growth_pct": -18.5,
+    "revenue_cagr_pct": 2.5,
+    "current_pe": 7.4,
+    "sector_median_pe": 10.4
+  }
+}

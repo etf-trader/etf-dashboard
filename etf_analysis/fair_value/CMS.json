@@ -1,0 +1,50 @@
+{
+  "ticker": "CMS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 69.4,
+  "fair_value_range": {
+    "low": 56.21,
+    "high": 65.2
+  },
+  "midpoint": 60.7,
+  "upside_to_midpoint_pct": -12.53,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 44.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 53.19,
+      "high": 53.19
+    },
+    "pe_multiple": {
+      "low": 58.9,
+      "high": 78.51
+    },
+    "ddm": {
+      "low": 32.5,
+      "high": 39.72
+    },
+    "bollinger": {
+      "low": 67.9036,
+      "high": 71.9904
+    },
+    "ma_band": {
+      "low": 67.78,
+      "high": 71.52
+    },
+    "52w_range": {
+      "low": 62.1,
+      "high": 78.05
+    }
+  },
+  "inputs_used": {
+    "eps": 4.1496,
+    "bvps": 30.3,
+    "fcf_per_share": -6.6,
+    "dividend_per_share": 2.29,
+    "revenue_growth_pct": -0.22,
+    "latest_growth_pct": 8.0,
+    "revenue_cagr_pct": -0.22,
+    "current_pe": 16.7,
+    "sector_median_pe": 17.2
+  }
+}

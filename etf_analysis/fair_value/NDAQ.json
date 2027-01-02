@@ -1,0 +1,50 @@
+{
+  "ticker": "NDAQ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 114.59,
+  "fair_value_range": {
+    "low": 64.27,
+    "high": 97.64
+  },
+  "midpoint": 80.96,
+  "upside_to_midpoint_pct": -29.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 59.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 47.83,
+      "high": 47.83
+    },
+    "pe_multiple": {
+      "low": 41.82,
+      "high": 125.94
+    },
+    "dcf": {
+      "low": 55.62,
+      "high": 75.26
+    },
+    "bollinger": {
+      "low": 108.0995,
+      "high": 117.5014
+    },
+    "ma_band": {
+      "low": 90.65,
+      "high": 115.48
+    },
+    "52w_range": {
+      "low": 76.38,
+      "high": 116.02
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7312,
+    "bvps": 21.487,
+    "fcf_per_share": 3.63,
+    "dividend_per_share": 1.15,
+    "revenue_growth_pct": 9.89,
+    "latest_growth_pct": 12.6,
+    "revenue_cagr_pct": 9.89,
+    "current_pe": 24.2,
+    "sector_median_pe": 10.4
+  }
+}

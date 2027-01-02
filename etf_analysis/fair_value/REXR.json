@@ -1,0 +1,54 @@
+{
+  "ticker": "REXR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 35.82,
+  "fair_value_range": {
+    "low": 27.74,
+    "high": 33.56
+  },
+  "midpoint": 30.65,
+  "upside_to_midpoint_pct": -14.43,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 30.85,
+      "high": 30.85
+    },
+    "pe_multiple": {
+      "low": 30.42,
+      "high": 43.15
+    },
+    "ddm": {
+      "low": 23.89,
+      "high": 29.21
+    },
+    "dcf": {
+      "low": 16.63,
+      "high": 22.49
+    },
+    "bollinger": {
+      "low": 34.1905,
+      "high": 37.4697
+    },
+    "ma_band": {
+      "low": 35.03,
+      "high": 37.2
+    },
+    "52w_range": {
+      "low": 30.91,
+      "high": 39.38
+    }
+  },
+  "inputs_used": {
+    "eps": 1.2967,
+    "bvps": 32.626,
+    "fcf_per_share": 1.44,
+    "dividend_per_share": 1.68,
+    "revenue_growth_pct": -5.6,
+    "latest_growth_pct": -5.6,
+    "revenue_cagr_pct": 16.7,
+    "current_pe": 27.6,
+    "sector_median_pe": 30.25
+  }
+}

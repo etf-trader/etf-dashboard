@@ -1,0 +1,54 @@
+{
+  "ticker": "LRCX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 172.29,
+  "fair_value_range": {
+    "low": 116.8,
+    "high": 180.47
+  },
+  "midpoint": 148.63,
+  "upside_to_midpoint_pct": -13.73,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 55.4,
+      "high": 55.4
+    },
+    "pe_multiple": {
+      "low": 146.83,
+      "high": 231.79
+    },
+    "peg": {
+      "low": 110.92,
+      "high": 135.58
+    },
+    "dcf": {
+      "low": 55.93,
+      "high": 75.67
+    },
+    "bollinger": {
+      "low": 165.2272,
+      "high": 206.0578
+    },
+    "ma_band": {
+      "low": 169.21,
+      "high": 286.85
+    },
+    "52w_range": {
+      "low": 171.27,
+      "high": 432.18
+    }
+  },
+  "inputs_used": {
+    "eps": 12.2511,
+    "bvps": 11.134,
+    "fcf_per_share": 3.64,
+    "dividend_per_share": 1.38,
+    "revenue_growth_pct": 10.06,
+    "latest_growth_pct": 54.4,
+    "revenue_cagr_pct": 10.06,
+    "current_pe": 14.1,
+    "sector_median_pe": 17.2
+  }
+}

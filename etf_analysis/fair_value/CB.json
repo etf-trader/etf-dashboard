@@ -1,0 +1,50 @@
+{
+  "ticker": "CB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 363.74,
+  "fair_value_range": {
+    "low": 328.4,
+    "high": 411.5
+  },
+  "midpoint": 369.95,
+  "upside_to_midpoint_pct": 1.71,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 356.3,
+      "high": 356.3
+    },
+    "pe_multiple": {
+      "low": 260.55,
+      "high": 398.78
+    },
+    "dcf": {
+      "low": 378.41,
+      "high": 511.97
+    },
+    "bollinger": {
+      "low": 344.5503,
+      "high": 380.6161
+    },
+    "ma_band": {
+      "low": 331.92,
+      "high": 372.36
+    },
+    "52w_range": {
+      "low": 296.44,
+      "high": 380.22
+    }
+  },
+  "inputs_used": {
+    "eps": 29.4739,
+    "bvps": 191.428,
+    "fcf_per_share": 29.4,
+    "dividend_per_share": 4.0,
+    "revenue_growth_pct": 0.3,
+    "latest_growth_pct": 0.3,
+    "revenue_cagr_pct": 11.29,
+    "current_pe": 12.3,
+    "sector_median_pe": 10.4
+  }
+}

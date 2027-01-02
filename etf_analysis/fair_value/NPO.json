@@ -1,0 +1,54 @@
+{
+  "ticker": "NPO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 255.58,
+  "fair_value_range": {
+    "low": 153.25,
+    "high": 201.25
+  },
+  "midpoint": 177.25,
+  "upside_to_midpoint_pct": -30.65,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 140.03,
+      "high": 140.03
+    },
+    "pe_multiple": {
+      "low": 179.19,
+      "high": 281.76
+    },
+    "ddm": {
+      "low": 18.13,
+      "high": 22.16
+    },
+    "dcf": {
+      "low": 88.03,
+      "high": 119.11
+    },
+    "bollinger": {
+      "low": 253.1319,
+      "high": 279.1731
+    },
+    "ma_band": {
+      "low": 258.08,
+      "high": 296.71
+    },
+    "52w_range": {
+      "low": 218.22,
+      "high": 386.77
+    }
+  },
+  "inputs_used": {
+    "eps": 11.3339,
+    "bvps": 76.888,
+    "fcf_per_share": 6.71,
+    "dividend_per_share": 1.28,
+    "revenue_growth_pct": 1.32,
+    "latest_growth_pct": 22.4,
+    "revenue_cagr_pct": 1.32,
+    "current_pe": 22.6,
+    "sector_median_pe": 18.6
+  }
+}

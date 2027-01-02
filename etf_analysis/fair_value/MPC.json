@@ -1,0 +1,50 @@
+{
+  "ticker": "MPC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 379.12,
+  "fair_value_range": {
+    "low": 381.76,
+    "high": 561.8
+  },
+  "midpoint": 471.78,
+  "upside_to_midpoint_pct": 24.44,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 64.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 313.09,
+      "high": 313.09
+    },
+    "pe_multiple": {
+      "low": 324.7,
+      "high": 624.62
+    },
+    "dcf": {
+      "low": 639.84,
+      "high": 865.66
+    },
+    "bollinger": {
+      "low": 337.0424,
+      "high": 387.6376
+    },
+    "ma_band": {
+      "low": 289.71,
+      "high": 421.53
+    },
+    "52w_range": {
+      "low": 162.79,
+      "high": 483.57
+    }
+  },
+  "inputs_used": {
+    "eps": 51.6216,
+    "bvps": 84.396,
+    "fcf_per_share": 59.66,
+    "dividend_per_share": 4.55,
+    "revenue_growth_pct": -9.23,
+    "latest_growth_pct": 60.9,
+    "revenue_cagr_pct": -9.23,
+    "current_pe": 7.4,
+    "sector_median_pe": 11.0
+  }
+}

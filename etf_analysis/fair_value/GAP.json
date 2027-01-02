@@ -1,0 +1,50 @@
+{
+  "ticker": "GAP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 18.45,
+  "fair_value_range": {
+    "low": 19.34,
+    "high": 28.81
+  },
+  "midpoint": 24.07,
+  "upside_to_midpoint_pct": 30.48,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 26.01,
+      "high": 26.01
+    },
+    "pe_multiple": {
+      "low": 15.53,
+      "high": 39.78
+    },
+    "dcf": {
+      "low": 19.92,
+      "high": 26.94
+    },
+    "bollinger": {
+      "low": 17.9681,
+      "high": 21.5099
+    },
+    "ma_band": {
+      "low": 19.02,
+      "high": 23.26
+    },
+    "52w_range": {
+      "low": 18.21,
+      "high": 28.45
+    }
+  },
+  "inputs_used": {
+    "eps": 2.5028,
+    "bvps": 12.009,
+    "fcf_per_share": 1.57,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": -0.54,
+    "latest_growth_pct": 1.8,
+    "revenue_cagr_pct": -0.54,
+    "current_pe": 7.3,
+    "sector_median_pe": 14.45
+  }
+}

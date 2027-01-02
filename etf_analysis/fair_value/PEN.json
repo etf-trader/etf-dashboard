@@ -1,0 +1,54 @@
+{
+  "ticker": "PEN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 326.17,
+  "fair_value_range": {
+    "low": 152.19,
+    "high": 221.5
+  },
+  "midpoint": 186.84,
+  "upside_to_midpoint_pct": -42.72,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 73.71,
+      "high": 73.71
+    },
+    "pe_multiple": {
+      "low": 92.48,
+      "high": 359.04
+    },
+    "peg": {
+      "low": 84.39,
+      "high": 103.15
+    },
+    "dcf": {
+      "low": 71.27,
+      "high": 96.43
+    },
+    "bollinger": {
+      "low": 321.7467,
+      "high": 327.6763
+    },
+    "ma_band": {
+      "low": 316.31,
+      "high": 325.68
+    },
+    "52w_range": {
+      "low": 300.97,
+      "high": 359.4
+    }
+  },
+  "inputs_used": {
+    "eps": 6.0111,
+    "bvps": 40.176,
+    "fcf_per_share": 4.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.6,
+    "latest_growth_pct": 15.6,
+    "revenue_cagr_pct": 18.33,
+    "current_pe": 54.3,
+    "sector_median_pe": 18.1
+  }
+}

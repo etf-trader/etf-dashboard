@@ -1,0 +1,54 @@
+{
+  "ticker": "VTRS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 19.05,
+  "fair_value_range": {
+    "low": 19.84,
+    "high": 32.27
+  },
+  "midpoint": 26.05,
+  "upside_to_midpoint_pct": 36.76,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 27.69,
+      "high": 27.69
+    },
+    "pe_multiple": {
+      "low": 16.25,
+      "high": 56.82
+    },
+    "ddm": {
+      "low": 6.76,
+      "high": 8.26
+    },
+    "dcf": {
+      "low": 32.57,
+      "high": 44.07
+    },
+    "bollinger": {
+      "low": 18.7227,
+      "high": 20.4973
+    },
+    "ma_band": {
+      "low": 16.03,
+      "high": 20.23
+    },
+    "52w_range": {
+      "low": 12.01,
+      "high": 20.93
+    }
+  },
+  "inputs_used": {
+    "eps": 2.8538,
+    "bvps": 11.937,
+    "fcf_per_share": 2.75,
+    "dividend_per_share": 0.48,
+    "revenue_growth_pct": -4.2,
+    "latest_growth_pct": -0.3,
+    "revenue_cagr_pct": -4.2,
+    "current_pe": 6.7,
+    "sector_median_pe": 18.1
+  }
+}

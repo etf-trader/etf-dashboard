@@ -1,0 +1,50 @@
+{
+  "ticker": "USB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 51.65,
+  "fair_value_range": {
+    "low": 48.79,
+    "high": 59.53
+  },
+  "midpoint": 54.16,
+  "upside_to_midpoint_pct": 4.85,
+  "verdict": "fair",
+  "rsi_note": "RSI 41.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 71.09,
+      "high": 71.09
+    },
+    "pe_multiple": {
+      "low": 43.92,
+      "high": 67.17
+    },
+    "ddm": {
+      "low": 30.05,
+      "high": 36.73
+    },
+    "bollinger": {
+      "low": 49.05,
+      "high": 56.5969
+    },
+    "ma_band": {
+      "low": 52.27,
+      "high": 59.03
+    },
+    "52w_range": {
+      "low": 48.93,
+      "high": 64.15
+    }
+  },
+  "inputs_used": {
+    "eps": 5.8712,
+    "bvps": 38.261,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.12,
+    "revenue_growth_pct": 8.4,
+    "latest_growth_pct": 8.4,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.8,
+    "sector_median_pe": 10.4
+  }
+}

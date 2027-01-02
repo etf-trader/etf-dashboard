@@ -1,0 +1,46 @@
+{
+  "ticker": "NCLH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 17.06,
+  "fair_value_range": {
+    "low": 15.33,
+    "high": 20.11
+  },
+  "midpoint": 17.72,
+  "upside_to_midpoint_pct": 3.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 14.82,
+      "high": 14.82
+    },
+    "pe_multiple": {
+      "low": 14.53,
+      "high": 22.64
+    },
+    "bollinger": {
+      "low": 17.1469,
+      "high": 19.6271
+    },
+    "ma_band": {
+      "low": 16.38,
+      "high": 19.5
+    },
+    "52w_range": {
+      "low": 14.12,
+      "high": 25.02
+    }
+  },
+  "inputs_used": {
+    "eps": 1.4245,
+    "bvps": 6.856,
+    "fcf_per_share": -2.28,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.3,
+    "latest_growth_pct": 0.3,
+    "revenue_cagr_pct": 26.6,
+    "current_pe": 12.0,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "SRE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 76.54,
+  "fair_value_range": {
+    "low": 66.95,
+    "high": 82.7
+  },
+  "midpoint": 74.82,
+  "upside_to_midpoint_pct": -2.24,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 79.25,
+      "high": 79.25
+    },
+    "pe_multiple": {
+      "low": 65.18,
+      "high": 103.63
+    },
+    "ddm": {
+      "low": 36.94,
+      "high": 45.14
+    },
+    "bollinger": {
+      "low": 75.8715,
+      "high": 81.8855
+    },
+    "ma_band": {
+      "low": 76.77,
+      "high": 85.52
+    },
+    "52w_range": {
+      "low": 75.55,
+      "high": 97.43
+    }
+  },
+  "inputs_used": {
+    "eps": 5.4773,
+    "bvps": 50.963,
+    "fcf_per_share": -17.47,
+    "dividend_per_share": 2.6,
+    "revenue_growth_pct": -1.73,
+    "latest_growth_pct": 1.3,
+    "revenue_cagr_pct": -1.73,
+    "current_pe": 14.0,
+    "sector_median_pe": 17.2
+  }
+}

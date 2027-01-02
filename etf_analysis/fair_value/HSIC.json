@@ -1,0 +1,50 @@
+{
+  "ticker": "HSIC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 83.75,
+  "fair_value_range": {
+    "low": 68.74,
+    "high": 88.12
+  },
+  "midpoint": 78.43,
+  "upside_to_midpoint_pct": -6.35,
+  "verdict": "fair",
+  "rsi_note": "RSI 44.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.03,
+      "high": 62.03
+    },
+    "pe_multiple": {
+      "low": 71.2,
+      "high": 119.13
+    },
+    "dcf": {
+      "low": 55.3,
+      "high": 74.82
+    },
+    "bollinger": {
+      "low": 83.3528,
+      "high": 87.1132
+    },
+    "ma_band": {
+      "low": 81.58,
+      "high": 86.98
+    },
+    "52w_range": {
+      "low": 68.99,
+      "high": 90.86
+    }
+  },
+  "inputs_used": {
+    "eps": 5.9836,
+    "bvps": 28.578,
+    "fcf_per_share": 4.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.4,
+    "latest_growth_pct": 4.0,
+    "revenue_cagr_pct": 1.4,
+    "current_pe": 14.0,
+    "sector_median_pe": 18.1
+  }
+}

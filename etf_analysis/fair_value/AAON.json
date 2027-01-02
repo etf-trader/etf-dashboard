@@ -1,0 +1,50 @@
+{
+  "ticker": "AAON",
+  "generated": "2027-01-02 02:48",
+  "last_close": 82.03,
+  "fair_value_range": {
+    "low": 60.56,
+    "high": 83.97
+  },
+  "midpoint": 72.27,
+  "upside_to_midpoint_pct": -11.9,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.06,
+      "high": 34.06
+    },
+    "pe_multiple": {
+      "low": 61.95,
+      "high": 90.08
+    },
+    "peg": {
+      "low": 61.75,
+      "high": 75.47
+    },
+    "bollinger": {
+      "low": 79.1824,
+      "high": 91.2766
+    },
+    "ma_band": {
+      "low": 73.86,
+      "high": 96.22
+    },
+    "52w_range": {
+      "low": 54.35,
+      "high": 147.76
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9183,
+    "bvps": 13.155,
+    "fcf_per_share": -1.48,
+    "dividend_per_share": 0.41,
+    "revenue_growth_pct": 17.51,
+    "latest_growth_pct": 84.1,
+    "revenue_cagr_pct": 17.51,
+    "current_pe": 20.9,
+    "sector_median_pe": 18.6
+  }
+}

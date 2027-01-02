@@ -1,0 +1,50 @@
+{
+  "ticker": "CPT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 97.83,
+  "fair_value_range": {
+    "low": 47.78,
+    "high": 76.97
+  },
+  "midpoint": 62.37,
+  "upside_to_midpoint_pct": -36.24,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.5,
+      "high": 22.5
+    },
+    "pe_multiple": {
+      "low": 12.98,
+      "high": 107.6
+    },
+    "dcf": {
+      "low": 30.27,
+      "high": 40.95
+    },
+    "bollinger": {
+      "low": 94.1586,
+      "high": 101.8646
+    },
+    "ma_band": {
+      "low": 96.45,
+      "high": 103.04
+    },
+    "52w_range": {
+      "low": 92.99,
+      "high": 115.05
+    }
+  },
+  "inputs_used": {
+    "eps": 0.505,
+    "bvps": 44.555,
+    "fcf_per_share": 2.47,
+    "dividend_per_share": 4.21,
+    "revenue_growth_pct": -2.3,
+    "latest_growth_pct": -2.3,
+    "revenue_cagr_pct": 3.41,
+    "current_pe": 193.7,
+    "sector_median_pe": 30.25
+  }
+}

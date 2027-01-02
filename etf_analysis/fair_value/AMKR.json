@@ -1,0 +1,46 @@
+{
+  "ticker": "AMKR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 29.33,
+  "fair_value_range": {
+    "low": 28.82,
+    "high": 50.07
+  },
+  "midpoint": 39.45,
+  "upside_to_midpoint_pct": 34.5,
+  "verdict": "fair",
+  "rsi_note": "RSI 47.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.71,
+      "high": 34.71
+    },
+    "pe_multiple": {
+      "low": 24.91,
+      "high": 52.31
+    },
+    "bollinger": {
+      "low": 27.822,
+      "high": 34.7587
+    },
+    "ma_band": {
+      "low": 29.44,
+      "high": 51.28
+    },
+    "52w_range": {
+      "low": 28.96,
+      "high": 93.13
+    }
+  },
+  "inputs_used": {
+    "eps": 2.7647,
+    "bvps": 19.369,
+    "fcf_per_share": -2.38,
+    "dividend_per_share": 0.32,
+    "revenue_growth_pct": -1.84,
+    "latest_growth_pct": 0.2,
+    "revenue_cagr_pct": -1.84,
+    "current_pe": 10.6,
+    "sector_median_pe": 17.2
+  }
+}

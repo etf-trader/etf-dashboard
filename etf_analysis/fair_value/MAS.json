@@ -1,0 +1,46 @@
+{
+  "ticker": "MAS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 74.57,
+  "fair_value_range": {
+    "low": 61.05,
+    "high": 83.94
+  },
+  "midpoint": 72.5,
+  "upside_to_midpoint_pct": -2.78,
+  "verdict": "fair",
+  "rsi_note": "RSI 13.9 — 단기 과매도권",
+  "methods": {
+    "pe_multiple": {
+      "low": 63.26,
+      "high": 96.38
+    },
+    "dcf": {
+      "low": 49.75,
+      "high": 67.31
+    },
+    "bollinger": {
+      "low": 71.6233,
+      "high": 88.4437
+    },
+    "ma_band": {
+      "low": 68.89,
+      "high": 85.09
+    },
+    "52w_range": {
+      "low": 57.84,
+      "high": 87.93
+    }
+  },
+  "inputs_used": {
+    "eps": 4.7107,
+    "bvps": -2.324,
+    "fcf_per_share": 4.23,
+    "dividend_per_share": 1.27,
+    "revenue_growth_pct": -4.49,
+    "latest_growth_pct": 2.6,
+    "revenue_cagr_pct": -4.49,
+    "current_pe": 15.8,
+    "sector_median_pe": 18.6
+  }
+}

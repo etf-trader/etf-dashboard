@@ -1,0 +1,50 @@
+{
+  "ticker": "CON",
+  "generated": "2027-01-02 02:48",
+  "last_close": 45.4,
+  "fair_value_range": {
+    "low": 26.52,
+    "high": 38.33
+  },
+  "midpoint": 32.42,
+  "upside_to_midpoint_pct": -28.58,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 62.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.12,
+      "high": 13.12
+    },
+    "pe_multiple": {
+      "low": 29.35,
+      "high": 49.95
+    },
+    "dcf": {
+      "low": 24.07,
+      "high": 32.57
+    },
+    "bollinger": {
+      "low": 42.0053,
+      "high": 46.6357
+    },
+    "ma_band": {
+      "low": 32.14,
+      "high": 45.06
+    },
+    "52w_range": {
+      "low": 19.24,
+      "high": 46.1
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9079,
+    "bvps": 4.007,
+    "fcf_per_share": 1.63,
+    "dividend_per_share": 0.27,
+    "revenue_growth_pct": 7.85,
+    "latest_growth_pct": 8.6,
+    "revenue_cagr_pct": 7.85,
+    "current_pe": 23.8,
+    "sector_median_pe": 18.1
+  }
+}

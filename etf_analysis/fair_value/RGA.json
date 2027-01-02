@@ -1,0 +1,54 @@
+{
+  "ticker": "RGA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 249.53,
+  "fair_value_range": {
+    "low": 420.36,
+    "high": 549.84
+  },
+  "midpoint": 485.1,
+  "upside_to_midpoint_pct": 94.41,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 48.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 351.87,
+      "high": 351.87
+    },
+    "pe_multiple": {
+      "low": 211.78,
+      "high": 351.89
+    },
+    "peg": {
+      "low": 372.63,
+      "high": 455.43
+    },
+    "dcf": {
+      "low": 998.23,
+      "high": 1350.55
+    },
+    "bollinger": {
+      "low": 231.8554,
+      "high": 273.1446
+    },
+    "ma_band": {
+      "low": 229.19,
+      "high": 266.92
+    },
+    "52w_range": {
+      "low": 191.21,
+      "high": 279.48
+    }
+  },
+  "inputs_used": {
+    "eps": 30.7599,
+    "bvps": 178.897,
+    "fcf_per_share": 61.24,
+    "dividend_per_share": 3.99,
+    "revenue_growth_pct": 13.46,
+    "latest_growth_pct": 21.7,
+    "revenue_cagr_pct": 13.46,
+    "current_pe": 8.1,
+    "sector_median_pe": 10.4
+  }
+}

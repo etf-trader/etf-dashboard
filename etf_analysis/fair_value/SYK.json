@@ -1,0 +1,50 @@
+{
+  "ticker": "SYK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 289.61,
+  "fair_value_range": {
+    "low": 217.99,
+    "high": 268.88
+  },
+  "midpoint": 243.44,
+  "upside_to_midpoint_pct": -15.94,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 150.22,
+      "high": 150.22
+    },
+    "pe_multiple": {
+      "low": 246.28,
+      "high": 324.09
+    },
+    "dcf": {
+      "low": 142.98,
+      "high": 193.44
+    },
+    "bollinger": {
+      "low": 280.5409,
+      "high": 314.1367
+    },
+    "ma_band": {
+      "low": 287.01,
+      "high": 329.19
+    },
+    "52w_range": {
+      "low": 268.05,
+      "high": 382.96
+    }
+  },
+  "inputs_used": {
+    "eps": 16.2777,
+    "bvps": 61.617,
+    "fcf_per_share": 9.72,
+    "dividend_per_share": 3.76,
+    "revenue_growth_pct": 7.6,
+    "latest_growth_pct": 7.6,
+    "revenue_cagr_pct": 10.83,
+    "current_pe": 17.8,
+    "sector_median_pe": 18.1
+  }
+}

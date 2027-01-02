@@ -1,0 +1,54 @@
+{
+  "ticker": "TSN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 64.2,
+  "fair_value_range": {
+    "low": 57.08,
+    "high": 70.79
+  },
+  "midpoint": 63.93,
+  "upside_to_midpoint_pct": -0.42,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 72.22,
+      "high": 72.22
+    },
+    "pe_multiple": {
+      "low": 54.73,
+      "high": 77.36
+    },
+    "ddm": {
+      "low": 30.07,
+      "high": 36.75
+    },
+    "dcf": {
+      "low": 69.36,
+      "high": 93.84
+    },
+    "bollinger": {
+      "low": 61.7979,
+      "high": 64.6861
+    },
+    "ma_band": {
+      "low": 54.26,
+      "high": 65.12
+    },
+    "52w_range": {
+      "low": 50.05,
+      "high": 66.99
+    }
+  },
+  "inputs_used": {
+    "eps": 4.5667,
+    "bvps": 50.761,
+    "fcf_per_share": 5.21,
+    "dividend_per_share": 2.12,
+    "revenue_growth_pct": 2.18,
+    "latest_growth_pct": 5.2,
+    "revenue_cagr_pct": 2.18,
+    "current_pe": 14.1,
+    "sector_median_pe": 15.4
+  }
+}

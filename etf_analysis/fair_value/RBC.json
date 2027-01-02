@@ -1,0 +1,50 @@
+{
+  "ticker": "RBC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 520.73,
+  "fair_value_range": {
+    "low": 308.68,
+    "high": 424.63
+  },
+  "midpoint": 366.66,
+  "upside_to_midpoint_pct": -29.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.6 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 208.97,
+      "high": 208.97
+    },
+    "pe_multiple": {
+      "low": 272.25,
+      "high": 572.05
+    },
+    "dcf": {
+      "low": 157.39,
+      "high": 212.93
+    },
+    "bollinger": {
+      "low": 489.1879,
+      "high": 551.1531
+    },
+    "ma_band": {
+      "low": 488.59,
+      "high": 536.04
+    },
+    "52w_range": {
+      "low": 458.73,
+      "high": 648.89
+    }
+  },
+  "inputs_used": {
+    "eps": 17.22,
+    "bvps": 112.703,
+    "fcf_per_share": 10.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 8.39,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 8.39,
+    "current_pe": 30.2,
+    "sector_median_pe": 18.6
+  }
+}

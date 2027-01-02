@@ -1,0 +1,46 @@
+{
+  "ticker": "FCNCA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1965.07,
+  "fair_value_range": {
+    "low": 2033.6,
+    "high": 2448.53
+  },
+  "midpoint": 2241.06,
+  "upside_to_midpoint_pct": 14.04,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 50.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 2922.01,
+      "high": 2922.01
+    },
+    "pe_multiple": {
+      "low": 1671.19,
+      "high": 2471.68
+    },
+    "bollinger": {
+      "low": 1878.7679,
+      "high": 2083.9721
+    },
+    "ma_band": {
+      "low": 1933.65,
+      "high": 2229.76
+    },
+    "52w_range": {
+      "low": 1760.65,
+      "high": 2380.03
+    }
+  },
+  "inputs_used": {
+    "eps": 216.0559,
+    "bvps": 1756.366,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.86,
+    "revenue_growth_pct": 6.9,
+    "latest_growth_pct": 6.9,
+    "revenue_cagr_pct": null,
+    "current_pe": 9.1,
+    "sector_median_pe": 10.4
+  }
+}

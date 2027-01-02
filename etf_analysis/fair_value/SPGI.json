@@ -1,0 +1,50 @@
+{
+  "ticker": "SPGI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 466.76,
+  "fair_value_range": {
+    "low": 291.05,
+    "high": 424.41
+  },
+  "midpoint": 357.73,
+  "upside_to_midpoint_pct": -23.36,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 175.23,
+      "high": 175.23
+    },
+    "pe_multiple": {
+      "low": 177.43,
+      "high": 514.43
+    },
+    "dcf": {
+      "low": 301.9,
+      "high": 408.46
+    },
+    "bollinger": {
+      "low": 443.4631,
+      "high": 484.3879
+    },
+    "ma_band": {
+      "low": 416.66,
+      "high": 476.57
+    },
+    "52w_range": {
+      "low": 366.37,
+      "high": 512.24
+    }
+  },
+  "inputs_used": {
+    "eps": 20.0713,
+    "bvps": 67.989,
+    "fcf_per_share": 20.83,
+    "dividend_per_share": 3.73,
+    "revenue_growth_pct": 6.8,
+    "latest_growth_pct": 6.8,
+    "revenue_cagr_pct": 11.11,
+    "current_pe": 23.3,
+    "sector_median_pe": 10.4
+  }
+}

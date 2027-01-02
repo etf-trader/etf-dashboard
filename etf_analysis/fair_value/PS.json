@@ -1,0 +1,50 @@
+{
+  "ticker": "PS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 37.72,
+  "fair_value_range": {
+    "low": 14.77,
+    "high": 30.07
+  },
+  "midpoint": 22.42,
+  "upside_to_midpoint_pct": -40.57,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.5 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 8.26,
+      "high": 8.26
+    },
+    "pe_multiple": {
+      "low": 7.9,
+      "high": 41.49
+    },
+    "dcf": {
+      "low": 5.65,
+      "high": 7.65
+    },
+    "bollinger": {
+      "low": 29.7344,
+      "high": 40.9506
+    },
+    "ma_band": {
+      "low": 30.13,
+      "high": 45.95
+    },
+    "52w_range": {
+      "low": 24.07,
+      "high": 59.64
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8939,
+    "bvps": 3.394,
+    "fcf_per_share": 0.54,
+    "dividend_per_share": 0.41,
+    "revenue_growth_pct": -14.5,
+    "latest_growth_pct": -14.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 42.2,
+    "sector_median_pe": 10.4
+  }
+}

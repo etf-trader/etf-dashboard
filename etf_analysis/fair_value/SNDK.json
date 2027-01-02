@@ -1,0 +1,54 @@
+{
+  "ticker": "SNDK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 83.77,
+  "fair_value_range": {
+    "low": 201.57,
+    "high": 398.99
+  },
+  "midpoint": 300.28,
+  "upside_to_midpoint_pct": 258.46,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 47.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 111.84,
+      "high": 111.84
+    },
+    "pe_multiple": {
+      "low": 72.05,
+      "high": 668.21
+    },
+    "peg": {
+      "low": 794.65,
+      "high": 971.23
+    },
+    "dcf": {
+      "low": 195.55,
+      "high": 264.57
+    },
+    "bollinger": {
+      "low": 78.8227,
+      "high": 100.6058
+    },
+    "ma_band": {
+      "low": 71.11,
+      "high": 174.11
+    },
+    "52w_range": {
+      "low": 34.26,
+      "high": 291.88
+    }
+  },
+  "inputs_used": {
+    "eps": 35.3175,
+    "bvps": 15.741,
+    "fcf_per_share": 9.88,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 49.29,
+    "latest_growth_pct": 377.9,
+    "revenue_cagr_pct": 49.29,
+    "current_pe": 2.4,
+    "sector_median_pe": 17.2
+  }
+}

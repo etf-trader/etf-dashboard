@@ -1,0 +1,50 @@
+{
+  "ticker": "FHN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 20.04,
+  "fair_value_range": {
+    "low": 19.06,
+    "high": 23.44
+  },
+  "midpoint": 21.25,
+  "upside_to_midpoint_pct": 6.02,
+  "verdict": "fair",
+  "rsi_note": "RSI 37.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 30.09,
+      "high": 30.09
+    },
+    "pe_multiple": {
+      "low": 16.91,
+      "high": 26.77
+    },
+    "ddm": {
+      "low": 9.39,
+      "high": 11.47
+    },
+    "bollinger": {
+      "low": 19.4913,
+      "high": 21.3698
+    },
+    "ma_band": {
+      "low": 20.29,
+      "high": 24.0
+    },
+    "52w_range": {
+      "low": 19.69,
+      "high": 25.83
+    }
+  },
+  "inputs_used": {
+    "eps": 2.3404,
+    "bvps": 17.196,
+    "fcf_per_share": null,
+    "dividend_per_share": 0.66,
+    "revenue_growth_pct": -51.7,
+    "latest_growth_pct": -51.7,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.5,
+    "sector_median_pe": 10.4
+  }
+}

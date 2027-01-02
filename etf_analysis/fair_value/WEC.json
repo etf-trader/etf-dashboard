@@ -1,0 +1,50 @@
+{
+  "ticker": "WEC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 116.0,
+  "fair_value_range": {
+    "low": 88.17,
+    "high": 105.84
+  },
+  "midpoint": 97.0,
+  "upside_to_midpoint_pct": -16.38,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 77.64,
+      "high": 77.64
+    },
+    "pe_multiple": {
+      "low": 88.41,
+      "high": 127.72
+    },
+    "ddm": {
+      "low": 57.62,
+      "high": 70.42
+    },
+    "bollinger": {
+      "low": 112.6512,
+      "high": 120.4668
+    },
+    "ma_band": {
+      "low": 105.86,
+      "high": 119.65
+    },
+    "52w_range": {
+      "low": 99.96,
+      "high": 119.33
+    }
+  },
+  "inputs_used": {
+    "eps": 6.0472,
+    "bvps": 44.303,
+    "fcf_per_share": -5.98,
+    "dividend_per_share": 4.06,
+    "revenue_growth_pct": 0.7,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": 0.7,
+    "current_pe": 19.2,
+    "sector_median_pe": 17.2
+  }
+}

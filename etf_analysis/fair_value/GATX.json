@@ -1,0 +1,50 @@
+{
+  "ticker": "GATX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 177.36,
+  "fair_value_range": {
+    "low": 148.23,
+    "high": 184.62
+  },
+  "midpoint": 166.43,
+  "upside_to_midpoint_pct": -6.17,
+  "verdict": "fair",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 142.28,
+      "high": 142.28
+    },
+    "pe_multiple": {
+      "low": 150.46,
+      "high": 230.68
+    },
+    "peg": {
+      "low": 111.52,
+      "high": 136.3
+    },
+    "bollinger": {
+      "low": 168.3413,
+      "high": 196.6406
+    },
+    "ma_band": {
+      "low": 167.03,
+      "high": 190.84
+    },
+    "52w_range": {
+      "low": 161.08,
+      "high": 198.53
+    }
+  },
+  "inputs_used": {
+    "eps": 11.2746,
+    "bvps": 79.796,
+    "fcf_per_share": -133.78,
+    "dividend_per_share": 2.66,
+    "revenue_growth_pct": 10.99,
+    "latest_growth_pct": 36.1,
+    "revenue_cagr_pct": 10.99,
+    "current_pe": 15.7,
+    "sector_median_pe": 18.6
+  }
+}

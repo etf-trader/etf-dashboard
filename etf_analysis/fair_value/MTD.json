@@ -1,0 +1,50 @@
+{
+  "ticker": "MTD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1660.33,
+  "fair_value_range": {
+    "low": 814.58,
+    "high": 1210.99
+  },
+  "midpoint": 1012.78,
+  "upside_to_midpoint_pct": -39.0,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 68.38,
+      "high": 68.38
+    },
+    "pe_multiple": {
+      "low": 818.84,
+      "high": 1826.63
+    },
+    "dcf": {
+      "low": 443.6,
+      "high": 600.16
+    },
+    "bollinger": {
+      "low": 1625.4895,
+      "high": 1730.3675
+    },
+    "ma_band": {
+      "low": 1437.74,
+      "high": 1707.15
+    },
+    "52w_range": {
+      "low": 1025.53,
+      "high": 1762.28
+    }
+  },
+  "inputs_used": {
+    "eps": 53.2235,
+    "bvps": 3.904,
+    "fcf_per_share": 34.09,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.9,
+    "latest_growth_pct": 6.3,
+    "revenue_cagr_pct": 0.9,
+    "current_pe": 31.2,
+    "sector_median_pe": 18.1
+  }
+}

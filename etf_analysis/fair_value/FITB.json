@@ -1,0 +1,54 @@
+{
+  "ticker": "FITB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 45.76,
+  "fair_value_range": {
+    "low": 52.96,
+    "high": 64.51
+  },
+  "midpoint": 58.73,
+  "upside_to_midpoint_pct": 28.35,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 43.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.18,
+      "high": 62.18
+    },
+    "pe_multiple": {
+      "low": 38.77,
+      "high": 57.33
+    },
+    "peg": {
+      "low": 112.76,
+      "high": 137.82
+    },
+    "ddm": {
+      "low": 24.03,
+      "high": 29.37
+    },
+    "bollinger": {
+      "low": 43.7319,
+      "high": 49.6598
+    },
+    "ma_band": {
+      "low": 46.1,
+      "high": 52.9
+    },
+    "52w_range": {
+      "low": 41.97,
+      "high": 58.35
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0117,
+    "bvps": 34.29,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.69,
+    "revenue_growth_pct": 50.5,
+    "latest_growth_pct": 50.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 9.1,
+    "sector_median_pe": 10.4
+  }
+}

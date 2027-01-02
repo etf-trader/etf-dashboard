@@ -1,0 +1,54 @@
+{
+  "ticker": "DRI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 244.79,
+  "fair_value_range": {
+    "low": 148.76,
+    "high": 200.69
+  },
+  "midpoint": 174.72,
+  "upside_to_midpoint_pct": -28.62,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.55,
+      "high": 70.55
+    },
+    "pe_multiple": {
+      "low": 153.62,
+      "high": 269.66
+    },
+    "ddm": {
+      "low": 90.32,
+      "high": 110.4
+    },
+    "dcf": {
+      "low": 153.62,
+      "high": 207.84
+    },
+    "bollinger": {
+      "low": 225.9094,
+      "high": 252.9486
+    },
+    "ma_band": {
+      "low": 200.45,
+      "high": 246.54
+    },
+    "52w_range": {
+      "low": 181.45,
+      "high": 248.3
+    }
+  },
+  "inputs_used": {
+    "eps": 12.5075,
+    "bvps": 17.686,
+    "fcf_per_share": 10.75,
+    "dividend_per_share": 6.36,
+    "revenue_growth_pct": 6.0,
+    "latest_growth_pct": 6.0,
+    "revenue_cagr_pct": 8.0,
+    "current_pe": 19.6,
+    "sector_median_pe": 14.45
+  }
+}

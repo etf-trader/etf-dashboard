@@ -1,0 +1,54 @@
+{
+  "ticker": "WWD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 359.0,
+  "fair_value_range": {
+    "low": 188.2,
+    "high": 254.87
+  },
+  "midpoint": 221.53,
+  "upside_to_midpoint_pct": -38.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 109.95,
+      "high": 109.95
+    },
+    "pe_multiple": {
+      "low": 204.82,
+      "high": 394.74
+    },
+    "peg": {
+      "low": 167.9,
+      "high": 205.21
+    },
+    "dcf": {
+      "low": 34.43,
+      "high": 46.59
+    },
+    "bollinger": {
+      "low": 349.7088,
+      "high": 380.1602
+    },
+    "ma_band": {
+      "low": 321.87,
+      "high": 373.97
+    },
+    "52w_range": {
+      "low": 303.25,
+      "high": 435.61
+    }
+  },
+  "inputs_used": {
+    "eps": 12.9551,
+    "bvps": 41.472,
+    "fcf_per_share": 2.08,
+    "dividend_per_share": 1.08,
+    "revenue_growth_pct": 14.4,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": 14.4,
+    "current_pe": 27.7,
+    "sector_median_pe": 18.6
+  }
+}

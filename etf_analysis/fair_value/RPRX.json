@@ -1,0 +1,50 @@
+{
+  "ticker": "RPRX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 66.95,
+  "fair_value_range": {
+    "low": 45.96,
+    "high": 68.87
+  },
+  "midpoint": 57.41,
+  "upside_to_midpoint_pct": -14.24,
+  "verdict": "fair",
+  "rsi_note": "RSI 22.6 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 44.68,
+      "high": 44.68
+    },
+    "pe_multiple": {
+      "low": 57.05,
+      "high": 115.2
+    },
+    "ddm": {
+      "low": 13.3,
+      "high": 16.26
+    },
+    "bollinger": {
+      "low": 64.2808,
+      "high": 73.0592
+    },
+    "ma_band": {
+      "low": 54.32,
+      "high": 71.28
+    },
+    "52w_range": {
+      "low": 38.2,
+      "high": 72.76
+    }
+  },
+  "inputs_used": {
+    "eps": 5.7861,
+    "bvps": 15.336,
+    "fcf_per_share": -1.01,
+    "dividend_per_share": 0.94,
+    "revenue_growth_pct": 2.06,
+    "latest_growth_pct": 13.3,
+    "revenue_cagr_pct": 2.06,
+    "current_pe": 11.6,
+    "sector_median_pe": 18.1
+  }
+}

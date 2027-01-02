@@ -1,0 +1,50 @@
+{
+  "ticker": "AXTA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 36.7,
+  "fair_value_range": {
+    "low": 31.68,
+    "high": 39.99
+  },
+  "midpoint": 35.83,
+  "upside_to_midpoint_pct": -2.36,
+  "verdict": "fair",
+  "rsi_note": "RSI 46.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 27.08,
+      "high": 27.08
+    },
+    "pe_multiple": {
+      "low": 31.22,
+      "high": 43.33
+    },
+    "dcf": {
+      "low": 34.71,
+      "high": 46.97
+    },
+    "bollinger": {
+      "low": 36.0634,
+      "high": 39.2686
+    },
+    "ma_band": {
+      "low": 32.45,
+      "high": 38.35
+    },
+    "52w_range": {
+      "low": 25.44,
+      "high": 39.18
+    }
+  },
+  "inputs_used": {
+    "eps": 2.6616,
+    "bvps": 12.243,
+    "fcf_per_share": 2.63,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.57,
+    "latest_growth_pct": 1.8,
+    "revenue_cagr_pct": 1.57,
+    "current_pe": 13.8,
+    "sector_median_pe": 14.8
+  }
+}

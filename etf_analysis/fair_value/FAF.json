@@ -1,0 +1,50 @@
+{
+  "ticker": "FAF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 57.74,
+  "fair_value_range": {
+    "low": 81.64,
+    "high": 104.55
+  },
+  "midpoint": 93.09,
+  "upside_to_midpoint_pct": 61.23,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 89.52,
+      "high": 89.52
+    },
+    "pe_multiple": {
+      "low": 48.83,
+      "high": 77.31
+    },
+    "dcf": {
+      "low": 144.69,
+      "high": 195.75
+    },
+    "bollinger": {
+      "low": 56.8153,
+      "high": 61.494
+    },
+    "ma_band": {
+      "low": 58.93,
+      "high": 67.2
+    },
+    "52w_range": {
+      "low": 55.31,
+      "high": 77.65
+    }
+  },
+  "inputs_used": {
+    "eps": 6.758,
+    "bvps": 52.709,
+    "fcf_per_share": 11.45,
+    "dividend_per_share": 2.43,
+    "revenue_growth_pct": -0.68,
+    "latest_growth_pct": 5.3,
+    "revenue_cagr_pct": -0.68,
+    "current_pe": 8.5,
+    "sector_median_pe": 10.4
+  }
+}

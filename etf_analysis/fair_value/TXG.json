@@ -1,0 +1,50 @@
+{
+  "ticker": "TXG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 70.56,
+  "fair_value_range": {
+    "low": 18.97,
+    "high": 52.17
+  },
+  "midpoint": 35.57,
+  "upside_to_midpoint_pct": -49.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 72.0 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 3.53,
+      "high": 3.53
+    },
+    "pe_multiple": {
+      "low": 1.33,
+      "high": 77.64
+    },
+    "dcf": {
+      "low": 13.21,
+      "high": 17.87
+    },
+    "bollinger": {
+      "low": 55.4062,
+      "high": 77.4268
+    },
+    "ma_band": {
+      "low": 45.17,
+      "high": 73.6
+    },
+    "52w_range": {
+      "low": 16.62,
+      "high": 97.74
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0867,
+    "bvps": 6.373,
+    "fcf_per_share": 1.01,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.1,
+    "latest_growth_pct": 1.1,
+    "revenue_cagr_pct": 7.57,
+    "current_pe": 814.1,
+    "sector_median_pe": 18.1
+  }
+}

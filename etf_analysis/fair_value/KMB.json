@@ -1,0 +1,54 @@
+{
+  "ticker": "KMB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 99.18,
+  "fair_value_range": {
+    "low": 68.53,
+    "high": 84.28
+  },
+  "midpoint": 76.4,
+  "upside_to_midpoint_pct": -22.97,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 30.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.55,
+      "high": 37.55
+    },
+    "pe_multiple": {
+      "low": 84.58,
+      "high": 120.4
+    },
+    "ddm": {
+      "low": 71.78,
+      "high": 87.74
+    },
+    "dcf": {
+      "low": 29.49,
+      "high": 39.89
+    },
+    "bollinger": {
+      "low": 97.7744,
+      "high": 110.0866
+    },
+    "ma_band": {
+      "low": 99.69,
+      "high": 108.0
+    },
+    "52w_range": {
+      "low": 89.64,
+      "high": 112.05
+    }
+  },
+  "inputs_used": {
+    "eps": 7.1076,
+    "bvps": 8.815,
+    "fcf_per_share": 2.61,
+    "dividend_per_share": 5.06,
+    "revenue_growth_pct": -6.58,
+    "latest_growth_pct": -0.4,
+    "revenue_cagr_pct": -6.58,
+    "current_pe": 14.0,
+    "sector_median_pe": 15.4
+  }
+}

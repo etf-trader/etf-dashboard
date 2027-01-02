@@ -1,0 +1,50 @@
+{
+  "ticker": "BSX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 45.9,
+  "fair_value_range": {
+    "low": 35.87,
+    "high": 50.19
+  },
+  "midpoint": 43.03,
+  "upside_to_midpoint_pct": -6.26,
+  "verdict": "fair",
+  "rsi_note": "RSI 69.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 35.3,
+      "high": 35.3
+    },
+    "pe_multiple": {
+      "low": 39.13,
+      "high": 62.35
+    },
+    "dcf": {
+      "low": 22.58,
+      "high": 30.56
+    },
+    "bollinger": {
+      "low": 42.9623,
+      "high": 47.4387
+    },
+    "ma_band": {
+      "low": 43.64,
+      "high": 53.99
+    },
+    "52w_range": {
+      "low": 41.58,
+      "high": 98.65
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1317,
+    "bvps": 17.682,
+    "fcf_per_share": 1.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.4,
+    "latest_growth_pct": 1.4,
+    "revenue_cagr_pct": 16.54,
+    "current_pe": 14.7,
+    "sector_median_pe": 18.1
+  }
+}

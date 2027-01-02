@@ -1,0 +1,54 @@
+{
+  "ticker": "UNH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 350.1,
+  "fair_value_range": {
+    "low": 288.39,
+    "high": 379.86
+  },
+  "midpoint": 334.12,
+  "upside_to_midpoint_pct": -4.56,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 241.29,
+      "high": 241.29
+    },
+    "pe_multiple": {
+      "low": 297.32,
+      "high": 470.56
+    },
+    "ddm": {
+      "low": 129.19,
+      "high": 157.89
+    },
+    "dcf": {
+      "low": 375.7,
+      "high": 508.3
+    },
+    "bollinger": {
+      "low": 334.9173,
+      "high": 364.9942
+    },
+    "ma_band": {
+      "low": 334.76,
+      "high": 396.59
+    },
+    "52w_range": {
+      "low": 254.33,
+      "high": 430.9
+    }
+  },
+  "inputs_used": {
+    "eps": 23.6342,
+    "bvps": 109.482,
+    "fcf_per_share": 29.58,
+    "dividend_per_share": 9.1,
+    "revenue_growth_pct": -0.4,
+    "latest_growth_pct": -0.4,
+    "revenue_cagr_pct": 11.35,
+    "current_pe": 14.8,
+    "sector_median_pe": 18.1
+  }
+}

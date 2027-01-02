@@ -1,0 +1,54 @@
+{
+  "ticker": "MSFT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 457.31,
+  "fair_value_range": {
+    "low": 275.51,
+    "high": 348.88
+  },
+  "midpoint": 312.19,
+  "upside_to_midpoint_pct": -31.73,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 186.02,
+      "high": 186.02
+    },
+    "pe_multiple": {
+      "low": 354.91,
+      "high": 502.02
+    },
+    "peg": {
+      "low": 352.2,
+      "high": 430.46
+    },
+    "dcf": {
+      "low": 6.88,
+      "high": 9.3
+    },
+    "bollinger": {
+      "low": 421.7784,
+      "high": 482.7846
+    },
+    "ma_band": {
+      "low": 431.75,
+      "high": 513.16
+    },
+    "52w_range": {
+      "low": 351.49,
+      "high": 554.73
+    }
+  },
+  "inputs_used": {
+    "eps": 24.2758,
+    "bvps": 63.351,
+    "fcf_per_share": 0.4,
+    "dividend_per_share": 3.66,
+    "revenue_growth_pct": 16.12,
+    "latest_growth_pct": 18.8,
+    "revenue_cagr_pct": 16.12,
+    "current_pe": 18.8,
+    "sector_median_pe": 17.2
+  }
+}

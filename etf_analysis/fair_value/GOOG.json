@@ -1,0 +1,50 @@
+{
+  "ticker": "GOOG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 277.68,
+  "fair_value_range": {
+    "low": 199.49,
+    "high": 272.37
+  },
+  "midpoint": 235.93,
+  "upside_to_midpoint_pct": -15.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 136.63,
+      "high": 136.63
+    },
+    "pe_multiple": {
+      "low": 168.27,
+      "high": 306.23
+    },
+    "peg": {
+      "low": 174.13,
+      "high": 212.83
+    },
+    "bollinger": {
+      "low": 259.0383,
+      "high": 296.2422
+    },
+    "ma_band": {
+      "low": 263.15,
+      "high": 337.2
+    },
+    "52w_range": {
+      "low": 258.92,
+      "high": 398.23
+    }
+  },
+  "inputs_used": {
+    "eps": 15.4664,
+    "bvps": 53.646,
+    "fcf_per_share": -0.21,
+    "dividend_per_share": 0.83,
+    "revenue_growth_pct": 12.51,
+    "latest_growth_pct": 24.7,
+    "revenue_cagr_pct": 12.51,
+    "current_pe": 18.0,
+    "sector_median_pe": 12.8
+  }
+}

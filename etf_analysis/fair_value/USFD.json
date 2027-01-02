@@ -1,0 +1,50 @@
+{
+  "ticker": "USFD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 107.89,
+  "fair_value_range": {
+    "low": 73.2,
+    "high": 96.66
+  },
+  "midpoint": 84.93,
+  "upside_to_midpoint_pct": -21.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 50.04,
+      "high": 50.04
+    },
+    "pe_multiple": {
+      "low": 72.16,
+      "high": 118.86
+    },
+    "dcf": {
+      "low": 59.23,
+      "high": 80.13
+    },
+    "bollinger": {
+      "low": 107.0612,
+      "high": 115.0198
+    },
+    "ma_band": {
+      "low": 94.46,
+      "high": 113.15
+    },
+    "52w_range": {
+      "low": 74.64,
+      "high": 114.16
+    }
+  },
+  "inputs_used": {
+    "eps": 5.5129,
+    "bvps": 20.191,
+    "fcf_per_share": 4.45,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.1,
+    "latest_growth_pct": 2.1,
+    "revenue_cagr_pct": 5.0,
+    "current_pe": 19.6,
+    "sector_median_pe": 15.4
+  }
+}

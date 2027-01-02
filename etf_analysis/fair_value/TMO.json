@@ -1,0 +1,50 @@
+{
+  "ticker": "TMO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 720.36,
+  "fair_value_range": {
+    "low": 412.66,
+    "high": 571.31
+  },
+  "midpoint": 491.99,
+  "upside_to_midpoint_pct": -31.7,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 73.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 303.98,
+      "high": 303.98
+    },
+    "pe_multiple": {
+      "low": 427.5,
+      "high": 791.64
+    },
+    "dcf": {
+      "low": 221.37,
+      "high": 299.51
+    },
+    "bollinger": {
+      "low": 663.3652,
+      "high": 747.5687
+    },
+    "ma_band": {
+      "low": 598.25,
+      "high": 713.29
+    },
+    "52w_range": {
+      "low": 437.26,
+      "high": 729.65
+    }
+  },
+  "inputs_used": {
+    "eps": 27.7865,
+    "bvps": 147.797,
+    "fcf_per_share": 17.39,
+    "dividend_per_share": 2.16,
+    "revenue_growth_pct": -0.27,
+    "latest_growth_pct": 9.1,
+    "revenue_cagr_pct": -0.27,
+    "current_pe": 25.9,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ticker": "RBLX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 78.7,
+  "fair_value_range": {
+    "low": 46.13,
+    "high": 71.44
+  },
+  "midpoint": 58.78,
+  "upside_to_midpoint_pct": -25.31,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.9 — 단기 과매수권",
+  "methods": {
+    "dcf": {
+      "low": 43.18,
+      "high": 58.42
+    },
+    "bollinger": {
+      "low": 59.4051,
+      "high": 84.5019
+    },
+    "ma_band": {
+      "low": 46.54,
+      "high": 73.92
+    },
+    "52w_range": {
+      "low": 35.54,
+      "high": 87.28
+    }
+  },
+  "inputs_used": {
+    "eps": -1.2566,
+    "bvps": -0.001,
+    "fcf_per_share": 2.55,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.6,
+    "latest_growth_pct": 15.6,
+    "revenue_cagr_pct": 30.02,
+    "current_pe": -62.6,
+    "sector_median_pe": 12.8
+  }
+}

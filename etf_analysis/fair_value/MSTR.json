@@ -1,0 +1,46 @@
+{
+  "ticker": "MSTR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 64.1,
+  "fair_value_range": {
+    "low": 89.81,
+    "high": 218.31
+  },
+  "midpoint": 154.06,
+  "upside_to_midpoint_pct": 140.34,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 49.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 225.75,
+      "high": 225.75
+    },
+    "pe_multiple": {
+      "low": 54.22,
+      "high": 326.18
+    },
+    "bollinger": {
+      "low": 53.8853,
+      "high": 70.7487
+    },
+    "ma_band": {
+      "low": 50.51,
+      "high": 163.53
+    },
+    "52w_range": {
+      "low": 53.63,
+      "high": 195.94
+    }
+  },
+  "inputs_used": {
+    "eps": 17.24,
+    "bvps": 131.384,
+    "fcf_per_share": -7.7,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": -1.49,
+    "current_pe": 3.7,
+    "sector_median_pe": 17.2
+  }
+}

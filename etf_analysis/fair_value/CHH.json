@@ -1,0 +1,50 @@
+{
+  "ticker": "CHH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 113.8,
+  "fair_value_range": {
+    "low": 80.17,
+    "high": 100.8
+  },
+  "midpoint": 90.49,
+  "upside_to_midpoint_pct": -20.48,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 34.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.62,
+      "high": 22.62
+    },
+    "pe_multiple": {
+      "low": 94.04,
+      "high": 125.49
+    },
+    "dcf": {
+      "low": 68.93,
+      "high": 93.26
+    },
+    "bollinger": {
+      "low": 110.9542,
+      "high": 126.8948
+    },
+    "ma_band": {
+      "low": 105.0,
+      "high": 122.86
+    },
+    "52w_range": {
+      "low": 94.68,
+      "high": 125.11
+    }
+  },
+  "inputs_used": {
+    "eps": 7.6562,
+    "bvps": 2.97,
+    "fcf_per_share": 5.12,
+    "dividend_per_share": 1.14,
+    "revenue_growth_pct": 2.7,
+    "latest_growth_pct": 2.7,
+    "revenue_cagr_pct": null,
+    "current_pe": 14.9,
+    "sector_median_pe": 14.45
+  }
+}

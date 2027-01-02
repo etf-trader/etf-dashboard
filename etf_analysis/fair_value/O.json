@@ -1,0 +1,58 @@
+{
+  "ticker": "O",
+  "generated": "2027-01-02 02:48",
+  "last_close": 57.68,
+  "fair_value_range": {
+    "low": 39.67,
+    "high": 48.45
+  },
+  "midpoint": 44.06,
+  "upside_to_midpoint_pct": -23.61,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 45.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.89,
+      "high": 38.89
+    },
+    "pe_multiple": {
+      "low": 41.62,
+      "high": 63.39
+    },
+    "peg": {
+      "low": 14.86,
+      "high": 18.16
+    },
+    "ddm": {
+      "low": 46.66,
+      "high": 57.04
+    },
+    "dcf": {
+      "low": 26.41,
+      "high": 35.73
+    },
+    "bollinger": {
+      "low": 57.3613,
+      "high": 60.1695
+    },
+    "ma_band": {
+      "low": 56.37,
+      "high": 60.13
+    },
+    "52w_range": {
+      "low": 52.61,
+      "high": 64.59
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6188,
+    "bvps": 41.528,
+    "fcf_per_share": 1.71,
+    "dividend_per_share": 3.29,
+    "revenue_growth_pct": 10.2,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 19.8,
+    "current_pe": 35.6,
+    "sector_median_pe": 30.25
+  }
+}

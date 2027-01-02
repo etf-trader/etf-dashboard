@@ -1,0 +1,54 @@
+{
+  "ticker": "CHRD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 127.69,
+  "fair_value_range": {
+    "low": 172.48,
+    "high": 237.45
+  },
+  "midpoint": 204.97,
+  "upside_to_midpoint_pct": 60.52,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 55.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 269.42,
+      "high": 269.42
+    },
+    "pe_multiple": {
+      "low": 108.65,
+      "high": 253.54
+    },
+    "peg": {
+      "low": 191.98,
+      "high": 234.64
+    },
+    "dcf": {
+      "low": 251.85,
+      "high": 340.73
+    },
+    "bollinger": {
+      "low": 112.6871,
+      "high": 133.6899
+    },
+    "ma_band": {
+      "low": 118.2,
+      "high": 142.29
+    },
+    "52w_range": {
+      "low": 85.29,
+      "high": 156.64
+    }
+  },
+  "inputs_used": {
+    "eps": 20.9538,
+    "bvps": 153.965,
+    "fcf_per_share": 16.36,
+    "dividend_per_share": 5.24,
+    "revenue_growth_pct": 10.18,
+    "latest_growth_pct": 29.0,
+    "revenue_cagr_pct": 10.18,
+    "current_pe": 6.1,
+    "sector_median_pe": 11.0
+  }
+}

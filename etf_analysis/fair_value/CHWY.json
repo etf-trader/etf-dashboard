@@ -1,0 +1,50 @@
+{
+  "ticker": "CHWY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 25.51,
+  "fair_value_range": {
+    "low": 21.7,
+    "high": 30.04
+  },
+  "midpoint": 25.87,
+  "upside_to_midpoint_pct": 1.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 5.8,
+      "high": 5.8
+    },
+    "pe_multiple": {
+      "low": 21.74,
+      "high": 29.89
+    },
+    "dcf": {
+      "low": 35.0,
+      "high": 47.36
+    },
+    "bollinger": {
+      "low": 20.0946,
+      "high": 30.3134
+    },
+    "ma_band": {
+      "low": 20.81,
+      "high": 26.36
+    },
+    "52w_range": {
+      "low": 17.51,
+      "high": 33.99
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8804,
+    "bvps": 0.794,
+    "fcf_per_share": 2.38,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 7.59,
+    "latest_growth_pct": 8.3,
+    "revenue_cagr_pct": 7.59,
+    "current_pe": 13.6,
+    "sector_median_pe": 14.45
+  }
+}

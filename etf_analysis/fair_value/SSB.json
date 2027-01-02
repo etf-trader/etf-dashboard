@@ -1,0 +1,46 @@
+{
+  "ticker": "SSB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 86.13,
+  "fair_value_range": {
+    "low": 94.76,
+    "high": 117.42
+  },
+  "midpoint": 106.09,
+  "upside_to_midpoint_pct": 23.18,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 28.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 147.24,
+      "high": 147.24
+    },
+    "pe_multiple": {
+      "low": 73.58,
+      "high": 117.89
+    },
+    "bollinger": {
+      "low": 81.8589,
+      "high": 96.2331
+    },
+    "ma_band": {
+      "low": 87.83,
+      "high": 104.99
+    },
+    "52w_range": {
+      "low": 85.29,
+      "high": 110.89
+    }
+  },
+  "inputs_used": {
+    "eps": 10.3053,
+    "bvps": 93.505,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.58,
+    "revenue_growth_pct": -4.1,
+    "latest_growth_pct": -4.1,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.4
+  }
+}

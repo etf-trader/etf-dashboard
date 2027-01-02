@@ -1,0 +1,50 @@
+{
+  "ticker": "JEF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 39.88,
+  "fair_value_range": {
+    "low": 39.61,
+    "high": 49.87
+  },
+  "midpoint": 44.74,
+  "upside_to_midpoint_pct": 12.19,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 68.01,
+      "high": 68.01
+    },
+    "pe_multiple": {
+      "low": 34.08,
+      "high": 50.41
+    },
+    "ddm": {
+      "low": 22.64,
+      "high": 27.68
+    },
+    "bollinger": {
+      "low": 38.1912,
+      "high": 43.0678
+    },
+    "ma_band": {
+      "low": 39.68,
+      "high": 50.7
+    },
+    "52w_range": {
+      "low": 35.17,
+      "high": 64.22
+    }
+  },
+  "inputs_used": {
+    "eps": 4.4065,
+    "bvps": 46.654,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.6,
+    "revenue_growth_pct": 8.5,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 14.83,
+    "current_pe": 9.1,
+    "sector_median_pe": 10.4
+  }
+}

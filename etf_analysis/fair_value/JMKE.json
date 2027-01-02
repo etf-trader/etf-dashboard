@@ -1,0 +1,50 @@
+{
+  "ticker": "JMKE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 17.96,
+  "fair_value_range": {
+    "low": 12.92,
+    "high": 17.57
+  },
+  "midpoint": 15.25,
+  "upside_to_midpoint_pct": -15.1,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 15.44,
+      "high": 15.44
+    },
+    "pe_multiple": {
+      "low": 9.19,
+      "high": 19.76
+    },
+    "peg": {
+      "low": 6.73,
+      "high": 8.23
+    },
+    "bollinger": {
+      "low": 17.4957,
+      "high": 20.0773
+    },
+    "ma_band": {
+      "low": 17.55,
+      "high": 20.78
+    },
+    "52w_range": {
+      "low": 15.82,
+      "high": 24.06
+    }
+  },
+  "inputs_used": {
+    "eps": 0.7483,
+    "bvps": 14.155,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 10.0,
+    "latest_growth_pct": 10.0,
+    "revenue_cagr_pct": 13.6,
+    "current_pe": 24.0,
+    "sector_median_pe": 14.45
+  }
+}

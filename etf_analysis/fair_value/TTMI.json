@@ -1,0 +1,50 @@
+{
+  "ticker": "TTMI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 66.14,
+  "fair_value_range": {
+    "low": 44.65,
+    "high": 94.58
+  },
+  "midpoint": 69.61,
+  "upside_to_midpoint_pct": 5.25,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.29,
+      "high": 60.29
+    },
+    "pe_multiple": {
+      "low": 55.98,
+      "high": 157.72
+    },
+    "dcf": {
+      "low": 3.65,
+      "high": 4.94
+    },
+    "bollinger": {
+      "low": 55.9445,
+      "high": 77.1485
+    },
+    "ma_band": {
+      "low": 58.85,
+      "high": 117.36
+    },
+    "52w_range": {
+      "low": 58.17,
+      "high": 221.47
+    }
+  },
+  "inputs_used": {
+    "eps": 8.336,
+    "bvps": 19.383,
+    "fcf_per_share": 0.26,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.22,
+    "latest_growth_pct": 59.9,
+    "revenue_cagr_pct": 5.22,
+    "current_pe": 7.9,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "AFG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 147.36,
+  "fair_value_range": {
+    "low": 116.1,
+    "high": 146.03
+  },
+  "midpoint": 131.07,
+  "upside_to_midpoint_pct": -11.06,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 125.3,
+      "high": 125.3
+    },
+    "pe_multiple": {
+      "low": 107.97,
+      "high": 162.57
+    },
+    "dcf": {
+      "low": 94.21,
+      "high": 127.47
+    },
+    "bollinger": {
+      "low": 140.1328,
+      "high": 155.7792
+    },
+    "ma_band": {
+      "low": 133.61,
+      "high": 155.38
+    },
+    "52w_range": {
+      "low": 119.11,
+      "high": 161.19
+    }
+  },
+  "inputs_used": {
+    "eps": 12.2143,
+    "bvps": 57.124,
+    "fcf_per_share": 6.7,
+    "dividend_per_share": 3.83,
+    "revenue_growth_pct": 5.1,
+    "latest_growth_pct": 10.9,
+    "revenue_cagr_pct": 5.1,
+    "current_pe": 12.1,
+    "sector_median_pe": 10.4
+  }
+}

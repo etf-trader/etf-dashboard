@@ -1,0 +1,50 @@
+{
+  "ticker": "FORM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 69.6,
+  "fair_value_range": {
+    "low": 50.08,
+    "high": 75.96
+  },
+  "midpoint": 63.02,
+  "upside_to_midpoint_pct": -9.45,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 38.11,
+      "high": 38.11
+    },
+    "pe_multiple": {
+      "low": 59.0,
+      "high": 81.06
+    },
+    "dcf": {
+      "low": 27.12,
+      "high": 36.7
+    },
+    "bollinger": {
+      "low": 67.2103,
+      "high": 85.9237
+    },
+    "ma_band": {
+      "low": 66.59,
+      "high": 116.11
+    },
+    "52w_range": {
+      "low": 59.19,
+      "high": 159.93
+    }
+  },
+  "inputs_used": {
+    "eps": 4.2844,
+    "bvps": 15.067,
+    "fcf_per_share": 2.06,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.62,
+    "latest_growth_pct": 38.4,
+    "revenue_cagr_pct": 1.62,
+    "current_pe": 16.2,
+    "sector_median_pe": 17.2
+  }
+}

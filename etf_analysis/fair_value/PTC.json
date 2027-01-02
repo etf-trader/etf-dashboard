@@ -1,0 +1,50 @@
+{
+  "ticker": "PTC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 197.14,
+  "fair_value_range": {
+    "low": 127.42,
+    "high": 162.57
+  },
+  "midpoint": 145.0,
+  "upside_to_midpoint_pct": -26.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 84.08,
+      "high": 84.08
+    },
+    "pe_multiple": {
+      "low": 146.25,
+      "high": 216.77
+    },
+    "dcf": {
+      "low": 83.46,
+      "high": 112.92
+    },
+    "bollinger": {
+      "low": 195.841,
+      "high": 197.339
+    },
+    "ma_band": {
+      "low": 168.13,
+      "high": 192.6
+    },
+    "52w_range": {
+      "low": 112.33,
+      "high": 197.19
+    }
+  },
+  "inputs_used": {
+    "eps": 10.0031,
+    "bvps": 31.41,
+    "fcf_per_share": 7.9,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -24.7,
+    "latest_growth_pct": -24.7,
+    "revenue_cagr_pct": 9.24,
+    "current_pe": 19.7,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "EXPD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 203.53,
+  "fair_value_range": {
+    "low": 123.71,
+    "high": 158.6
+  },
+  "midpoint": 141.16,
+  "upside_to_midpoint_pct": -30.64,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 57.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 62.62,
+      "high": 62.62
+    },
+    "pe_multiple": {
+      "low": 152.48,
+      "high": 223.85
+    },
+    "dcf": {
+      "low": 64.53,
+      "high": 87.31
+    },
+    "bollinger": {
+      "low": 194.7215,
+      "high": 209.4665
+    },
+    "ma_band": {
+      "low": 173.81,
+      "high": 203.39
+    },
+    "52w_range": {
+      "low": 137.56,
+      "high": 207.94
+    }
+  },
+  "inputs_used": {
+    "eps": 9.6445,
+    "bvps": 18.073,
+    "fcf_per_share": 6.11,
+    "dividend_per_share": 1.63,
+    "revenue_growth_pct": -13.45,
+    "latest_growth_pct": 41.9,
+    "revenue_cagr_pct": -13.45,
+    "current_pe": 21.1,
+    "sector_median_pe": 18.6
+  }
+}

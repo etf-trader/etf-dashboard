@@ -1,0 +1,54 @@
+{
+  "ticker": "PACS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 49.51,
+  "fair_value_range": {
+    "low": 34.9,
+    "high": 44.97
+  },
+  "midpoint": 39.94,
+  "upside_to_midpoint_pct": -19.34,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 58.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.16,
+      "high": 22.16
+    },
+    "pe_multiple": {
+      "low": 41.96,
+      "high": 56.82
+    },
+    "peg": {
+      "low": 29.54,
+      "high": 36.1
+    },
+    "dcf": {
+      "low": 33.05,
+      "high": 44.71
+    },
+    "bollinger": {
+      "low": 45.8141,
+      "high": 52.9179
+    },
+    "ma_band": {
+      "low": 39.8,
+      "high": 50.3
+    },
+    "52w_range": {
+      "low": 30.38,
+      "high": 51.84
+    }
+  },
+  "inputs_used": {
+    "eps": 2.8537,
+    "bvps": 7.65,
+    "fcf_per_share": 2.1,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.5,
+    "latest_growth_pct": 11.5,
+    "revenue_cagr_pct": 29.74,
+    "current_pe": 17.3,
+    "sector_median_pe": 18.1
+  }
+}

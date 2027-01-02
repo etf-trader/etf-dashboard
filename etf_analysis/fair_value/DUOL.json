@@ -1,0 +1,54 @@
+{
+  "ticker": "DUOL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 173.78,
+  "fair_value_range": {
+    "low": 114.2,
+    "high": 155.91
+  },
+  "midpoint": 135.06,
+  "upside_to_midpoint_pct": -22.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 66.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 73.81,
+      "high": 73.81
+    },
+    "pe_multiple": {
+      "low": 112.54,
+      "high": 191.36
+    },
+    "peg": {
+      "low": 94.91,
+      "high": 116.01
+    },
+    "dcf": {
+      "low": 125.82,
+      "high": 170.22
+    },
+    "bollinger": {
+      "low": 155.2862,
+      "high": 179.5798
+    },
+    "ma_band": {
+      "low": 142.3,
+      "high": 172.06
+    },
+    "52w_range": {
+      "low": 90.03,
+      "high": 185.15
+    }
+  },
+  "inputs_used": {
+    "eps": 7.6977,
+    "bvps": 31.452,
+    "fcf_per_share": 7.69,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.7,
+    "latest_growth_pct": 13.7,
+    "revenue_cagr_pct": 41.08,
+    "current_pe": 22.6,
+    "sector_median_pe": 17.2
+  }
+}

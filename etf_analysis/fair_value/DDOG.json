@@ -1,0 +1,54 @@
+{
+  "ticker": "DDOG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 200.73,
+  "fair_value_range": {
+    "low": 82.5,
+    "high": 155.34
+  },
+  "midpoint": 118.92,
+  "upside_to_midpoint_pct": -40.76,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 30.66,
+      "high": 30.66
+    },
+    "pe_multiple": {
+      "low": 46.75,
+      "high": 220.92
+    },
+    "peg": {
+      "low": 71.95,
+      "high": 87.95
+    },
+    "dcf": {
+      "low": 62.61,
+      "high": 84.71
+    },
+    "bollinger": {
+      "low": 168.3322,
+      "high": 212.0898
+    },
+    "ma_band": {
+      "low": 158.2,
+      "high": 246.33
+    },
+    "52w_range": {
+      "low": 102.61,
+      "high": 293.26
+    }
+  },
+  "inputs_used": {
+    "eps": 3.198,
+    "bvps": 13.062,
+    "fcf_per_share": 3.16,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 26.95,
+    "latest_growth_pct": 35.2,
+    "revenue_cagr_pct": 26.95,
+    "current_pe": 62.8,
+    "sector_median_pe": 17.2
+  }
+}

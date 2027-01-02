@@ -1,0 +1,50 @@
+{
+  "ticker": "EHC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 125.25,
+  "fair_value_range": {
+    "low": 85.57,
+    "high": 106.28
+  },
+  "midpoint": 95.93,
+  "upside_to_midpoint_pct": -23.41,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 24.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 65.01,
+      "high": 65.01
+    },
+    "pe_multiple": {
+      "low": 105.96,
+      "high": 137.88
+    },
+    "dcf": {
+      "low": 40.77,
+      "high": 55.15
+    },
+    "bollinger": {
+      "low": 120.9568,
+      "high": 138.2212
+    },
+    "ma_band": {
+      "low": 114.11,
+      "high": 136.39
+    },
+    "52w_range": {
+      "low": 93.31,
+      "high": 142.51
+    }
+  },
+  "inputs_used": {
+    "eps": 6.8872,
+    "bvps": 27.276,
+    "fcf_per_share": 2.71,
+    "dividend_per_share": 0.88,
+    "revenue_growth_pct": 8.9,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": 10.92,
+    "current_pe": 18.2,
+    "sector_median_pe": 18.1
+  }
+}

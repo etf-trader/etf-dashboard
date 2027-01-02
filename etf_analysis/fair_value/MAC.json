@@ -1,0 +1,54 @@
+{
+  "ticker": "MAC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 22.13,
+  "fair_value_range": {
+    "low": 12.64,
+    "high": 20.17
+  },
+  "midpoint": 16.41,
+  "upside_to_midpoint_pct": -25.87,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 35.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 4.24,
+      "high": 4.24
+    },
+    "pe_multiple": {
+      "low": 2.14,
+      "high": 24.34
+    },
+    "ddm": {
+      "low": 9.74,
+      "high": 11.9
+    },
+    "dcf": {
+      "low": 18.82,
+      "high": 25.46
+    },
+    "bollinger": {
+      "low": 22.0077,
+      "high": 24.2966
+    },
+    "ma_band": {
+      "low": 21.59,
+      "high": 24.32
+    },
+    "52w_range": {
+      "low": 17.18,
+      "high": 26.12
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0833,
+    "bvps": 9.587,
+    "fcf_per_share": 1.43,
+    "dividend_per_share": 0.69,
+    "revenue_growth_pct": 1.5,
+    "latest_growth_pct": 1.5,
+    "revenue_cagr_pct": 5.68,
+    "current_pe": 265.6,
+    "sector_median_pe": 30.25
+  }
+}

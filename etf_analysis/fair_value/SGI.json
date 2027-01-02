@@ -1,0 +1,54 @@
+{
+  "ticker": "SGI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 56.33,
+  "fair_value_range": {
+    "low": 37.82,
+    "high": 48.72
+  },
+  "midpoint": 43.27,
+  "upside_to_midpoint_pct": -23.19,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.92,
+      "high": 39.92
+    },
+    "pe_multiple": {
+      "low": 43.23,
+      "high": 61.95
+    },
+    "peg": {
+      "low": 34.21,
+      "high": 41.81
+    },
+    "dcf": {
+      "low": 5.57,
+      "high": 7.53
+    },
+    "bollinger": {
+      "low": 54.6094,
+      "high": 66.1476
+    },
+    "ma_band": {
+      "low": 58.58,
+      "high": 70.0
+    },
+    "52w_range": {
+      "low": 56.33,
+      "high": 97.01
+    }
+  },
+  "inputs_used": {
+    "eps": 3.5198,
+    "bvps": 20.126,
+    "fcf_per_share": 0.36,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": 10.8,
+    "latest_growth_pct": 10.8,
+    "revenue_cagr_pct": 14.96,
+    "current_pe": 16.0,
+    "sector_median_pe": 14.45
+  }
+}

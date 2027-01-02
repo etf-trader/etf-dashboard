@@ -1,0 +1,50 @@
+{
+  "ticker": "MKSI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 184.49,
+  "fair_value_range": {
+    "low": 151.25,
+    "high": 251.07
+  },
+  "midpoint": 201.16,
+  "upside_to_midpoint_pct": 9.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 147.2,
+      "high": 147.2
+    },
+    "pe_multiple": {
+      "low": 156.62,
+      "high": 374.86
+    },
+    "dcf": {
+      "low": 105.39,
+      "high": 142.59
+    },
+    "bollinger": {
+      "low": 178.2037,
+      "high": 220.4403
+    },
+    "ma_band": {
+      "low": 188.94,
+      "high": 257.04
+    },
+    "52w_range": {
+      "low": 167.7,
+      "high": 443.81
+    }
+  },
+  "inputs_used": {
+    "eps": 19.8128,
+    "bvps": 48.609,
+    "fcf_per_share": 7.72,
+    "dividend_per_share": 0.92,
+    "revenue_growth_pct": 3.49,
+    "latest_growth_pct": 43.0,
+    "revenue_cagr_pct": 3.49,
+    "current_pe": 9.3,
+    "sector_median_pe": 17.2
+  }
+}

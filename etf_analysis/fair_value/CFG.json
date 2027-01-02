@@ -1,0 +1,50 @@
+{
+  "ticker": "CFG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 54.69,
+  "fair_value_range": {
+    "low": 60.74,
+    "high": 75.5
+  },
+  "midpoint": 68.12,
+  "upside_to_midpoint_pct": 24.57,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 43.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 89.21,
+      "high": 89.21
+    },
+    "pe_multiple": {
+      "low": 46.34,
+      "high": 74.25
+    },
+    "peg": {
+      "low": 69.52,
+      "high": 84.96
+    },
+    "bollinger": {
+      "low": 51.8181,
+      "high": 59.7619
+    },
+    "ma_band": {
+      "low": 55.35,
+      "high": 65.93
+    },
+    "52w_range": {
+      "low": 52.76,
+      "high": 74.14
+    }
+  },
+  "inputs_used": {
+    "eps": 6.4907,
+    "bvps": 54.489,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.08,
+    "revenue_growth_pct": 11.9,
+    "latest_growth_pct": 11.9,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.4
+  }
+}

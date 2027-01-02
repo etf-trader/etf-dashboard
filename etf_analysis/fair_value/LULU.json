@@ -1,0 +1,50 @@
+{
+  "ticker": "LULU",
+  "generated": "2027-01-02 02:48",
+  "last_close": 98.66,
+  "fair_value_range": {
+    "low": 93.54,
+    "high": 129.42
+  },
+  "midpoint": 111.48,
+  "upside_to_midpoint_pct": 13.0,
+  "verdict": "fair",
+  "rsi_note": "RSI 60.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 85.44,
+      "high": 85.44
+    },
+    "pe_multiple": {
+      "low": 83.6,
+      "high": 119.33
+    },
+    "dcf": {
+      "low": 112.77,
+      "high": 152.57
+    },
+    "bollinger": {
+      "low": 87.7321,
+      "high": 103.5139
+    },
+    "ma_band": {
+      "low": 93.59,
+      "high": 128.74
+    },
+    "52w_range": {
+      "low": 89.94,
+      "high": 215.88
+    }
+  },
+  "inputs_used": {
+    "eps": 7.5077,
+    "bvps": 43.211,
+    "fcf_per_share": 10.41,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -8.7,
+    "latest_growth_pct": -8.7,
+    "revenue_cagr_pct": 11.03,
+    "current_pe": 13.1,
+    "sector_median_pe": 14.45
+  }
+}

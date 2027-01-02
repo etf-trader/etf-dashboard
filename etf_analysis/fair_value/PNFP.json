@@ -1,0 +1,50 @@
+{
+  "ticker": "PNFP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 85.09,
+  "fair_value_range": {
+    "low": 123.82,
+    "high": 156.57
+  },
+  "midpoint": 140.2,
+  "upside_to_midpoint_pct": 64.76,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 154.67,
+      "high": 154.67
+    },
+    "pe_multiple": {
+      "low": 72.78,
+      "high": 132.37
+    },
+    "peg": {
+      "low": 260.33,
+      "high": 318.19
+    },
+    "bollinger": {
+      "low": 79.7582,
+      "high": 93.7088
+    },
+    "ma_band": {
+      "low": 85.32,
+      "high": 101.46
+    },
+    "52w_range": {
+      "low": 80.9,
+      "high": 107.98
+    }
+  },
+  "inputs_used": {
+    "eps": 11.5705,
+    "bvps": 91.896,
+    "fcf_per_share": null,
+    "dividend_per_share": 1.96,
+    "revenue_growth_pct": 139.5,
+    "latest_growth_pct": 139.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 7.4,
+    "sector_median_pe": 10.4
+  }
+}

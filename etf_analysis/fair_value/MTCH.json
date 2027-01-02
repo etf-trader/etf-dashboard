@@ -1,0 +1,46 @@
+{
+  "ticker": "MTCH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 41.92,
+  "fair_value_range": {
+    "low": 40.45,
+    "high": 55.03
+  },
+  "midpoint": 47.74,
+  "upside_to_midpoint_pct": 13.88,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.7 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 35.42,
+      "high": 56.42
+    },
+    "dcf": {
+      "low": 51.25,
+      "high": 69.34
+    },
+    "bollinger": {
+      "low": 41.1839,
+      "high": 43.6946
+    },
+    "ma_band": {
+      "low": 37.27,
+      "high": 43.67
+    },
+    "52w_range": {
+      "low": 28.43,
+      "high": 46.53
+    }
+  },
+  "inputs_used": {
+    "eps": 4.0073,
+    "bvps": -0.61,
+    "fcf_per_share": 4.2,
+    "dividend_per_share": 0.8,
+    "revenue_growth_pct": -2.5,
+    "latest_growth_pct": -2.5,
+    "revenue_cagr_pct": 3.03,
+    "current_pe": 10.4,
+    "sector_median_pe": 12.8
+  }
+}

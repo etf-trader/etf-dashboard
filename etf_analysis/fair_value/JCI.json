@@ -1,0 +1,50 @@
+{
+  "ticker": "JCI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 139.02,
+  "fair_value_range": {
+    "low": 98.75,
+    "high": 121.22
+  },
+  "midpoint": 109.99,
+  "upside_to_midpoint_pct": -20.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 61.58,
+      "high": 61.58
+    },
+    "pe_multiple": {
+      "low": 117.73,
+      "high": 153.18
+    },
+    "dcf": {
+      "low": 63.96,
+      "high": 86.54
+    },
+    "bollinger": {
+      "low": 131.1921,
+      "high": 147.4337
+    },
+    "ma_band": {
+      "low": 131.52,
+      "high": 148.04
+    },
+    "52w_range": {
+      "low": 109.59,
+      "high": 158.31
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4466,
+    "bvps": 22.636,
+    "fcf_per_share": 4.58,
+    "dividend_per_share": 1.53,
+    "revenue_growth_pct": 4.75,
+    "latest_growth_pct": 10.4,
+    "revenue_cagr_pct": 4.75,
+    "current_pe": 18.7,
+    "sector_median_pe": 18.6
+  }
+}

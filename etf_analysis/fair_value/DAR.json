@@ -1,0 +1,50 @@
+{
+  "ticker": "DAR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 48.69,
+  "fair_value_range": {
+    "low": 45.29,
+    "high": 69.93
+  },
+  "midpoint": 57.61,
+  "upside_to_midpoint_pct": 18.32,
+  "verdict": "fair",
+  "rsi_note": "RSI 50.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 70.95,
+      "high": 70.95
+    },
+    "pe_multiple": {
+      "low": 41.6,
+      "high": 110.55
+    },
+    "dcf": {
+      "low": 33.54,
+      "high": 45.38
+    },
+    "bollinger": {
+      "low": 45.9341,
+      "high": 50.6079
+    },
+    "ma_band": {
+      "low": 46.58,
+      "high": 59.13
+    },
+    "52w_range": {
+      "low": 36.8,
+      "high": 68.34
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5262,
+    "bvps": 34.278,
+    "fcf_per_share": 2.72,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -2.06,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": -2.06,
+    "current_pe": 7.5,
+    "sector_median_pe": 15.4
+  }
+}

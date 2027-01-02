@@ -1,0 +1,54 @@
+{
+  "ticker": "MU",
+  "generated": "2027-01-02 02:48",
+  "last_close": 680.03,
+  "fair_value_range": {
+    "low": 1239.6,
+    "high": 2259.01
+  },
+  "midpoint": 1749.31,
+  "upside_to_midpoint_pct": 157.24,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 871.56,
+      "high": 871.56
+    },
+    "pe_multiple": {
+      "low": 583.53,
+      "high": 3935.95
+    },
+    "peg": {
+      "low": 4680.7,
+      "high": 5720.86
+    },
+    "dcf": {
+      "low": 828.9,
+      "high": 1121.46
+    },
+    "bollinger": {
+      "low": 648.8377,
+      "high": 843.9167
+    },
+    "ma_band": {
+      "low": 644.1,
+      "high": 889.14
+    },
+    "52w_range": {
+      "low": 311.86,
+      "high": 1212.94
+    }
+  },
+  "inputs_used": {
+    "eps": 208.0312,
+    "bvps": 162.288,
+    "fcf_per_share": 41.86,
+    "dividend_per_share": 0.68,
+    "revenue_growth_pct": 104.65,
+    "latest_growth_pct": 366.3,
+    "revenue_cagr_pct": 104.65,
+    "current_pe": 3.3,
+    "sector_median_pe": 17.2
+  }
+}

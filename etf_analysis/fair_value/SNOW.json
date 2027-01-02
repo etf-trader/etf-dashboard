@@ -1,0 +1,54 @@
+{
+  "ticker": "SNOW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 312.8,
+  "fair_value_range": {
+    "low": 110.36,
+    "high": 213.2
+  },
+  "midpoint": 161.78,
+  "upside_to_midpoint_pct": -48.28,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 73.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 16.64,
+      "high": 16.64
+    },
+    "pe_multiple": {
+      "low": 46.09,
+      "high": 343.99
+    },
+    "peg": {
+      "low": 70.93,
+      "high": 86.69
+    },
+    "dcf": {
+      "low": 93.57,
+      "high": 126.59
+    },
+    "bollinger": {
+      "low": 268.1437,
+      "high": 314.2133
+    },
+    "ma_band": {
+      "low": 249.28,
+      "high": 321.47
+    },
+    "52w_range": {
+      "low": 121.11,
+      "high": 368.89
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1524,
+    "bvps": 3.905,
+    "fcf_per_share": 4.73,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 31.38,
+    "latest_growth_pct": 43.1,
+    "revenue_cagr_pct": 31.38,
+    "current_pe": 99.2,
+    "sector_median_pe": 17.2
+  }
+}

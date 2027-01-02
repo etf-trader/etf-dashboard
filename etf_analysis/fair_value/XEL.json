@@ -1,0 +1,50 @@
+{
+  "ticker": "XEL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 78.56,
+  "fair_value_range": {
+    "low": 62.98,
+    "high": 72.54
+  },
+  "midpoint": 67.76,
+  "upside_to_midpoint_pct": -13.75,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 56.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 64.23,
+      "high": 64.23
+    },
+    "pe_multiple": {
+      "low": 66.75,
+      "high": 86.39
+    },
+    "ddm": {
+      "low": 33.44,
+      "high": 40.88
+    },
+    "bollinger": {
+      "low": 74.9151,
+      "high": 81.896
+    },
+    "ma_band": {
+      "low": 74.32,
+      "high": 80.54
+    },
+    "52w_range": {
+      "low": 68.88,
+      "high": 81.8
+    }
+  },
+  "inputs_used": {
+    "eps": 4.566,
+    "bvps": 40.152,
+    "fcf_per_share": -13.01,
+    "dividend_per_share": 2.36,
+    "revenue_growth_pct": -1.42,
+    "latest_growth_pct": 6.6,
+    "revenue_cagr_pct": -1.42,
+    "current_pe": 17.2,
+    "sector_median_pe": 17.2
+  }
+}

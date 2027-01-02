@@ -1,0 +1,54 @@
+{
+  "ticker": "TTAN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 67.98,
+  "fair_value_range": {
+    "low": 40.88,
+    "high": 62.01
+  },
+  "midpoint": 51.45,
+  "upside_to_midpoint_pct": -24.32,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 25.93,
+      "high": 25.93
+    },
+    "pe_multiple": {
+      "low": 25.87,
+      "high": 74.75
+    },
+    "peg": {
+      "low": 29.94,
+      "high": 36.6
+    },
+    "dcf": {
+      "low": 39.47,
+      "high": 53.39
+    },
+    "bollinger": {
+      "low": 64.2635,
+      "high": 78.1355
+    },
+    "ma_band": {
+      "low": 68.36,
+      "high": 82.44
+    },
+    "52w_range": {
+      "low": 54.25,
+      "high": 109.23
+    }
+  },
+  "inputs_used": {
+    "eps": 1.7696,
+    "bvps": 16.881,
+    "fcf_per_share": 2.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.8,
+    "latest_growth_pct": 18.8,
+    "revenue_cagr_pct": 27.13,
+    "current_pe": 38.4,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "AAL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 11.91,
+  "fair_value_range": {
+    "low": 7.93,
+    "high": 12.93
+  },
+  "midpoint": 10.43,
+  "upside_to_midpoint_pct": -12.45,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.2 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 10.11,
+      "high": 22.75
+    },
+    "dcf": {
+      "low": 0.6,
+      "high": 0.82
+    },
+    "bollinger": {
+      "low": 11.5368,
+      "high": 12.8592
+    },
+    "ma_band": {
+      "low": 11.99,
+      "high": 13.79
+    },
+    "52w_range": {
+      "low": 10.18,
+      "high": 18.15
+    }
+  },
+  "inputs_used": {
+    "eps": 1.1117,
+    "bvps": -6.375,
+    "fcf_per_share": 0.04,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.71,
+    "latest_growth_pct": 19.3,
+    "revenue_cagr_pct": 3.71,
+    "current_pe": 10.7,
+    "sector_median_pe": 18.6
+  }
+}

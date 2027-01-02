@@ -1,0 +1,50 @@
+{
+  "ticker": "TKR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 106.98,
+  "fair_value_range": {
+    "low": 90.03,
+    "high": 118.82
+  },
+  "midpoint": 104.42,
+  "upside_to_midpoint_pct": -2.39,
+  "verdict": "fair",
+  "rsi_note": "RSI 54.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 87.89,
+      "high": 87.89
+    },
+    "pe_multiple": {
+      "low": 90.66,
+      "high": 151.55
+    },
+    "dcf": {
+      "low": 76.54,
+      "high": 103.56
+    },
+    "bollinger": {
+      "low": 103.0472,
+      "high": 111.8928
+    },
+    "ma_band": {
+      "low": 104.74,
+      "high": 115.57
+    },
+    "52w_range": {
+      "low": 85.21,
+      "high": 144.43
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4069,
+    "bvps": 46.347,
+    "fcf_per_share": 5.91,
+    "dividend_per_share": 1.39,
+    "revenue_growth_pct": 0.63,
+    "latest_growth_pct": 4.7,
+    "revenue_cagr_pct": 0.63,
+    "current_pe": 14.4,
+    "sector_median_pe": 18.6
+  }
+}

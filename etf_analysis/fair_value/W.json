@@ -1,0 +1,46 @@
+{
+  "ticker": "W",
+  "generated": "2027-01-02 02:48",
+  "last_close": 91.7,
+  "fair_value_range": {
+    "low": 64.93,
+    "high": 97.45
+  },
+  "midpoint": 81.19,
+  "upside_to_midpoint_pct": -11.46,
+  "verdict": "fair",
+  "rsi_note": "RSI 51.6 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 51.13,
+      "high": 101.19
+    },
+    "dcf": {
+      "low": 56.02,
+      "high": 75.8
+    },
+    "bollinger": {
+      "low": 88.5091,
+      "high": 101.6539
+    },
+    "ma_band": {
+      "low": 86.27,
+      "high": 108.34
+    },
+    "52w_range": {
+      "low": 57.4,
+      "high": 123.56
+    }
+  },
+  "inputs_used": {
+    "eps": 4.1625,
+    "bvps": -20.56,
+    "fcf_per_share": 4.33,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.65,
+    "latest_growth_pct": 9.7,
+    "revenue_cagr_pct": 0.65,
+    "current_pe": 22.1,
+    "sector_median_pe": 14.45
+  }
+}

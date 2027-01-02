@@ -1,0 +1,50 @@
+{
+  "ticker": "VICR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 122.43,
+  "fair_value_range": {
+    "low": 70.75,
+    "high": 126.56
+  },
+  "midpoint": 98.65,
+  "upside_to_midpoint_pct": -19.42,
+  "verdict": "fair",
+  "rsi_note": "RSI 49.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.79,
+      "high": 51.79
+    },
+    "pe_multiple": {
+      "low": 88.74,
+      "high": 134.88
+    },
+    "dcf": {
+      "low": 2.22,
+      "high": 3.0
+    },
+    "bollinger": {
+      "low": 115.0307,
+      "high": 151.3243
+    },
+    "ma_band": {
+      "low": 111.48,
+      "high": 230.23
+    },
+    "52w_range": {
+      "low": 116.86,
+      "high": 379.78
+    }
+  },
+  "inputs_used": {
+    "eps": 6.07,
+    "bvps": 19.642,
+    "fcf_per_share": 0.16,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 4.29,
+    "latest_growth_pct": 78.5,
+    "revenue_cagr_pct": 4.29,
+    "current_pe": 20.2,
+    "sector_median_pe": 17.2
+  }
+}

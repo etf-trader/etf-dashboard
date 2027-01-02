@@ -1,0 +1,46 @@
+{
+  "ticker": "LUV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 42.09,
+  "fair_value_range": {
+    "low": 37.75,
+    "high": 58.3
+  },
+  "midpoint": 48.03,
+  "upside_to_midpoint_pct": 14.1,
+  "verdict": "fair",
+  "rsi_note": "RSI 55.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 37.92,
+      "high": 37.92
+    },
+    "pe_multiple": {
+      "low": 35.92,
+      "high": 87.35
+    },
+    "bollinger": {
+      "low": 39.5564,
+      "high": 46.5257
+    },
+    "ma_band": {
+      "low": 40.02,
+      "high": 45.6
+    },
+    "52w_range": {
+      "low": 35.81,
+      "high": 53.84
+    }
+  },
+  "inputs_used": {
+    "eps": 4.2691,
+    "bvps": 14.969,
+    "fcf_per_share": -1.25,
+    "dividend_per_share": 0.67,
+    "revenue_growth_pct": 5.63,
+    "latest_growth_pct": 21.2,
+    "revenue_cagr_pct": 5.63,
+    "current_pe": 9.9,
+    "sector_median_pe": 18.6
+  }
+}

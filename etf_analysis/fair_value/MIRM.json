@@ -1,0 +1,50 @@
+{
+  "ticker": "MIRM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 107.06,
+  "fair_value_range": {
+    "low": 41.29,
+    "high": 81.02
+  },
+  "midpoint": 61.15,
+  "upside_to_midpoint_pct": -42.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.2 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 4.92,
+      "high": 117.78
+    },
+    "peg": {
+      "low": 7.2,
+      "high": 8.8
+    },
+    "dcf": {
+      "low": 29.84,
+      "high": 40.38
+    },
+    "bollinger": {
+      "low": 105.3481,
+      "high": 111.8759
+    },
+    "ma_band": {
+      "low": 85.11,
+      "high": 113.71
+    },
+    "52w_range": {
+      "low": 75.56,
+      "high": 128.57
+    }
+  },
+  "inputs_used": {
+    "eps": 0.32,
+    "bvps": -0.831,
+    "fcf_per_share": 1.51,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 39.6,
+    "latest_growth_pct": 39.6,
+    "revenue_cagr_pct": 89.13,
+    "current_pe": 334.6,
+    "sector_median_pe": 18.1
+  }
+}

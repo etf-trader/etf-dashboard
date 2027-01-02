@@ -1,0 +1,50 @@
+{
+  "ticker": "OVV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 58.27,
+  "fair_value_range": {
+    "low": 52.34,
+    "high": 74.13
+  },
+  "midpoint": 63.23,
+  "upside_to_midpoint_pct": 8.52,
+  "verdict": "fair",
+  "rsi_note": "RSI 45.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 89.95,
+      "high": 89.95
+    },
+    "pe_multiple": {
+      "low": 49.13,
+      "high": 101.36
+    },
+    "dcf": {
+      "low": 35.45,
+      "high": 47.95
+    },
+    "bollinger": {
+      "low": 52.056,
+      "high": 63.474
+    },
+    "ma_band": {
+      "low": 53.13,
+      "high": 65.13
+    },
+    "52w_range": {
+      "low": 36.22,
+      "high": 72.22
+    }
+  },
+  "inputs_used": {
+    "eps": 8.3766,
+    "bvps": 42.926,
+    "fcf_per_share": 3.35,
+    "dividend_per_share": 1.17,
+    "revenue_growth_pct": -10.59,
+    "latest_growth_pct": 26.6,
+    "revenue_cagr_pct": -10.59,
+    "current_pe": 6.9,
+    "sector_median_pe": 11.0
+  }
+}

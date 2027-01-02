@@ -1,0 +1,54 @@
+{
+  "ticker": "NXT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 75.36,
+  "fair_value_range": {
+    "low": 66.16,
+    "high": 92.99
+  },
+  "midpoint": 79.58,
+  "upside_to_midpoint_pct": 5.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 68.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 46.46,
+      "high": 46.46
+    },
+    "pe_multiple": {
+      "low": 64.09,
+      "high": 103.38
+    },
+    "peg": {
+      "low": 110.65,
+      "high": 135.23
+    },
+    "dcf": {
+      "low": 48.82,
+      "high": 66.04
+    },
+    "bollinger": {
+      "low": 68.7544,
+      "high": 79.3401
+    },
+    "ma_band": {
+      "low": 68.85,
+      "high": 99.99
+    },
+    "52w_range": {
+      "low": 65.76,
+      "high": 156.4
+    }
+  },
+  "inputs_used": {
+    "eps": 5.4638,
+    "bvps": 17.555,
+    "fcf_per_share": 2.57,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 22.5,
+    "latest_growth_pct": 22.5,
+    "revenue_cagr_pct": 23.23,
+    "current_pe": 13.8,
+    "sector_median_pe": 17.2
+  }
+}

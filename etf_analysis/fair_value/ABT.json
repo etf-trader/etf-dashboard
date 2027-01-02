@@ -1,0 +1,54 @@
+{
+  "ticker": "ABT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 110.01,
+  "fair_value_range": {
+    "low": 71.91,
+    "high": 87.54
+  },
+  "midpoint": 79.72,
+  "upside_to_midpoint_pct": -27.53,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 72.3 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 62.7,
+      "high": 62.7
+    },
+    "pe_multiple": {
+      "low": 91.25,
+      "high": 120.7
+    },
+    "ddm": {
+      "low": 37.47,
+      "high": 45.79
+    },
+    "dcf": {
+      "low": 45.25,
+      "high": 61.23
+    },
+    "bollinger": {
+      "low": 100.9944,
+      "high": 110.5286
+    },
+    "ma_band": {
+      "low": 101.38,
+      "high": 109.19
+    },
+    "52w_range": {
+      "low": 81.47,
+      "high": 124.68
+    }
+  },
+  "inputs_used": {
+    "eps": 5.9314,
+    "bvps": 29.462,
+    "fcf_per_share": 3.5,
+    "dividend_per_share": 2.64,
+    "revenue_growth_pct": 0.51,
+    "latest_growth_pct": 14.5,
+    "revenue_cagr_pct": 0.51,
+    "current_pe": 18.5,
+    "sector_median_pe": 18.1
+  }
+}

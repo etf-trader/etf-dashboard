@@ -1,0 +1,54 @@
+{
+  "ticker": "CUBE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 43.06,
+  "fair_value_range": {
+    "low": 32.54,
+    "high": 41.59
+  },
+  "midpoint": 37.06,
+  "upside_to_midpoint_pct": -13.93,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 43.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 20.23,
+      "high": 20.23
+    },
+    "pe_multiple": {
+      "low": 36.54,
+      "high": 54.59
+    },
+    "ddm": {
+      "low": 30.56,
+      "high": 37.35
+    },
+    "dcf": {
+      "low": 29.33,
+      "high": 39.69
+    },
+    "bollinger": {
+      "low": 42.2926,
+      "high": 45.3274
+    },
+    "ma_band": {
+      "low": 38.1,
+      "high": 45.74
+    },
+    "52w_range": {
+      "low": 33.94,
+      "high": 45.89
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6407,
+    "bvps": 11.086,
+    "fcf_per_share": 2.16,
+    "dividend_per_share": 2.15,
+    "revenue_growth_pct": 3.1,
+    "latest_growth_pct": 3.1,
+    "revenue_cagr_pct": 3.61,
+    "current_pe": 26.2,
+    "sector_median_pe": 30.25
+  }
+}

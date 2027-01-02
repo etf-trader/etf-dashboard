@@ -1,0 +1,54 @@
+{
+  "ticker": "SKYD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 8.03,
+  "fair_value_range": {
+    "low": 11.91,
+    "high": 18.04
+  },
+  "midpoint": 14.98,
+  "upside_to_midpoint_pct": 86.5,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 65.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 4.37,
+      "high": 4.37
+    },
+    "pe_multiple": {
+      "low": 0.87,
+      "high": 8.83
+    },
+    "ddm": {
+      "low": 2.85,
+      "high": 3.49
+    },
+    "dcf": {
+      "low": 42.08,
+      "high": 56.94
+    },
+    "bollinger": {
+      "low": 5.8424,
+      "high": 9.511
+    },
+    "ma_band": {
+      "low": 6.94,
+      "high": 10.11
+    },
+    "52w_range": {
+      "low": 6.16,
+      "high": 13.24
+    }
+  },
+  "inputs_used": {
+    "eps": 0.0796,
+    "bvps": 10.645,
+    "fcf_per_share": 3.24,
+    "dividend_per_share": 0.2,
+    "revenue_growth_pct": 0.73,
+    "latest_growth_pct": 4.8,
+    "revenue_cagr_pct": 0.73,
+    "current_pe": 100.8,
+    "sector_median_pe": 12.8
+  }
+}

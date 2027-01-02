@@ -1,0 +1,50 @@
+{
+  "ticker": "BG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 91.16,
+  "fair_value_range": {
+    "low": 86.0,
+    "high": 124.9
+  },
+  "midpoint": 105.45,
+  "upside_to_midpoint_pct": 15.67,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 144.53,
+      "high": 144.53
+    },
+    "pe_multiple": {
+      "low": 77.23,
+      "high": 185.45
+    },
+    "ddm": {
+      "low": 41.4,
+      "high": 50.6
+    },
+    "bollinger": {
+      "low": 85.1615,
+      "high": 91.7835
+    },
+    "ma_band": {
+      "low": 86.76,
+      "high": 109.56
+    },
+    "52w_range": {
+      "low": 84.06,
+      "high": 129.64
+    }
+  },
+  "inputs_used": {
+    "eps": 10.9472,
+    "bvps": 84.812,
+    "fcf_per_share": -15.7,
+    "dividend_per_share": 2.92,
+    "revenue_growth_pct": 1.51,
+    "latest_growth_pct": 7.4,
+    "revenue_cagr_pct": 1.51,
+    "current_pe": 8.3,
+    "sector_median_pe": 15.4
+  }
+}

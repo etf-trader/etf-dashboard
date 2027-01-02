@@ -1,0 +1,50 @@
+{
+  "ticker": "MORN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 222.65,
+  "fair_value_range": {
+    "low": 160.16,
+    "high": 222.46
+  },
+  "midpoint": 191.31,
+  "upside_to_midpoint_pct": -14.08,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 96.2,
+      "high": 96.2
+    },
+    "pe_multiple": {
+      "low": 131.53,
+      "high": 243.87
+    },
+    "dcf": {
+      "low": 188.5,
+      "high": 255.04
+    },
+    "bollinger": {
+      "low": 212.8629,
+      "high": 243.8521
+    },
+    "ma_band": {
+      "low": 197.21,
+      "high": 239.67
+    },
+    "52w_range": {
+      "low": 141.04,
+      "high": 248.65
+    }
+  },
+  "inputs_used": {
+    "eps": 14.8794,
+    "bvps": 27.641,
+    "fcf_per_share": 12.53,
+    "dividend_per_share": 2.23,
+    "revenue_growth_pct": 8.9,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": 9.34,
+    "current_pe": 14.9,
+    "sector_median_pe": 10.4
+  }
+}

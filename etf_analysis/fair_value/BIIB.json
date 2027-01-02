@@ -1,0 +1,50 @@
+{
+  "ticker": "BIIB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 302.69,
+  "fair_value_range": {
+    "low": 191.12,
+    "high": 246.32
+  },
+  "midpoint": 218.72,
+  "upside_to_midpoint_pct": -27.74,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 216.41,
+      "high": 216.41
+    },
+    "pe_multiple": {
+      "low": 250.14,
+      "high": 332.65
+    },
+    "dcf": {
+      "low": 68.75,
+      "high": 93.01
+    },
+    "bollinger": {
+      "low": 293.6625,
+      "high": 307.9645
+    },
+    "ma_band": {
+      "low": 202.4,
+      "high": 302.56
+    },
+    "52w_range": {
+      "low": 164.42,
+      "high": 308.25
+    }
+  },
+  "inputs_used": {
+    "eps": 16.2584,
+    "bvps": 128.025,
+    "fcf_per_share": 5.47,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -0.94,
+    "latest_growth_pct": 10.6,
+    "revenue_cagr_pct": -0.94,
+    "current_pe": 18.6,
+    "sector_median_pe": 18.1
+  }
+}

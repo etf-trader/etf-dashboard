@@ -1,0 +1,54 @@
+{
+  "ticker": "MDT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 92.6,
+  "fair_value_range": {
+    "low": 73.58,
+    "high": 94.4
+  },
+  "midpoint": 83.99,
+  "upside_to_midpoint_pct": -9.3,
+  "verdict": "fair",
+  "rsi_note": "RSI 66.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 73.95,
+      "high": 73.95
+    },
+    "pe_multiple": {
+      "low": 78.8,
+      "high": 125.56
+    },
+    "ddm": {
+      "low": 40.74,
+      "high": 49.8
+    },
+    "dcf": {
+      "low": 74.46,
+      "high": 100.74
+    },
+    "bollinger": {
+      "low": 90.3918,
+      "high": 94.9612
+    },
+    "ma_band": {
+      "low": 85.92,
+      "high": 97.91
+    },
+    "52w_range": {
+      "low": 71.94,
+      "high": 104.15
+    }
+  },
+  "inputs_used": {
+    "eps": 6.3066,
+    "bvps": 38.542,
+    "fcf_per_share": 5.36,
+    "dividend_per_share": 2.87,
+    "revenue_growth_pct": 4.5,
+    "latest_growth_pct": 4.5,
+    "revenue_cagr_pct": 5.21,
+    "current_pe": 14.7,
+    "sector_median_pe": 18.1
+  }
+}

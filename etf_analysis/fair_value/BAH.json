@@ -1,0 +1,50 @@
+{
+  "ticker": "BAH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 109.92,
+  "fair_value_range": {
+    "low": 75.72,
+    "high": 104.88
+  },
+  "midpoint": 90.3,
+  "upside_to_midpoint_pct": -17.85,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.83,
+      "high": 39.83
+    },
+    "pe_multiple": {
+      "low": 93.54,
+      "high": 138.14
+    },
+    "dcf": {
+      "low": 79.07,
+      "high": 106.97
+    },
+    "bollinger": {
+      "low": 100.0504,
+      "high": 112.8016
+    },
+    "ma_band": {
+      "low": 71.24,
+      "high": 108.21
+    },
+    "52w_range": {
+      "low": 58.86,
+      "high": 111.23
+    }
+  },
+  "inputs_used": {
+    "eps": 6.7515,
+    "bvps": 10.445,
+    "fcf_per_share": 6.65,
+    "dividend_per_share": 2.42,
+    "revenue_growth_pct": -3.9,
+    "latest_growth_pct": -3.9,
+    "revenue_cagr_pct": 6.6,
+    "current_pe": 16.3,
+    "sector_median_pe": 18.6
+  }
+}

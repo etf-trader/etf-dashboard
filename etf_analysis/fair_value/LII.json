@@ -1,0 +1,50 @@
+{
+  "ticker": "LII",
+  "generated": "2027-01-02 02:48",
+  "last_close": 332.64,
+  "fair_value_range": {
+    "low": 246.52,
+    "high": 341.35
+  },
+  "midpoint": 293.93,
+  "upside_to_midpoint_pct": -11.64,
+  "verdict": "fair",
+  "rsi_note": "RSI 31.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 141.63,
+      "high": 141.63
+    },
+    "pe_multiple": {
+      "low": 283.45,
+      "high": 473.81
+    },
+    "dcf": {
+      "low": 145.72,
+      "high": 197.16
+    },
+    "bollinger": {
+      "low": 334.2239,
+      "high": 370.3801
+    },
+    "ma_band": {
+      "low": 343.63,
+      "high": 424.73
+    },
+    "52w_range": {
+      "low": 330.87,
+      "high": 568.53
+    }
+  },
+  "inputs_used": {
+    "eps": 23.1577,
+    "bvps": 38.497,
+    "fcf_per_share": 10.72,
+    "dividend_per_share": 5.32,
+    "revenue_growth_pct": 3.26,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 3.26,
+    "current_pe": 14.4,
+    "sector_median_pe": 18.6
+  }
+}

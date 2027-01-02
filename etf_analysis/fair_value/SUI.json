@@ -1,0 +1,54 @@
+{
+  "ticker": "SUI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 119.39,
+  "fair_value_range": {
+    "low": 96.83,
+    "high": 125.81
+  },
+  "midpoint": 111.32,
+  "upside_to_midpoint_pct": -6.76,
+  "verdict": "fair",
+  "rsi_note": "RSI 58.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.99,
+      "high": 51.99
+    },
+    "pe_multiple": {
+      "low": 70.92,
+      "high": 131.38
+    },
+    "ddm": {
+      "low": 62.69,
+      "high": 76.63
+    },
+    "dcf": {
+      "low": 150.7,
+      "high": 203.88
+    },
+    "bollinger": {
+      "low": 115.2877,
+      "high": 123.9945
+    },
+    "ma_band": {
+      "low": 114.9,
+      "high": 121.44
+    },
+    "52w_range": {
+      "low": 108.98,
+      "high": 132.13
+    }
+  },
+  "inputs_used": {
+    "eps": 2.7583,
+    "bvps": 43.546,
+    "fcf_per_share": 13.74,
+    "dividend_per_share": 4.42,
+    "revenue_growth_pct": -8.08,
+    "latest_growth_pct": 0.8,
+    "revenue_cagr_pct": -8.08,
+    "current_pe": 43.3,
+    "sector_median_pe": 30.25
+  }
+}

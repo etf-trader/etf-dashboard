@@ -1,0 +1,54 @@
+{
+  "ticker": "SNA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 343.63,
+  "fair_value_range": {
+    "low": 272.52,
+    "high": 336.45
+  },
+  "midpoint": 304.49,
+  "upside_to_midpoint_pct": -11.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 235.17,
+      "high": 235.17
+    },
+    "pe_multiple": {
+      "low": 291.76,
+      "high": 425.62
+    },
+    "ddm": {
+      "low": 141.43,
+      "high": 172.85
+    },
+    "dcf": {
+      "low": 267.72,
+      "high": 362.22
+    },
+    "bollinger": {
+      "low": 332.5681,
+      "high": 363.0939
+    },
+    "ma_band": {
+      "low": 346.41,
+      "high": 371.75
+    },
+    "52w_range": {
+      "low": 334.25,
+      "high": 413.52
+    }
+  },
+  "inputs_used": {
+    "eps": 20.8025,
+    "bvps": 118.161,
+    "fcf_per_share": 21.19,
+    "dividend_per_share": 9.97,
+    "revenue_growth_pct": -0.7,
+    "latest_growth_pct": -0.7,
+    "revenue_cagr_pct": 1.82,
+    "current_pe": 16.5,
+    "sector_median_pe": 18.6
+  }
+}

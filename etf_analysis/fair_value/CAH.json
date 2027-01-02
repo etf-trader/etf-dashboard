@@ -1,0 +1,46 @@
+{
+  "ticker": "CAH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 280.96,
+  "fair_value_range": {
+    "low": 248.19,
+    "high": 328.97
+  },
+  "midpoint": 288.58,
+  "upside_to_midpoint_pct": 2.71,
+  "verdict": "fair",
+  "rsi_note": "RSI 76.3 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 222.19,
+      "high": 309.79
+    },
+    "dcf": {
+      "low": 307.56,
+      "high": 416.1
+    },
+    "bollinger": {
+      "low": 258.5573,
+      "high": 284.6607
+    },
+    "ma_band": {
+      "low": 224.11,
+      "high": 280.6
+    },
+    "52w_range": {
+      "low": 181.68,
+      "high": 283.85
+    }
+  },
+  "inputs_used": {
+    "eps": 14.4423,
+    "bvps": -13.039,
+    "fcf_per_share": 21.72,
+    "dividend_per_share": 1.97,
+    "revenue_growth_pct": 5.5,
+    "latest_growth_pct": 5.5,
+    "revenue_cagr_pct": 7.44,
+    "current_pe": 19.5,
+    "sector_median_pe": 18.1
+  }
+}

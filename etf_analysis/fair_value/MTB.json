@@ -1,0 +1,46 @@
+{
+  "ticker": "MTB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 188.63,
+  "fair_value_range": {
+    "low": 199.17,
+    "high": 243.84
+  },
+  "midpoint": 221.5,
+  "upside_to_midpoint_pct": 17.43,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 36.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 288.04,
+      "high": 288.04
+    },
+    "pe_multiple": {
+      "low": 159.44,
+      "high": 241.12
+    },
+    "bollinger": {
+      "low": 178.5528,
+      "high": 207.8622
+    },
+    "ma_band": {
+      "low": 191.77,
+      "high": 225.65
+    },
+    "52w_range": {
+      "low": 184.28,
+      "high": 250.34
+    }
+  },
+  "inputs_used": {
+    "eps": 21.0766,
+    "bvps": 174.955,
+    "fcf_per_share": null,
+    "dividend_per_share": 7.17,
+    "revenue_growth_pct": 0.5,
+    "latest_growth_pct": 0.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.9,
+    "sector_median_pe": 10.4
+  }
+}

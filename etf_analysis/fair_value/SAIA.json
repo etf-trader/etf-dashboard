@@ -1,0 +1,50 @@
+{
+  "ticker": "SAIA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 314.76,
+  "fair_value_range": {
+    "low": 217.36,
+    "high": 285.63
+  },
+  "midpoint": 251.49,
+  "upside_to_midpoint_pct": -20.1,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 184.51,
+      "high": 184.51
+    },
+    "pe_multiple": {
+      "low": 225.61,
+      "high": 346.9
+    },
+    "dcf": {
+      "low": 104.07,
+      "high": 140.81
+    },
+    "bollinger": {
+      "low": 293.2258,
+      "high": 346.1862
+    },
+    "ma_band": {
+      "low": 315.04,
+      "high": 368.91
+    },
+    "52w_range": {
+      "low": 296.58,
+      "high": 487.14
+    }
+  },
+  "inputs_used": {
+    "eps": 14.2698,
+    "bvps": 106.032,
+    "fcf_per_share": 7.42,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 5.02,
+    "latest_growth_pct": 17.0,
+    "revenue_cagr_pct": 5.02,
+    "current_pe": 22.1,
+    "sector_median_pe": 18.6
+  }
+}

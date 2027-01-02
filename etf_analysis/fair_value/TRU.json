@@ -1,0 +1,50 @@
+{
+  "ticker": "TRU",
+  "generated": "2027-01-02 02:48",
+  "last_close": 69.76,
+  "fair_value_range": {
+    "low": 60.85,
+    "high": 79.3
+  },
+  "midpoint": 70.07,
+  "upside_to_midpoint_pct": 0.45,
+  "verdict": "fair",
+  "rsi_note": "RSI 33.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 55.02,
+      "high": 55.02
+    },
+    "pe_multiple": {
+      "low": 46.77,
+      "high": 76.81
+    },
+    "dcf": {
+      "low": 70.12,
+      "high": 94.87
+    },
+    "bollinger": {
+      "low": 67.1907,
+      "high": 78.6273
+    },
+    "ma_band": {
+      "low": 69.36,
+      "high": 80.51
+    },
+    "52w_range": {
+      "low": 61.02,
+      "high": 87.13
+    }
+  },
+  "inputs_used": {
+    "eps": 5.2902,
+    "bvps": 25.431,
+    "fcf_per_share": 4.8,
+    "dividend_per_share": 0.56,
+    "revenue_growth_pct": 7.25,
+    "latest_growth_pct": 12.2,
+    "revenue_cagr_pct": 7.25,
+    "current_pe": 13.2,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "PKG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 225.01,
+  "fair_value_range": {
+    "low": 151.24,
+    "high": 186.21
+  },
+  "midpoint": 168.72,
+  "upside_to_midpoint_pct": -25.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 32.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 131.78,
+      "high": 131.78
+    },
+    "pe_multiple": {
+      "low": 174.71,
+      "high": 248.78
+    },
+    "ddm": {
+      "low": 83.03,
+      "high": 101.48
+    },
+    "dcf": {
+      "low": 91.14,
+      "high": 123.3
+    },
+    "bollinger": {
+      "low": 220.658,
+      "high": 248.3179
+    },
+    "ma_band": {
+      "low": 221.49,
+      "high": 246.73
+    },
+    "52w_range": {
+      "low": 198.81,
+      "high": 257.5
+    }
+  },
+  "inputs_used": {
+    "eps": 14.2239,
+    "bvps": 54.261,
+    "fcf_per_share": 6.87,
+    "dividend_per_share": 5.85,
+    "revenue_growth_pct": 1.97,
+    "latest_growth_pct": 12.5,
+    "revenue_cagr_pct": 1.97,
+    "current_pe": 15.9,
+    "sector_median_pe": 14.45
+  }
+}

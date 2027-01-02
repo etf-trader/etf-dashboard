@@ -1,0 +1,50 @@
+{
+  "ticker": "ED",
+  "generated": "2027-01-02 02:48",
+  "last_close": 115.8,
+  "fair_value_range": {
+    "low": 92.23,
+    "high": 108.7
+  },
+  "midpoint": 100.47,
+  "upside_to_midpoint_pct": -13.24,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.85,
+      "high": 101.85
+    },
+    "pe_multiple": {
+      "low": 95.1,
+      "high": 127.36
+    },
+    "ddm": {
+      "low": 49.3,
+      "high": 60.26
+    },
+    "bollinger": {
+      "low": 112.3495,
+      "high": 121.9865
+    },
+    "ma_band": {
+      "low": 105.57,
+      "high": 120.23
+    },
+    "52w_range": {
+      "low": 95.42,
+      "high": 121.69
+    }
+  },
+  "inputs_used": {
+    "eps": 6.5045,
+    "bvps": 70.876,
+    "fcf_per_share": -3.62,
+    "dividend_per_share": 3.47,
+    "revenue_growth_pct": 2.59,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 2.59,
+    "current_pe": 17.8,
+    "sector_median_pe": 17.2
+  }
+}

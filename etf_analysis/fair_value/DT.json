@@ -1,0 +1,54 @@
+{
+  "ticker": "DT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 54.87,
+  "fair_value_range": {
+    "low": 32.8,
+    "high": 47.81
+  },
+  "midpoint": 40.31,
+  "upside_to_midpoint_pct": -26.54,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 86.2 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 19.6,
+      "high": 19.6
+    },
+    "pe_multiple": {
+      "low": 31.43,
+      "high": 60.3
+    },
+    "peg": {
+      "low": 33.67,
+      "high": 41.15
+    },
+    "dcf": {
+      "low": 30.99,
+      "high": 41.93
+    },
+    "bollinger": {
+      "low": 45.2155,
+      "high": 55.9215
+    },
+    "ma_band": {
+      "low": 41.45,
+      "high": 58.4
+    },
+    "52w_range": {
+      "low": 32.36,
+      "high": 65.25
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1499,
+    "bvps": 7.942,
+    "fcf_per_share": 1.78,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 17.4,
+    "latest_growth_pct": 17.4,
+    "revenue_cagr_pct": 20.33,
+    "current_pe": 25.5,
+    "sector_median_pe": 17.2
+  }
+}

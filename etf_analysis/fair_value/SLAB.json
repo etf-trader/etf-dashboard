@@ -1,0 +1,50 @@
+{
+  "ticker": "SLAB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 222.7,
+  "fair_value_range": {
+    "low": 97.52,
+    "high": 151.77
+  },
+  "midpoint": 124.65,
+  "upside_to_midpoint_pct": -44.03,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 28.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 59.1,
+      "high": 59.1
+    },
+    "pe_multiple": {
+      "low": 67.33,
+      "high": 244.69
+    },
+    "dcf": {
+      "low": 9.31,
+      "high": 12.59
+    },
+    "bollinger": {
+      "low": 221.4175,
+      "high": 226.7095
+    },
+    "ma_band": {
+      "low": 209.63,
+      "high": 224.28
+    },
+    "52w_range": {
+      "low": 131.93,
+      "high": 226.0
+    }
+  },
+  "inputs_used": {
+    "eps": 4.6055,
+    "bvps": 33.71,
+    "fcf_per_share": 0.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -8.49,
+    "latest_growth_pct": 21.8,
+    "revenue_cagr_pct": -8.49,
+    "current_pe": 48.3,
+    "sector_median_pe": 17.2
+  }
+}

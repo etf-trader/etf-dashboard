@@ -1,0 +1,50 @@
+{
+  "ticker": "EXC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 43.17,
+  "fair_value_range": {
+    "low": 37.8,
+    "high": 45.94
+  },
+  "midpoint": 41.87,
+  "upside_to_midpoint_pct": -3.01,
+  "verdict": "fair",
+  "rsi_note": "RSI 34.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 44.5,
+      "high": 44.5
+    },
+    "pe_multiple": {
+      "low": 36.73,
+      "high": 57.18
+    },
+    "ddm": {
+      "low": 23.89,
+      "high": 29.21
+    },
+    "bollinger": {
+      "low": 42.0194,
+      "high": 46.1496
+    },
+    "ma_band": {
+      "low": 42.63,
+      "high": 45.63
+    },
+    "52w_range": {
+      "low": 39.84,
+      "high": 48.9
+    }
+  },
+  "inputs_used": {
+    "eps": 3.0221,
+    "bvps": 29.116,
+    "fcf_per_share": -3.18,
+    "dividend_per_share": 1.68,
+    "revenue_growth_pct": 8.34,
+    "latest_growth_pct": 9.2,
+    "revenue_cagr_pct": 8.34,
+    "current_pe": 14.3,
+    "sector_median_pe": 17.2
+  }
+}

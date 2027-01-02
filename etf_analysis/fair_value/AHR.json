@@ -1,0 +1,58 @@
+{
+  "ticker": "AHR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 63.63,
+  "fair_value_range": {
+    "low": 28.92,
+    "high": 43.72
+  },
+  "midpoint": 36.32,
+  "upside_to_midpoint_pct": -42.92,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 64.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 22.01,
+      "high": 22.01
+    },
+    "pe_multiple": {
+      "low": 23.14,
+      "high": 69.99
+    },
+    "peg": {
+      "low": 9.08,
+      "high": 11.1
+    },
+    "ddm": {
+      "low": 14.45,
+      "high": 17.66
+    },
+    "dcf": {
+      "low": 29.03,
+      "high": 39.27
+    },
+    "bollinger": {
+      "low": 59.593,
+      "high": 66.2483
+    },
+    "ma_band": {
+      "low": 49.23,
+      "high": 64.42
+    },
+    "52w_range": {
+      "low": 44.84,
+      "high": 66.05
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9,
+    "bvps": 23.914,
+    "fcf_per_share": 1.85,
+    "dividend_per_share": 1.02,
+    "revenue_growth_pct": 11.21,
+    "latest_growth_pct": 29.4,
+    "revenue_cagr_pct": 11.21,
+    "current_pe": 70.7,
+    "sector_median_pe": 30.25
+  }
+}

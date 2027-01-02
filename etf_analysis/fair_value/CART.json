@@ -1,0 +1,54 @@
+{
+  "ticker": "CART",
+  "generated": "2027-01-02 02:48",
+  "last_close": 55.79,
+  "fair_value_range": {
+    "low": 51.83,
+    "high": 69.35
+  },
+  "midpoint": 60.59,
+  "upside_to_midpoint_pct": 8.6,
+  "verdict": "fair",
+  "rsi_note": "RSI 42.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 34.82,
+      "high": 34.82
+    },
+    "pe_multiple": {
+      "low": 47.39,
+      "high": 79.13
+    },
+    "peg": {
+      "low": 61.03,
+      "high": 74.59
+    },
+    "dcf": {
+      "low": 69.9,
+      "high": 94.58
+    },
+    "bollinger": {
+      "low": 55.7409,
+      "high": 56.9736
+    },
+    "ma_band": {
+      "low": 45.9,
+      "high": 59.03
+    },
+    "52w_range": {
+      "low": 32.93,
+      "high": 60.88
+    }
+  },
+  "inputs_used": {
+    "eps": 4.9784,
+    "bvps": 10.825,
+    "fcf_per_share": 4.28,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.62,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": 13.62,
+    "current_pe": 11.2,
+    "sector_median_pe": 14.45
+  }
+}

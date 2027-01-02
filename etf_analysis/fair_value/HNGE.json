@@ -1,0 +1,54 @@
+{
+  "ticker": "HNGE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 130.89,
+  "fair_value_range": {
+    "low": 66.35,
+    "high": 110.73
+  },
+  "midpoint": 88.54,
+  "upside_to_midpoint_pct": -32.35,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 72.9 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 16.47,
+      "high": 16.47
+    },
+    "pe_multiple": {
+      "low": 50.33,
+      "high": 143.94
+    },
+    "peg": {
+      "low": 73.6,
+      "high": 89.96
+    },
+    "dcf": {
+      "low": 90.87,
+      "high": 122.95
+    },
+    "bollinger": {
+      "low": 112.1322,
+      "high": 138.1388
+    },
+    "ma_band": {
+      "low": 81.79,
+      "high": 127.26
+    },
+    "52w_range": {
+      "low": 31.17,
+      "high": 133.05
+    }
+  },
+  "inputs_used": {
+    "eps": 3.2714,
+    "bvps": 3.687,
+    "fcf_per_share": 4.59,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 41.71,
+    "latest_growth_pct": 52.4,
+    "revenue_cagr_pct": 41.71,
+    "current_pe": 40.0,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "CVLT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 200.12,
+  "fair_value_range": {
+    "low": 96.44,
+    "high": 153.72
+  },
+  "midpoint": 125.08,
+  "upside_to_midpoint_pct": -37.5,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 84.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 6.6,
+      "high": 6.6
+    },
+    "pe_multiple": {
+      "low": 92.31,
+      "high": 220.16
+    },
+    "peg": {
+      "low": 74.44,
+      "high": 90.98
+    },
+    "dcf": {
+      "low": 127.47,
+      "high": 172.45
+    },
+    "bollinger": {
+      "low": 159.7325,
+      "high": 198.0965
+    },
+    "ma_band": {
+      "low": 134.26,
+      "high": 181.59
+    },
+    "52w_range": {
+      "low": 75.18,
+      "high": 200.12
+    }
+  },
+  "inputs_used": {
+    "eps": 6.3137,
+    "bvps": 0.307,
+    "fcf_per_share": 7.87,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 13.1,
+    "latest_growth_pct": 13.1,
+    "revenue_cagr_pct": 14.69,
+    "current_pe": 31.7,
+    "sector_median_pe": 17.2
+  }
+}

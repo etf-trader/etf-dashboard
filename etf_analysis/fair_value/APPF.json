@@ -1,0 +1,54 @@
+{
+  "ticker": "APPF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 204.85,
+  "fair_value_range": {
+    "low": 144.51,
+    "high": 195.62
+  },
+  "midpoint": 170.07,
+  "upside_to_midpoint_pct": -16.98,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 55.44,
+      "high": 55.44
+    },
+    "pe_multiple": {
+      "low": 121.58,
+      "high": 225.95
+    },
+    "peg": {
+      "low": 139.21,
+      "high": 170.15
+    },
+    "dcf": {
+      "low": 173.99,
+      "high": 235.39
+    },
+    "bollinger": {
+      "low": 196.2816,
+      "high": 219.3644
+    },
+    "ma_band": {
+      "low": 193.39,
+      "high": 218.9
+    },
+    "52w_range": {
+      "low": 143.34,
+      "high": 236.85
+    }
+  },
+  "inputs_used": {
+    "eps": 8.3161,
+    "bvps": 16.429,
+    "fcf_per_share": 9.77,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 18.6,
+    "latest_growth_pct": 18.6,
+    "revenue_cagr_pct": 26.31,
+    "current_pe": 24.7,
+    "sector_median_pe": 17.2
+  }
+}

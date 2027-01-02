@@ -1,0 +1,54 @@
+{
+  "ticker": "ESS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 271.7,
+  "fair_value_range": {
+    "low": 195.39,
+    "high": 252.85
+  },
+  "midpoint": 224.12,
+  "upside_to_midpoint_pct": -17.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 54.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 107.95,
+      "high": 107.95
+    },
+    "pe_multiple": {
+      "low": 161.7,
+      "high": 298.83
+    },
+    "ddm": {
+      "low": 146.53,
+      "high": 179.09
+    },
+    "dcf": {
+      "low": 227.49,
+      "high": 307.79
+    },
+    "bollinger": {
+      "low": 265.7177,
+      "high": 282.1883
+    },
+    "ma_band": {
+      "low": 266.16,
+      "high": 278.28
+    },
+    "52w_range": {
+      "low": 232.76,
+      "high": 295.51
+    }
+  },
+  "inputs_used": {
+    "eps": 6.2886,
+    "bvps": 82.355,
+    "fcf_per_share": 17.07,
+    "dividend_per_share": 10.32,
+    "revenue_growth_pct": 2.2,
+    "latest_growth_pct": 2.2,
+    "revenue_cagr_pct": 5.51,
+    "current_pe": 43.2,
+    "sector_median_pe": 30.25
+  }
+}

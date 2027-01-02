@@ -1,0 +1,50 @@
+{
+  "ticker": "ROST",
+  "generated": "2027-01-02 02:48",
+  "last_close": 195.49,
+  "fair_value_range": {
+    "low": 123.56,
+    "high": 169.36
+  },
+  "midpoint": 146.46,
+  "upside_to_midpoint_pct": -25.08,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 60.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 66.38,
+      "high": 66.38
+    },
+    "pe_multiple": {
+      "low": 110.64,
+      "high": 215.02
+    },
+    "dcf": {
+      "low": 78.56,
+      "high": 106.28
+    },
+    "bollinger": {
+      "low": 188.2735,
+      "high": 204.2509
+    },
+    "ma_band": {
+      "low": 193.46,
+      "high": 231.66
+    },
+    "52w_range": {
+      "low": 181.23,
+      "high": 254.16
+    }
+  },
+  "inputs_used": {
+    "eps": 9.0081,
+    "bvps": 21.743,
+    "fcf_per_share": 5.42,
+    "dividend_per_share": 1.76,
+    "revenue_growth_pct": 6.76,
+    "latest_growth_pct": 11.7,
+    "revenue_cagr_pct": 6.76,
+    "current_pe": 21.7,
+    "sector_median_pe": 14.45
+  }
+}

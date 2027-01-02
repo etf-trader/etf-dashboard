@@ -1,0 +1,50 @@
+{
+  "ticker": "DAL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 81.71,
+  "fair_value_range": {
+    "low": 68.2,
+    "high": 98.66
+  },
+  "midpoint": 83.43,
+  "upside_to_midpoint_pct": 2.11,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.04,
+      "high": 76.04
+    },
+    "pe_multiple": {
+      "low": 69.21,
+      "high": 152.83
+    },
+    "dcf": {
+      "low": 55.89,
+      "high": 75.61
+    },
+    "bollinger": {
+      "low": 78.6126,
+      "high": 85.7684
+    },
+    "ma_band": {
+      "low": 75.41,
+      "high": 86.39
+    },
+    "52w_range": {
+      "low": 57.48,
+      "high": 93.17
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4699,
+    "bvps": 34.405,
+    "fcf_per_share": 3.79,
+    "dividend_per_share": 0.82,
+    "revenue_growth_pct": 7.8,
+    "latest_growth_pct": 21.1,
+    "revenue_cagr_pct": 7.8,
+    "current_pe": 10.9,
+    "sector_median_pe": 18.6
+  }
+}

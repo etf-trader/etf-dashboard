@@ -1,0 +1,54 @@
+{
+  "ticker": "AOS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 59.88,
+  "fair_value_range": {
+    "low": 46.45,
+    "high": 59.82
+  },
+  "midpoint": 53.13,
+  "upside_to_midpoint_pct": -11.27,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 33.97,
+      "high": 33.97
+    },
+    "pe_multiple": {
+      "low": 50.76,
+      "high": 77.32
+    },
+    "ddm": {
+      "low": 21.25,
+      "high": 25.97
+    },
+    "dcf": {
+      "low": 50.6,
+      "high": 68.46
+    },
+    "bollinger": {
+      "low": 57.8804,
+      "high": 67.2846
+    },
+    "ma_band": {
+      "low": 59.14,
+      "high": 65.46
+    },
+    "52w_range": {
+      "low": 55.01,
+      "high": 79.06
+    }
+  },
+  "inputs_used": {
+    "eps": 3.7793,
+    "bvps": 13.572,
+    "fcf_per_share": 3.97,
+    "dividend_per_share": 1.5,
+    "revenue_growth_pct": -0.2,
+    "latest_growth_pct": -0.2,
+    "revenue_cagr_pct": 0.67,
+    "current_pe": 15.8,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "ADC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 71.46,
+  "fair_value_range": {
+    "low": 54.34,
+    "high": 67.42
+  },
+  "midpoint": 60.88,
+  "upside_to_midpoint_pct": -14.8,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 48.4,
+      "high": 48.4
+    },
+    "pe_multiple": {
+      "low": 51.4,
+      "high": 78.72
+    },
+    "peg": {
+      "low": 30.04,
+      "high": 36.72
+    },
+    "ddm": {
+      "low": 45.64,
+      "high": 55.78
+    },
+    "dcf": {
+      "low": 63.34,
+      "high": 85.7
+    },
+    "bollinger": {
+      "low": 70.6578,
+      "high": 73.9987
+    },
+    "ma_band": {
+      "low": 68.05,
+      "high": 73.89
+    },
+    "52w_range": {
+      "low": 63.76,
+      "high": 79.32
+    }
+  },
+  "inputs_used": {
+    "eps": 1.9989,
+    "bvps": 52.091,
+    "fcf_per_share": 3.67,
+    "dividend_per_share": 3.22,
+    "revenue_growth_pct": 16.7,
+    "latest_growth_pct": 16.7,
+    "revenue_cagr_pct": 18.68,
+    "current_pe": 35.8,
+    "sector_median_pe": 30.25
+  }
+}

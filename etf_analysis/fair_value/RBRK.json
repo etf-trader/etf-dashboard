@@ -1,0 +1,50 @@
+{
+  "ticker": "RBRK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 167.97,
+  "fair_value_range": {
+    "low": 47.89,
+    "high": 123.1
+  },
+  "midpoint": 85.5,
+  "upside_to_midpoint_pct": -49.1,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 92.4 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 12.7,
+      "high": 184.75
+    },
+    "peg": {
+      "low": 19.55,
+      "high": 23.89
+    },
+    "dcf": {
+      "low": 61.01,
+      "high": 82.55
+    },
+    "bollinger": {
+      "low": 87.0686,
+      "high": 168.0274
+    },
+    "ma_band": {
+      "low": 83.95,
+      "high": 136.79
+    },
+    "52w_range": {
+      "low": 43.81,
+      "high": 167.97
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8689,
+    "bvps": -2.422,
+    "fcf_per_share": 3.08,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 29.95,
+    "latest_growth_pct": 31.8,
+    "revenue_cagr_pct": 29.95,
+    "current_pe": 193.3,
+    "sector_median_pe": 17.2
+  }
+}

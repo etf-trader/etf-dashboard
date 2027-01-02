@@ -1,0 +1,54 @@
+{
+  "ticker": "CELH",
+  "generated": "2027-01-02 02:48",
+  "last_close": 31.92,
+  "fair_value_range": {
+    "low": 23.46,
+    "high": 32.24
+  },
+  "midpoint": 27.85,
+  "upside_to_midpoint_pct": -12.74,
+  "verdict": "fair",
+  "rsi_note": "RSI 35.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 13.78,
+      "high": 13.78
+    },
+    "pe_multiple": {
+      "low": 21.8,
+      "high": 35.17
+    },
+    "peg": {
+      "low": 25.18,
+      "high": 30.78
+    },
+    "dcf": {
+      "low": 22.13,
+      "high": 29.95
+    },
+    "bollinger": {
+      "low": 32.2082,
+      "high": 36.5778
+    },
+    "ma_band": {
+      "low": 29.66,
+      "high": 35.96
+    },
+    "52w_range": {
+      "low": 23.77,
+      "high": 56.69
+    }
+  },
+  "inputs_used": {
+    "eps": 1.6654,
+    "bvps": 5.067,
+    "fcf_per_share": 1.28,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 16.8,
+    "latest_growth_pct": 16.8,
+    "revenue_cagr_pct": 56.71,
+    "current_pe": 19.2,
+    "sector_median_pe": 15.4
+  }
+}

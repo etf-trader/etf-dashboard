@@ -1,0 +1,54 @@
+{
+  "ticker": "RMBS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 92.99,
+  "fair_value_range": {
+    "low": 53.8,
+    "high": 81.43
+  },
+  "midpoint": 67.61,
+  "upside_to_midpoint_pct": -27.29,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 71.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 34.07,
+      "high": 34.07
+    },
+    "pe_multiple": {
+      "low": 56.98,
+      "high": 102.47
+    },
+    "peg": {
+      "low": 55.7,
+      "high": 68.08
+    },
+    "dcf": {
+      "low": 33.45,
+      "high": 45.25
+    },
+    "bollinger": {
+      "low": 72.9289,
+      "high": 103.1981
+    },
+    "ma_band": {
+      "low": 77.71,
+      "high": 104.97
+    },
+    "52w_range": {
+      "low": 66.35,
+      "high": 170.66
+    }
+  },
+  "inputs_used": {
+    "eps": 3.8975,
+    "bvps": 13.238,
+    "fcf_per_share": 1.97,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.88,
+    "latest_growth_pct": 22.3,
+    "revenue_cagr_pct": 15.88,
+    "current_pe": 23.9,
+    "sector_median_pe": 17.2
+  }
+}

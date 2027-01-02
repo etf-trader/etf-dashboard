@@ -1,0 +1,54 @@
+{
+  "ticker": "PB",
+  "generated": "2027-01-02 02:48",
+  "last_close": 61.4,
+  "fair_value_range": {
+    "low": 79.49,
+    "high": 96.97
+  },
+  "midpoint": 88.23,
+  "upside_to_midpoint_pct": 43.7,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 21.9 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 116.9,
+      "high": 116.9
+    },
+    "pe_multiple": {
+      "low": 51.93,
+      "high": 85.23
+    },
+    "peg": {
+      "low": 167.63,
+      "high": 204.89
+    },
+    "ddm": {
+      "low": 35.73,
+      "high": 43.67
+    },
+    "bollinger": {
+      "low": 58.836,
+      "high": 68.267
+    },
+    "ma_band": {
+      "low": 62.52,
+      "high": 71.7
+    },
+    "52w_range": {
+      "low": 61.4,
+      "high": 73.86
+    }
+  },
+  "inputs_used": {
+    "eps": 7.4505,
+    "bvps": 81.524,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.52,
+    "revenue_growth_pct": 57.5,
+    "latest_growth_pct": 57.5,
+    "revenue_cagr_pct": null,
+    "current_pe": 8.2,
+    "sector_median_pe": 10.4
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ENTG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 139.45,
+  "fair_value_range": {
+    "low": 81.93,
+    "high": 119.26
+  },
+  "midpoint": 100.59,
+  "upside_to_midpoint_pct": -27.86,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 53.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 60.12,
+      "high": 60.12
+    },
+    "pe_multiple": {
+      "low": 82.83,
+      "high": 153.31
+    },
+    "dcf": {
+      "low": 41.09,
+      "high": 55.59
+    },
+    "bollinger": {
+      "low": 127.9893,
+      "high": 167.7697
+    },
+    "ma_band": {
+      "low": 127.7,
+      "high": 156.66
+    },
+    "52w_range": {
+      "low": 89.29,
+      "high": 183.72
+    }
+  },
+  "inputs_used": {
+    "eps": 5.6655,
+    "bvps": 28.357,
+    "fcf_per_share": 3.26,
+    "dividend_per_share": 0.42,
+    "revenue_growth_pct": -0.88,
+    "latest_growth_pct": 24.6,
+    "revenue_cagr_pct": -0.88,
+    "current_pe": 24.6,
+    "sector_median_pe": 17.2
+  }
+}

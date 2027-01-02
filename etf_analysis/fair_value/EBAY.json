@@ -1,0 +1,50 @@
+{
+  "ticker": "EBAY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 95.55,
+  "fair_value_range": {
+    "low": 71.5,
+    "high": 91.65
+  },
+  "midpoint": 81.57,
+  "upside_to_midpoint_pct": -14.63,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 39.4,
+      "high": 39.4
+    },
+    "pe_multiple": {
+      "low": 81.3,
+      "high": 109.37
+    },
+    "dcf": {
+      "low": 53.71,
+      "high": 72.67
+    },
+    "bollinger": {
+      "low": 93.1845,
+      "high": 110.4495
+    },
+    "ma_band": {
+      "low": 96.91,
+      "high": 116.06
+    },
+    "52w_range": {
+      "low": 78.46,
+      "high": 124.79
+    }
+  },
+  "inputs_used": {
+    "eps": 6.8808,
+    "bvps": 10.027,
+    "fcf_per_share": 3.88,
+    "dividend_per_share": 1.24,
+    "revenue_growth_pct": 4.26,
+    "latest_growth_pct": 13.7,
+    "revenue_cagr_pct": 4.26,
+    "current_pe": 13.9,
+    "sector_median_pe": 14.45
+  }
+}

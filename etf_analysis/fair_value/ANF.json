@@ -1,0 +1,54 @@
+{
+  "ticker": "ANF",
+  "generated": "2027-01-02 02:48",
+  "last_close": 185.14,
+  "fair_value_range": {
+    "low": 143.86,
+    "high": 193.75
+  },
+  "midpoint": 168.81,
+  "upside_to_midpoint_pct": -8.82,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 101.6,
+      "high": 101.6
+    },
+    "pe_multiple": {
+      "low": 157.03,
+      "high": 212.78
+    },
+    "peg": {
+      "low": 134.94,
+      "high": 164.92
+    },
+    "dcf": {
+      "low": 193.54,
+      "high": 261.84
+    },
+    "bollinger": {
+      "low": 172.5022,
+      "high": 191.6178
+    },
+    "ma_band": {
+      "low": 117.36,
+      "high": 185.93
+    },
+    "52w_range": {
+      "low": 70.57,
+      "high": 193.04
+    }
+  },
+  "inputs_used": {
+    "eps": 13.3868,
+    "bvps": 34.269,
+    "fcf_per_share": 12.35,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.2,
+    "latest_growth_pct": 11.2,
+    "revenue_cagr_pct": 12.51,
+    "current_pe": 13.8,
+    "sector_median_pe": 14.45
+  }
+}

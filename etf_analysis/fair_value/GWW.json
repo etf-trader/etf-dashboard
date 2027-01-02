@@ -1,0 +1,50 @@
+{
+  "ticker": "GWW",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1394.47,
+  "fair_value_range": {
+    "low": 786.89,
+    "high": 1080.33
+  },
+  "midpoint": 933.61,
+  "upside_to_midpoint_pct": -33.05,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 39.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 329.55,
+      "high": 329.55
+    },
+    "pe_multiple": {
+      "low": 824.22,
+      "high": 1531.14
+    },
+    "dcf": {
+      "low": 403.62,
+      "high": 546.08
+    },
+    "bollinger": {
+      "low": 1378.843,
+      "high": 1478.458
+    },
+    "ma_band": {
+      "low": 1244.09,
+      "high": 1466.42
+    },
+    "52w_range": {
+      "low": 996.22,
+      "high": 1502.61
+    }
+  },
+  "inputs_used": {
+    "eps": 52.1327,
+    "bvps": 92.585,
+    "fcf_per_share": 28.45,
+    "dividend_per_share": 9.76,
+    "revenue_growth_pct": 5.62,
+    "latest_growth_pct": 11.3,
+    "revenue_cagr_pct": 5.62,
+    "current_pe": 26.7,
+    "sector_median_pe": 18.6
+  }
+}

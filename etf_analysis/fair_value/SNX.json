@@ -1,0 +1,46 @@
+{
+  "ticker": "SNX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 242.57,
+  "fair_value_range": {
+    "low": 214.25,
+    "high": 327.11
+  },
+  "midpoint": 270.68,
+  "upside_to_midpoint_pct": 11.59,
+  "verdict": "fair",
+  "rsi_note": "RSI 63.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 256.36,
+      "high": 256.36
+    },
+    "pe_multiple": {
+      "low": 206.8,
+      "high": 469.71
+    },
+    "bollinger": {
+      "low": 216.6349,
+      "high": 254.7801
+    },
+    "ma_band": {
+      "low": 216.09,
+      "high": 253.65
+    },
+    "52w_range": {
+      "low": 145.39,
+      "high": 289.02
+    }
+  },
+  "inputs_used": {
+    "eps": 24.8259,
+    "bvps": 117.656,
+    "fcf_per_share": -13.18,
+    "dividend_per_share": 1.94,
+    "revenue_growth_pct": 0.09,
+    "latest_growth_pct": 37.7,
+    "revenue_cagr_pct": 0.09,
+    "current_pe": 9.8,
+    "sector_median_pe": 17.2
+  }
+}

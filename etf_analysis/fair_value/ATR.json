@@ -1,0 +1,54 @@
+{
+  "ticker": "ATR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 132.52,
+  "fair_value_range": {
+    "low": 83.35,
+    "high": 105.66
+  },
+  "midpoint": 94.5,
+  "upside_to_midpoint_pct": -28.69,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 31.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 75.78,
+      "high": 75.78
+    },
+    "pe_multiple": {
+      "low": 95.23,
+      "high": 145.71
+    },
+    "ddm": {
+      "low": 28.22,
+      "high": 34.49
+    },
+    "dcf": {
+      "low": 55.95,
+      "high": 75.69
+    },
+    "bollinger": {
+      "low": 129.849,
+      "high": 144.049
+    },
+    "ma_band": {
+      "low": 122.84,
+      "high": 144.34
+    },
+    "52w_range": {
+      "low": 111.16,
+      "high": 146.35
+    }
+  },
+  "inputs_used": {
+    "eps": 6.19,
+    "bvps": 41.235,
+    "fcf_per_share": 4.03,
+    "dividend_per_share": 1.99,
+    "revenue_growth_pct": 4.37,
+    "latest_growth_pct": 6.0,
+    "revenue_cagr_pct": 4.37,
+    "current_pe": 21.4,
+    "sector_median_pe": 18.1
+  }
+}

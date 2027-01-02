@@ -1,0 +1,50 @@
+{
+  "ticker": "APD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 289.08,
+  "fair_value_range": {
+    "low": 200.2,
+    "high": 254.28
+  },
+  "midpoint": 227.24,
+  "upside_to_midpoint_pct": -21.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 149.64,
+      "high": 149.64
+    },
+    "pe_multiple": {
+      "low": 195.22,
+      "high": 317.51
+    },
+    "ddm": {
+      "low": 102.56,
+      "high": 125.36
+    },
+    "bollinger": {
+      "low": 274.8038,
+      "high": 320.5742
+    },
+    "ma_band": {
+      "low": 280.89,
+      "high": 311.93
+    },
+    "52w_range": {
+      "low": 245.76,
+      "high": 323.63
+    }
+  },
+  "inputs_used": {
+    "eps": 15.5185,
+    "bvps": 64.129,
+    "fcf_per_share": -1.29,
+    "dividend_per_share": 7.23,
+    "revenue_growth_pct": -1.77,
+    "latest_growth_pct": 12.3,
+    "revenue_cagr_pct": -1.77,
+    "current_pe": 18.6,
+    "sector_median_pe": 14.8
+  }
+}

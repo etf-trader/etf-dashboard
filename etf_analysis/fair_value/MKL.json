@@ -1,0 +1,46 @@
+{
+  "ticker": "MKL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 1873.04,
+  "fair_value_range": {
+    "low": 1609.31,
+    "high": 2018.64
+  },
+  "midpoint": 1813.97,
+  "upside_to_midpoint_pct": -3.15,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 2029.21,
+      "high": 2029.21
+    },
+    "pe_multiple": {
+      "low": 1070.79,
+      "high": 2051.94
+    },
+    "bollinger": {
+      "low": 1791.9877,
+      "high": 1940.1133
+    },
+    "ma_band": {
+      "low": 1817.73,
+      "high": 1948.22
+    },
+    "52w_range": {
+      "low": 1712.45,
+      "high": 2148.38
+    }
+  },
+  "inputs_used": {
+    "eps": 121.13,
+    "bvps": 1510.841,
+    "fcf_per_share": -320.31,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -11.2,
+    "latest_growth_pct": -11.2,
+    "revenue_cagr_pct": 8.97,
+    "current_pe": 15.4,
+    "sector_median_pe": 10.4
+  }
+}

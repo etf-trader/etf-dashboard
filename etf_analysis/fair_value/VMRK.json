@@ -1,0 +1,54 @@
+{
+  "ticker": "VMRK",
+  "generated": "2027-01-02 02:48",
+  "last_close": 66.08,
+  "fair_value_range": {
+    "low": 35.32,
+    "high": 53.82
+  },
+  "midpoint": 44.57,
+  "upside_to_midpoint_pct": -32.55,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 52.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 20.48,
+      "high": 20.48
+    },
+    "pe_multiple": {
+      "low": 10.35,
+      "high": 72.68
+    },
+    "ddm": {
+      "low": 39.39,
+      "high": 48.15
+    },
+    "dcf": {
+      "low": 29.45,
+      "high": 39.85
+    },
+    "bollinger": {
+      "low": 64.5719,
+      "high": 68.4531
+    },
+    "ma_band": {
+      "low": 61.55,
+      "high": 67.5
+    },
+    "52w_range": {
+      "low": 56.03,
+      "high": 69.33
+    }
+  },
+  "inputs_used": {
+    "eps": 0.4024,
+    "bvps": 46.342,
+    "fcf_per_share": 2.08,
+    "dividend_per_share": 2.78,
+    "revenue_growth_pct": 5.45,
+    "latest_growth_pct": 55.1,
+    "revenue_cagr_pct": 5.45,
+    "current_pe": 164.2,
+    "sector_median_pe": 30.25
+  }
+}

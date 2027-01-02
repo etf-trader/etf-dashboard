@@ -1,0 +1,54 @@
+{
+  "ticker": "UNM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 76.16,
+  "fair_value_range": {
+    "low": 85.02,
+    "high": 108.89
+  },
+  "midpoint": 96.96,
+  "upside_to_midpoint_pct": 27.31,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 58.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 115.21,
+      "high": 115.21
+    },
+    "pe_multiple": {
+      "low": 64.78,
+      "high": 97.96
+    },
+    "ddm": {
+      "low": 28.11,
+      "high": 34.35
+    },
+    "dcf": {
+      "low": 143.81,
+      "high": 194.57
+    },
+    "bollinger": {
+      "low": 69.2582,
+      "high": 82.7668
+    },
+    "ma_band": {
+      "low": 72.75,
+      "high": 89.69
+    },
+    "52w_range": {
+      "low": 69.45,
+      "high": 96.04
+    }
+  },
+  "inputs_used": {
+    "eps": 8.5629,
+    "bvps": 68.896,
+    "fcf_per_share": 13.61,
+    "dividend_per_share": 1.98,
+    "revenue_growth_pct": -24.6,
+    "latest_growth_pct": -24.6,
+    "revenue_cagr_pct": 2.95,
+    "current_pe": 8.9,
+    "sector_median_pe": 10.4
+  }
+}

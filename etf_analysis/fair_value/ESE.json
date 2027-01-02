@@ -1,0 +1,50 @@
+{
+  "ticker": "ESE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 216.82,
+  "fair_value_range": {
+    "low": 156.35,
+    "high": 203.87
+  },
+  "midpoint": 180.11,
+  "upside_to_midpoint_pct": -16.93,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 128.17,
+      "high": 128.17
+    },
+    "pe_multiple": {
+      "low": 164.94,
+      "high": 238.27
+    },
+    "dcf": {
+      "low": 83.89,
+      "high": 113.5
+    },
+    "bollinger": {
+      "low": 215.2974,
+      "high": 230.7676
+    },
+    "ma_band": {
+      "low": 218.52,
+      "high": 269.27
+    },
+    "52w_range": {
+      "low": 197.46,
+      "high": 354.71
+    }
+  },
+  "inputs_used": {
+    "eps": 11.2815,
+    "bvps": 64.72,
+    "fcf_per_share": 5.58,
+    "dividend_per_share": 0.22,
+    "revenue_growth_pct": 8.9,
+    "latest_growth_pct": 8.9,
+    "revenue_cagr_pct": 15.6,
+    "current_pe": 19.2,
+    "sector_median_pe": 17.2
+  }
+}

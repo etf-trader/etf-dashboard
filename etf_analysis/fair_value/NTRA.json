@@ -1,0 +1,42 @@
+{
+  "ticker": "NTRA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 307.75,
+  "fair_value_range": {
+    "low": 150.34,
+    "high": 228.06
+  },
+  "midpoint": 189.2,
+  "upside_to_midpoint_pct": -38.52,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 63.5 — 중립",
+  "methods": {
+    "dcf": {
+      "low": 11.54,
+      "high": 15.62
+    },
+    "bollinger": {
+      "low": 283.0129,
+      "high": 331.7041
+    },
+    "ma_band": {
+      "low": 249.53,
+      "high": 370.2
+    },
+    "52w_range": {
+      "low": 182.65,
+      "high": 436.0
+    }
+  },
+  "inputs_used": {
+    "eps": -0.4753,
+    "bvps": 12.952,
+    "fcf_per_share": 0.58,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 34.1,
+    "latest_growth_pct": 34.1,
+    "revenue_cagr_pct": 41.14,
+    "current_pe": -647.4,
+    "sector_median_pe": 18.1
+  }
+}

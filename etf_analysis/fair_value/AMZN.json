@@ -1,0 +1,50 @@
+{
+  "ticker": "AMZN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 270.02,
+  "fair_value_range": {
+    "low": 166.24,
+    "high": 230.22
+  },
+  "midpoint": 198.23,
+  "upside_to_midpoint_pct": -26.59,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 79.2 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 118.15,
+      "high": 118.15
+    },
+    "pe_multiple": {
+      "low": 134.26,
+      "high": 297.01
+    },
+    "peg": {
+      "low": 115.41,
+      "high": 141.05
+    },
+    "bollinger": {
+      "low": 243.7947,
+      "high": 280.7913
+    },
+    "ma_band": {
+      "low": 242.54,
+      "high": 268.98
+    },
+    "52w_range": {
+      "low": 198.79,
+      "high": 284.02
+    }
+  },
+  "inputs_used": {
+    "eps": 10.9314,
+    "bvps": 56.757,
+    "fcf_per_share": -3.21,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 11.73,
+    "latest_growth_pct": 12.1,
+    "revenue_cagr_pct": 11.73,
+    "current_pe": 24.7,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "NET",
+  "generated": "2027-01-02 02:48",
+  "last_close": 410.41,
+  "fair_value_range": {
+    "low": 99.17,
+    "high": 241.4
+  },
+  "midpoint": 170.29,
+  "upside_to_midpoint_pct": -58.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.8 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 13.11,
+      "high": 13.11
+    },
+    "pe_multiple": {
+      "low": 27.33,
+      "high": 451.5
+    },
+    "peg": {
+      "low": 42.06,
+      "high": 51.4
+    },
+    "dcf": {
+      "low": 48.82,
+      "high": 66.04
+    },
+    "bollinger": {
+      "low": 309.5561,
+      "high": 433.2429
+    },
+    "ma_band": {
+      "low": 247.88,
+      "high": 385.45
+    },
+    "52w_range": {
+      "low": 160.19,
+      "high": 417.01
+    }
+  },
+  "inputs_used": {
+    "eps": 1.8691,
+    "bvps": 4.089,
+    "fcf_per_share": 2.47,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 30.51,
+    "latest_growth_pct": 39.2,
+    "revenue_cagr_pct": 30.51,
+    "current_pe": 219.6,
+    "sector_median_pe": 17.2
+  }
+}

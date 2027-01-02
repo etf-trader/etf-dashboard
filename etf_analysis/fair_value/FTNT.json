@@ -1,0 +1,54 @@
+{
+  "ticker": "FTNT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 213.67,
+  "fair_value_range": {
+    "low": 70.24,
+    "high": 140.53
+  },
+  "midpoint": 105.38,
+  "upside_to_midpoint_pct": -50.68,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 89.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 16.39,
+      "high": 16.39
+    },
+    "pe_multiple": {
+      "low": 57.04,
+      "high": 235.18
+    },
+    "peg": {
+      "low": 54.29,
+      "high": 66.35
+    },
+    "dcf": {
+      "low": 57.14,
+      "high": 77.3
+    },
+    "bollinger": {
+      "low": 154.0854,
+      "high": 219.1336
+    },
+    "ma_band": {
+      "low": 118.29,
+      "high": 199.55
+    },
+    "52w_range": {
+      "low": 75.23,
+      "high": 214.82
+    }
+  },
+  "inputs_used": {
+    "eps": 3.9014,
+    "bvps": 3.059,
+    "fcf_per_share": 3.39,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 15.46,
+    "latest_growth_pct": 20.5,
+    "revenue_cagr_pct": 15.46,
+    "current_pe": 54.8,
+    "sector_median_pe": 17.2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "MIDD",
+  "generated": "2027-01-02 02:48",
+  "last_close": 127.24,
+  "fair_value_range": {
+    "low": 126.43,
+    "high": 167.01
+  },
+  "midpoint": 146.72,
+  "upside_to_midpoint_pct": 15.31,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 74.62,
+      "high": 74.62
+    },
+    "pe_multiple": {
+      "low": 107.71,
+      "high": 168.36
+    },
+    "dcf": {
+      "low": 198.38,
+      "high": 268.4
+    },
+    "bollinger": {
+      "low": 124.8136,
+      "high": 135.6004
+    },
+    "ma_band": {
+      "low": 111.58,
+      "high": 138.68
+    },
+    "52w_range": {
+      "low": 102.33,
+      "high": 144.17
+    }
+  },
+  "inputs_used": {
+    "eps": 8.2287,
+    "bvps": 30.072,
+    "fcf_per_share": 17.85,
+    "dividend_per_share": null,
+    "revenue_growth_pct": -7.41,
+    "latest_growth_pct": 7.7,
+    "revenue_cagr_pct": -7.41,
+    "current_pe": 15.4,
+    "sector_median_pe": 18.6
+  }
+}

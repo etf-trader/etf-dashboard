@@ -1,0 +1,50 @@
+{
+  "ticker": "INSM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 170.26,
+  "fair_value_range": {
+    "low": 53.11,
+    "high": 122.42
+  },
+  "midpoint": 87.76,
+  "upside_to_midpoint_pct": -48.45,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 47.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 7.1,
+      "high": 7.1
+    },
+    "pe_multiple": {
+      "low": 10.4,
+      "high": 187.27
+    },
+    "peg": {
+      "low": 15.21,
+      "high": 18.59
+    },
+    "bollinger": {
+      "low": 169.7923,
+      "high": 170.7507
+    },
+    "ma_band": {
+      "low": 100.01,
+      "high": 183.1
+    },
+    "52w_range": {
+      "low": 91.88,
+      "high": 177.12
+    }
+  },
+  "inputs_used": {
+    "eps": 0.6761,
+    "bvps": 3.311,
+    "fcf_per_share": -2.07,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 35.2,
+    "latest_growth_pct": 268.4,
+    "revenue_cagr_pct": 35.2,
+    "current_pe": 251.8,
+    "sector_median_pe": 18.1
+  }
+}

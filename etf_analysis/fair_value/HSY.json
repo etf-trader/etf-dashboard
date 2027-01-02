@@ -1,0 +1,54 @@
+{
+  "ticker": "HSY",
+  "generated": "2027-01-02 02:48",
+  "last_close": 176.38,
+  "fair_value_range": {
+    "low": 129.27,
+    "high": 167.01
+  },
+  "midpoint": 148.14,
+  "upside_to_midpoint_pct": -16.01,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 71.81,
+      "high": 71.81
+    },
+    "pe_multiple": {
+      "low": 123.66,
+      "high": 194.33
+    },
+    "ddm": {
+      "low": 80.1,
+      "high": 97.9
+    },
+    "dcf": {
+      "low": 154.46,
+      "high": 208.98
+    },
+    "bollinger": {
+      "low": 165.6579,
+      "high": 185.3851
+    },
+    "ma_band": {
+      "low": 167.51,
+      "high": 182.69
+    },
+    "52w_range": {
+      "low": 156.3,
+      "high": 230.71
+    }
+  },
+  "inputs_used": {
+    "eps": 9.4472,
+    "bvps": 24.261,
+    "fcf_per_share": 11.42,
+    "dividend_per_share": 5.64,
+    "revenue_growth_pct": 3.0,
+    "latest_growth_pct": 3.0,
+    "revenue_cagr_pct": 3.92,
+    "current_pe": 18.7,
+    "sector_median_pe": 15.4
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "C",
+  "generated": "2027-01-02 02:48",
+  "last_close": 109.7,
+  "fair_value_range": {
+    "low": 119.1,
+    "high": 147.1
+  },
+  "midpoint": 133.1,
+  "upside_to_midpoint_pct": 21.33,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 52.3 — 중립",
+  "methods": {
+    "graham": {
+      "low": 184.85,
+      "high": 184.85
+    },
+    "pe_multiple": {
+      "low": 93.79,
+      "high": 150.28
+    },
+    "bollinger": {
+      "low": 103.8846,
+      "high": 117.6824
+    },
+    "ma_band": {
+      "low": 109.56,
+      "high": 126.67
+    },
+    "52w_range": {
+      "low": 103.9,
+      "high": 144.14
+    }
+  },
+  "inputs_used": {
+    "eps": 13.1362,
+    "bvps": 115.61,
+    "fcf_per_share": null,
+    "dividend_per_share": 2.63,
+    "revenue_growth_pct": 4.2,
+    "latest_growth_pct": 8.0,
+    "revenue_cagr_pct": 4.2,
+    "current_pe": 8.4,
+    "sector_median_pe": 10.4
+  }
+}

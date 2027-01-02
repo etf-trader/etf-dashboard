@@ -1,0 +1,54 @@
+{
+  "ticker": "FPS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 21.47,
+  "fair_value_range": {
+    "low": 18.03,
+    "high": 30.9
+  },
+  "midpoint": 24.47,
+  "upside_to_midpoint_pct": 13.96,
+  "verdict": "fair",
+  "rsi_note": "RSI 52.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.96,
+      "high": 10.96
+    },
+    "pe_multiple": {
+      "low": 18.41,
+      "high": 42.19
+    },
+    "peg": {
+      "low": 46.4,
+      "high": 56.72
+    },
+    "dcf": {
+      "low": 2.17,
+      "high": 2.93
+    },
+    "bollinger": {
+      "low": 19.5941,
+      "high": 25.5069
+    },
+    "ma_band": {
+      "low": 18.86,
+      "high": 37.0
+    },
+    "52w_range": {
+      "low": 18.0,
+      "high": 64.59
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0623,
+    "bvps": 2.588,
+    "fcf_per_share": 0.11,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 68.9,
+    "latest_growth_pct": 68.9,
+    "revenue_cagr_pct": 179.86,
+    "current_pe": 10.5,
+    "sector_median_pe": 18.6
+  }
+}

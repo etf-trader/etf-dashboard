@@ -1,0 +1,54 @@
+{
+  "ticker": "TGTX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 65.01,
+  "fair_value_range": {
+    "low": 33.14,
+    "high": 50.02
+  },
+  "midpoint": 41.58,
+  "upside_to_midpoint_pct": -36.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 40.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 14.42,
+      "high": 14.42
+    },
+    "pe_multiple": {
+      "low": 34.85,
+      "high": 71.51
+    },
+    "peg": {
+      "low": 50.96,
+      "high": 62.28
+    },
+    "dcf": {
+      "low": 11.2,
+      "high": 15.16
+    },
+    "bollinger": {
+      "low": 61.3665,
+      "high": 70.39
+    },
+    "ma_band": {
+      "low": 47.74,
+      "high": 68.9
+    },
+    "52w_range": {
+      "low": 26.94,
+      "high": 70.48
+    }
+  },
+  "inputs_used": {
+    "eps": 2.265,
+    "bvps": 4.083,
+    "fcf_per_share": 0.57,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 60.7,
+    "latest_growth_pct": 60.7,
+    "revenue_cagr_pct": 504.86,
+    "current_pe": 28.7,
+    "sector_median_pe": 18.1
+  }
+}

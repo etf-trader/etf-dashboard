@@ -1,0 +1,54 @@
+{
+  "ticker": "NEM",
+  "generated": "2027-01-02 02:48",
+  "last_close": 105.95,
+  "fair_value_range": {
+    "low": 110.83,
+    "high": 147.18
+  },
+  "midpoint": 129.0,
+  "upside_to_midpoint_pct": 21.76,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 45.4 — 중립",
+  "methods": {
+    "graham": {
+      "low": 87.5,
+      "high": 87.5
+    },
+    "pe_multiple": {
+      "low": 90.48,
+      "high": 161.95
+    },
+    "peg": {
+      "low": 136.09,
+      "high": 166.33
+    },
+    "dcf": {
+      "low": 147.98,
+      "high": 200.2
+    },
+    "bollinger": {
+      "low": 100.7476,
+      "high": 114.6894
+    },
+    "ma_band": {
+      "low": 101.8,
+      "high": 115.08
+    },
+    "52w_range": {
+      "low": 88.78,
+      "high": 134.51
+    }
+  },
+  "inputs_used": {
+    "eps": 9.948,
+    "bvps": 34.204,
+    "fcf_per_share": 8.81,
+    "dividend_per_share": 1.06,
+    "revenue_growth_pct": 15.2,
+    "latest_growth_pct": 15.2,
+    "revenue_cagr_pct": 23.91,
+    "current_pe": 10.7,
+    "sector_median_pe": 14.8
+  }
+}

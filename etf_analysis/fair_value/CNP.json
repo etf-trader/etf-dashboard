@@ -1,0 +1,50 @@
+{
+  "ticker": "CNP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 39.57,
+  "fair_value_range": {
+    "low": 30.36,
+    "high": 35.87
+  },
+  "midpoint": 33.11,
+  "upside_to_midpoint_pct": -16.32,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 37.5 — 중립",
+  "methods": {
+    "graham": {
+      "low": 28.88,
+      "high": 28.88
+    },
+    "pe_multiple": {
+      "low": 30.59,
+      "high": 43.5
+    },
+    "ddm": {
+      "low": 14.04,
+      "high": 17.16
+    },
+    "bollinger": {
+      "low": 38.4729,
+      "high": 42.3721
+    },
+    "ma_band": {
+      "low": 39.1,
+      "high": 41.25
+    },
+    "52w_range": {
+      "low": 36.4,
+      "high": 44.5
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0924,
+    "bvps": 17.714,
+    "fcf_per_share": -7.52,
+    "dividend_per_share": 0.99,
+    "revenue_growth_pct": 0.13,
+    "latest_growth_pct": 10.2,
+    "revenue_cagr_pct": 0.13,
+    "current_pe": 18.9,
+    "sector_median_pe": 17.2
+  }
+}

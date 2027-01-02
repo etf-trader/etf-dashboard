@@ -1,0 +1,50 @@
+{
+  "ticker": "ORI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 38.55,
+  "fair_value_range": {
+    "low": 45.19,
+    "high": 56.61
+  },
+  "midpoint": 50.9,
+  "upside_to_midpoint_pct": 32.03,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 49.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 41.77,
+      "high": 41.77
+    },
+    "pe_multiple": {
+      "low": 27.99,
+      "high": 42.5
+    },
+    "dcf": {
+      "low": 76.47,
+      "high": 103.47
+    },
+    "bollinger": {
+      "low": 36.8651,
+      "high": 40.2074
+    },
+    "ma_band": {
+      "low": 38.02,
+      "high": 40.13
+    },
+    "52w_range": {
+      "low": 35.79,
+      "high": 43.91
+    }
+  },
+  "inputs_used": {
+    "eps": 3.1667,
+    "bvps": 24.482,
+    "fcf_per_share": 5.96,
+    "dividend_per_share": 1.27,
+    "revenue_growth_pct": 0.1,
+    "latest_growth_pct": 0.1,
+    "revenue_cagr_pct": 4.16,
+    "current_pe": 12.2,
+    "sector_median_pe": 10.4
+  }
+}

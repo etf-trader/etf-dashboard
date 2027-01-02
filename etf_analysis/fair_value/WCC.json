@@ -1,0 +1,50 @@
+{
+  "ticker": "WCC",
+  "generated": "2027-01-02 02:48",
+  "last_close": 320.46,
+  "fair_value_range": {
+    "low": 231.05,
+    "high": 307.06
+  },
+  "midpoint": 269.06,
+  "upside_to_midpoint_pct": -16.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 68.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 236.15,
+      "high": 236.15
+    },
+    "pe_multiple": {
+      "low": 273.33,
+      "high": 453.74
+    },
+    "dcf": {
+      "low": 107.5,
+      "high": 145.44
+    },
+    "bollinger": {
+      "low": 289.5705,
+      "high": 337.2696
+    },
+    "ma_band": {
+      "low": 297.97,
+      "high": 341.05
+    },
+    "52w_range": {
+      "low": 248.88,
+      "high": 383.45
+    }
+  },
+  "inputs_used": {
+    "eps": 22.1769,
+    "bvps": 111.76,
+    "fcf_per_share": 7.92,
+    "dividend_per_share": 1.92,
+    "revenue_growth_pct": 3.15,
+    "latest_growth_pct": 16.6,
+    "revenue_cagr_pct": 3.15,
+    "current_pe": 14.5,
+    "sector_median_pe": 18.6
+  }
+}

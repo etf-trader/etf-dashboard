@@ -1,0 +1,50 @@
+{
+  "ticker": "ESI",
+  "generated": "2027-01-02 02:48",
+  "last_close": 30.5,
+  "fair_value_range": {
+    "low": 21.86,
+    "high": 27.87
+  },
+  "midpoint": 24.86,
+  "upside_to_midpoint_pct": -18.48,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 55.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 23.92,
+      "high": 23.92
+    },
+    "pe_multiple": {
+      "low": 25.93,
+      "high": 34.97
+    },
+    "dcf": {
+      "low": 6.03,
+      "high": 8.15
+    },
+    "bollinger": {
+      "low": 29.1847,
+      "high": 33.7223
+    },
+    "ma_band": {
+      "low": 30.36,
+      "high": 36.15
+    },
+    "52w_range": {
+      "low": 25.71,
+      "high": 48.86
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1481,
+    "bvps": 11.841,
+    "fcf_per_share": 0.47,
+    "dividend_per_share": 0.34,
+    "revenue_growth_pct": 0.02,
+    "latest_growth_pct": 51.7,
+    "revenue_cagr_pct": 0.02,
+    "current_pe": 14.2,
+    "sector_median_pe": 14.8
+  }
+}

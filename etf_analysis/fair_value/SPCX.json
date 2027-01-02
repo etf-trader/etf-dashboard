@@ -1,0 +1,50 @@
+{
+  "ticker": "SPCX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 152.34,
+  "fair_value_range": {
+    "low": 81.65,
+    "high": 131.98
+  },
+  "midpoint": 106.81,
+  "upside_to_midpoint_pct": -29.88,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 70.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 31.22,
+      "high": 31.22
+    },
+    "pe_multiple": {
+      "low": 52.63,
+      "high": 167.69
+    },
+    "peg": {
+      "low": 74.89,
+      "high": 91.53
+    },
+    "bollinger": {
+      "low": 129.7691,
+      "high": 163.2659
+    },
+    "ma_band": {
+      "low": 135.38,
+      "high": 158.01
+    },
+    "52w_range": {
+      "low": 108.27,
+      "high": 211.39
+    }
+  },
+  "inputs_used": {
+    "eps": 3.3286,
+    "bvps": 13.018,
+    "fcf_per_share": null,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 34.08,
+    "latest_growth_pct": 161.4,
+    "revenue_cagr_pct": 34.08,
+    "current_pe": 45.8,
+    "sector_median_pe": 18.6
+  }
+}

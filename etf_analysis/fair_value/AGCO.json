@@ -1,0 +1,50 @@
+{
+  "ticker": "AGCO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 95.64,
+  "fair_value_range": {
+    "low": 84.03,
+    "high": 113.05
+  },
+  "midpoint": 98.54,
+  "upside_to_midpoint_pct": 3.04,
+  "verdict": "fair",
+  "rsi_note": "RSI 48.9 — 중립",
+  "methods": {
+    "graham": {
+      "low": 97.01,
+      "high": 97.01
+    },
+    "pe_multiple": {
+      "low": 81.4,
+      "high": 145.15
+    },
+    "dcf": {
+      "low": 63.08,
+      "high": 85.34
+    },
+    "bollinger": {
+      "low": 90.7632,
+      "high": 105.5238
+    },
+    "ma_band": {
+      "low": 97.16,
+      "high": 114.65
+    },
+    "52w_range": {
+      "low": 93.18,
+      "high": 139.33
+    }
+  },
+  "inputs_used": {
+    "eps": 7.0941,
+    "bvps": 58.958,
+    "fcf_per_share": 5.81,
+    "dividend_per_share": 1.15,
+    "revenue_growth_pct": -8.6,
+    "latest_growth_pct": -8.6,
+    "revenue_cagr_pct": -7.29,
+    "current_pe": 13.5,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "ELS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 61.29,
+  "fair_value_range": {
+    "low": 44.67,
+    "high": 54.33
+  },
+  "midpoint": 49.5,
+  "upside_to_midpoint_pct": -19.24,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 49.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 21.01,
+      "high": 21.01
+    },
+    "pe_multiple": {
+      "low": 52.19,
+      "high": 72.45
+    },
+    "ddm": {
+      "low": 29.57,
+      "high": 36.15
+    },
+    "dcf": {
+      "low": 41.43,
+      "high": 56.05
+    },
+    "bollinger": {
+      "low": 60.2946,
+      "high": 63.9998
+    },
+    "ma_band": {
+      "low": 59.82,
+      "high": 63.21
+    },
+    "52w_range": {
+      "low": 57.13,
+      "high": 66.46
+    }
+  },
+  "inputs_used": {
+    "eps": 2.1772,
+    "bvps": 9.012,
+    "fcf_per_share": 3.12,
+    "dividend_per_share": 2.08,
+    "revenue_growth_pct": 1.91,
+    "latest_growth_pct": 4.5,
+    "revenue_cagr_pct": 1.91,
+    "current_pe": 28.2,
+    "sector_median_pe": 30.25
+  }
+}

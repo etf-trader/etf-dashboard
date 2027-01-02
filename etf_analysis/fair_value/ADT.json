@@ -1,0 +1,50 @@
+{
+  "ticker": "ADT",
+  "generated": "2027-01-02 02:48",
+  "last_close": 9.98,
+  "fair_value_range": {
+    "low": 12.86,
+    "high": 18.93
+  },
+  "midpoint": 15.9,
+  "upside_to_midpoint_pct": 59.29,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 61.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 10.49,
+      "high": 10.49
+    },
+    "pe_multiple": {
+      "low": 8.5,
+      "high": 20.07
+    },
+    "dcf": {
+      "low": 26.59,
+      "high": 35.97
+    },
+    "bollinger": {
+      "low": 9.9062,
+      "high": 9.9998
+    },
+    "ma_band": {
+      "low": 6.66,
+      "high": 10.81
+    },
+    "52w_range": {
+      "low": 6.08,
+      "high": 10.0
+    }
+  },
+  "inputs_used": {
+    "eps": 0.9808,
+    "bvps": 4.983,
+    "fcf_per_share": 1.93,
+    "dividend_per_share": 0.22,
+    "revenue_growth_pct": 3.9,
+    "latest_growth_pct": 3.9,
+    "revenue_cagr_pct": 5.39,
+    "current_pe": 10.2,
+    "sector_median_pe": 18.6
+  }
+}

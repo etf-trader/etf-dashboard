@@ -1,0 +1,50 @@
+{
+  "ticker": "BJ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 94.36,
+  "fair_value_range": {
+    "low": 62.77,
+    "high": 80.79
+  },
+  "midpoint": 71.78,
+  "upside_to_midpoint_pct": -23.93,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 25.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 46.45,
+      "high": 46.45
+    },
+    "pe_multiple": {
+      "low": 65.78,
+      "high": 103.92
+    },
+    "dcf": {
+      "low": 31.36,
+      "high": 42.42
+    },
+    "bollinger": {
+      "low": 90.2022,
+      "high": 105.3438
+    },
+    "ma_band": {
+      "low": 91.94,
+      "high": 105.27
+    },
+    "52w_range": {
+      "low": 83.82,
+      "high": 111.88
+    }
+  },
+  "inputs_used": {
+    "eps": 5.0253,
+    "bvps": 19.081,
+    "fcf_per_share": 2.29,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 3.57,
+    "latest_growth_pct": 17.5,
+    "revenue_cagr_pct": 3.57,
+    "current_pe": 18.8,
+    "sector_median_pe": 15.4
+  }
+}

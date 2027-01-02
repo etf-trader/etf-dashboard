@@ -1,0 +1,50 @@
+{
+  "ticker": "KNSL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 405.23,
+  "fair_value_range": {
+    "low": 310.79,
+    "high": 432.47
+  },
+  "midpoint": 371.63,
+  "upside_to_midpoint_pct": -8.29,
+  "verdict": "fair",
+  "rsi_note": "RSI 53.8 — 중립",
+  "methods": {
+    "graham": {
+      "low": 204.86,
+      "high": 204.86
+    },
+    "pe_multiple": {
+      "low": 193.42,
+      "high": 445.25
+    },
+    "dcf": {
+      "low": 440.27,
+      "high": 595.67
+    },
+    "bollinger": {
+      "low": 392.4096,
+      "high": 415.2095
+    },
+    "ma_band": {
+      "low": 351.91,
+      "high": 416.28
+    },
+    "52w_range": {
+      "low": 289.84,
+      "high": 416.26
+    }
+  },
+  "inputs_used": {
+    "eps": 21.8796,
+    "bvps": 85.252,
+    "fcf_per_share": 40.54,
+    "dividend_per_share": 0.81,
+    "revenue_growth_pct": -8.6,
+    "latest_growth_pct": -8.6,
+    "revenue_cagr_pct": 30.73,
+    "current_pe": 18.5,
+    "sector_median_pe": 10.4
+  }
+}

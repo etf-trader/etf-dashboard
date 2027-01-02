@@ -1,0 +1,50 @@
+{
+  "ticker": "CBRE",
+  "generated": "2027-01-02 02:48",
+  "last_close": 135.7,
+  "fair_value_range": {
+    "low": 102.33,
+    "high": 159.02
+  },
+  "midpoint": 130.67,
+  "upside_to_midpoint_pct": -3.71,
+  "verdict": "fair",
+  "rsi_note": "RSI 57.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 77.53,
+      "high": 77.53
+    },
+    "pe_multiple": {
+      "low": 115.54,
+      "high": 295.63
+    },
+    "dcf": {
+      "low": 67.29,
+      "high": 91.05
+    },
+    "bollinger": {
+      "low": 130.0058,
+      "high": 141.9302
+    },
+    "ma_band": {
+      "low": 130.82,
+      "high": 143.19
+    },
+    "52w_range": {
+      "low": 121.65,
+      "high": 171.61
+    }
+  },
+  "inputs_used": {
+    "eps": 8.8843,
+    "bvps": 30.073,
+    "fcf_per_share": 4.42,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 9.57,
+    "latest_growth_pct": 12.7,
+    "revenue_cagr_pct": 9.57,
+    "current_pe": 15.3,
+    "sector_median_pe": 30.25
+  }
+}

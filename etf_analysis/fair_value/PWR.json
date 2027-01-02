@@ -1,0 +1,54 @@
+{
+  "ticker": "PWR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 659.3,
+  "fair_value_range": {
+    "low": 388.77,
+    "high": 560.04
+  },
+  "midpoint": 474.4,
+  "upside_to_midpoint_pct": -28.04,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 184.89,
+      "high": 184.89
+    },
+    "pe_multiple": {
+      "low": 343.44,
+      "high": 726.42
+    },
+    "peg": {
+      "low": 363.65,
+      "high": 444.46
+    },
+    "dcf": {
+      "low": 371.13,
+      "high": 502.11
+    },
+    "bollinger": {
+      "low": 577.8927,
+      "high": 704.1373
+    },
+    "ma_band": {
+      "low": 567.73,
+      "high": 674.75
+    },
+    "52w_range": {
+      "low": 412.95,
+      "high": 784.99
+    }
+  },
+  "inputs_used": {
+    "eps": 21.7231,
+    "bvps": 69.943,
+    "fcf_per_share": 20.85,
+    "dividend_per_share": 0.66,
+    "revenue_growth_pct": 18.6,
+    "latest_growth_pct": 57.4,
+    "revenue_cagr_pct": 18.6,
+    "current_pe": 30.4,
+    "sector_median_pe": 18.6
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "VCTR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 101.64,
+  "fair_value_range": {
+    "low": 101.45,
+    "high": 133.57
+  },
+  "midpoint": 117.51,
+  "upside_to_midpoint_pct": 15.61,
+  "verdict": "fair",
+  "rsi_note": "RSI 21.7 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 91.79,
+      "high": 91.79
+    },
+    "pe_multiple": {
+      "low": 84.58,
+      "high": 111.57
+    },
+    "dcf": {
+      "low": 144.9,
+      "high": 196.04
+    },
+    "bollinger": {
+      "low": 97.5807,
+      "high": 129.9121
+    },
+    "ma_band": {
+      "low": 93.68,
+      "high": 120.11
+    },
+    "52w_range": {
+      "low": 61.93,
+      "high": 127.7
+    }
+  },
+  "inputs_used": {
+    "eps": 9.5684,
+    "bvps": 39.134,
+    "fcf_per_share": 9.48,
+    "dividend_per_share": 2.03,
+    "revenue_growth_pct": 9.8,
+    "latest_growth_pct": 9.8,
+    "revenue_cagr_pct": 15.18,
+    "current_pe": 10.6,
+    "sector_median_pe": 10.4
+  }
+}

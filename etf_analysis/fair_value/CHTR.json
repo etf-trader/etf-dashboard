@@ -1,0 +1,50 @@
+{
+  "ticker": "CHTR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 177.66,
+  "fair_value_range": {
+    "low": 221.49,
+    "high": 397.68
+  },
+  "midpoint": 309.58,
+  "upside_to_midpoint_pct": 74.25,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 53.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 313.83,
+      "high": 313.83
+    },
+    "pe_multiple": {
+      "low": 151.22,
+      "high": 642.27
+    },
+    "dcf": {
+      "low": 364.38,
+      "high": 492.98
+    },
+    "bollinger": {
+      "low": 154.6268,
+      "high": 194.2792
+    },
+    "ma_band": {
+      "low": 126.65,
+      "high": 188.79
+    },
+    "52w_range": {
+      "low": 102.18,
+      "high": 248.19
+    }
+  },
+  "inputs_used": {
+    "eps": 45.616,
+    "bvps": 95.96,
+    "fcf_per_share": 28.23,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 0.46,
+    "latest_growth_pct": 9.1,
+    "revenue_cagr_pct": 0.46,
+    "current_pe": 3.9,
+    "sector_median_pe": 12.8
+  }
+}

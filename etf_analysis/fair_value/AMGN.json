@@ -1,0 +1,54 @@
+{
+  "ticker": "AMGN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 470.33,
+  "fair_value_range": {
+    "low": 280.86,
+    "high": 354.99
+  },
+  "midpoint": 317.93,
+  "upside_to_midpoint_pct": -32.4,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 48.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 122.61,
+      "high": 122.61
+    },
+    "pe_multiple": {
+      "low": 387.43,
+      "high": 517.99
+    },
+    "ddm": {
+      "low": 146.85,
+      "high": 179.49
+    },
+    "dcf": {
+      "low": 203.75,
+      "high": 275.67
+    },
+    "bollinger": {
+      "low": 463.4486,
+      "high": 485.2034
+    },
+    "ma_band": {
+      "low": 385.34,
+      "high": 480.99
+    },
+    "52w_range": {
+      "low": 312.48,
+      "high": 485.35
+    }
+  },
+  "inputs_used": {
+    "eps": 25.182,
+    "bvps": 26.534,
+    "fcf_per_share": 13.64,
+    "dividend_per_share": 10.35,
+    "revenue_growth_pct": 8.5,
+    "latest_growth_pct": 8.5,
+    "revenue_cagr_pct": 11.77,
+    "current_pe": 18.7,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "ECL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 299.56,
+  "fair_value_range": {
+    "low": 157.5,
+    "high": 227.91
+  },
+  "midpoint": 192.7,
+  "upside_to_midpoint_pct": -35.67,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 50.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 88.87,
+      "high": 88.87
+    },
+    "pe_multiple": {
+      "low": 118.8,
+      "high": 329.3
+    },
+    "dcf": {
+      "low": 71.08,
+      "high": 96.16
+    },
+    "bollinger": {
+      "low": 294.2036,
+      "high": 313.6783
+    },
+    "ma_band": {
+      "low": 274.98,
+      "high": 309.31
+    },
+    "52w_range": {
+      "low": 243.74,
+      "high": 314.14
+    }
+  },
+  "inputs_used": {
+    "eps": 9.4436,
+    "bvps": 37.166,
+    "fcf_per_share": 5.13,
+    "dividend_per_share": 3.3,
+    "revenue_growth_pct": 4.26,
+    "latest_growth_pct": 12.7,
+    "revenue_cagr_pct": 4.26,
+    "current_pe": 31.7,
+    "sector_median_pe": 14.8
+  }
+}

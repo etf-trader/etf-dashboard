@@ -1,0 +1,46 @@
+{
+  "ticker": "HCA",
+  "generated": "2027-01-02 02:48",
+  "last_close": 508.76,
+  "fair_value_range": {
+    "low": 377.39,
+    "high": 499.44
+  },
+  "midpoint": 438.41,
+  "upside_to_midpoint_pct": -13.83,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 74.4 — 단기 과매수권",
+  "methods": {
+    "pe_multiple": {
+      "low": 432.89,
+      "high": 622.08
+    },
+    "dcf": {
+      "low": 258.18,
+      "high": 349.3
+    },
+    "bollinger": {
+      "low": 452.1211,
+      "high": 525.4606
+    },
+    "ma_band": {
+      "low": 429.64,
+      "high": 501.54
+    },
+    "52w_range": {
+      "low": 359.35,
+      "high": 541.35
+    }
+  },
+  "inputs_used": {
+    "eps": 31.2446,
+    "bvps": -38.301,
+    "fcf_per_share": 18.88,
+    "dividend_per_share": 3.05,
+    "revenue_growth_pct": 3.6,
+    "latest_growth_pct": 3.6,
+    "revenue_cagr_pct": 7.87,
+    "current_pe": 16.3,
+    "sector_median_pe": 18.1
+  }
+}

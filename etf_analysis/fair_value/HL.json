@@ -1,0 +1,54 @@
+{
+  "ticker": "HL",
+  "generated": "2027-01-02 02:48",
+  "last_close": 11.35,
+  "fair_value_range": {
+    "low": 11.79,
+    "high": 16.73
+  },
+  "midpoint": 14.26,
+  "upside_to_midpoint_pct": 25.63,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 33.2 — 중립",
+  "methods": {
+    "graham": {
+      "low": 8.98,
+      "high": 8.98
+    },
+    "pe_multiple": {
+      "low": 9.65,
+      "high": 13.89
+    },
+    "peg": {
+      "low": 19.12,
+      "high": 23.38
+    },
+    "dcf": {
+      "low": 12.31,
+      "high": 16.65
+    },
+    "bollinger": {
+      "low": 10.56,
+      "high": 13.38
+    },
+    "ma_band": {
+      "low": 11.19,
+      "high": 17.02
+    },
+    "52w_range": {
+      "low": 10.52,
+      "high": 31.78
+    }
+  },
+  "inputs_used": {
+    "eps": 0.8535,
+    "bvps": 4.199,
+    "fcf_per_share": 0.62,
+    "dividend_per_share": 0.01,
+    "revenue_growth_pct": 24.9,
+    "latest_growth_pct": 24.9,
+    "revenue_cagr_pct": 25.56,
+    "current_pe": 13.3,
+    "sector_median_pe": 14.8
+  }
+}

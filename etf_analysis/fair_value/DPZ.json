@@ -1,0 +1,50 @@
+{
+  "ticker": "DPZ",
+  "generated": "2027-01-02 02:48",
+  "last_close": 378.11,
+  "fair_value_range": {
+    "low": 249.16,
+    "high": 336.86
+  },
+  "midpoint": 293.01,
+  "upside_to_midpoint_pct": -22.51,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 66.5 — 중립",
+  "methods": {
+    "pe_multiple": {
+      "low": 253.12,
+      "high": 417.12
+    },
+    "ddm": {
+      "low": 112.69,
+      "high": 137.73
+    },
+    "dcf": {
+      "low": 232.25,
+      "high": 314.21
+    },
+    "bollinger": {
+      "low": 350.9298,
+      "high": 383.8626
+    },
+    "ma_band": {
+      "low": 318.53,
+      "high": 377.27
+    },
+    "52w_range": {
+      "low": 279.76,
+      "high": 415.69
+    }
+  },
+  "inputs_used": {
+    "eps": 20.6085,
+    "bvps": -120.235,
+    "fcf_per_share": 17.21,
+    "dividend_per_share": 7.94,
+    "revenue_growth_pct": 2.88,
+    "latest_growth_pct": 3.4,
+    "revenue_cagr_pct": 2.88,
+    "current_pe": 18.4,
+    "sector_median_pe": 14.45
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ticker": "APTV",
+  "generated": "2027-01-02 02:48",
+  "last_close": 36.54,
+  "fair_value_range": {
+    "low": 57.08,
+    "high": 89.18
+  },
+  "midpoint": 73.13,
+  "upside_to_midpoint_pct": 100.12,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 53.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 76.5,
+      "high": 76.5
+    },
+    "pe_multiple": {
+      "low": 31.25,
+      "high": 95.81
+    },
+    "dcf": {
+      "low": 102.39,
+      "high": 138.53
+    },
+    "bollinger": {
+      "low": 34.6629,
+      "high": 38.6431
+    },
+    "ma_band": {
+      "low": 35.56,
+      "high": 53.49
+    },
+    "52w_range": {
+      "low": 34.17,
+      "high": 88.67
+    }
+  },
+  "inputs_used": {
+    "eps": 6.0277,
+    "bvps": 43.151,
+    "fcf_per_share": 7.67,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 2.3,
+    "latest_growth_pct": 2.3,
+    "revenue_cagr_pct": 5.26,
+    "current_pe": 6.1,
+    "sector_median_pe": 14.45
+  }
+}

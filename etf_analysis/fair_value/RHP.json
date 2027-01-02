@@ -1,0 +1,58 @@
+{
+  "ticker": "RHP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 127.87,
+  "fair_value_range": {
+    "low": 93.3,
+    "high": 121.01
+  },
+  "midpoint": 107.15,
+  "upside_to_midpoint_pct": -16.2,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 38.1 — 중립",
+  "methods": {
+    "graham": {
+      "low": 45.78,
+      "high": 45.78
+    },
+    "pe_multiple": {
+      "low": 108.85,
+      "high": 154.4
+    },
+    "peg": {
+      "low": 44.69,
+      "high": 54.62
+    },
+    "ddm": {
+      "low": 70.78,
+      "high": 86.5
+    },
+    "dcf": {
+      "low": 131.6,
+      "high": 178.04
+    },
+    "bollinger": {
+      "low": 121.6774,
+      "high": 143.277
+    },
+    "ma_band": {
+      "low": 114.87,
+      "high": 136.36
+    },
+    "52w_range": {
+      "low": 86.19,
+      "high": 140.08
+    }
+  },
+  "inputs_used": {
+    "eps": 4.64,
+    "bvps": 20.078,
+    "fcf_per_share": 8.47,
+    "dividend_per_share": 4.99,
+    "revenue_growth_pct": 10.7,
+    "latest_growth_pct": 10.7,
+    "revenue_cagr_pct": 12.58,
+    "current_pe": 27.6,
+    "sector_median_pe": 30.25
+  }
+}

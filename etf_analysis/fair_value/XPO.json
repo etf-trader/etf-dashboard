@@ -1,0 +1,50 @@
+{
+  "ticker": "XPO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 186.66,
+  "fair_value_range": {
+    "low": 110.54,
+    "high": 151.55
+  },
+  "midpoint": 131.05,
+  "upside_to_midpoint_pct": -29.79,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 46.7 — 중립",
+  "methods": {
+    "graham": {
+      "low": 51.17,
+      "high": 51.17
+    },
+    "pe_multiple": {
+      "low": 108.63,
+      "high": 205.58
+    },
+    "dcf": {
+      "low": 63.43,
+      "high": 85.81
+    },
+    "bollinger": {
+      "low": 180.0219,
+      "high": 203.3801
+    },
+    "ma_band": {
+      "low": 180.7,
+      "high": 194.79
+    },
+    "52w_range": {
+      "low": 138.79,
+      "high": 228.37
+    }
+  },
+  "inputs_used": {
+    "eps": 6.8711,
+    "bvps": 16.934,
+    "fcf_per_share": 4.79,
+    "dividend_per_share": null,
+    "revenue_growth_pct": 1.86,
+    "latest_growth_pct": 12.4,
+    "revenue_cagr_pct": 1.86,
+    "current_pe": 27.2,
+    "sector_median_pe": 18.6
+  }
+}

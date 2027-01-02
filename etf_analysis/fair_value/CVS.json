@@ -1,0 +1,50 @@
+{
+  "ticker": "CVS",
+  "generated": "2027-01-02 02:48",
+  "last_close": 79.63,
+  "fair_value_range": {
+    "low": 92.55,
+    "high": 135.86
+  },
+  "midpoint": 114.2,
+  "upside_to_midpoint_pct": 43.42,
+  "verdict": "undervalued",
+  "rsi_note": "RSI 38.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 111.1,
+      "high": 111.1
+    },
+    "pe_multiple": {
+      "low": 67.48,
+      "high": 173.69
+    },
+    "dcf": {
+      "low": 130.62,
+      "high": 176.72
+    },
+    "bollinger": {
+      "low": 75.6488,
+      "high": 85.7262
+    },
+    "ma_band": {
+      "low": 78.35,
+      "high": 91.01
+    },
+    "52w_range": {
+      "low": 68.55,
+      "high": 109.14
+    }
+  },
+  "inputs_used": {
+    "eps": 8.7239,
+    "bvps": 62.888,
+    "fcf_per_share": 9.24,
+    "dividend_per_share": 2.63,
+    "revenue_growth_pct": 5.4,
+    "latest_growth_pct": 5.4,
+    "revenue_cagr_pct": 7.63,
+    "current_pe": 9.1,
+    "sector_median_pe": 18.1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ticker": "EGP",
+  "generated": "2027-01-02 02:48",
+  "last_close": 195.77,
+  "fair_value_range": {
+    "low": 133.63,
+    "high": 163.63
+  },
+  "midpoint": 148.63,
+  "upside_to_midpoint_pct": -24.08,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 61.0 — 중립",
+  "methods": {
+    "graham": {
+      "low": 92.42,
+      "high": 92.42
+    },
+    "pe_multiple": {
+      "low": 146.66,
+      "high": 215.21
+    },
+    "ddm": {
+      "low": 100.03,
+      "high": 122.25
+    },
+    "dcf": {
+      "low": 93.64,
+      "high": 126.7
+    },
+    "bollinger": {
+      "low": 189.7992,
+      "high": 202.2942
+    },
+    "ma_band": {
+      "low": 190.55,
+      "high": 199.25
+    },
+    "52w_range": {
+      "low": 171.71,
+      "high": 219.51
+    }
+  },
+  "inputs_used": {
+    "eps": 5.704,
+    "bvps": 66.55,
+    "fcf_per_share": 6.16,
+    "dividend_per_share": 7.05,
+    "revenue_growth_pct": 9.5,
+    "latest_growth_pct": 9.5,
+    "revenue_cagr_pct": 13.99,
+    "current_pe": 34.3,
+    "sector_median_pe": 30.25
+  }
+}

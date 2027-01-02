@@ -1,0 +1,54 @@
+{
+  "ticker": "BAX",
+  "generated": "2027-01-02 02:48",
+  "last_close": 25.48,
+  "fair_value_range": {
+    "low": 21.44,
+    "high": 29.37
+  },
+  "midpoint": 25.4,
+  "upside_to_midpoint_pct": -0.3,
+  "verdict": "fair",
+  "rsi_note": "RSI 56.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 24.08,
+      "high": 24.08
+    },
+    "pe_multiple": {
+      "low": 21.61,
+      "high": 40.82
+    },
+    "ddm": {
+      "low": 0.72,
+      "high": 0.88
+    },
+    "dcf": {
+      "low": 32.43,
+      "high": 43.87
+    },
+    "bollinger": {
+      "low": 24.9973,
+      "high": 26.8577
+    },
+    "ma_band": {
+      "low": 23.09,
+      "high": 26.53
+    },
+    "52w_range": {
+      "low": 15.78,
+      "high": 28.33
+    }
+  },
+  "inputs_used": {
+    "eps": 2.0503,
+    "bvps": 12.568,
+    "fcf_per_share": 2.36,
+    "dividend_per_share": 0.05,
+    "revenue_growth_pct": 3.79,
+    "latest_growth_pct": 5.0,
+    "revenue_cagr_pct": 3.79,
+    "current_pe": 12.4,
+    "sector_median_pe": 18.1
+  }
+}

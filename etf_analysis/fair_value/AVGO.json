@@ -1,0 +1,54 @@
+{
+  "ticker": "AVGO",
+  "generated": "2027-01-02 02:48",
+  "last_close": 386.85,
+  "fair_value_range": {
+    "low": 305.44,
+    "high": 424.41
+  },
+  "midpoint": 364.93,
+  "upside_to_midpoint_pct": -5.67,
+  "verdict": "fair",
+  "rsi_note": "RSI 75.1 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 127.67,
+      "high": 127.67
+    },
+    "pe_multiple": {
+      "low": 329.96,
+      "high": 582.9
+    },
+    "peg": {
+      "low": 693.19,
+      "high": 847.23
+    },
+    "dcf": {
+      "low": 137.56,
+      "high": 186.1
+    },
+    "bollinger": {
+      "low": 294.1613,
+      "high": 433.2416
+    },
+    "ma_band": {
+      "low": 325.64,
+      "high": 384.54
+    },
+    "52w_range": {
+      "low": 290.99,
+      "high": 479.05
+    }
+  },
+  "inputs_used": {
+    "eps": 30.8086,
+    "bvps": 23.513,
+    "fcf_per_share": 6.95,
+    "dividend_per_share": 2.71,
+    "revenue_growth_pct": 43.81,
+    "latest_growth_pct": 96.7,
+    "revenue_cagr_pct": 43.81,
+    "current_pe": 12.6,
+    "sector_median_pe": 17.2
+  }
+}

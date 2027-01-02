@@ -1,0 +1,50 @@
+{
+  "ticker": "NRG",
+  "generated": "2027-01-02 02:48",
+  "last_close": 104.87,
+  "fair_value_range": {
+    "low": 85.34,
+    "high": 128.38
+  },
+  "midpoint": 106.86,
+  "upside_to_midpoint_pct": 1.9,
+  "verdict": "fair",
+  "rsi_note": "RSI 65.6 — 중립",
+  "methods": {
+    "graham": {
+      "low": 68.2,
+      "high": 68.2
+    },
+    "pe_multiple": {
+      "low": 89.41,
+      "high": 177.68
+    },
+    "dcf": {
+      "low": 82.99,
+      "high": 112.29
+    },
+    "bollinger": {
+      "low": 95.0354,
+      "high": 112.4076
+    },
+    "ma_band": {
+      "low": 95.49,
+      "high": 123.16
+    },
+    "52w_range": {
+      "low": 80.55,
+      "high": 181.92
+    }
+  },
+  "inputs_used": {
+    "eps": 9.3913,
+    "bvps": 22.011,
+    "fcf_per_share": 6.59,
+    "dividend_per_share": 1.89,
+    "revenue_growth_pct": -0.88,
+    "latest_growth_pct": 24.0,
+    "revenue_cagr_pct": -0.88,
+    "current_pe": 11.2,
+    "sector_median_pe": 17.2
+  }
+}

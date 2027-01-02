@@ -1,0 +1,54 @@
+{
+  "ticker": "MAIN",
+  "generated": "2027-01-02 02:48",
+  "last_close": 60.13,
+  "fair_value_range": {
+    "low": 45.93,
+    "high": 59.44
+  },
+  "midpoint": 52.68,
+  "upside_to_midpoint_pct": -12.39,
+  "verdict": "overvalued",
+  "rsi_note": "RSI 76.7 — 단기 과매수권",
+  "methods": {
+    "graham": {
+      "low": 54.23,
+      "high": 54.23
+    },
+    "pe_multiple": {
+      "low": 33.76,
+      "high": 65.96
+    },
+    "ddm": {
+      "low": 63.15,
+      "high": 77.19
+    },
+    "dcf": {
+      "low": 32.36,
+      "high": 43.78
+    },
+    "bollinger": {
+      "low": 54.4129,
+      "high": 61.1348
+    },
+    "ma_band": {
+      "low": 52.42,
+      "high": 58.94
+    },
+    "52w_range": {
+      "low": 47.2,
+      "high": 60.38
+    }
+  },
+  "inputs_used": {
+    "eps": 3.8192,
+    "bvps": 34.218,
+    "fcf_per_share": 2.44,
+    "dividend_per_share": 4.45,
+    "revenue_growth_pct": 1.9,
+    "latest_growth_pct": 1.9,
+    "revenue_cagr_pct": 14.55,
+    "current_pe": 15.7,
+    "sector_median_pe": 10.4
+  }
+}

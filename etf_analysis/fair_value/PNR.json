@@ -1,0 +1,50 @@
+{
+  "ticker": "PNR",
+  "generated": "2027-01-02 02:48",
+  "last_close": 63.99,
+  "fair_value_range": {
+    "low": 51.88,
+    "high": 76.63
+  },
+  "midpoint": 64.25,
+  "upside_to_midpoint_pct": 0.41,
+  "verdict": "fair",
+  "rsi_note": "RSI 29.2 — 단기 과매도권",
+  "methods": {
+    "graham": {
+      "low": 53.7,
+      "high": 53.7
+    },
+    "pe_multiple": {
+      "low": 54.53,
+      "high": 108.47
+    },
+    "dcf": {
+      "low": 38.22,
+      "high": 51.7
+    },
+    "bollinger": {
+      "low": 62.533,
+      "high": 71.67
+    },
+    "ma_band": {
+      "low": 59.12,
+      "high": 77.61
+    },
+    "52w_range": {
+      "low": 51.86,
+      "high": 106.7
+    }
+  },
+  "inputs_used": {
+    "eps": 5.3016,
+    "bvps": 24.176,
+    "fcf_per_share": 3.25,
+    "dividend_per_share": 1.15,
+    "revenue_growth_pct": -4.5,
+    "latest_growth_pct": -4.5,
+    "revenue_cagr_pct": 0.44,
+    "current_pe": 12.1,
+    "sector_median_pe": 18.6
+  }
+}
